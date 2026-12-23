@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:39</Created>
+    <LastChange>2026-12-23T20:46:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1549,74 2422,74 2422,239 1549,239" />
+      <TextEquiv conf="0.8732">
+        <Unicode>Archivo General de 1 a la Nación MEMEROTRCA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="907,302 1735,302 1735,438 907,438" />
+      <TextEquiv conf="0.9552">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="640,533 2010,533 2010,652 640,652" />
+      <TextEquiv conf="0.9921">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="868,695 1792,695 1792,859 868,859" />
+      <TextEquiv conf="0.9929">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="444,912 2211,912 2211,1080 444,1080" />
+      <TextEquiv conf="0.9954">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="354,1154 501,1154 501,1203 354,1203" />
+      <TextEquiv conf="0.6430">
+        <Unicode>(Info 1)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="979,1154 1750,1154 1750,1207 979,1207" />
+      <TextEquiv conf="0.9478">
+        <Unicode>San Tedro de Macorís, Junio 30 de 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2090,1154 2305,1154 2305,1203 2090,1203" />
+      <TextEquiv conf="0.7362">
+        <Unicode>4 Setos. 22</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="652,1287 2006,1287 2006,1403 652,1403" />
+      <TextEquiv conf="0.9413">
+        <Unicode>-:- Acerca de Urbanidad -:-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="315,1484 1324,1484 1324,3220 315,3220" />
+      <TextEquiv conf="0.9975">
+        <Unicode>SI hubiésemos de pensar detenidamen¬ te en lo compleja de la tarea que nos hemos impuesto al dedicarnos a nuestra obra cultural, nos detendríamos a cada paso vencidas por el desaliento. Mas, nuestras almas preparadas para vencer, no retrocederán ante los obstáculos que se opongan a nuestro paso mientras nos alienten la fé y la esperanza, mientras luzca en nuestro horizonte la franja purpú¬ rea que colorea nuestras horas vesperales y asome su áurea pupila sobre tan regio lecho, el astro de nuestro anhelo, con su fulgurante parpadeo. Nuestra obra está en pié y avanza; avanza resuelta hacia el triunfo que nos es¬ pera; nos lo dicen las voces de aliento que nos traen innumerables mensages que nos vienen a diario de todas partes, y las figuras prominentes que surgen a cada paso de nuestro sexo, llamado débil, por un ligero capricho de la sabia naturaleza y qne suele ocultar a veces bajo su aspecto delicado, un alma de gigante y un corazón de atleta.. El alma.... ave invisible que vive de cima en cima..... Yo cultivo las almas por¬ que ellas llevan en sí jardines interminables, y las riego con el rocío de mi pensamiento, para que ellas me hablen de vida y Prima¬ vera, y vivo entre los rumores de la fronda, perpetuando la estación de las flores aun cuando las horas autumnales me asalten, precursoras de nieves tempraneras.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1356,1484 2353,1484 2353,3157 1356,3157" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Como gusto de las esquisiteces y le rin¬ do culto a la estética me permito, en estas notas editoriales, en mi calidad de periodis¬ ta femenino, llamar la atención acerca del modo como debemos conducirnos en el templo. Hermoso y encantador es el aspecto que presentan las blancas naves de nuestro templo católico, poblado de personas piado¬ sas, que se acercan a la divina fuente del amor y la pureza a disponer sus corazones, para ofrendarlos al Señor. Pero.... mas hermoso y armónico re¬ sulta, y mas agradable a Dios, que perma¬ nezcamos en ese sagrado recinto con el alma llena de profundo respeto y adoración y con humildad y recogimiento, sin que hagamos ningún movimiento que produzca ruido ni produzcamos con nuestra voz ru¬ mor alguno que, no siendo en alabanza de Dios, turbe la paz augusta de la casa del Señor, durante los actos religiosos. Y es altamente antiestético y poco ur¬ bano el acto de permanecer en pié sobre los asientos con el fin de ver mejor lo que se celebra en el altar mayor, cosa por cierto no necesaria dada la altura de éste, la cual nos permite a todos ver sentados, todo lo que se haga en dicho altar. He dedicado este editorial a este tema porque a mi concepto es la religión muy necesaria para la moral y una parte bastan¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1673,3171 2072,3171 2072,3213 1673,3213" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Concluye en pág 3.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

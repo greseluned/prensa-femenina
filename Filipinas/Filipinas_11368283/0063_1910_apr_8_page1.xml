@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:51</Created>
+    <LastChange>2026-12-23T20:20:51</LastChange>
+  </Metadata>
+  <Page imageFilename="0063_1910_apr_8_page1.jpg" imageWidth="4155" imageHeight="6086">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="1118,414 3735,414 3735,1248 1118,1248" />
+      <TextEquiv conf="0.8437">
+        <Unicode>LA PALAS REVISTA SEMANAL LUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="credit" custom="readingOrder {index:1;} structure {type:credit;}">
+      <Coords points="1118,1248 3735,1248 3735,1369 1118,1369" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Directora: CONSTANCIA POBLETE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="287,1369 3735,1369 3735,1582 287,1582" />
+      <TextEquiv conf="0.9792">
+        <Unicode>AÑO I. MANILA, L. F. Viérnes 8 de Abril de 1910. NUM. 1</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="287,1582 1891,1582 1891,1978 287,1978" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Nuestra reaparición</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="287,1978 1891,1978 1891,5508 287,5508" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Hay que convenir en que el entusiasmo, esa palabra naágica, es para todas las empresas huma¬ nas, lo que el rayo aprisionado en la pila de Volta es para la electricidad, la fuerza que le pone en movimiento. Sin entusiasmo, nunca hubieran apro¬ vechado los pueblos de los beneficios realizados por el progreso, aún cuando abunden todos los elementos y materiales necesarios para ello. Examinandolo bién, veremos á toda luz, que sin entusiasmo es muy dificil al guerrero alcanzar la victoria como lo es al explorador temerario posarse en la alta cumbre de la montaña. Impulsadas, pues, por ese poderoso imán, y tambien por el ardiente deseo de presentar á nuestras lectoras una publicación más amena é interesente, hemos tenido que suspender la publi¬ cación de nuestro semanario por breves dias para reaparecer ahora con mas energias y con una re¬ forma tal como la hemos deseado, reforma que no dudamos, será del agrado de todos cuantos vie¬ nen favoreciéndonos con su protección y apoyo. Somos las primeras en reconocer que la tarea á que nos hemos consagrado es árdua y dificilisima, mas, si convenimos en que el entusiasmo es el agente que constituye la fuerza para allanar todas las dificultades y vencer cuantos obstáculos se oponen á su paso, preciso se hace el confesar que cuando aquel sentimiento se refleja en la mujer, su fuerza es mucho más potente que en cualquiera otra circunstancia de la vida. Está visto y probado, que con la constancia llegan á realizarse y coronarse las empresas más temerarias Por eso nosotras, al ver el interés con que es acogida nuestra humilde publicación por nuestras compatriotas, no hemos vacilado en acariciar la idea de un éxito futuro en esta labor á que hemos de¬ cidido dedicar todas nuestras energias y todos nuestros esfuerzos guiadas siempre por el impres¬ cindible y poderoso factor: el entusiasmo. Echese una mirada sobre todos los actos que se realizan en la vida y se notará, que para el hombre solo ó en colectividad con todo un pueblo al iniciar una empresa cualquiera, si carece de esa misteriosa fuerza, todo se vuelven dificultades y tropiezos y nunca ó rara vez, alcanzan los fines que se han propuesto, porque antes de llegar a medio camino, pierden las esperanzas, se descorazo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1932,1613 3611,1613 3611,3195 1932,3195" />
+      <TextEquiv conf="0.9887">
+        <Unicode>nan y todo cuanto hacen ó sale torcido ó sale muy mal. Al contrario sucede cuando se lleva el vér¬ tigo del entusiasmo; no se desanima y fija la vista en el punto más alto de su ideal, marcha hácia él constante y directamente, sin desviarse de la linea recta que se ha trazado y sin pararse á des¬ cansar, y si en su progresiva marcha tropieza con algun pequeño obstáculo, lo ataca vigorosamente en su camino, diciendo: “He de llegar”, y llega al fin, porque no le asustan las caídas. Esta es la marcha que nos hemos propuesto seguír, y aunque tenemos la intima persuación de que encontraremos espinas y abrojos en nues¬ tro camino no nos desalentaremos porque vamos guiadas por esa palabra mágica, que es el entu tusiasmo. Sin ella, nadie hasta ahora ha logrado alcan¬ zar exito en ninguna de tantas manifestaciones de la vida, lo mismo en las que se relacionan con la ciencia, ó con los deseos humanos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1932,3195 3611,3195 3611,3469 1932,3469" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Talento y buen tono</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1932,3469 3611,3469 3611,5508 1932,5508" />
+      <TextEquiv conf="0.9940">
+        <Unicode>El perúume moral de la mujer bonita es el talento y el buen tono, es decir el hábito de las maneras elegantes y distinguidas. Las mujeres están dotadas generalmente de una gran facilidad de asimilación; gracias á esa facultad, aún las más ignorantes adquieren rápi¬ damente conocimientos, al menos superficiales para no hacer un mal papel entre las personas inteligentes. Para que el ingenio produzca su efecto, es preciso que brote expontáneamente, pues no hay nada que canse tanto como esos parlanchines sem¬ piternos que quieren hacer gala de ingenio y que son los únicos que celebran sus propias ocurrencias. En cuanto á las buenas maneras, son tal vez más dificiles de adquirir que el talento, si no se ha habituado uno á ellas desde su más tierna edad. El buen tono se conoce en todo: en la ma¬ nera de andar, que debe ser elegante, sin preten¬ sión y sin rigidez, en el saludo, en la manera de sentarse en público ó en una visita; en la ma¬ nera de llevar la ropa y en el tino de elegir el traje apropiado para cada situación, y, por úl¬ timo, en la manera de conversar en la que se debe poner esmero para alcanzar una dicción pura y sin pretensión.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

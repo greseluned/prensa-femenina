@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="178,0 1227,0 1227,95 178,95" />
+      <TextEquiv conf="0.9709">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="178,95 1227,95 1227,512 178,512" />
+      <TextEquiv conf="0.8588">
+        <Unicode>Peruetería "La Qatalama”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="178,512 1227,512 1227,617 178,617" />
+      <TextEquiv conf="0.9842">
+        <Unicode>J. F. BERNECHEA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="178,617 1227,617 1227,877 178,877" />
+      <TextEquiv conf="0.9872">
+        <Unicode>Artículos de Plomería, Pinturas, Aceite linaza, Esmaltes y Ferretería en general.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="178,877 1227,877 1227,965 178,965" />
+      <TextEquiv conf="0.8703">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="178,965 1227,965 1227,1645 178,1645" />
+      <TextEquiv conf="0.9919">
+        <Unicode>Lic. Quiterio Berroa ABOGADO Colón No. 15 San Pedro de Macorís CONSULTAS: Redacción de minutas de actos judiciales, de contratos, de memo¬ riales. Traducción en estos idiomas: español, inglés, francés.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="178,1645 1227,1645 1227,3122 178,3122" />
+      <TextEquiv conf="0.9877">
+        <Unicode>ESANOFELE REMEDIO INFALIBLE CONTRA LAS FIEBRES PALUDICAS 15 DIAS DE TRATAMIENTO CURACION SEGURA F. BISLERI &amp;C. MILAN Amadeo Barletta. Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1227,95 2343,95 2343,512 1227,512" />
+      <TextEquiv conf="0.9747">
+        <Unicode>Dr. Juan E. Diaz V.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1227,512 2343,512 2343,617 1227,617" />
+      <TextEquiv conf="0.9837">
+        <Unicode>Cirujano Dentista.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1227,617 2343,617 2343,877 1227,877" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Calle Sánchez No. 89.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1227,877 2343,877 2343,965 1227,965" />
+      <TextEquiv conf="0.8343">
+        <Unicode>Faint horizontal lines at the top of the page.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1227,965 2343,965 2343,1645 1227,1645" />
+      <TextEquiv conf="0.9837">
+        <Unicode>"Café Nadal" El mejor surtido en licores. Ventas al por mayor y al detalle. Avenida Rspaña esq. Hostos. S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1227,1645 2343,1645 2343,1754 1227,1754" />
+      <TextEquiv conf="0.9882">
+        <Unicode>CONDICIONES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1227,1754 2343,1754 2343,3122 1227,3122" />
+      <TextEquiv conf="0.9849">
+        <Unicode>CENDICIONES. "Fémina" saldrá dos veces al mes. La colaboración será solicitada. Toda la correspondencia debe ser dirijida a la Directora. Se cangeará con los periódicos li¬ terarios y de información del país y con los literarios del extrangero. Suscripción: Un mes en Macorís $0.50 Un mes en el interior 0.50 Un mes en el extranjero 0.75 Número suelto 0.25 Anuncios: Una página $12.00 Media página 6.00 Un cuarto 3.00 Un octavo 1.50 Administradora, Petromila Angélica Gómez. Oficina: José Reyes No. 11.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:graphic;}">
+      <Coords points="362,1733 1153,1733 1153,2564 362,2564" />
+    </ImageRegion>
+  </Page>
+</PcGts>

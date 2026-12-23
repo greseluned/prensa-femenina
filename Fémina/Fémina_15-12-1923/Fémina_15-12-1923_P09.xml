@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:02</Created>
+    <LastChange>2026-12-23T20:41:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="211,228 1227,228 1227,298 211,298" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="211,298 1227,298 1227,438 211,438" />
+      <TextEquiv conf="0.9765">
+        <Unicode>PAGINA GALANTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="211,438 1227,438 1227,509 211,509" />
+      <TextEquiv conf="0.9858">
+        <Unicode>A la gentil Srta. Rosita Guzmán Brea.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="211,509 1227,509 1227,1596 211,1596" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Mientras la tarde primorosamente sensual y perfumada, congregaba a las almas peregrinas de un exquisito amor, en el sedeno regazo de su regio paraíso de amor y de ternura, para santi¬ ficarlas con el influjo de una mirada, con el arrullo de un suspiro y con el susurro de un aliento delicado, mi corazón maravillado ante el milagroso poema de la tarde y seducido por el suave halago del ensueno, se encaminó hacia la fuente dignificadora de la juventud y la belleza. Y allí bajo cuya linfa cristalina saturada con la azul esencia de virginales gracias, me fué grato sentir algo como la palpitación ardiente de la gloria y escuchar algo que le hablaba al espiritu oa las dulces ternezas del amor. Cuando entre la gasa de oro del crepúsculo y la fina aristocra¬ cia de los lises, se erguía deslumbradora como para presidir la helada apoteósis del invierno, esta fina y encantadora princesita, egregio bla¬ són de castidad y gentileza, ante cuyo milagro recojí el cascabel de oro de sus gracias para blasonar hoy esta página galante, con su nombre arminado y perfumado como rosa y sonoro y cristalino como una límpida cascada de cristal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="211,1596 1227,1596 1227,1666 211,1666" />
+      <TextEquiv conf="0.9820">
+        <Unicode>Quisqueya, Noviembre 1923, NISIO RUIZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="211,1666 1227,1666 1227,1736 211,1736" />
+      <TextEquiv conf="0.6949">
+        <Unicode>Analysis of Continuous Seasons</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="211,1736 1227,1736 1227,2894 211,2894" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Antigua Guatemala 5 de Noviembre de 1923. Señor Director de FéMINA. San Pedro de Macorís, República Dominicana. Muy Sr. mio: Tengo el honor de dirigirme a Ud. para supli¬ carle atentamente se sirva ayudar a la Bibliote ca Popular y Sala de Lectura de esta ciudad, ob¬ sequiándole con una suscripción de la importan¬ te revista que dirige en esa ciudad, en la segu¬ ridad que con ello contribuye a establecer una corriente de acercamiento entre nuestros Pue blos, que teniendo un mismo origen deben tener los mismos ideales. No puede escaparse a la penetración suya la importancia de las Bibliotecas como medios de cultura, de acercamiento y de divulgación cien¬ tífica, pero tampoco que ellas necesitan de la ayuda eficaz no solo moral sino material de to¬ das aquellas personas que ya de un modo ya de otro pueden hacerlo; estas consideraciones me hacen pensar en la aceptación de la presente exitativa, por lo que le anticipo mis agradeci mientos y me suscribo su atento servidor. WARDOQUEO GARCIA U.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="211,2894 1227,2894 1227,3034 211,3034" />
+      <TextEquiv conf="0.9878">
+        <Unicode>25 DE MAYO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="211,3034 1227,3034 1227,3245 211,3245" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Bendita fecha! Fuistes tú, la que iniciastes mi nueva vida, pues desde ese día aprendí a vivir para recordarte a ti! Recuerdas ese Santo Dia memorable, en que</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1252,228 2293,228 2293,298 1252,298" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1252,298 2293,298 2293,1105 1252,1105" />
+      <TextEquiv conf="0.9890">
+        <Unicode>tus labios unidos a los mios, sellaron para siem¬ pre nuestro inquebrantable amor? Negarás hoi lo que me jurastes en ese dia? Llegarás a ser ingrata ante mí i ante tu con¬ ciencia? Tú no sabes que la última oración que murmu¬ ran mis labios al entregarme al sueno es la que dedico a tí, i que al invocarte, te presentas aro¬ matizando mi lecho con ese perfume que sólo las margaritas i las dalias pueden dar......? Sigue pensando en mí, como yo jamás he deja¬ do de pensar en tí, que el destino al fin, nos hará algún dia felices, por mas que esa no sea tu as¬ piración. Recibe pues, adorada “MIA”, un ramillete de margaritas i dalias, en recordación al segundo a¬ niversario de nuestra iniciada felicidad! CONSEGUENDO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1252,1105 2293,1105 2293,1175 1252,1175" />
+      <TextEquiv conf="0.9708">
+        <Unicode>CONSECUENTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1252,1175 2293,1175 2293,1421 1252,1421" />
+      <TextEquiv conf="0.9906">
+        <Unicode>El significado de la dalia es: unión recíproca; el de la margarita: inocencia; el del geranio: ca¬ pricho. Queda usted lógicamente corregido i por tan¬ to, complacido, senor CONSECUENTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1252,1421 2293,1421 2293,1491 1252,1491" />
+      <TextEquiv conf="0.9727">
+        <Unicode>EUREKA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="1252,1491 2293,1491 2293,1631 1252,1631" />
+      <TextEquiv conf="0.9780">
+        <Unicode>SIMBOLO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="heading" custom="readingOrder {index:15;} structure {type:heading;}">
+      <Coords points="1252,1631 2293,1631 2293,1701 1252,1701" />
+      <TextEquiv conf="0.8818">
+        <Unicode>Para "Femina", afectuosamente. Ob Macería ciudad especial.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1252,1701 2293,1701 2293,3105 1252,3105" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Oh Macorís, ciudad querida! Patria adorada de mi ilusión, aquí en tu suelo yo he nacido bajo tu cielo y tu pabellón. Siempre en las tiernas flores del campo veo los jazmines, los azahares las azucenas, mas entre tanto, muy tenues crecen los malavares. Pero en la orilla del ancho río las clavellinas de rojo claro cantan y lloran su murmurío que a mí un suspiro el viento trajo. Las campanillas de un azul bello tocan a coro todo el camino, de la mañana al primer destello, brindando van su color mas fino!.... ¡Oh floridos campos de mi Macorís! ¡Caminitos bellos, ricas praderas! Florecillas tiernas ¿para quien vivís? “Para Macorís, para su bandera”. ¡Oh Macorís ciudad querida! Patria adorada de mi ilusión, jay en tu suelo yo he nacido, bajo tu cielo y tu pabellón!....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="credit" custom="readingOrder {index:17;} structure {type:credit;}">
+      <Coords points="1252,3105 2293,3105 2293,3175 1252,3175" />
+      <TextEquiv conf="0.9589">
+        <Unicode>HAYDéE C. DE RIVERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="heading" custom="readingOrder {index:18;} structure {type:heading;}">
+      <Coords points="1252,3175 2293,3175 2293,3245 1252,3245" />
+      <TextEquiv conf="0.9938">
+        <Unicode>15 de Julio del 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

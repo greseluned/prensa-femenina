@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:30</Created>
+    <LastChange>2026-12-23T21:14:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="863,453 1891,453 1891,505 863,505" />
+      <TextEquiv conf="0.9853">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="231,554 1098,554 1098,1168 231,1168" />
+      <TextEquiv conf="0.9978">
+        <Unicode>bertad deben vivir mejor los hombres; los humildes deben ser evangélicamente ensalzados; deben con¬ vertirse en campo a todos accesible, los mundos de cultura, del arte, de la belleza, del bienestar, dominio que hasta hoy fueron, bajo todos los regí¬ menes, cotos cerrados, que una casta nobiliaria u oligárquica, aristocrática o burguesa, de estirpe o de aluvión, usufructuaba. El ciudadano, el hombre libre, que tiene con¬ ciencia de su libertad y la ejercita, solo puede ser¬ lo, libertando el cerebro y el estómago, las dos ar¬ gollas en que las cadenas de toda servidumbre se sujetan. F. SANTANDER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="231,1168 1098,1168 1098,1277 231,1277" />
+      <TextEquiv conf="0.9982">
+        <Unicode>EN FAVOR DE LAS MUJERES RUSAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="231,1277 1098,1277 1098,1361 231,1361" />
+      <TextEquiv conf="0.9961">
+        <Unicode>UNA PROTESTA DE LAS MADRES INCLESAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="231,1361 1098,1361 1098,2221 231,2221" />
+      <TextEquiv conf="0.9960">
+        <Unicode>El presidente del Consejo de ministros ha reci¬ bido la siguiente carta, y análoga protesta ha sido formulada hace poco por las mujeres de Francia “El Comité ejecutivo de la Sociedad Unión de Ma¬ dres, en representación de más de 40,000 mujeres británicas, ultrajadas y horrorizadas por las noti¬ cias de Rusia, se permite instaros a emplear vigo¬ rosamente toda vuestra influencia cerca de la Con¬ ferencia de la Paz para que se adopten inmediata¬ mente medidas que salven a las mujeres y a las muchachas, no solamente de los sufrimientos físi¬ cos, sino de los terribles oprobios que se les infli¬ gen en algunas partes del país. En nombre de to¬ das las esposas y madres, queremos que la Con¬ ferencia intervenga y obligue inmediatamente a los que son responsables a poner término al infa¬ me trato a que están sometidas las mujeres de Rusia.” (T, sin H.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="231,2221 1098,2221 1098,2343 231,2343" />
+      <TextEquiv conf="0.9941">
+        <Unicode>La próxima elección presidencial de los Estados Unidos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="231,2343 1098,2343 1098,2470 231,2470" />
+      <TextEquiv conf="0.9952">
+        <Unicode>ESCASAS PROBABILIDADES DE QUE WILSON SEA REELEGIDO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="231,2470 1098,2470 1098,2947 231,2947" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Según comunican de Londres, se cree que en las futuras elecciones presidenciales de los Estados Unidos, Wilson cuenta con pocas probabilidades de ser reelegido. Los candidatos republicanos parece que serán Taft. presidente en la etapa anterior a Wilson; el general Pershing, el senador Harding y el gene¬ ral Wood. Los candidatos demócratas serán seguramente el actual ministro de Hacienda, Mc Adoo, el de la</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1173,551 2023,551 2023,642 1173,642" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Guerra, Mr. Backer, y el gobernador del Estado de Ohio, Mr. Cox. (Fabra.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1173,642 2023,642 2023,800 1173,800" />
+      <TextEquiv conf="0.9966">
+        <Unicode>El Principe de Gales se hace masón</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1173,800 2023,800 2023,1221 1173,1221" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Comunican de Londres que el príncipe de Ga¬ les va a entrar en la francmasonería. La ceremonia de iniciación se ha fijado para¬ el 2 de mayo. El duque de Connaught, gran Maestro de la Masonería inglesa, asistirá a la ceremonia. La Logia donde entrará el príncipe es la de Housenolt, a la cual pertenecen numerosos ofi¬ ciales. (Radio.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1173,1221 2023,1221 2023,1361 1173,1361" />
+      <TextEquiv conf="0.9953">
+        <Unicode>EL DOCTOR TURELL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1173,1361 2023,1361 2023,1572 1173,1572" />
+      <TextEquiv conf="0.9979">
+        <Unicode>En la conferencia que celebró en el Ateneo de Madrid este ilustre médico español, sobre la mi¬ sión médica española en el frente francés inició la idea de elevar un monumento a la mujer aliada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="1173,1572 2023,1572 2023,1712 1173,1712" />
+      <TextEquiv conf="0.9940">
+        <Unicode>ROSALIA DE CASTRO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1173,1712 2023,1712 2023,1922 1173,1922" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Su lirismo melodioso y dolorido traspasó las fronteras gallegas. Sus producciones son dignas émulas de las de Heyne y las de Becquer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="heading" custom="readingOrder {index:15;} structure {type:heading;}">
+      <Coords points="1173,1922 2023,1922 2023,2084 1173,2084" />
+      <TextEquiv conf="0.9942">
+        <Unicode>De Actualidad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1173,2084 2023,2084 2023,2841 1173,2841" />
+      <TextEquiv conf="0.9919">
+        <Unicode>Spartacus.—Proviene esta palabra del esclavo romano Espartaco, que en tiempos de Crocio, luchó por libertar a los esclavos; y por hacer célebre su nombre, pegó fue¬ go al templo de Efesso el de las cien¬ puertas. Hoy se le da este nombre al que lucha por romper sus cadenas. Maximilismo o comunismo anárquico, se aplica al programa máximo de los socialistas. Bolsheviki, que quiere decir “bolsa común”. Soviet, quiere decir “Consejo o reu¬ nión de vecinos” que desconocen casi de todo la autoridad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r17" custom="readingOrder {index:17;} structure {type:Seal;}">
+      <Coords points="999,3087 1497,3087 1497,3150 999,3150" />
+    </ImageRegion>
+  </Page>
+</PcGts>

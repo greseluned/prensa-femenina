@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:26</Created>
+    <LastChange>2026-12-23T20:25:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,88 523,88 523,151 255,151" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2072,88 2291,88 2291,151 2072,151" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="327,193 2219,193 2219,863 327,863" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Señora M. L. A. de Canino. Su carta ha sido leída por nosotras con verdadero placer. Nos con¬ gratulamos de que haga usted efectiva su promesa, y quedamos alta¬ mente reconocidas por las elocuentes frases que nos consagra, reflejando en ellas la indulgencia con que acoje nuestra humilde publicación. No podía esperarse menos. Según nuestros deseos, queda usted inscrita en el número de nuestros colaboradores. Con nuestras mas expresivas gracias, le saluda P. A. G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="816,884 1683,884 1683,989 816,989" />
+      <TextEquiv conf="0.9688">
+        <Unicode>SUBLIME AMOR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="816,989 1683,989 1683,2631 816,2631" />
+      <TextEquiv conf="0.9858">
+        <Unicode>Amor envía Selene en sus destellos, uando su faz radiosa, erenamente ostenta en el espacio ual olímpica diosa. Amor envía de su níveo caliz a cándida azucena un perfume delicioso y suave, ue de dulce embriaguez el pecho lle Amor envía a la lozana planta l fulgurante sol: nientras ella sonriente, se levanta ostenta su verdor. a canora avecilla, esde el follaje de la altiva palma, nviándonos su cántiga sencilla e perfumes de amor nos llena el alm lai un amor que al mismo tiempo brin lacer y sinsabor: mor de aquél que enamorado hace atir el corazón. ero ácuál el amor mas puro y grande l imperecedero, l que en la vida da consuelo y calma l amor verdadero? s aquel noble amor sublime y tierno mor profundo y santo, amor de Madre, que en desvelo eterne njuga nuestro llanto!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="816,2631 1683,2631 1683,2701 816,2701" />
+      <TextEquiv conf="0.9632">
+        <Unicode>PETRONILA ANGELICA GOMEZ (Bisfalia.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="327,2701 2219,2701 2219,2877 327,2877" />
+      <TextEquiv conf="0.9786">
+        <Unicode>XXXIII Aniversario del Listín Diario.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="327,2877 2219,2877 2219,3227 327,3227" />
+      <TextEquiv conf="0.9905">
+        <Unicode>“Fémina” regocijada, levanta su débil voz de mujer para enviar su cordial felicitación al apreciado colega “Listín Diario”, con motivo de cumplir hoy su 33o. aniversario, deseándole otros mil años mas de vida laboriosa y útil.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

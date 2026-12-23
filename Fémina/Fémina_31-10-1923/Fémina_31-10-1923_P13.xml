@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:20</Created>
+    <LastChange>2026-12-23T20:55:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,88 1227,88 1227,193 154,193" />
+      <TextEquiv conf="0.9852">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,88 2293,88 2293,193 1227,193" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,193 1227,193 1227,456 154,456" />
+      <TextEquiv conf="0.8817">
+        <Unicode>Por el Mu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="154,456 1227,456 1227,3185 154,3185" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Cupón feminista.—Hemos visto con placer el interés con que la mujer dominicana ha acogido nuestro laudable proyecto de la fundación de! Comité fe¬ minista en la República Dominicana. Contamos ya con cierto número de damas cultas, adeptas a nuestra causa, i sabemos de caballeros que es¬ tán dispuestos a ayudar a esta gran obra. Restablecida en su salud nuestra redactora C. Montalvo de Frias, que era lo que esperába¬ mos para seguir laborando de común acuerdo, volvemos a publicar nuestro cupon i proseguire¬ mos dándole forma viva a la obra que tan alta finalidad conlleva i que tan en alto habrá de po¬ ner el nombre de la mujer dominicana. Ledo. J. Colli Cuchi—Tal como se la merecia, la recepción hecha en esta ciudad al Ledo J. Coll i Cuchi i demás acompañantes, fué un éxito que correspondió a la complacencia que dicho senor nos dispensó, de deleitarnos con su verbo fecun¬ do, facil i galano. El Comité nacionalista i la Prensa macorisa¬ na integraron el Comité organizador de los fes¬ tejos que se hicieron en honor de los ilustres vi¬ sitantes puertorriquenos. El culto público macorisano conserva el re¬ cuerdo de la agradable noche del 22 del cte., en que se celebró la Velada—Conferencia que cul¬ minó con el triunfo más completo del insigne orador festejado. Fémina que siempre tiene los mas vivos elogios para todo lo que reviste cultura intelec¬ tual, presenta un cordial i respetuoso saludo al elocuente orador Coll i Cuchi, al poeta Miranda y a las demás personas que les acompañaban. Panállia.—Sigue interesando al público la lectu¬ ra de esta importante revista que dirige en la Capital el Sr. Rafael V. Montalvo. Ahora se nos presenta con una nueva portada que hace muy atractivo su formato. Que siga en progresos son nuestros deseos. Una labor de provecho.—”a directora del “Refu¬ gio Municipal de Huérfanos” se complace en de¬ dicar esta sencilla postal a la Srita. Petronila Angélica Gómez digna Directora de la revista “FEMINA”, entusiasta defensora de las activi¬ dades nobles del sexo femenino, i muy espe¬ cialmente de toda obra caritativa i edificante”. Con esta atenta dedicatoria que agradecemos, la Directora del “Refugio Municipal de Huerfa¬ nos” nos ha obsequiado amablemente con una postal que representa un sugestivo grupo de sus amadas discipulas, fotografia tomada en un mo¬ mento en que dicho grupo trabajaba, acompaña¬ do de su digna Directora, en clase de costura a mano. Es plausible la labor de este plantel de ense¬ nanza, i merece por tanto la ayuda del Gobierno i de los padres de familia. Damos las gracias por su envio a la infatigable</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,544 2243,544 2243,3185 1227,3185" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Sta. Adelina Gonzalez (Sor Amparo), Directora del citado plantel, y le dirigimos un sincero a¬ plauso a ella i a sus dignas compañeras de labor. Ramon Vila Morel—Casi repentinamente ha rendido la jornada de la vida en la ciudad de Santiago, el Sr. Ramon Vila Morel, noble i mui estimado ca¬ ballero que laboraba frente a la dirección del prestigioso colega "El Diario", de Santiago. Lamentamos profundamente la irreperable pérdida q. experimenta la sociedad Santiaguen¬ se i enviamos nuestro pésame a sus afligidos deudos. Esponsales—Dos cultos i apreciados jóvenes de la sociedad capitaleña, se han hecho mutua prome sa de amor. El correcto e inteligente Ledo, Da¬ mian Baez B. i la espiritual i culta Sta. Pura Pe¬ llerano i Amechazurra, hija de nuestra estimada colaboradora Doña Isabel A. Vda. Pellerano. Deseamos que pronto vean convertidos en dul¬ ce realidad sus hermosos sueños de ventura. Condenado a muerte—Un espectáculo profundamen¬ te conmovedor, de esos que siembran consterna¬ ción en el alma ñe todo sér humano, tuvo efecto en la tarde dei 27 de este mes: La ejecución del desgraciado criminal Julio Gonzalez, en una co¬ lonia del ingenio santa Fé, de esta ciudad. Protestamos contra semejante procedimiento, i opinamos que esas mismas leyes dominicahas que aplican que se pague una vida con otra vida, como único recurso a la disminución de la cri¬ minalidad, deben estudiar por todos los medios posibles las causas de esta grave enfermedad social, i tratarla en sus manifestaciones morales i patológicas, a fin de poner en práctica su cu¬ ración, con procedimientos más saludables para la sociedad, más humanos para la justicia de los hombres i más morales pura la conciencia públi¬ ca. Nuevos aniversarios—Nuestros estimados colegas locales "La Prensa” i el "Diari de Macoris”, a¬ caban de entrar, el primero en el 6o i el último en el 2o año de vida laboriosa. Con tal motivo Fé¬ mina los felicita i les desea celebren muchos ani¬ versarios más de vida útil i fecunda, para pres tigio de Macoris, i bien de la Patria. Nuevos vástagos—Nuestra estimada amiga i cola¬ boradora Sra. Haydée C. de Rivera, acaba de obsequiar a su esposo con un hermoso niño que que llevará por nombre Hamenegildo. Nos unimos a la alegia de los dichosos papás, deseándoles que vean a su niño crecer con toda felicidad. Tambien el amigo Pepe Cabruja Viñas está lo¬ co de contento, pues su esposa Dña. Emilia de Cabruja le ha regalado una hermosa muñeca vi¬ viente, que nació el dia 16 de este mes i que se llamará Josefina Mercedes. Nuestra enhorabuena a los felices padres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

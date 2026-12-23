@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:58</Created>
+    <LastChange>2026-12-23T21:29:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="439,530 503,530 503,589 439,589" />
+      <TextEquiv conf="0.9994">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1148,537 1547,537 1547,589 1148,589" />
+      <TextEquiv conf="0.9777">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="424,635 1264,635 1264,1347 424,1347" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Continuación de la pág. 6 Liga Antituberculosa y la Dirección de Sanidad. Esta última va estableciendo casetas científi¬ camente construídas, con el concurso de donativos generosos de las gentes adineradas, en donde los tuberculosos puedan recibir el tratamiento más adecuado a su enfermedad, y la Liga cuenta ya con recursos considerables y los aumenta con plau¬ sible actividad, para establecer un sanatorio mo¬ delo o un asilo en donde se recluyan y curen los tuberculosos incipientes, los invadidos ya en los primeros grados de esa enfermedad, y para forta¬ lecer y salvar a los niños fatalmente predestinados a esa desgracia. Cuenta ya para ello con considerables recur¬ sos obtenidos por generosos donativos de las Cen¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1334,635 2177,635 2177,1252 1334,1252" />
+      <TextEquiv conf="0.9951">
+        <Unicode>trales Azucareras, y de otras instituciones podero¬ sas de la isla, que contribuyen a esta buena obra. Algunos cines como el �Victory Garden�, que acaba de dar un pingñe beneficio en favor de la Liga Antituberculosa, y se espera que otras Cor¬ poraciones y personas generosas sigan tan noble ejemplo. En poder del Gobieruo Civil existen también unos 7,000 dollars, procedentes de terrenos de la Liga que fueron vendidos para la formación del Campamento Las Casas. Hay motivos para creer que pronto dará prin¬ cipio la construcción de ese precioso estableci¬ miento de Caridad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1334,1252 2177,1252 2177,1347 1334,1347" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Amparo Fernández Náter. Septiembre 9, de 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="744,1715 1842,1715 1842,1807 744,1807" />
+      <TextEquiv conf="0.9859">
+        <Unicode>AURORAS FEMENINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="523,1887 2065,1887 2065,2168 523,2168" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Se está dando un gran impulso al feminismo, y es de esperar que en breve plazo, sin luchas ni oposiciones, triunfen los derechos de la mujer, por imperiosa necesidad de la vida moderna, que va tejiendo una rama de innegable utilidad en la urdimbre obscura, inútil, frivola con que se ha desarrollado la existencia fe¬ menina hasta aquí.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="1267,2182 1981,2182 1981,2249 1267,2249" />
+      <TextEquiv conf="0.9826">
+        <Unicode>De "La Voz de la Mujer", Madrid.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="528,2326 2060,2326 2060,2789 528,2789" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Aún en los pueblos más conservadores, el feminismo hace sentir su vigorosa influencia; es el nuevo fenómeno social que hoy se nos presenta. En Inglaterra sobre todo y en los Estados Unidos, y aún en Puerto Rico, vemos a la mujer en el periodismo, en la medicina, en el foro, en las artes útiles y liberales, en la pintura, la escultura, y la literatura; la vemos en la tribuna académica, forense y parlamentaria. Así se nos presenta en el taller como en la política, en el ho¬ gar como en las funciones públicas, en la cátedra y en las finanzas: todo lo ava¬ salla, hasta parece superior al hombre.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1294,2799 1968,2799 1968,2859 1294,2859" />
+      <TextEquiv conf="0.9653">
+        <Unicode>De “La Mujer Moderna” Méjico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:Seal;}">
+      <Coords points="1034,3091 1453,3091 1453,3136 1034,3136" />
+    </ImageRegion>
+  </Page>
+</PcGts>

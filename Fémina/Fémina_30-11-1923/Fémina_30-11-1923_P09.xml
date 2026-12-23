@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="221,203 1240,203 1240,274 221,274" />
+      <TextEquiv conf="0.9799">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,203 2293,203 2293,274 1240,274" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="221,274 1240,274 1240,509 221,509" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Palabras del Señor a una mujer recién madre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="221,509 1240,509 1240,2157 221,2157" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Ya eres madre, ya no tienes derecho tú al pecado. ya la vida te ha santificado. Has salido de tí. como del vientre el hijo que te dí. Albos, sin mancha, redimidos por el misterio que en la tierra es cielo. Madre, ya no tienes derecho a hacer pecado. el dolor te ha santificado. A ríos ha corrido tu sangre para que ya sin mancha te quedases. Mujer te redimí y blanca cruz te dí. Mujer, tú ya no eres tan sólo una mujer, porque eres madre. México, 1923. JOSEFINA ZENDEJAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="221,2157 1240,2157 1240,3298 221,3298" />
+      <TextEquiv conf="0.9971">
+        <Unicode>por reconocidos méritos morales e intelec¬ tuales. El Centro de la Liga. En los Estados Unidos de América, en la ciudad de Nueva York, la Liga deberá tener establecido su Centro. En este Cen¬ debe figurar una dama de cada país hispa¬ no. Así se logrará reunir un contigente de inteligencias muy valioso para el desa¬ rrollo de esta empresa, que puede ser ade¬ más un motivo justo de orgullo para la mujer de habla española, la cual en esta forma adquirirá una representación, no so¬ lo en la Liga sino en exranjero. Las personas que encabecen esta so¬ ciedad deberán ser españolas e hispanoa¬ mericanas. La Liga procurará prestar y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1240,274 2293,274 2293,509 1240,509" />
+      <TextEquiv conf="0.9620">
+        <Unicode>Sr., sin voz me tienes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,509 2293,509 2293,2157 1240,2157" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Señor sin voz me tienes en la tierra tendida, como polvo, molida. ¡Señor aviéntame! Para hacerme de nuevo, Señor, Tú me has deshecho. Como a vieja campana rajada que a nadie llama, Señor, Tú me has fundido. En tu crisol, Señor, agonizando estoy. Ya no siento los huesos ni las oleadas de la pasión Señor, tuya soy entregada me tienes ¡Alzame! Tengo miedo de todo Señor, ¡Cúbreme! Señor, ¿por qué a mi así? ¡Guardame! JOSEFINA ZENDEJAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1240,2157 2293,2157 2293,3298 1240,3298" />
+      <TextEquiv conf="0.9968">
+        <Unicode>aceptar colaboración de instituciones ex¬ tranjeras; pero conservará su prestigio al mantener una posición independiente. For medio de nuestra revista FEME¬ NISMO INTERNACIONAL, se dará a co¬ nocer a las mujeres de todos los países, el resultado de sus nobles esfuerzos. Las altas personalidades que nos han brindado su apoyo y que generosamente nos honran con su cooperación en esta for¬ ma se hacen autores del rápido progreso de esta labor cultural. Esta una hermosa manifestación de que nuestros hombres se unen al progreso moral y material de la mujer hispana. Y así toma cuerpo del sublime pensamiento: La comunión de los dos sexos en la unifica¬ cación de la raza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

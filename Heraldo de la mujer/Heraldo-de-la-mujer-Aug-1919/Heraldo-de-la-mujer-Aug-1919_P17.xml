@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:50</Created>
+    <LastChange>2026-12-23T21:14:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="843,438 1983,438 1983,509 843,509" />
+      <TextEquiv conf="0.9891">
+        <Unicode>HERALDO DE LA MUJER. 15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="583,509 1698,509 1698,684 583,684" />
+      <TextEquiv conf="0.9905">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="236,754 1153,754 1153,2947 236,2947" />
+      <TextEquiv conf="0.9962">
+        <Unicode>A.—BENEFICIO DE LOS POBRES. La Junta de Damas de San Vicente de Paul, de Catedral, celebra un certamen de simpatías a beneficio de los pobres, ven¬ diéndose los cupones en los mejores comer¬ cios de San Juan. A—ZAHARES. Se han unido en indisoluble lazo la se¬ ñorita Ana Matilde González Cuyar y el joven señor Manuel del Valle Bu¬ ssó. Felicidad. Pronto unirán sus destinos en Baya¬ món, la bella señorita Lolita Roqué Cepero y don Manuel R. Hostos. Que vean rea¬ lizados sus deseos. En Mayagñez se realizó la boda de la señorita Adela Astol y el señor Rodulfo Gautier, estimados amigos a quienes de¬ seamos todo género de felicidades. C—ONDOLENCIA Recíbala la señora Teresita Mangual de Cestero, por la sentida muerte de su hermana señora América Vda. de Dittlez. C—ABALLEROS DE COLóN. Han establecido una agencia de em¬ pleos en San Juan, para los licenciados del servicio militar. C—ON TODA FELICIDAD. Han llegado de los Estados Unidos el señor González Padín y familia. Nuestra enhorabuena. C—INE EN RIO PIEDRAS El señor Piñero ha traído de los Esta¬ dos Unidos todo lo necesario para montar un nuevo cine en esta población. C—ASA PENSIóN. Exclusivamente para señoritas, en Rio Piedras, es muy recomendable la de la señora América Astol de Fulladosa. D—R. ORCASITAS. Acaba de fallecer en Río Piedras, este notable galeno. Nuestro pésame a sus fa¬ miliares. E—N EL BRAZOS. Embarcaron en viaje de recreo la se¬ ñora Amalia Valldejuli Duprey y su esposo señor Dávila. Solo estarán en los Estados Unidos dos o tres meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1178,737 2095,737 2095,2929 1178,2929" />
+      <TextEquiv conf="0.9952">
+        <Unicode>También embarcó el señor Barceló y el Sr. Tous Soto. Que tengan un viaje y feliz éxito en sus gestiones patrióticas. FìELICITACIóN. La damos al señor José Manuel Pérez de Humacao, por el buen éxito que ha te¬ nido como era de esperarse, en la causa que se le le seguía. N—UEVO TEATRO. A iniciativas del señor Tomás Otero, se proyecta construir otro buen teatro en Humacao, a prueba de incendios. Que cristalice la idea. N—UESTRAS SUFRAGISTAS EN NEW YORK. Nos escriben de la gran urbe ameri¬ cana, Carlotita Matienzo e Isabel de Agui¬ lar, quienes representan respectivamente la “Liga Feminista de Ponce” y la �Liga Fe¬ mínea Puertorriqueña�; no han podido em¬ pezar aun aquí sus trabajos sufragistas, porque están muy ocupadas estudiando un curso corto de verano de Literatura Espa¬ ñola Contemporánea, que está explicando en “Columbia University,” la talentosa e ilustrada señorita Maria de Maeztu, Docto¬ ra en Filosofía y Letras, hermana del gran literate. Esta literatura comprende el es¬ tudio y crítica de las obras de autores es¬ pañoles que han brillado después de la gue¬ rra de 1897, como López de Ayala, Mar¬ quina, hermanos Quintero, Valle Inclán, Benavente, Rueda, Baroja, Villaespesa, etc., etc. O—PINIóN VALIOSA DE UN REPUBLICANO. “Admiro sus gestiones en pro de esa causa de la que es usted un campeón”—nos escribe un eminente republicano—y añade: “esa es una prueba más de una idea algo rara que yo tengo, y es que las mujeres de de Puerto Rico son mejores que los hom¬ bres, en virtud, quizás, de recibir una edu¬ cación más cuidadosa, hasta tal punto, de que las puertorriqueñas casi parecen de una raza distinta a la de los puertorriqueños. “Como la capacidad para el gobierno propio no depende de la instrucción ni de la mayor o menor agudeza intelectual, sinó del carácter, yo creo que nuestras mujeres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="992,3105 1487,3105 1487,3175 992,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

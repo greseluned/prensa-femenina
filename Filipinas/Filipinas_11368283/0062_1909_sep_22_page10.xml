@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:51</Created>
+    <LastChange>2026-12-23T20:20:51</LastChange>
+  </Metadata>
+  <Page imageFilename="0062_1909_sep_22_page10.jpg" imageWidth="3955" imageHeight="6073">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="530,328 660,328 660,407 530,407" />
+      <TextEquiv conf="0.9980">
+        <Unicode>182</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1776,310 2278,310 2278,401 1776,401" />
+      <TextEquiv conf="0.9511">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="471,534 1234,534 1234,1008 471,1008" />
+      <TextEquiv conf="0.9702">
+        <Unicode>ABANICOS Portasbanicos Sombreros Costureros HilosyAlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1459,534 2591,534 2591,1008 1459,1008" />
+      <TextEquiv conf="0.8480">
+        <Unicode>BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2856,534 3567,534 3567,1008 2856,1008" />
+      <TextEquiv conf="0.9749">
+        <Unicode>GRAN SURTIDO EN Peinetas con y sin piedras Crepes-Postizos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="396,1105 2049,1105 2049,1251 396,1251" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Una Ciudad de Suenos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="396,1251 2049,1251 2049,1385 396,1385" />
+      <TextEquiv conf="0.9798">
+        <Unicode>Continuación de la página 181</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="396,1385 2049,1385 2049,5423 396,5423" />
+      <TextEquiv conf="0.9957">
+        <Unicode>tando arriba, se pueden contemplar torrentes de color que se desprenden de las veredas mon¬ tañosas al cuer la tarde—peones que regresan de su trabajo en las minas llevando cada uno un poncho brillante y el siempre pintoresco sombrero. Hidalgo nació en Guanajuato, y en el hermo¬ so parque de La Presa se alza una espléndida estatua de él: el Jorge Washington de Mexico. Vivió en San Felipe de 1792 á 1798, y una lápida allí dice la historia de este amado patrio¬ ta que fué condenado á muerte en Chihuahua en 1811 y su cabeza llevada á Guanajuato y col¬ gada en la esquina de Alhondigu y Graniditas: el odioso gancho que sirvió para ello se ve hoy todavía en el edificio. Si Hidalgo hubiese po¬ dido saber cómo, después de los años sería re¬ verenciado y honrado, quizás habría considerado esto como compensación completa por la pérdida de su vida; ó tal vez no le habría importado perderla luchando por ayudar al pueblo que du¬ rante su vida amó y trató de levantar. Si pu¬ diese mirar hácia atras ahora, sería infinita su satásfacción al sabér cuánto bueno hizo por su pueblo. Los cargadores de agua añaden mucho de originalidad á Guanajnato. Muchos de ellos son mujeres y muchachas, que llevan grandes vasijas de barro cocido en la cabeza ó en los hombros, de una manera orientalmete graciosa, y cuando se reunen al rededor de una antigua fuente, ofrecen un cuadro delicioso. En La Presa tres de estas pintorescas cargueras, con los pies des¬ calzos, llegaban todas las tardes á llenar sus vasijas, generalmente riendo á carcajadas tanto á la venida como al regreso. Ambicioné per¬ petuarlas con una cámura fotográfica, pero se presentaban siempre ya demasiado tarde pura la luz, y todo lo que pude sorprender fué una sonrisa y unas “buenas tardes,” aunque en mi memoria conservaré siempre el retrato de estas tres mujeres de tez morena y su graciosa postura sosteniendo las vasijas, la cual resaltaba sobre el fondo medio oscurecido del firmamento, á medida que una tras otra cruzaban la vicja terraza de piedra. El Panteón, es uno de los más interesantes de su clase en México, y vale bien la pena de vi¬ sitarlo, aunque sea solamente para contemplar desde él el panorama de la ciudad. Se alza ar¬ riba, en la montaña, y nadie puede traspasar las puertas de entrada sin permiso del guarda En el contorno interior, y extendiéndose hasta la cúspide del muro, hay lugares destinados para el entierro de cadáveres, semejantes á particiones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="2049,1105 3706,1105 3706,1251 2049,1251" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Seccion Literaria</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="2049,1251 3706,1251 3706,1372 2049,1372" />
+      <TextEquiv conf="0.9666">
+        <Unicode>Continuación de la página 181</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="2049,1372 3706,1372 3706,3783 2049,3783" />
+      <TextEquiv conf="0.9895">
+        <Unicode>dimiento, ensenaria el ador de lo seno en mor¬l, en lo físico y hasta en lo intelectual. El ho¬ar sin poesía es para el espíritu fuerte, una carcel mezquina y helada, no obstante, si la mujer sabe embellecerlo, es el oásis donde crecen palmeras y flores, donde el agua mur¬ mura dulcemente, donde el alma reposa de las luchas y dolores de la vída. En las fiestas más espléndidas del mundo, sería muy raro que no vuelva al hogar con el cuerpo y espíritu igualmente fatigados; más, en la dulce tranquilidad del hogar, jamás es¬ tará sola: los muebles, cuádros que represen¬ tan paisajes preciosos, periódicos, revistas, [como la que tenemos hoy, exclusivamente para nues¬ tro sexo] un instrumento que desliz en los oidos los sentimientos de la música, un p¬ja¬ rito enjaulado que deja de vez en cuando oir sus tribos, el ramo de flores que da perfume, todos estos objetos son y con razón otras tantas amigas que nos sonríen y aman: allí no ha¬ llará decepciones, envidia ni maledicencia; allí todo es paz, calma, armonía y reposo; allí, desde la sagrada imágen que escucha los ruegos, hasta las macetas del balcón, todo es querido, como queremos cuanto vive de nuestros cuidados. La mujer que no se halla bien en su hogar, serí en vano que busque la dicha en el ruido y en las fiestas; porque en el mundo y entre su más espléndido bullicio, el alma huérfana está tan aislada como en las más vastas sole¬ dades, y como en los más espantosos desiertos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="2049,3783 3706,3783 3706,3844 2049,3844" />
+      <TextEquiv conf="0.7276">
+        <Unicode>Zonbeanne, E. de Sont. 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="2049,3844 3706,3844 3706,3947 2049,3947" />
+      <TextEquiv conf="0.9578">
+        <Unicode>Zamboanga a de Sept. 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="2049,3947 3706,3947 3706,5302 2049,5302" />
+      <TextEquiv conf="0.9955">
+        <Unicode>de un escritorio, pero suficientemente grandes para contener un ataúd. Se cobra una suma determinada de dinero por disfrutar del derecho perpetuo de uno de estos espacios, y asi al fin de un tiempo especificado no se paga esta suma, se saca el ataúd, el contenido se pone en el cor¬ redor de abajo y el espacio se alquila á alguna otra persona. Sucede algunas veces en este sis¬ tema de exhumación, que los restos se encuentran bien conservados, en cuyo caso, se les hace que hagan compañía á otros de la misma especie¬ en otro corredor, y se les agrupa á todos en este lugar subterraneo sin consideración de fa¬ milia ó antiguas amistades. Uno de estos pró¬ jimos aparece como si se hubiera muerto riendo; otros se muestran como si apreciaran el horror macabro de la situación, mientras que algunos de ellos no dejan de manifestar su resentimiento.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="credit" custom="readingOrder {index:14;} structure {type:credit;}">
+      <Coords points="2049,5302 3706,5302 3706,5423 2049,5423" />
+      <TextEquiv conf="0.9705">
+        <Unicode>Se Continuará</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

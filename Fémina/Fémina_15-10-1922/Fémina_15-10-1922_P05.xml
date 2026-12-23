@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,63 451,63 451,154 196,154" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="451,63 2261,63 2261,154 451,154" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="667,393 1777,393 1777,540 667,540" />
+      <TextEquiv conf="0.7982">
+        <Unicode>Ea Hlota.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="667,540 1777,540 1777,1656 667,1656" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Tómame ahora que aún es temprano y que llevo dalias nuevas en la mano. Tómame ahora que aún es sombría esta taciturna cabellera mía. Ahora que tengo la carue olorosa, y los ojos limpios y la piel de rosa. Ahora que calza mi planta ligera la sandalia viva de la primavera. Ahora que en mis labios repica la risa como una campana sacudida a prisa. Después.... ¡Ah, yo sé que ya nada de eso mas tarde tendré! Que entonces inútil será tu deseo, como ofrenda puesta sobre un mausoleo. Tómame ahora que aún es temprano y que tengo rica de nardos la mano! Hoy, y no mas tarde. Antes que anochezca y se vuelva mustia la corola fresca. Hoy, y no mañana. ¡Oh, amante! ¿no ves que la enredadera crecerá ciprés?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="667,1656 1777,1656 1777,1929 667,1929" />
+      <TextEquiv conf="0.7965">
+        <Unicode>¡Sueño?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="667,1929 1777,1929 1777,2743 667,2743" />
+      <TextEquiv conf="0.9927">
+        <Unicode>¡Beso que ha mordido mi carne y mi boca con su mordedura que hasta el alma toca! ¡Beso que me sorbe leutamente vida, como una incurable y ardorosa herida! ¡Fuego que me quema sin mostrar la llama y que a todas horas por mas fuego clama! ¡Fué una boca bruja o un labio hechizado el que con su beso mi alma ha llagado? ¡Fué en sueño o vigilia que hasta mí llegó el que entre sus labios mi alma estrujó? Calzaré sandalias de bronce e iré A donde esté el mago que cura me dé. ¡Secadme esta llaga, vendadme esta herida que por ella en fuga se me va la vida!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="667,2743 1777,2743 1777,2919 667,2919" />
+      <TextEquiv conf="0.9878">
+        <Unicode>JUANA DE IBARBOUROU. (Uruguaya).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

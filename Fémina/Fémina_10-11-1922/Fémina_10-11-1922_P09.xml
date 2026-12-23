@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,119 1222,119 1222,217 154,217" />
+      <TextEquiv conf="0.9875">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1222,119 2229,119 2229,217 1222,217" />
+      <TextEquiv conf="0.9862">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,217 2229,217 2229,512 154,512" />
+      <TextEquiv conf="0.9495">
+        <Unicode>-- VARIEDADES--</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="154,512 1222,512 1222,719 154,719" />
+      <TextEquiv conf="0.9902">
+        <Unicode>ESTAFETA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1222,512 2229,512 2229,719 1222,719" />
+      <TextEquiv conf="0.9860">
+        <Unicode>Solución a la Charada No. 2.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="154,719 1222,719 1222,3122 154,3122" />
+      <TextEquiv conf="0.9975">
+        <Unicode>Santo Domingo Octubre 7 de 1922. Señorita Petronila A. Gomez. San Pedro de Macoris. Apreciada amiga: Llegó a mis manos casualmente un nú¬ mero de la culta revista de que Ud. es di¬ rectora—administradora, o sea Fémina, la que lei con sumo agrado y a la vez con cier¬ to orgullo por tratarse de ser una revista puramente femenina. Ahi le remito la solución de la charada que salió en ese número. Yo he pensado en varias ocasiones hacer públicas algunas poesias, y a la vez colabo¬ rar con lo q. pudiera en alguna revista del pais, pero nunca me he atrevido a ello por exceso de timidez. Hoy alentada con Fémi¬ na me atrevo a ofrecerle mi pobre y humil¬ de colaboración, si es que Uds. la juzgan capaz de figurar en su importante revista. De mis trabajos algunos figuran con mi firma al pié, y otros, tal vez los más, con el pseudónimo de Violeta. Así pues, espero su contestación, y a la vez aprovecho la oportunidad para felici¬ tarla, augurándole triunfos sin fin, S. S. S que la saluda att. C. Enriqueta Maggiolo de Gruzado. M. N. Sra. C. E. Maggiolo de Gruzado. Nos ha llenado de grata satisfacción su carta. Creemos que Ud. debe abandonar por completo esa timidez que le ha prohibido publicar sus trabajos literarios. Presumi¬ mos que ellos serán como las primeras ca¬ denciosas notas con que sorprende a la au¬ rora el ruiseñor. Esperamos, pues, sus melodías. P. A. G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1222,719 2229,719 2229,3122 1222,3122" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Lo magno seguro es bello, no cabe demostración, mas formando parte de ello la charadita en cuestión; ya verás amiga mía que con placer he encontrado, de la dulce y bella Lia el nombre que había buscado. Y te podrás convencer que magnolia, majestuosa, es la rosa mas hermosa prez y encanto del vergel!.... VIOLETA. Solución al Logogrifo. CASTELAR, cuyo detalle es el siguiente: AS CARTA ARTE LETRAS ALAS TEA CASA SALA TELAR Charada No. 3. Salió un navegante al mar y le sorprendió un ciclóa aferrado en el timón se veía naufragar. Mas, una dos primera empujóle con furor entrándole a la dos tercera haciéndole el gran favor ÿEl todo de la charada? está claro, ya se vé enigma o acertijo que pone la mente apurada. LUZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="161,193 2219,193 2219,474 161,474" />
+      <TextEquiv conf="0.9933">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="161,474 2219,474 2219,614 161,614" />
+      <TextEquiv conf="0.9909">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="161,614 2219,614 2219,859 161,859" />
+      <TextEquiv conf="0.9892">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="161,859 2219,859 2219,1070 161,1070" />
+      <TextEquiv conf="0.9963">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="161,1070 2219,1070 2219,1175 161,1175" />
+      <TextEquiv conf="0.9466">
+        <Unicode>Año 2 San Pedro de Macorís, Septiembre 30 de 1923 Nro. 28</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="161,1175 2219,1175 2219,1456 161,1456" />
+      <TextEquiv conf="0.9971">
+        <Unicode>NECESIDAD DE CLUBS UNIVERSITARIOS DE SEÑORAS EN LA SOCIEDAD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="161,1456 2219,1456 2219,1561 161,1561" />
+      <TextEquiv conf="0.9787">
+        <Unicode>POR ELENA ARIZMENDI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="161,1561 1202,1561 1202,3245 161,3245" />
+      <TextEquiv conf="0.9984">
+        <Unicode>EXISTEN muchas damas que de¬ sean mejorar su educación y adies¬ trar sus facultades; pero gran número de ellas se ven aprisiona¬ das por timidez natural, por la falta de oportunidades y facilida¬ des que cierran su horizonte. Sólo las jo¬ vencitas, y las muy privilegiadas ensanchan sus conocimientos en colegios y universida¬ des y adquieren nuevas ideas. En cualquier lugar por pequeño que sea, en todas las poblaciones, aun en las más lejanas de los grandes centros, se encuentran señoras y señoritas dotadas de carácter enérgico, muy emprendedoras y activas, que pueden tomar la iniciativa para crear centros de reunión o clubs en que puedan desplegar sus aptitudes, aunque no sean muy expertas en cuestiones de organización. Basta a veces con una sola persona para el objeto. Ella puede mover voluntades, curar las almas abúlicas, convencer a las que con anticipación se niegan con frialdad a exami¬ nar las ventajas de una idea cualquiera, sin saber explicar el porqué. Las personas de gran iniciativa son capa¬ ces de llegar a entusiasmar a esas frías es¬ pectadoras, que, prematuramente, han per¬ dido la frescura de alma, envidiable privile¬ gio a veces de personas de edad que poseen espíritus juveniles.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1202,1561 2243,1561 2243,3245 1202,3245" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Así, despertando aquí, vigorizando allá, pueden fundar clubs instructivos que ofrezca la mejor escuela en donde el intercambio de ideas, el estudio de asuntos útiles y escogi¬ dos, y los entretenimientos consiguientes, proporcionen, al mismo tiempo, goces inte¬ lectuales que desarrollen el amor al estudio, ensanchen los conocimientos teóricos y prác¬ ticos y refinen el buen gusto. Uno de los medios más apropiados para estimular la inteligencia es la discusión. Además del infinito placer que esta inte¬ resante gimnasia mental despierta, encierra tantas ventajas, y trae bienes tan grandes para todas las personas que toman partici¬ pio en ellas, que es difícil apreciar en todo su valor y a primera vista sus beneficios. Estos se van descubriendo paulatinamente por sí solos. El arte de la conversación, el de saber pensar con acierto, el de expresarse con cla¬ ridad y el obrar con cordura y reflexión se cultivan por este medio. La discusión man¬ tiene alertas todas las facultades y ofrece oportunidades para conocer con precisión las deficiencias o las dotes de cada uno, y per¬ mite adquirir, por medio del intercambio y lucha de las ideas, el conocimiento de nues¬ tros defectos, para corregirlos, o el de nues¬ tras cualidades para afirmarlas; siempre que (Continúa en la página 6)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="186,1561 384,1561 384,1877 186,1877" />
+    </ImageRegion>
+  </Page>
+</PcGts>

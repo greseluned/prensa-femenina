@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:36</Created>
+    <LastChange>2026-12-23T20:37:36</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="196,74 1240,74 1240,193 196,193" />
+      <TextEquiv conf="0.9668">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="196,193 1240,193 1240,193 196,193" />
+      <TextEquiv conf="0.8998">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="196,193 1240,193 1240,456 196,456" />
+      <TextEquiv conf="0.8101">
+        <Unicode>Por el Museo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="196,456 1240,456 1240,3234 196,3234" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Mariblanca.—Son leídas con sumo placer las producciones de la vigorosa poetisa cubana Ma¬ riblanca Sabas Alomá que venimos publicando desde nuestros números anteriores, fino obse¬ quio del distinguido super-lira dominicano Fa¬ bio Fiallo a nuestra Fémina; honor que sabemos reconocer en lo que vale. Según hemos sabido por una nota reciente de nuestro apreciado colega “Cuna de América”, al pié de una composición suya, la genial poetisa apenas ha salido de la adolesencia, y ya brilla en el cielo hispano-americano como astro de primera magnitud. Loor al talento femenino. Dona América Valdez—ofrece a precios modes¬ tos— de seda trajes, y pues — Organdíes que expuestos—veréis si acudiís prestos—Encages, cintas y flores—para conquistar amores—en estas próximas flestas. Distinguidos viageros.—Han llegado recientemente de la vecina hermana Borinquen los esposos Di¬ monnet Marín, quienes vienen a fijar su residen¬ cia entre nosotros. Es el senor Dimonnet, Manager de la Bull In¬ sular Line. ¡Acudid a La Fama, juventud elegante! Allí hay una infinidad de calzado fino y de última mo¬ da, para las flestas de Invierno! de todos núme¬ ros y colores! Acudid, que se acaban! Soluciones.—Hemos recibido de nuestras chara¬ distas varias soluciones a la Charada No. 3, sien¬ do agraciada en el sorteo la senorita Luz. Onomástico.—El martes día 7 del mes en curso, celebró su onomástico el muy apreciado caballe¬ ro Godofredo Canino, esposo de nuestra querida Redactora la Sra. M. L. de Canino. Larga y feliz vida le deseamos. Sucursal de Jorge Cuesta—calzado fino y ba¬ rato,—tiene un surtido completo—para el públi¬ co sensato. Fallecimiento.—Recientemente ha fallecido en la ciudad Capital el distinguido ciudadano Luis T. del Castillo, tronco de apreciada familia, a quien enviamos nuestro pésame, especialmente a nues¬ tro amigo Ledo. Luis C. del Castillo, hijo del extinto.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1267,596 2323,596 2323,3234 1267,3234" />
+      <TextEquiv conf="0.9965">
+        <Unicode>Bodas.—Han unido sus destinos en esta dos ele¬ gantes parejas al conjuro del amor: el distingui¬ do Bachiller Emilio Guerrero con la espiritual señorita Lalita Albizu y el correcto joven Hum¬ berto Salazar con la gentil señorita Enriqueta Rijo. Que el hada Felicidad le alfombre de flores el sendero de estos nuevos esposos. En la botica “Coiscou” elegantes Manicures para suavizar las manos de las damas de buen gusto, amabilidad y atenciones de don Julio a sus clientes. Don Felix Barbosa.— Este noble borinqueño, hijo del trabajo, y buen amigo de los dominicanos quien se vió envuelto en falsas acusaciones, ha salido ai¬ roso. Esta vez la justicia ha sabido premiar la inocencia, devolviendo ilesa su intachable repu¬ tación al correcto borincano. Le felicitamos por su triunfo. Silvain Coiscou ofrece objetos de ferretería para todos los gustos a precios de situación: Elegantes sorbeteras—para helados—y pon¬ cheras—para bañar los bebés—cacerolas, limpia¬ piés—y miles prendas cuseras,—todo a precios moderados. Fémina ha querido obsequiar a sus buenos anun¬ ciantes y a todos sin exepción irá regalando un extra intercalado en la crónica, como regalo de pascuas, que anticipa por ser muchos. Novios que gustais de obsequiar finamente en las pascuas a vuestras gentiles amadas, en la casa “Villa Marzo”, bay exquisitos regalos, dul¬ ces finos y bombones y riquísimos licores. Enriqueta de Cruzado.— Desde las riberas del rumo¬ roso Nigua nos envía sus melifluas canciones una canora alondra. E. M. de Cruzado, distin¬ guida Profesora capitaleña que actúa en San Cristóbal, inicia su labor literaria en las páginas de Fémina. Felicitámosle calurosamente, y ojalá que otras damas imiten este ejemplo. Las jóvenes que no compren donde Modesto Cedano sus toilettes de las pascuas no podrán hacer conquistas, ni cosecharán piropos. Todo bueno y muy barato</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

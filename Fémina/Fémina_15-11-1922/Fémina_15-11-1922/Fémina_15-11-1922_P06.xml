@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:36</Created>
+    <LastChange>2026-12-23T20:37:36</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="203,165 481,165 481,246 203,246" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2018,165 2241,165 2241,246 2018,246" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="625,695 1021,695 1021,856 625,856" />
+      <TextEquiv conf="0.9787">
+        <Unicode>Despecho.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="625,856 1765,856 1765,2677 625,2677" />
+      <TextEquiv conf="0.9925">
+        <Unicode>¡Ah! que estoy cansada! Me he reído tanto, tanto que a mis ojos ha asomado el llanto; tanto, que este rictus que contrae mi boca es un rastro extraño de mi risa loca. xxx Tanto, que esta intensa palidez que tengo (como en los retratos del viejo abolengo) es por la fatiga de la loca risa que en todos mis nervios su sopor desliza. xxx ¡Ah, que estoy cansada! Déjame que duerma, pues, como la angustia, la alegría enferma. ¡Qué rara ocurrencia decir que estoy triste! ¿Cuándo mas alegre que ahora me viste? xxx ¡Mentira! No tengo ni dudas, ni celos, ni inquietud, ni angustias, ni penas, ni anhelos si brilla en mis ojos la humedad del llanto, es por el esfuerzo de reirme tanto....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="625,2677 1765,2677 1765,2782 625,2782" />
+      <TextEquiv conf="0.9666">
+        <Unicode>JUANA DE IBARBOUROU.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

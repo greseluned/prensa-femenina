@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:37</Created>
+    <LastChange>2026-12-23T20:52:37</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="201,119 464,119 464,179 201,179" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2028,109 2243,109 2243,172 2028,172" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="788,326 1182,326 1182,505 788,505" />
+      <TextEquiv conf="0.9836">
+        <Unicode>Rosa. A su tía Felicia y a sus padrinos Laura y Tomás.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="563,551 1160,551 1160,1442 563,1442" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Es mi Rosa regordita, una a modo, flor de té, si es graciosa o si es bonita yo no soy quien lo diré. Es barlera y juguetona, hacendosa sin tal vez, casquivana y algo mona, andariega sin revez. Cuando sale de paseo avívasele el deseo de la senda prolongar. Y cuando llega a su casa sin medida y sin tasa no hace más que suspirar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1463,326 1889,326 1889,505 1463,505" />
+      <TextEquiv conf="0.9507">
+        <Unicode>Carmen. A su tía y madrina Ma¬ ría R. Vizón.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1277,547 1889,547 1889,1435 1277,1435" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Es tierna como un capullo, atrayente como Diosa, tiene ojitos de cocuyo e inquietud de mariposa. Diremos que es un perico, pues sabe que es un portento y no tiene quieto el pico casi ni un solo momento. Es precoz e inteligente, alto ingenua, complaciente y sin igual cariñosa por ello es todo mi encanto y la adoro tanto y tanto como a ninguna otra cosa- A. Felino VICIOSO V. Ciudad Primada, Mayo 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1031,1782 1418,1782 1418,1866 1031,1866" />
+      <TextEquiv conf="0.9471">
+        <Unicode>Adolescente!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="791,1926 1666,1926 1666,2775 791,2775" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Es tan pura, tan cándida y graciosa que al hablarla no sé como empezar, me parece de pétalos de rosa que al tocarla se puede marchitar! Cuando a ella me acerco, me fascina el dulce aroma de su grato ser, al caminar, parece una divina ensonación de angel y mujer..... Sus ojos adormidos y serenos dejan muy claramente adivinar que de pasiones va su pecho ageno, que no ha aprendido todavía a amar..... Más, cómo se presume de su alma la dulzura, el encanto y el candor; iquiera el cielo jamás pierda la calma al abrirle sus puertas al amor!.....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="791,2775 1666,2775 1666,2915 791,2915" />
+      <TextEquiv conf="0.9817">
+        <Unicode>C. E. M. de CRUZADO. Violeta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="801,2940 1440,2940 1440,2996 801,2996" />
+      <TextEquiv conf="0.9934">
+        <Unicode>San Cristóbal, Marzo de 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="374,217 2085,217 2085,1533 374,1533" />
+    </ImageRegion>
+  </Page>
+</PcGts>

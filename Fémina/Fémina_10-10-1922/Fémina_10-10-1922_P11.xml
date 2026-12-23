@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-10-1922_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="657,309 2095,309 2095,519 657,519" />
+      <TextEquiv conf="0.9649">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1063,3055 1644,3055 1644,3094 1063,3094" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Srta. MARIA PEDEMONTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="771,3126 1924,3126 1924,3329 771,3329" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Tu singular belleza, ostentas hoy, María, impregnando esta página de exguisita fragancia; el pueblo, por tu gra¬ cia, te llamó reina un día; encantadora y suave como una rosa-francia, aún reinas en Oriente con inmortal poesía. Fémina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="1676,3305 1849,3305 1849,3333 1676,3333" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Fémina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="607,579 2169,579 2169,2705 607,2705" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:30</Created>
+    <LastChange>2026-12-23T20:54:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,151 1249,151 1249,217 228,217" />
+      <TextEquiv conf="0.9509">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1249,151 2266,151 2266,217 1249,217" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="228,217 1249,217 1249,681 228,681" />
+      <TextEquiv conf="0.9951">
+        <Unicode>oculta su corola, salen de mi pluma tímida, estas frases para dirigiros mi mas cara feli¬ citación con motivo del primer aniversa¬ rio de la benemérita revista Fémina, orgu¬ llo de la mujer dominicana. Que prosiga sin desmayos, muchos a¬ ños, dando aliento i valor a la mujer del porvenir.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="228,681 1249,681 1249,751 228,751" />
+      <TextEquiv conf="0.9897">
+        <Unicode>ERCILIA O. de PASTOR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="228,751 1249,751 1249,912 228,912" />
+      <TextEquiv conf="0.9570">
+        <Unicode>El Talismán de Oro.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="228,912 1249,912 1249,1038 228,1038" />
+      <TextEquiv conf="0.9821">
+        <Unicode>Para mis amigos Virgilio Díaz O. y Copito Mendoza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="228,1038 1249,1038 1249,1593 228,1593" />
+      <TextEquiv conf="0.9953">
+        <Unicode>EL sabio pasó un severo examen a su pasado i lo encontró bueno; luego pensó en su porvenir i lo halló lleno de abrojos; pero esto no lo hizo desistir; más bien le dió fuerzas para seguir la lucha, él poseía un precioso talismán que lo vence todo, que hace a los pueblos i a los hombres, llegar a la meta de sus aspiraciones: la perseveren¬ cia. M. BAEZ G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="228,1663 1249,1663 1249,1761 228,1761" />
+      <TextEquiv conf="0.9899">
+        <Unicode>El Sr. José Ml. Govin es Festejado en España.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="228,1761 1249,1761 1249,3140 228,3140" />
+      <TextEquiv conf="0.9926">
+        <Unicode>En la noche del 5 del mes pasado se ofreció en el Hotel Ritz de Madrid, una comida íntima de confraternidad periodística, para la celebración de la constitución del primer comité de propagan¬ da en Sto. Domingo, labor que fié encomendada al Sr. José Ml. Govín, de la Empresa de “El Mundo” de la Habina. A dicho banquete asistieron altas persona¬ lidades de España i de Cuba, i Representantes de la prensa de estos i de otros paises. “El ex-Ministro, señor Franco Rodriguez, brindó, a la terminación del banquete, por el se¬ ñor J. M. Govín i por la realización de los idea¬ les de confraternidad de la prensa de Hispa¬ no—América. El Sr. Govín, objeto de homenaje, explicó el acto de la constitución del primer comité en Sto. Domingo i los proyectos futuros que se propone llevar a la práctica i obsequió con una reproduc¬ ción en pergamino del acto del primer comité en Sto. Domingo i con interesantes fotografias que obtuvo de la Hispaniola de Colón. Todos los concurrentes acogieron con entu¬ siasmo la idea i prometieron su cooperación”. Nuestro Editorial.—Por ser de oportunidad i por el buen sentir que se trasluce en el trabajo de nuestro distinguido colaborador Sr. L. J. Bo bea, no podemos menos que ceder el lugar del Editorial, agradeciéndole esta brillante i sincera exposición que hace en favor del feminismo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1274,253 2273,253 2273,1733 1274,1733" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Don J. Julio Coiscou.—” "Fémina” con natural regoci¬ jo aprovecha la ocasión de honrar su portada con el foto grabado del cultísimo caballero cuyo es el nombre que encabeza estas líneas. Poco hai que decir de este caballero que no sen¬ sabido por la jeneralidad de sus conciudadanos. Sinembargo como brillante hoja de servicios podemos citar estos datos: En 1896 dirijió la Escuela Normal de esta ciudad, probando su idoneidad de buen pedagogo e imprimiendo al plantel una marcha regular i de mui buenos re¬ sultados. Compartieron con él las faenas del Magisterio los profesores José Ma. Bernard, P. M. Dalmau i L. J. Bobea, quienes a la par que le ayudaban con dedicación cosecharon mui buenos frutos de ese tronco pletórico de savia. Como Presi¬ dente del Hon. Ayuntamiento de la Común en 1914 llenó a cabalidad su misión iniciando mui útiles disposiciones. Entre otras la organiza¬ ción del archivo comunal desde 1855 a 1914, trabajo que se encomendó al Sr. L. J. Bobea. En 1915 fué Diputado al Congreso Nacional i representó mui dignamente los intereses i dere¬ chos de sus mandantes. Actualmente ocupa la Sindicatura de esta Común i desempena el cargo a satisfacción del pueblo. “Fémina” al presentar al culto caballero tiene el gusto de saludarle deseando que en el puesto que ocupa anada un laurel más a la corona que ya tiene cenida.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1274,1733 2273,1733 2273,1842 1274,1842" />
+      <TextEquiv conf="0.9918">
+        <Unicode>CHARADA NO. 12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1274,1842 2273,1842 2273,2221 1274,2221" />
+      <TextEquiv conf="0.9903">
+        <Unicode>¿Te gusta mi TOTAL? —A SEGUNDA TERCERA! Yo SEGUNDA PRIMERA mi plata para jugar. Si cantas en DOS menor y en PRIMERA algo cantas ya sabes que me encantas cuando cantas de tenor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="credit" custom="readingOrder {index:12;} structure {type:credit;}">
+      <Coords points="1274,2221 2273,2221 2273,2284 1274,2284" />
+      <TextEquiv conf="0.9108">
+        <Unicode>LUZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="1274,2284 2273,2284 2273,2378 1274,2378" />
+      <TextEquiv conf="0.9678">
+        <Unicode>CUPON.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1274,2378 2273,2378 2273,2536 1274,2536" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Suplicamos a las damas y caballeros que simpaticen con nuestra causa, se sirvan llenar el siguiente Cupón y enviarlo a esta Redacción:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1274,2536 2273,2536 2273,3105 1274,3105" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Yo......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r16" custom="readingOrder {index:16;} structure {type:graphic;}">
+      <Coords points="228,217 1249,217 1249,3140 228,3140" />
+    </ImageRegion>
+  </Page>
+</PcGts>

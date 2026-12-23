@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:16:35</Created>
+    <LastChange>2026-12-23T20:16:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0033_1909_nov_8_page9.jpg" imageWidth="3955" imageHeight="6165">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1716,351 2211,351 2211,432 1716,432" />
+      <TextEquiv conf="0.9399">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3370,339 3496,339 3496,413 3370,413" />
+      <TextEquiv conf="0.9990">
+        <Unicode>229</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="356,543 1978,543 1978,925 356,925" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Cuartillas sueltas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="356,925 1978,925 1978,1048 356,1048" />
+      <TextEquiv conf="0.9946">
+        <Unicode>LA DULZURA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="356,1048 1978,1048 1978,5487 356,5487" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Se ha dicho con sobrada ligereza que la dureza corta la acción ó la energía, por cuyo motivo únicamente conviene á la mujer en quien el exceso de suavidad y blandura pro¬ duce el mejor efecto y ajústase á la misión que sobre la tierra desempeña. Según infié¬ rese de ahí, la dulzura ha sido comprendida de un modo avieso y muchos desconocen el sentido verdadero y trascendental de la palabra. No reside la dulzura en el fondo sino en la forma; no en la idea sino en su expresión; no en el plan sino en el desarrollo. Nada pierde la energía porque adopte el sistema del convencimiento y del cariño. Preferimos á rui¬ dosas manifestaciones el tono apacible de la razón persuasiva Una madre induciendo entre besos á su niño á tomar la amarga medicina, inquebrantable en su propósito á pesar de las caricias que le prodiga; un padre que sin valerse de ame¬ nazas hace sentir la falta cometida al tierno delincuente, sin ejemplos bastante hermosos para desmentir el falso juicio que merece la dulzura y poser de relieve la importancia de esta como intermediaria entre el fin y los me¬ dios, retardando hasta el último momento el empleo de la fuerza brutal. LA INERCIA Semejante á la embriaguez que embota los sentidos y roba fuerzas inutilizando por com¬ pleto, apodérase del hombre la inercia mezcla de pereza y de abandono Bajo su nocivo influjo vejetamos vergonzosamente. Esa pos¬ tración moral en que cae el individuo le crea una existencia fícticin dentro de cuyos limites participa empero de las zozobras y disgustos mundanos. Muerto para la sociedad, no dis¬ fruta de la paz del sepulcro; vive en medio de un sueño lleno de pasadillas, y el torpe letargo turbado por continuos sobresaltos, le ocasiona un malestar parecido al que sentía el durmiente despierto del lindo cuento oriental. LA PULCRITUD Empleada fuera de tiempo con abuso se bastardea y toma el nombre de remilgo; bien comprendida constituye una de las prendas personales que más honran. Nunca estorba la pulcritud ni en las bagatelas. Digna me pa¬ rece de mayor interés en los actos de alguna trascendencia. Si por pulcritud entiéndese el cuidadado escrupuloso de la limpieza, su pu¬ limento por decirlo así, y conseguirlo cuesta siempre cierto esfuerzo de atención no creeis que al prodigarla en exterioridades corremos el peligro de malgastarla toda en los detalles? Empeñemonos antes que nada en racincinar y proceder pulcramente. La pulcritud de ra¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2017,543 3658,543 3658,925 2017,925" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Dos benemeritas de la humanidad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2017,925 3658,925 3658,1048 2017,1048" />
+      <TextEquiv conf="0.9675">
+        <Unicode>(Conclusión)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2017,1048 3658,1048 3658,4870 2017,4870" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Cosa corriente en la vida diaria es la de que para reconocer una cosa cuando se la ve. ha debido vérsela antes. clara é indistintamente, dejando grabada su imágen mental en el pen¬ samiento. La lectura es simplemente un pro¬ ceso de reconocimiento por medio de las imá¬ genes de las palabras almacenadas en la mente. Charles Gilman carecía de esta provisión de palabras, por que él no las hibía visto nunca, siendo borrosa la impresión con que habían herido su mente. Su condición era peor que la del niño que comienza á aprender la cartilla, porque él tenía que deshacer todís las imá¬ genes borrosas que había adquirido paciente¬ mente en los siete años de escuela, cuando nadie sospechaba su mal. Palabra por palabra tenía que abastecer ahora su celebro en la forma que las veía por medio de las gafas. Para colmo de males, cuando vino á ser des¬ cubiertos su defecto, había pasado ya el pe¬ ríodo de formación en que el cerebro adquiere y retiene con mayor facilidad las impresiones. A pesar de ésto, el muchacho aprendió á leer, á escribir y á pronunciar, y pudo concluír sus estudios de segunda enseñanza tres afios después del tiempo ordinario que había gastado en condiciones normales. El caso de Charles Gilman llamó extraor¬ dinariamente la atención y abrió los ojos á los padres, á los maestros y á las autorídades de instrucción pñblica respecto de las causas del atraso de infinidad de alumnos de las es¬ cuelas, en los esfuerzos tenían un resultado negativo. No quiere esto decír que en todos los defectos de pronunciación y comprensión dependan exclusivamente de los de la vista; pero el Dr. Witmer declara que en larga prác¬ tica desde aquel día, siempre han estado aso¬ ciados esos defectos á otros en todos los casos que ha examinado, y esto se confirma con de¬ claraciones de otras personas. El Dr. Cronin, de Nueva York afirma en un estudio reciente que el treinta por ciento de los niños que asisten á las escuelas está afectado de defectos de la vista; en Chicago esa proporción es de treinta y dos por ciento y en otros Estados se ha establecido más ó menos igual. La mayor parte de estos defectos pueden corregirse fácilmente con el uso oportuno de gafas, pero cuando se ha logrado esto no se ha ganado sino la mitad de la batalla si el discipulo ha pasado algumos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2017,4870 3658,4870 3658,5487 2017,5487" />
+      <TextEquiv conf="0.9784">
+        <Unicode>Termina en la página 330 ciocinio trae consigo un períscto conocimiento de las cosas; la puleritud de conducta pro¬ porciona el mís dulce reposo de conciencía, y la alianza de ambas, dá por resultado la boniad de acción. ELENA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="356,543 1978,543 1978,925 356,925" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="2017,543 3658,543 3658,925 2017,925" />
+    </ImageRegion>
+  </Page>
+</PcGts>

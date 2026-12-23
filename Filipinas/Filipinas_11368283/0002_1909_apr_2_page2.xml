@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:23</Created>
+    <LastChange>2026-12-23T20:14:23</LastChange>
+  </Metadata>
+  <Page imageFilename="0002_1909_apr_2_page2.jpg" imageWidth="1766" imageHeight="2735">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="215,331 1655,331 1655,459 215,459" />
+      <TextEquiv conf="0.9595">
+        <Unicode>— : : : "no descansaremos hasta que nuestros obreros de diferentes ramos tengan, no solo establecimientos propios, sino cusas propias tambien"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="215,542 1655,542 1655,656 215,656" />
+      <TextEquiv conf="0.9672">
+        <Unicode>LA IMPRENTA "TAGUMPAY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="215,656 1655,656 1655,820 215,820" />
+      <TextEquiv conf="0.9858">
+        <Unicode>DE LA UNION DE TIPOGRAFOS FILIPINOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="215,820 1655,820 1655,1012 215,1012" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Se establecio en 1906 por medio del esfuerzo genuinamente obrero Administran y dirigen obreros manuales.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="215,1012 1655,1012 1655,1176 215,1176" />
+      <TextEquiv conf="0.9787">
+        <Unicode>SE VEREFICA TODA CLASE DE TRABAJOS CONCERNIEN¬ STES A CANDIDATURAS EN LAS PROXIMAS ELECCIONES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="215,1176 1655,1176 1655,1313 215,1313" />
+      <TextEquiv conf="0.9709">
+        <Unicode>Plaza Sta. Cruz 15. Tel. 1404 MANILA. I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="302,1425 1579,1425 1579,1502 302,1502" />
+      <TextEquiv conf="0.9651">
+        <Unicode>FOTOGRAFIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="302,1502 1579,1502 1579,1556 302,1556" />
+      <TextEquiv conf="0.9829">
+        <Unicode>LA MAS ARTÓSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="509,1556 1367,1556 1367,1614 509,1614" />
+      <TextEquiv conf="0.9809">
+        <Unicode>Se hacen regalos a proposito</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="235,1614 1655,1614 1655,1783 235,1783" />
+      <TextEquiv conf="0.9907">
+        <Unicode>INTERNATIONAL STUDIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="632,1783 1240,1783 1240,1827 632,1827" />
+      <TextEquiv conf="0.9516">
+        <Unicode>39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="392,2166 1483,2166 1483,2210 392,2210" />
+      <TextEquiv conf="0.9593">
+        <Unicode>ALTOS DE LA CASA—N.o 182, C LLE LACOSTE, STA. CRUZ.--MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="268,2210 473,2210 473,2347 268,2347" />
+      <TextEquiv conf="0.9444">
+        <Unicode>Vende:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="491,2210 1249,2210 1249,2385 491,2385" />
+      <TextEquiv conf="0.9714">
+        <Unicode>Alhajas de brillante. perla, puro oro y plata, garanti¬ zadas de buena calidad y á precios sin competencia. Sinamayes de Lezaspi terno, Kaliho, Iloilo y otres más, todos muy bonitos y baratos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1263,2210 1489,2210 1489,2347 1263,2347" />
+      <TextEquiv conf="0.9377">
+        <Unicode>Recibe:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1508,2210 1632,2210 1632,2363 1508,2363" />
+      <TextEquiv conf="0.9675">
+        <Unicode>Obras de Plate¬ ría.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="392,2166 1483,2166 1483,2210 392,2210" />
+      <TextEquiv conf="0.9593">
+        <Unicode>ALTOS DE LA CASA—N.o 182, C LLE LACOSTE, STA. CRUZ.--MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

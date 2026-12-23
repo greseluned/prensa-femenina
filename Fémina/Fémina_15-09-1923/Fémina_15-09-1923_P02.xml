@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:35:34</Created>
+    <LastChange>2026-12-23T20:35:34</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="340,74 573,74 573,130 340,130" />
+      <TextEquiv conf="0.9958">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="521,316 1175,316 1175,407 521,407" />
+      <TextEquiv conf="0.9749">
+        <Unicode>SASTRERIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="590,442 1086,442 1086,561 590,561" />
+      <TextEquiv conf="0.9288">
+        <Unicode>SILVERIO DAMATO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="414,635 1267,635 1267,747 414,747" />
+      <TextEquiv conf="0.9856">
+        <Unicode>SE ARREGLAN FLUSES CON PLANCHA DE VAPOR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="414,817 1267,817 1267,877 414,877" />
+      <TextEquiv conf="0.9715">
+        <Unicode>Calle Súnchez S. P. de Macorís, R.D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1368,323 2226,323 2226,417 1368,417" />
+      <TextEquiv conf="0.9885">
+        <Unicode>Hotel CENTRAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1510,474 2082,474 2082,530 1510,530" />
+      <TextEquiv conf="0.9671">
+        <Unicode>(SAN CRISTOBAL)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1358,593 2226,593 2226,888 1358,888" />
+      <TextEquiv conf="0.9894">
+        <Unicode>Hubitaciones amplias y frescas, comida exquista. Constante surtido de bebidas frías, a todas horas. Diríjase a Mercedes Oct. Brito, Calle AYALA No. 81.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="412,947 1272,947 1272,1042 412,1042" />
+      <TextEquiv conf="0.9769">
+        <Unicode>Ureña &amp; Aguiar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="464,1052 1222,1052 1222,1575 464,1575" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Importadores, Comisionistas. Representantes de Casas Americanas y Europeas. Oficina: "Arzobispo Merino" No. 77. P. O. Box No. 223. Santo Doningo, Rep. Dominicana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1433,1094 2139,1094 2139,1442 1433,1442" />
+      <TextEquiv conf="0.9794">
+        <Unicode>ANUNCIARSE EN ESTA RE¬ VISTA, ES DARLE EMPUJE A SU NEGOCIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="513,1835 1899,1835 1899,1926 513,1926" />
+      <TextEquiv conf="0.9854">
+        <Unicode>DOS EXCLUSIVAS FAMOSAS:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="588,1936 2043,1936 2043,2463 588,2463" />
+      <TextEquiv conf="0.9660">
+        <Unicode>Cerveza Alemana "Machete" Cerveza Alemana "Herold" Agentes: FERNANDEZ HNOS. y CO. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="781,2505 1827,2505 1827,2659 781,2659" />
+      <TextEquiv conf="0.9806">
+        <Unicode>"LA ACTUALIDAD" de Lorenzo González.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="516,2659 2191,2659 2191,3101 516,3101" />
+      <TextEquiv conf="0.9865">
+        <Unicode>Zapatería, Peleteria y Supletorios en general de artículos de Zapateria. Gran surtido de calzados criollo y extranjero a precio sumamente económico. Calle “Separación” No. 65 esquina “José Reyes” Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:graphic;}">
+      <Coords points="273,186 2355,186 2355,1691 273,1691" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:03</Created>
+    <LastChange>2026-12-23T21:27:03</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,512 1393,512 1393,565 937,565" />
+      <TextEquiv conf="0.9097">
+        <Unicode>HERAÚDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1988,512 2092,512 2092,565 1988,565" />
+      <TextEquiv conf="0.9235">
+        <Unicode>13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,593 2092,593 2092,751 255,751" />
+      <TextEquiv conf="0.9934">
+        <Unicode>La Moral es la Higiene del Alma</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,751 1165,751 1165,1505 255,1505" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Muy interesada en la lectura de un libro, me en¬ contré con la hermosa máxima que encabeza estas líneas. En el momento, y como guiada por un impulso po¬ deroso, me puse a escribir, y he estampado en el papel algunas de las ideas que han llenado mi pobre cerebro. Leí, que higienee es el arte, que nos enseña a con¬ servar la salud y a evitar las enfermedades. “Higiene del cuerpo” dijo para mí. ¿Y cómo po¬ dremos evitar las enfermedades del alma que muchas ve¬ ces ocaionan las enfermedades corporales? ¿Qué es un alma enferma? ¿Gréeis lectores, que cuando de un ser brotan ma¬ las acciones e ideas poco generosas puede estar en salud? No, del agua impura salen microbios de enfermedades, y nuestra alma, que debe ser un manantial de agua cris¬ talina, que sacie la sed del sediento, y que sea útil a</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1190,751 2092,751 2092,1470 1190,1470" />
+      <TextEquiv conf="0.9938">
+        <Unicode>todo el que de ella necesite, no debe estar nunca satura¬ da de impurezas; si mana de un sitio limpio, y no viene a perjudicar la humanidad con sus bacterias de maldad e injusticia. Por eso se dice que la moral es la higiene del alma, porque el ser que trata de llevar siempre moralidad en sus acciones encontrará alivio para sus pesares; puesto que tiene en su proceder la higiene que necesita el alma. Observamos siempre estas notables máximas: “No hagas al prójimo, lo que no quieras que te ha¬ gan a tí mismo”. “Ayúdate, y Dios te ayudará”. “Haz bien, y no mires a quien”. Y por último recordemos que no puede haber agua limpia en fuente sucia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1190,1470 2092,1470 2092,1505 1190,1505" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Petra Quijano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="255,1505 1165,1505 1165,2968 255,2968" />
+      <TextEquiv conf="0.9904">
+        <Unicode>los señores Barceló. Tous Soto y el señor Jesús Bení¬ tez que ha recobrado por completo su salud. LìAS SEÑORITAS HOSTOS. Luisa Amelia y Angelina de Hostos nos saludan desde Nueva York. Buen tiempo deseamos en la gran urbe americana, a nuestras distinguidas amigas. LìA PLUMA DE MUÑOZ RIVERA. La inauguración del obelisco dedicado a Muñoz en Arecibo, revistió gran solemnidad. Nuestra genial Trina pronunció un bello discurso. NìASCULINISMO. Muchas de nuestras mujeres reniegan del feminis¬ mo, porque sí, porque ignoran lo que significa, o cogen el rábano por las hojas. En cambio quieren implantar en nuestra, hasta hoy, morigerada y culta sociedad, “un masculinismo, que repugna hasta a los mismos hombres. Creen que el modernismo es tomar los modales y vicios del sexo feo. Así, no es extraño que las que se tienen por señoras, fúmen cigurrillos, y por lo tanto huelan a tabaco, en vez de oler a flores; y crucen las piernas con el mayor desenfado delante de la gente, como las grisetas de todos los países. Dicen muchas: “Las americanas lo hacen”. ¿Y pertenecerán esas americanas que vienen aquí a ganarse la vida, a la primera aristocracia de Norte América? En tiempo de la dominación española ninguna puertorriqueña distinguida cruzaba las piernas como</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1190,1505 2092,1505 2092,2968 1190,2968" />
+      <TextEquiv conf="0.9905">
+        <Unicode>los hombres. Teníamos costumbres aristocráticas que debíamos conservar. El “Feminismo” hace a la mujer cada día ”más fe¬ menina”, y la aparta, en todos respectos, del mascu¬ linismo. ”Ser feminista, es ser buena madre, buena esposa, y excelente ciudadana”, que propende a la mayor cultura y moralidad del país. PÀERIODICOS. Nos han visitado el magnífico magazín del Cana¬ dá ”Woman s Century”, y ”El Gladiador” de Barce¬ lona. Ambos redictados por mujeres. Corresponde¬ mos a su visita. JÀIEMBLA LA TIERRA. Debido a la aproximación del planeta Venus a nuestra tierra, vuelve a temblar la tierra, y su acción debe sentirse en todas las zonas tropicales y cálidas qui¬ zás, debido al ensanchamiento de nuestro globo, que las hace ser más sensibles a la atracción. Hemos observado que los temblores se producen cuando el planeta está en el cenit o nadir de un pue¬ blo. Esto pudimos constatarlo perfectamente el pa¬ sado año cuando por el andar lento de Marte siguío temblando la tierra unos días, y siempre un espacio de tiempo más tarde. Creemos que si esta hipotesis se confirma algún día plenamente, podrá predecirse hasta la hora en que se va a producir el temblor, que será cuando el astro llegue al cenit o al nadir de una región. ¿Qué dirán a esto los que consideraban nuestras observaciones sin fundamento? Margarita del Prado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1016,3122 1463,3122 1463,3178 1016,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

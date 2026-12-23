@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:17:16</Created>
+    <LastChange>2026-12-23T20:17:16</LastChange>
+  </Metadata>
+  <Page imageFilename="0036_1909_nov_15_page8.jpg" imageWidth="4021" imageHeight="6073">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="567,377 700,377 700,449 567,449" />
+      <TextEquiv conf="0.9943">
+        <Unicode>236</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1785,328 2280,328 2280,419 1785,419" />
+      <TextEquiv conf="0.9421">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="511,595 1242,595 1242,1038 511,1038" />
+      <TextEquiv conf="0.9787">
+        <Unicode>ABANICOS Portabanicos Sombreros Costureros HilosyAlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1508,565 2618,565 2618,1002 1508,1002" />
+      <TextEquiv conf="0.8774">
+        <Unicode>BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2903,522 3603,522 3603,960 2903,960" />
+      <TextEquiv conf="0.9488">
+        <Unicode>GRAN SURTIDO EN Pelmetas com y sin piedras Crepes-Postizos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="519,1202 1902,1202 1902,1336 519,1336" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Influencia de la mujer sobre el hombre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="800,1348 1641,1348 1641,1439 800,1439" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Continuación de la página 235</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="426,1433 2051,1433 2051,4008 426,4008" />
+      <TextEquiv conf="0.9947">
+        <Unicode>lateralmente puestos, dió.e el Criador dos oidos, en tal forma colocados, que aún durante el suefio queda uno siempre en actitud de avisar la proximidad de cualquier peligro. Todo res¬ pira en él energía y fortaleza á tal punto y de tal modo, que parece no haber acá abajo influencia que le domine. No obstante, reparad y á su lado encontrareis á la mujer, cuya dulzura de mirada y deli¬ cadeza de complexión hacen visible contraste con la fiereza al hombre. De estatura menos elevada que él, pero infinitamente máa perfecta, su vista encanta y su mirada atrae. Ahun¬ dante, espesa cabellera que cae, flota, y se esparce, á semejanza de los rayos del sol, que al separarse de su foco se esparraman por el espacio, deja descubierta una pequeña y ova¬ lada frente. Fresca y sonriente la hoca, como la rosa al abrirse, todos los idiomas tienen allí su traducción; en una palabra, es la mujer el sér más ideal, la creación más bella, salida de las manos del Hacedor. Pues ese sér en la aparencia tan débil, es el que dominará y sujetará al hombre á su voluntad y capricho. Y no habrá en tiempo alguno acontecimiento pequeño ó grande, para cuya realización no entre por mucho esta po¬ derosa influencia como ya lo hemos demostrado en otros artículos anteriores. No sabemos si á respirar las frescas auras de la mañana, ó á admirar los arreboles del sol poniente había salido Eva sóla y sin Adan, á pasearse por entre las frondosas arboledas del paraiso terrestre.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="458,4032 2055,4032 2055,4458 458,4458" />
+      <TextEquiv conf="0.9850">
+        <Unicode>Jovenes, ¿quién de vosotros no es capáz de mayor sacrificio por conservar su juventud y vigor? Ninguno. Pues bien; sin ningún sacrificio y sólo to¬ mando bizcochos de LA FORTUNA podeis conservaros elempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="559,4537 1974,4537 1974,4731 559,4731" />
+      <TextEquiv conf="0.9716">
+        <Unicode>"LA PERLA" FABRICA DE BIZCOCHOS Y DULCES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="559,4858 1938,4858 1938,4962 559,4962" />
+      <TextEquiv conf="0.9742">
+        <Unicode>Plaza de Santa Cruz, núms. 96 y 98.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="470,5107 2071,5107 2071,5435 470,5435" />
+      <TextEquiv conf="0.9863">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y robustos para que en el día de mañana sean dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="2441,1160 3354,1160 3354,1275 2441,1275" />
+      <TextEquiv conf="0.9832">
+        <Unicode>La Moda y la civilizacion</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="marginalia" custom="readingOrder {index:13;} structure {type:marginalia;}">
+      <Coords points="2481,1294 3313,1294 3313,1385 2481,1385" />
+      <TextEquiv conf="0.9839">
+        <Unicode>Continuación de la página 235</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="2091,1372 3768,1372 3768,5423 2091,5423" />
+      <TextEquiv conf="0.9952">
+        <Unicode>gos externos como en los ítimos, un secular y profundo acuerdo, conservan en los trajes con que se visten, en los adornos con que se engalanan, en la manera de peinarse, el an¬ tiguo ideal de su raza, el título de nobleza de su estirpe sea en Berna, en La Moda, en Bretaña, en Calabría, en Andalucía, en Corfú, etc. No es pues, la mujer, en cuanto represen¬ tante de todo su sexo, la que ofrece esta ex¬ trafia obliteración mental, eminentemente antiar¬ tistica, de lo que resulta la manía de cambiar incansablemente su propio perfil sino la “señora”, esto es una memoria exigua, fruto de la se¬ lección femenina creada por la evolución de la sociedad en Europa. Y no se trata de la afanosa busca de un ele¬ mento de belleza que no se puede alcanzar; no: los modelos se suceden cada vez más extrava¬ gantes, no ofreciendo ningún positivo criterio en su sucesión. Ser bella, atrayente, graciosa, es ya para la mujer cuestión secundaria. Lo esencial es ser de las primeras en lucir el modelo más re¬ ciente, aunque sea el más grotesco. Se diría que la mujer se complace en mostrar como su belleza posee tanta plasticidad, tanto esplendor, tanta fuerza, que puede resistir á las más graves insidias de la moda. La gracia y la belleza triunfan, en efecto, perpetuamente, en esta sin¬ gular duda, entre la naturaleza y la moda. Pero las perpetuas transformaciones, las infi¬ nitas singularidades de ésta, tienen tambien otra razón; ana razón primordial y absoluta, que reside en la necesidad de figurar entre los favorecidos por la fortuna. A este propósito, Duramelegare se ocupa en la desproporción creciente entre el lujo de toí¬ lette femenina y el presupuesto doméstico. La mujer rica, se dice, tiene el deber de gastar largamente, y el lujo es una necesidad social. La consecuencia de su desaparición sería una terrible crisis financiera. Se dice que hoy todo ha aumentado de precio; pero si se exa¬ minaran los presupuestos domésticos de 100.50¬ 30-10 pesetas de renta comparándolos con los correspondientes presupuestos de hace treinta años, se vería que lo que ha aumentado más es el gasto para el vestir de las señoras de la casa, con un aumento inquietante. Para establecer el equilibrio en estos presu¬ puestos, es necesario reducir otros gastos, los gastos más necesarios, los más necesarios para. el bienestar físico y moral.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

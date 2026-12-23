@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="50,74 900,74 900,298 50,298" />
+      <TextEquiv conf="0.9855">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1673,3185 2474,3185 2474,3410 1673,3410" />
+      <TextEquiv conf="0.9881">
+        <Unicode>Edificio en el cual tiene instaladas sus oficinas el International Banking Cor¬ poration, San Pedro de Mucorís. (Dirección ténica del Sr. M. Turu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:graphic;}">
+      <Coords points="169,407 2365,407 2365,3059 169,3059" />
+    </ImageRegion>
+  </Page>
+</PcGts>

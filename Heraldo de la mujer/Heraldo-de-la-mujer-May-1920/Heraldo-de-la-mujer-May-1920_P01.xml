@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="570,730 1921,730 1921,947 570,947" />
+      <TextEquiv conf="0.9835">
+        <Unicode>Heraldo de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="771,1979 1715,1979 1715,2070 771,2070" />
+      <TextEquiv conf="0.9820">
+        <Unicode>AMOR INMENSO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="550,2129 1207,2129 1207,2522 550,2522" />
+      <TextEquiv conf="0.9932">
+        <Unicode>¡Qué pena tan honda me causan los niños Que no tienen madre! ¡Con cuánto dolor Los veo, desgraciados, pasar por la vida Serenos y tristes; sin goces ni amor! Si en todas las almas crecieran las flores, Hermosas y puras de la caridad, Serían más alegres los niños sini madre, Sería menos agria su triste orfandad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1339,2133 1968,2133 1968,2533 1339,2533" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Quisiera ser madre de tantos chiquillos Que huérfanos, pobres, carecen de amor Colmarlos de bienes y en dulces caricias Verter las ternuras de mi corazón. Mecer sus cunitas, gozar con sus charlas Reir cuando rían, con ellos sufrir, Sentir en mis senos sus manos suaves Y al son de mis cantos, hacerlos dormir.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="959,2564 1609,2564 1609,2743 959,2743" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Velar junto a ellos, si duermen tranquilos Hacer que conozcan la senda del bien; Brindarles gozosa la miel de mis besos. !Formar para ellos del mundo un Edén!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="508,2736 1011,2736 1011,2785 508,2785" />
+      <TextEquiv conf="0.9810">
+        <Unicode>Mayo 11.— (Dia de las Madres).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1830,2747 2001,2747 2001,2785 1830,2785" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Esmeralda.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1041,3087 1438,3087 1438,3136 1041,3136" />
+    </ImageRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="878,986 1641,986 1641,1961 878,1961" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:26</Created>
+    <LastChange>2026-12-23T20:25:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,74 449,74 449,140 228,140" />
+      <TextEquiv conf="0.9456">
+        <Unicode>Página5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1963,39 2253,39 2253,133 1963,133" />
+      <TextEquiv conf="0.9903">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1044,407 1477,407 1477,512 1044,512" />
+      <TextEquiv conf="0.9713">
+        <Unicode>LORELEY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1473,593 1815,593 1815,660 1473,660" />
+      <TextEquiv conf="0.9585">
+        <Unicode>Para "Fémina"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="669,670 1859,670 1859,1480 669,1480" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Yo he seguido una sombra, una sombra imprecisa de ingenua Colombina,—loca como Arlequín— una imprecisa sombra que me ha llevado a prisa hacia el misterio turbio de las aguas del Rhin. Yo he seguido una sombra, yo he seguido el destino sin ver que va en silencio, como un arroyo manso, disfrazando la muerte que está en su remolino con la eterna parálisis de un sereno remanso. Yo he seguido una sombra! La he seguido sin ver que es la silueta errante de un alma de mujer yendo hacia el laberinto de un porvenir que asombra... Y por tí, Colombina de un pálido Pierrot, mientras me precipita tu travieso complot hacia tu remolino.... Yo he seguido una sombra!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="669,1480 1859,1480 1859,1561 669,1561" />
+      <TextEquiv conf="0.9946">
+        <Unicode>1921. Armando OSCAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="930,1701 1592,1701 1592,1807 930,1807" />
+      <TextEquiv conf="0.9633">
+        <Unicode>Cancióm Bohemia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="marginalia" custom="readingOrder {index:7;} structure {type:marginalia;}">
+      <Coords points="1326,1887 1790,1887 1790,2000 1326,2000" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Para el egregio Poeta Juan T. Mejía S.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="669,2000 1790,2000 1790,2912 669,2912" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Es la época moderna, se impone el pesimismo, no lloremos la muerte de nuestras ilusiones; ya el dolar se despierta con su mueca de abismo, para hincar sus colmillos en nuestros corazones. Llevemos en los labios ioh bardos? la sonrisa, entonemos un himno, porque ha muerto el leopardo, cuyas víctimas fueron el alma de Eloísa, y el corazón doliente del pálido Abelardo. En esta noche triste, de languidez piadosa, las estrellas fulguran cual cirios funerales, y desgrana la brisa, ligera y misteriosa, un extraño murmullo de rezos conventuales. Bebamos en silencio, nada nos importuna, sus intensos placeres nos brinda el alcohol, y hace de nuestras noches, hermosos días de luna, y de nuestros días negros, claras noches de sol.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="669,2912 1790,2912 1790,2982 669,2982" />
+      <TextEquiv conf="0.9345">
+        <Unicode>Patín MACE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="258,186 2261,186 2261,3199 258,3199" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:43:00</Created>
+    <LastChange>2026-12-23T20:43:00</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="201,217 446,217 446,274 201,274" />
+      <TextEquiv conf="0.9950">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="734,674 1701,674 1701,877 734,877" />
+      <TextEquiv conf="0.9789">
+        <Unicode>RON TAVARES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="293,1021 2159,1021 2159,1259 293,1259" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Ya llegó el famoso ron Tavares extracto puro de caña, triunfador donde quiera que llega.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="617,1386 1834,1386 1834,1614 617,1614" />
+      <TextEquiv conf="0.9589">
+        <Unicode>Agente para el Este: FRANC. NIGOLAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,1957 1178,1957 1178,2533 293,2533" />
+      <TextEquiv conf="0.9956">
+        <Unicode>El Guante Rojo de José E. Fernández (TASITO) Establecimieto de Fantasía. Calle Rafael Deligne No. 37 S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1272,1957 2169,1957 2169,2428 1272,2428" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Dr. Juan E. Diaz V. Cirujano Dentista. Calle Sánchez No. 89.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="293,2645 1178,2645 1178,3269 293,3269" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Lic. Quiterio Berroa ABOGADO Colón No. 15 San Pedro de Macorís CONSULTAS: Redacción de minutas de actos judiciales, de contratos, de memo¬ riales. Traducción en estos idiomas: español, inglés, francés.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1272,2645 2169,2645 2169,3234 1272,3234" />
+      <TextEquiv conf="0.9874">
+        <Unicode>"Café Nadal" El mejor surtido en licores. Ventas al por mayor y al detalle. Avenida España esq. Hostos. S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

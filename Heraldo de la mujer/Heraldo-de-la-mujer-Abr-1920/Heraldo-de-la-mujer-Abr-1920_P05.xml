@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:09:26</Created>
+    <LastChange>2026-12-23T21:09:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="449,428 2065,428 2065,740 449,740" />
+      <TextEquiv conf="0.9923">
+        <Unicode>Heraldo de la Mujer REVISTA MENSUAL DEFENSORA DE LOS DERECHOS DE LA MUJER Representante en Puerto Rico de la Alianza Internacional de Mujeres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="354,740 2159,740 2159,909 354,909" />
+      <TextEquiv conf="0.9727">
+        <Unicode>LEMA: — LAS AUTOCRACIAS Y DEMOCRACIAS — A MEDIAS—ESTAN CONDENADAS A DESAPARECER, BARRIDAS POR EL HUMANO PROGRESO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="454,926 2139,926 2139,982 454,982" />
+      <TextEquiv conf="0.9819">
+        <Unicode>COLABORADORAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="454,982 2139,982 2139,1340 454,1340" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Trina Padilla de Sanz (La Hija del Caribe)......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="354,1340 2139,1340 2139,1421 354,1421" />
+      <TextEquiv conf="0.9845">
+        <Unicode>SUSCRIPCION ANUNCIOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="354,1421 2139,1421 2139,1561 354,1561" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Un trimestre (pago adelantado) ......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="354,1561 2139,1561 2139,1701 354,1701" />
+      <TextEquiv conf="0.9849">
+        <Unicode>AÑO III. SAN JUAN, P. R., ABRIL DE 1920 NÚM. 28 Entered as secon class matter June 13, 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="768,1754 1735,1754 1735,1859 768,1859" />
+      <TextEquiv conf="0.9855">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="503,1859 1896,1859 1896,2841 503,2841" />
+      <TextEquiv conf="0.9949">
+        <Unicode>La Mujer y la civilización Ana Roqué de Duprey Ella Wheeler Wilcon Concha Meléndez Poesías Carmela Eulate La Escuela Correccional de Mayagiiez Una Puertorriqueña La Sinfonía de las Flores Del portugués Mundial Ateme Flor, Mujer, Poesía Afranio Peixoto Sección Científica Laura de Bensac Social Margarita del Prado Plumazos Lotys Revistas de Tiendas Olga Luisa</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1103,2859 1425,2859 1425,2929 1103,2929" />
+      <TextEquiv conf="0.9717">
+        <Unicode>MODAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1041,3122 1463,3122 1463,3192 1041,3192" />
+      <TextEquiv conf="0.9853">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

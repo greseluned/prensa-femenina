@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:58</Created>
+    <LastChange>2026-12-23T21:11:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="987,446 1520,446 1520,505 987,505" />
+      <TextEquiv conf="0.9641">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2065,463 2132,463 2132,512 2065,512" />
+      <TextEquiv conf="0.9996">
+        <Unicode>11</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="473,537 1071,537 1071,603 473,603" />
+      <TextEquiv conf="0.9945">
+        <Unicode>FLOR, MUJER, POESIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="803,635 1150,635 1150,691 803,691" />
+      <TextEquiv conf="0.9851">
+        <Unicode>Por Afranio Peixoto.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="295,688 1222,688 1222,3084 295,3084" />
+      <TextEquiv conf="0.9973">
+        <Unicode>En Nápoles, por Posilippo, Piedegrotta y Pozzuoli, entre la gente del pueblo procuraba yo siempre con una obsesión extraña, a las primas de Grazziela. Tantas co¬ mo son ellas! Veía muchas, muchas, con su hermosa faz morena, los bellos cabellos negros encaracolados, el busto en botón desabrochando en mujer, los piés desnu¬ dos, andrajosas, a veces, pidiendó limosna. Un día, delante de las poéticas ruinas del bello Palacio Don Anna, en un paseo que yo seguía, una me extendió la mano, inocentemente, sin confusión ni señal de humildad, riendo con sus menudos dientecitos blancos que aljofaraban su boca fresca como una rosa. —Un sueldo, Señor, para comer..... Nunca había visto una mendiga más linda. En lo que introducía la mano en el bolsillo, la mi¬ raba y admiraba reconociendo en ella una hija de pes¬ cadores, como la que amara Lamartine, conmoviendo y encantando a todos los lectores, el más hermoso ro¬ mance de amor que se ha escrito. Díle una moneda de plata. Recibióla con ojos ex¬ presivos, entre sorprendidos y felices, demostrándome su agradecimiento. Marchóse por la ladera abajo en direc¬ ción de Chuara. que era un pobre y hambriento maestro de escuela en Berlín, y en 1845 fué puesto preso por el Gobierno Pru¬ siano. Este anarquista intelectual, casi nihilista, por¬ que era de la resistencia revolucionaria de Bakounine, ha sido la fuerza más poderosa de Europa. La pro¬ fesía de Brandes se cumple. No hay sino fijarle aten¬ ción en lo que están haciendo los Bolhevikis rusos. No ha sido Nietzche, sino Hirmer el real motor, el que ha dado fuerza a la revolución contemporánea. Hirmer siempre se mostró opuesto a la real tradición de Dost¬ virsky y Tolstoy, en cuanto a su sentimental fraterni¬ dad humana. Siempre la vieja falacia de Rousseau!! Predicó el feroz individualismo, repudió a Nietzche violentamen¬ te, y su aristocrático individualismo. ¡Reacción de in¬ dividualismo! La lección de la guerra no será perdida. Ni las enseñanzas de Emerson.—Después de la presente supresión del individuo, el péndulo seguramente se in¬ clinará del socialismo tiránico a la más grande libertad del individuo. Brandes es el descubrirdor de Izsen. Nietzche y Stomdberg. Brandes fué el hombre más odiado en el Norte, de 1884 a 1888. Los periódicos alemanes lo ata¬ caron con rabia y hoy es Brandes tenido como un reac¬ cionario por los rojos. Brandes ha sido en el siglo 19 o que Sainte Beuve en el siglo 17. Será para las frtu¬ cas generaciones el prototipo de críticas cosmopolitas. Como humanista, la mente de Brandes es color de acero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,554 2159,554 2159,1754 1240,1754" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Continué mi paseo entre el cielo y el mar de una tierra en flor, y se apoderó de mí un embebecimiento de éxtasis, que el paisaje justifica. ¡ Ver Nápoles y después morir...... o, vivir en Nápoles! A la vuelta, por el mismo sitio, de una pobre casa salió al encuentro la mendiga. No la conocía al primer momento. Riente me daba las gracias por mi obsequio. Tenía ahora los cabellos lindamente peinados, y en ellos ardía un clavel rojo vivo. Con ese adorno, su her¬ mosura era una maravilla. Por lo demás, el busto en flor, la mujer que ya se presentía, se destacaba de sus andrajos y sus piés descalzos. Quedé encantado y sorpreso. Comprendí, y por eso le pregunté si había comido. Con ingenuidad y en su expresivo dialecto, me explicó que como yo le diera una lira, se apresuró a comprar aquel clavel. Y al decir esto se reía más feliz que si se hubiera abastecido de ma¬ carrones. Díle prosaicamente con qué comer, o mejor con qué comprar otros hermosos claveles. ¡Qué tarde bella! Me marché descendiendo por la entrada nueva de Posilippo. Tierra divina de luz, de calor, de poesía, de encan¬ tadora imprevidencia.... Sexo divino, de belleza, de en¬ canto, de amor, de deliciosa alegría! ¡Bendita seas, tierra hermosísima de Italia....!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1225,1800 2139,1800 2139,3084 1225,3084" />
+      <TextEquiv conf="0.9965">
+        <Unicode>Dúctil como un hierro candente, se desborda como la lava de un volcán en erupción, pero siempre es de acero, constantemente en lucha, y se muestra brillante y lúcida, lo mismo.cuando escribe sobre Sekaspeare que sobre Las¬ salle. Ardíente sostenedor de Taine y de la psicología de la raza, Brandes sostiene que la única persona de progre¬ so está en el individuo y no en el pueblo. El está ente¬ ramente por la psicología del individuo. Como Carlyle, tiene culto por los grandes hombres. Su motto es: “Benditos sean los altivos de espíritu porque de ellos será el reino de la tierra!” Con su ironía hebrea entierra su aguijón en la carne viva a la espiritual negligencia de Dinamarca. Su vida fué poco agradable en la Universidad de Copenhague. Pero él tenía su vista fija en la generación del porvenir. El sabía que se desperdicia tinta cuando se escribe para las clases llenas de prejuicios. Brandes se volvió una figura nacional cuando fué reconocido como el crítico del mundo. No tan pulido escritor como Sainte-Beuve, ni poseedor de una inteli¬ gencia sintética como la de Hipólito Taine, pero de los tres, Brandes es el hombre de mente más ancha. Agi¬ tado, como lo fué por la guerra, fué bastante filósofo pa¬ ra sumergirse en las profundidades del trabajo. Ha terminado dos estudios con temas tan distintos como Goethe y Voltaire.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1026,3154 1463,3154 1463,3213 1026,3213" />
+    </ImageRegion>
+  </Page>
+</PcGts>

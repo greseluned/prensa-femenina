@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,32 1240,32 1240,133 154,133" />
+      <TextEquiv conf="0.9633">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,32 2293,32 2293,133 1240,133" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:cartoon;}">
+      <Coords points="320,326 2115,326 2115,1866 320,1866" />
+    </ImageRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:cartoon;}">
+      <Coords points="320,1866 2115,1866 2115,2098 320,2098" />
+    </ImageRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="320,2133 2115,2133 2115,2378 320,2378" />
+      <TextEquiv conf="0.9810">
+        <Unicode>UN SONETO DE CATORCE AUTORES A LA LUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="320,2378 1123,2378 1123,3171 320,3171" />
+      <TextEquiv conf="0.8147">
+        <Unicode>— 0</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,2273 2115,2273 2115,3045 1240,3045" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Este curioso soneto es de bastante mérito por haber sido compuesto hace algunos años, tomando de las obras de catorce autores distintos catorce versos, que reunidos riman maravillosamente y dan a la composición un sentido perfecto. El primer verso es de Herrera; el se¬ gundo, de Quintana; el tercero de Satur¬ nino Martínez; el cuarto, de Cadalso; el quinto, de Ramón Palma; el sexto, de Manuel Arjona; el séptimo, de Lope de Vega; el octavo, anónimo; el noveno, de Francisco de la Torre; el décimo, de Espronceda; el undécimo, de Zorrilla; el duodécimo, de José Roldán; el décimo¬ tercero, de Martínez de la Rosa, y el décimocuarto, de Luzán.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

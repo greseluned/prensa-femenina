@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:40</Created>
+    <LastChange>2026-12-23T20:46:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="300,225 518,225 518,284 300,284" />
+      <TextEquiv conf="0.9783">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="2023,225 2291,225 2291,295 2023,295" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="516,326 1220,326 1220,3234 516,3234" />
+      <TextEquiv conf="0.9975">
+        <Unicode>¿Quién trastornó la ventura de aquella dicha perdida que se tornó en amargura sobre la paz de mi vida? ¿Quién causa la desventura que en mi existencia precaria prolonga mi lucha diaria i en el afán con que vivo me hace en mi suelo nativo mísero, huérfano i paria....? Bien sé que en remotos años, al ver la nave extrangera temblaron los aledaños de mi inocente ribera, i sé que en la primavera de mis radiantes montañas, ávidas manos extrañas que en paz me hicieron la guerra, hallaron buena mi tierra para sus campos de cañas! I allí mi dolor se inicia, porque en mis pródigos llanos tendiendo fué la Codicia la insaciedad de sus manos; hasta que en hora propicia para su bien y mi daño, mal año tuve, mal año sobre mis tiempos mejores que en mis callados dolores son mis recuerdos de antaño. (¿Que tenga Dios en su gloria el alma de aquel cubano que es ídolo en la memoria del pueblo macorisano; pero en la dolida historia que voi diciendo en mi canto, si exulto su nombre santo con religiosa fruición, no olvida mi corazón que él sólo causó mi llanto. Porque en mis remotos días, con milagrosos afanes cruzó mis tierras baldías multiplicando los panes; pero hoi no tengo alegrías bajo el dolor de mi ocaso, porque en mi feliz regazo sólo causaron mis males, los verdes cañaverales que él fué dejando a su paso!) SEGUNDA PARTE Desde el rincón de mi vida contempla mi vista huraña la verde pompa garrida i el esplendor de la caña; mas siente el alma dolida que en los recónditos lares donde elevó sus altares para decir su oración, yergue su esbelto pendón la caña en sus verdes mares.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1358,333 2025,333 2025,3213 1358,3213" />
+      <TextEquiv conf="0.9960">
+        <Unicode>I alegra el campo fecundo cuando en las cálidas horas con su respiro profundo cruzan las locomotoras como ilusión de otro mundo. I cambia el deleite honrado de mi vivir reposado por la labor sempiterna con que la Vida moderna galopa sobre el Pasado! I trepa sobre los montes, i al seno de la montaña penetra en los horizontes que va surcando la caña, pero dejando Amatontes! I en los antiguos vergeles que entre divinos broqueles cuidaba Dios con su mano, sólo respira el cristiano el dulce olor de las mieles. iOh verde, preciosa grama, que en el blasón de tus hojas luces la espléndida gama que ante mis tristes congojas se anima en tu panorama! No por el dolor que entraña la pena que me acompaña bajo mi triste abandono, me atrevo a guardarte encono ni amarte menos iOh Caña! iQue sufra yo i que suspire por la aflicción de mis lares, pero que siempre te mire mecida en tus verdes mares donde la Vida respire! iQue acallen mis aflicciones las rumorosas canciones con que mis penas arrullas, i canten tus aleluyas las liras de tus pendones! Yo no comparo mi daño con la ventura presente que un año tras otro año pagó el sudor de mi frente; ni lloro, feliz antaño, aunque tu inmenso tesoro cause mi mal i mi lloro, porque hoi mi vida sencilla se place en la maravilla que dejan tus granos de oro. No importa que en el luciente verdor de tus esmeraldas se doble triste mi frente i encórvense mis espaldas sudando en el sol ardiente.... Yo sé que la lucha diaria de mi existencia precaria ya es una lei de mi vida: yo soi un alma vencida con la vileza del paria! BALDEMARO RUO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1358,3213 2025,3213 2025,3248 1358,3248" />
+      <TextEquiv conf="0.9887">
+        <Unicode>BALDEMARO RIJO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

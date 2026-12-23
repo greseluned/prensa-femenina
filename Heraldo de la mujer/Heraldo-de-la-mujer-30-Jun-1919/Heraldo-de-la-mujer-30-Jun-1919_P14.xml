@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:49</Created>
+    <LastChange>2026-12-23T21:04:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="464,523 545,523 545,582 464,582" />
+      <TextEquiv conf="0.9989">
+        <Unicode>14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1559,519 2060,519 2060,572 1559,572" />
+      <TextEquiv conf="0.9853">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="469,624 1259,624 1259,1473 469,1473" />
+      <TextEquiv conf="0.9982">
+        <Unicode>particular, the country from which I write, an enthusiastic predilection for the United States is generally evinced. This sentiment must not be misinterpreted, however: it is not real love, but the expectation of a fair young bride in a wealthy match. Seeng the opulence of North America, the people here believe that showers of benefits will come upon them from there, without their putting in more means than a smiling face. The collisions of temper, the re¬ velations of sad wants of affinity will follow after wards. May it be known on both sides that drawing too close a link between entities dif¬ ferent in race, religion, character, habits, phy¬ sical constitution and moral occeptions is sure to be dangerous to ultimate harmony and that friendship should not be replaced by anything like the lock of matrimony, certain to end in a sue for divorce. Beware of mistaken policy!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="469,1473 1259,1473 1259,1607 469,1607" />
+      <TextEquiv conf="0.9915">
+        <Unicode>IN SUFFRAGE CIRCLES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="469,1607 1259,1607 1259,2912 469,2912" />
+      <TextEquiv conf="0.9969">
+        <Unicode>The latest and so far the greatest single suffrage victory in the world took place on June 4th, when the United States Senate passed the Woman Suffrage amendment to the constitution Automatically, the National American Woman Suffrage Association, will become The League Of Woman Voters, as the different states ra¬ tify the amendment. And the suffrage struggle naturally turns to the women of the Latin countries—in view of the final triumph of International Woman Suf¬ frage. We quote the following from the Inter¬ national Woman Suffrage news. “It seems likely that the next chapter in woman suffrage history will be writton by the Spanish-speaking countries. The “Union de las Mujeres de España” has for its object the education of the Spanish wo¬ man, the improvement of her economic condi¬ tion, and the attainment for her of all the indi¬ vidual civil and policical rights which the law gives to men. The Union proposes to organize lectures and to publish leaflets, to found libraries, and to establish schools. In Buenos Aires the “Union Feminista Nacio¬ nal” is starting on a programme for improving women's civil status, and is first of all suppor¬ ting Dr. Del Valle Iberlucea, the Socialist Se¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1279,617 2090,617 2090,2901 1279,2901" />
+      <TextEquiv conf="0.9979">
+        <Unicode>nator, who is introducing a motion to give the married woman control of her earnings and property. They are also working for a law to regulate home work, and will support the emancipation of women in all its phases. “Porto Rico women are starting a paper pu¬ blished in Spanish and English, the Heraldo de la Mujer (The Woman's Herald), which will deal with special activities among the women of English and Latin America, and will support woman suffrage.” The advisory board of the Lating American Woman Suffrage Alliance is to be headed by Mrs. Carrie Chapman Catt—president of the International Woman Suffrage Alliance, and also of the National American Woman Suffrage Association, and Mrs. Frank J. Shuler, corre¬ ponding secretary of the latter association. Neither Mrs. Catt or Mrs. Shuler need an introduction. Women the world over are fami¬ liar with the work accomplished by Mrs Catt. Her world tour undertaken in the interest of the International Alliance, for the purpose of studing the conditions of women and suffrage, made her a prominent world figure in suffrage circles. Mrs. Shuler—as a campaign organizers is well known in almost every state in the United States. Wherever there was a vigorous cam¬ paing going on—whether for presidential, mu¬ nicipal, or full suffrage—there you would have found Mrs. Shuler. Now that the great victory has been won—the work of ratification in the various states will occupy the greater part af her time. But she is always ready to come to the aid of the woman's movement in Porto Rico and will be in the other countries where Latin and Anglo interest converge, in the cause of suffrage. Incidently it was Mrs. Shuler who was ins¬ trumental in the investigation undertaken by Mrs. Helen H. Gardener of the Congressional Committee, to ascertain the condition pertain¬ ing to the woman's vote in he Jones Act of Citizenship for Porto Rico. Mme. Julie Siegfried and Mme. Avril de Sainte-Croix of France will also serve on the advisory council.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1031,3094 1458,3094 1458,3154 1031,3154" />
+    </ImageRegion>
+  </Page>
+</PcGts>

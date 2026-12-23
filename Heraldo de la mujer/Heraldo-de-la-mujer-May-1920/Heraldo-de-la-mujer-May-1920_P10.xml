@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:54</Created>
+    <LastChange>2026-12-23T21:22:54</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="426,477 1244,477 1244,540 426,540" />
+      <TextEquiv conf="0.9666">
+        <Unicode>8 HERALDO D</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="426,540 1244,540 1244,698 426,698" />
+      <TextEquiv conf="0.9949">
+        <Unicode>EL SUENO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="426,698 1244,698 1244,2273 426,2273" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Hay en cada vida un sueño, una aspiración. Es l idea que alienta la vida, dándole objeto y ambición. E la inspiración, es la fantasía que controla la acción y go bierna la mente. El sueño domina el alma, quizás sea su recompen o su consuelo. Cuando dormimos, todas las cosas qu han formado parte de nuestra vida, visible o invisible amargas o placenteras, se esfuman con el sueño, que es puede decirse, el albacea testamentario de sus principale designios y tentativas. Sueños hay sorprendentes, como el que impulsó Juana de Arco a su magna empresa. Esos sueños no estimulan, nos impresionan de tal modo, que afectan to das las facultades de que está investida la mente. Y veces estos sueños resultan verdaderos y su realización s comprueba al ponerlos en práctica. Hay sueños tan refulgentes como la aurorá. Conmueven éstos el corazón de tal manera, que no hacen concebir esperanzas de alcanzar lo más elevad y sublime; así nos apartan de todo lo bajo y miserable, nos llevan a la concepción de la suprema belleza. Son ellos no menos halagiieños que las ideas vislum bradas por esos idealistas perezosos que pasan al vida sus pirando, sin accionar jamás. A veces se nos presentan como el reto de seres fan tásticos, que parecen decirnos: “Te atreves? ¿Puedes Si me coges soy tuyo, te sirvo y te haré triunfar”. Hay sueños que extienden como un manto de pa sobre nuestros anhelos e inquietudes, y nos hacen sopor table la vida infiltrando en nuestro ser el deseo de peren ne bienestar. Todo aquel que no aparte a Dios de su pensamiento es decir, del Bien y la Belleza, sentirá en su alma la ins piración que le conducirá a través de deliciosas vereda bordeadas de flores a la cima de la eternal bienaventu ranza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1244,540 2186,540 2186,698 1244,698" />
+      <TextEquiv conf="0.9977">
+        <Unicode>LA ESTATUA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1244,698 2186,698 2186,2273 1244,2273" />
+      <TextEquiv conf="0.9410">
+        <Unicode>DE RAFAEL DEL VALLE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="426,2273 2186,2273 2186,3017 426,3017" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Suscríbase al “Heraldo de la Mujer.” Todo borincano,hombre o mujer,por el prestigio de su isla debe de ayu¬ dar a sus mujeres a ocupar una posi¬ ción honrosa ante la América.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="426,3017 2186,3017 2186,3192 426,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

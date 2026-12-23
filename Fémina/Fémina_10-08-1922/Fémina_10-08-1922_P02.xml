@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:25</Created>
+    <LastChange>2026-12-23T20:25:25</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="196,74 1240,74 1240,182 196,182" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,74 2293,74 2293,182 1240,182" />
+      <TextEquiv conf="0.9903">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="196,323 1896,323 1896,519 196,519" />
+      <TextEquiv conf="0.9485">
+        <Unicode>La Canción del Bosque ”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="196,519 1240,519 1240,2561 196,2561" />
+      <TextEquiv conf="0.9955">
+        <Unicode>En el seno de gruta deleitosa, que ser me parecía la mansión de algún hada divina, misteriosa, escuché la melódica canción del bosque, que cruzaba presurosa: “Se alegra el campo: elevan sus arrullos las tórtolas y cantan ruisenores; por doquiera resuenan los murmullos del céfiro, que un beso da a mis flores i entreabre carinoso mis capullos...... El alba asoma. Su amplio murmurío es homenaje fiel que me presenta; l arece que me dice: dueno mío! al besar mi ramaje, que se ostenta ornado con las perlas del rocío. Que el artista en la hora matutina me contemple un instante desde lejos: tomará inspiración la mas divina, del sol— aun escondido— a los reflejos, envuelto entre vapores de neblina! Aquí bajo el frescor de mi follaje el ave su morada leve cuelga, tejida con residuos del ramaje, i en amoroso afán su prole alberga entre abundoso, nítido plumaje. De contínuo una lira estoy tanendo, i cuantas dulces notas a ella arranco, aunque vuelvan fugaces, como hendiendo van las concavidades del barranco, el eco allá las sigue repitiendo. Cuando surgen airados vendavales, si el río se dilata turbulento por la lluvia empanados sus cristales; si me ataca con furia el recio viento deshaciendo mis densos bejucales,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,519 2293,519 2293,2561 1240,2561" />
+      <TextEquiv conf="0.9958">
+        <Unicode>al alcance, me muestro mas sonriente; que si un tanto su ira me despoja, reciben mas caudal mis claras fuentes, i mas verdor se ostenta en cada hoja, i mas rumores lanzan mis torrentes...... Las almas de pesares siempre llenas, venid, que no hay aquí melancolía: yo no guardo dolor, no encierro penas; raudales solo doy de melodía, mas dulces que canciones de sirenas. No arrullados por dicha ni fortunas: venid; sosegareis aquí vuestra alma cuando en quietud i soledad la luna, símbolo de dulzuras y de calma, baje a besar la faz de la laguna. Al sereno compás de mis canciones, que a pura dicha i al consuelo invitan, envolved en la faz los corazones: en mi seno los vicios no se ajitan ni se revuelven torpes las pasiones.....” Sobre el mullido cesped reclinada seguía yo en tanto, con la idea anhelosa de morar para siempre en la encantada gruta, por ser Calipso, ser la diosa del bosque deliciosa enamorada. Mas todo en torno mío se fué apagando; apenas si soplaba un cetirillo, el sol sus rayos mustios ocultando, mientras en canto destemplado el grillo el paso de la noche iba anunciando. Ufara me alejé. i Yo vi la huella pintada allí del Ser Omnipotente tras esa fiel Naturaleza bella; i nunca, nunca olvidará mi mente el himno de los bosques de Quisqueya!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1240,2561 2293,2561 2293,2631 1240,2631" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Evangelina RODRIGUEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

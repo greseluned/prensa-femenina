@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:50</Created>
+    <LastChange>2026-12-23T21:14:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="563,568 1882,568 1882,754 563,754" />
+      <TextEquiv conf="0.9303">
+        <Unicode>PARIS BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="773,782 1653,782 1653,891 773,891" />
+      <TextEquiv conf="0.9822">
+        <Unicode>P. GIUSTI &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="625,1487 1790,1487 1790,1558 625,1558" />
+      <TextEquiv conf="0.9405">
+        <Unicode>Articulos que se recontiendan por si so os.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="424,1593 2001,1593 2001,1887 424,1887" />
+      <TextEquiv conf="0.9933">
+        <Unicode>TRAJES, FALDAS, KIMONAS, BLUSAS, BATAS, ABANICOS, SOMBRILLAS SOMBREROS ELEGANTISIMOS, VELOS PANA LA CARA, GUANTES, CINTAS ENCAJES, BORDADOS, ADORNOS DE TODAS CLASES, CAMISAS DE HILO ESPAÑOLAS, COR ETS. PAÑUELOS. TELAS FINAS DE SEDA Y ALGODON</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="677,1912 1740,1912 1740,1993 677,1993" />
+      <TextEquiv conf="0.9630">
+        <Unicode>OBJETOS PARA REGALO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="885,2021 1530,2021 1530,2070 885,2070" />
+      <TextEquiv conf="0.9843">
+        <Unicode>TODO NUEVO, PRIMOROSO,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="883,2105 1530,2105 1530,2164 883,2164" />
+      <TextEquiv conf="0.9829">
+        <Unicode>TODO CHIC, TODO PRECIOSO,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="605,2196 1800,2196 1800,2284 605,2284" />
+      <TextEquiv conf="0.9865">
+        <Unicode>VENGA UD. Y LO VERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="716,2438 1703,2438 1703,2512 716,2512" />
+      <TextEquiv conf="0.9884">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="491,2617 1919,2617 1919,2761 491,2761" />
+      <TextEquiv conf="0.9975">
+        <Unicode>ENTERED AS SECOND CLASS MATTER JUNE 13, 1918 AT THE POST OFFICE AT SAN JUAN, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="354,2877 1121,2877 1121,2933 354,2933" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Editor: ANA ROQUE DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1289,2877 2055,2877 2055,2933 1289,2933" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Manager: ANA ROQUE DE DUPREY</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="932,2968 1487,2968 1487,3017 932,3017" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Notario: JUAN B. HUYKE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1049,3101 1440,3101 1440,3147 1049,3147" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:32</Created>
+    <LastChange>2026-12-23T21:02:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="416,505 451,505 451,554 416,554" />
+      <TextEquiv conf="0.9989">
+        <Unicode>2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1549,488 2050,488 2050,540 1549,540" />
+      <TextEquiv conf="0.9876">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="573,674 1879,674 1879,951 573,951" />
+      <TextEquiv conf="0.9746">
+        <Unicode>LEVADURA EN POLVO ROYAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="573,951 1879,951 1879,1035 573,1035" />
+      <TextEquiv conf="0.9910">
+        <Unicode>La famosa Royal Baking Powder americana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="573,1035 1879,1035 1879,1203 573,1203" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Una preparación de levadura perfecta para hacer tortas, bizcochos, panecillos, pasteles, etc., exquisitos y sanos. Uno de los muchos pasteles que se pueden hacer con su ayuda se indica con la siguiente receta:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="840,1203 1616,1203 1616,1249 840,1249" />
+      <TextEquiv conf="0.9954">
+        <Unicode>PASTEL ENVUELTO CON JALEA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="702,1249 1651,1249 1651,1347 702,1347" />
+      <TextEquiv conf="0.9906">
+        <Unicode>1 taza de azúcar 1 huevo 1/2 taza de harina 6 cucharadas de agua caliente 3 cucharaditas de ROYAL BAKING POWDER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="662,1347 1795,1347 1795,1656 662,1656" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Mézclense y ciérnanse los ingredientes secos; revuélvalos con el huevo bien batido; agréguele el agua caliente; bátase hasta que quede bien ligado y échese en una tártara grande bien engrasada. La mezcla no debe tener más de 1/4 pulgada de espesor para que pueda enrollarse bien. Póngalo en un horno no muy caliente. Sáquelo sobre una hoja de papel marron, bien pol¬ voreado con azúcar en polvo. Bata jalea con un tenedor y espárzala sobre la torta. Con un cuchillo bien afilado recorte las orillas y envuélvalo antes que se enfríe, alzando el papel de un lado para ayudar a que quede mejor envuelto, y para que el pastel quede completamente redondo envuélvalo en un paño y déjelo hasta que se enfríe.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="578,1733 1026,1733 1026,2133 578,2133" />
+      <TextEquiv conf="0.9978">
+        <Unicode>El Manual Royal del Panadero y Pastelero, conteniendo muchas otras recetas se envia¬ rá por correo gratis a toda persona que nos mande su nombre y dirección.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1435,1729 1882,1729 1882,2084 1435,2084" />
+      <TextEquiv conf="0.9875">
+        <Unicode>La bodega donde Ud. compra debe tener la levadura en polvo Royal. Si no es así, escribanos yle diremos dónde puede conse¬ guirla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="744,2228 1718,2228 1718,2273 744,2273" />
+      <TextEquiv conf="0.9972">
+        <Unicode>ROYAL BAKING POWDER CO., New York, U. S. A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="416,2410 1207,2410 1207,2894 416,2894" />
+      <TextEquiv conf="0.9882">
+        <Unicode>Se acabaron los calvos Maravillosa preparación inofensiva, hecha con plan¬ tas del país. Básamo No. 1, 2 y 3. Las damas que pierden el cabello con frecuencia, y que quieran lucir una hermosa cabellera, y el que quiera combatir la calvicie, diríjase al señor A. C. ROQUE, ho¬ tel "Nacional", San Juan, y los dejará complacidos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1294,2403 1356,2403 1356,2887 1294,2887" />
+      <TextEquiv conf="0.9527">
+        <Unicode>BoletÉn Histórico de P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1398,2403 2055,2403 2055,2887 1398,2887" />
+      <TextEquiv conf="0.9828">
+        <Unicode>Es la historia de Puerto Rico en voluminosos cua dernos bimestrales, publica¬ dos por unestro erudito his toriador Dr. Cayetano Coll y Toste. $2.00 alaño pago adelan tado. En ninguna casa de un padre de familia puertorri¬ queño, debe faltar. Los que lo deseen, diríjan¬ se a esta Redacción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1041,3115 1445,3115 1445,3161 1041,3161" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:graphic;}">
+      <Coords points="1088,1680 1376,1680 1376,2200 1088,2200" />
+    </ImageRegion>
+  </Page>
+</PcGts>

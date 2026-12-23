@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:55</Created>
+    <LastChange>2026-12-23T21:22:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="345,474 1212,474 1212,540 345,540" />
+      <TextEquiv conf="0.9914">
+        <Unicode>12 HERALDO D</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="345,540 1212,540 1212,670 345,670" />
+      <TextEquiv conf="0.9669">
+        <Unicode>SECCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="345,670 1212,670 1212,2228 345,2228" />
+      <TextEquiv conf="0.9946">
+        <Unicode>El mes pasado recibió Mrs. Catt, el siguiente tele¬ grama, del Secretario Daniels, referente a North Caro¬ lina. "La larga lucha para conseguir el voto para la mu¬ jer, fué ganada en Raleigh, cuando la Convención Demo¬ crática del estado se declaró en favor de la ratificación de la enmienda”. "La Legislatura de ese estado fué citada a sesión extraordinaria, para proceder a la ratificación, dándonos el 36 estado que necesitamos. "North Carolina envía a Ud. y a sus cooperadoras congratulaciones y enhorabuenas”. Josephus Daniels. Según esto, vemos que la raticación a la enmienda de la Constitución es un hecho, y como la Constitución sigue a la bandera, el día menos pensado tendremos en Puerto Rico el voto para la mujer a pesar de todos los lamentos, prejuicios y aberraciones de los y las antis, que deben ir pensando ya en cumplir los nuevos deberes que les impone el Progreso de los tiempos. Entonces, las feministas de Puerto Rico promovere¬ mos en las principales poblaciones, sucursales al curso de ciudadanía que Mrs. Catt está enseñando en los Esta¬ dos, para instruir a todas las ciudadanas en sus nuevos y honrosos deberes. A propósito de esto, referiremos una anécdota ocu¬ rrida a Mrs. Ida Porter Boyer, que explica en Boston lecciones de ciudadanía. Muchas mujeres que nunca han sido sufragistas es¬ tán asistiendo a esas clases. Una de ellas se acercó a Mrs. Ida Porter y le dijo: "Señora, yo necesito que Ud. sepa que yo soy anti". Mrs. Boyer contestó:—"No habrá tal cosa en ade¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="345,2228 1212,2228 1212,2343 345,2343" />
+      <TextEquiv conf="0.9605">
+        <Unicode>GOOD BYE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="345,2343 1212,2343 1212,3017 345,3017" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Y satisfecho el americano por haber expresado su pensamiento con la sinceridad y franqueza que le carac¬ terizaban, dirigióse sonreido hacia la hermosa Leila, y tomándole una mano que oprimió con amor profundo, añadió.—Vd., señorita es o más charmant que tiene esta bella tierra. —Gracias, amigo mío. Oigamos ahora a Miss Stored. La rubia Miss, entre ruborosa y lánguida, decía con suma gracia: —Yo no sé como hacer versos; sólo un pensar mí decir: ¡Qué hermoso es amar, al rumor de las olas, y bajo un cielo zafir!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1244,670 2105,670 2105,2228 1244,2228" />
+      <TextEquiv conf="0.9973">
+        <Unicode>lante. Cada mujer ahora, será o una patriota o un cero a la izquierda". Eso mismo les pasará a las puertorriqueñas cuando nos concedan el sufragio. O serán patriotas ayudando a los partidos de orden, para que personas indoctas no puedan apoderarse del gobierno, o serán slackers, nulidades, seres inútiles para la causa de la patria. Pero no; hay que confiar en nuestras mujeres; ellas, aunque tímidas e irresolutas a veces, por prejuicios an¬ cestrales, en la práctica se ha visto que evolucionan pron¬ to hacia el progreso, cuando no se les pide que actúen ellas de impulsoras, que para eso no tiene valor su hermo¬ so corazón de latinas educadas con la pierna quebrada y en casa. Y a pesar de eso, admira ver con que valentía y efi¬ cacia han respondido a las nuevas orientaciones de estu¬ dio y trabajo. Las Altas Escuelas y la Universidad están llenas de la flor y nata de nuestras bellas adolescentes; y los comercios y talleres de industrias femeninas, de mu¬ jeres de todas clases y edades, deseosas de trabajar, de un modo eficiente y digno. Es un despertar hermoso a la vida moderna. Son aún tímidas para expresar su pensamiento; le temen a la crítica ramplona y chavacana, a veces; últi¬ mos restos del masculinismo huero que forcejea por aho¬ gar los impulsos de la mujer, y de su marcha hacia la luz. Tampoco se atreven a luchar por sus derechos, le temen a todo; pero ese camino espléndido que nos va despejando el progreso de los tiempos, ya lo andará la puertorriqueña con paso seguro y con toda la mesura y sensatez que la caracteriza; es cuestión de tiempo: Lo que ha de ser será.—ESPEREMOS. HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1244,2228 2105,2228 2105,2343 1244,2343" />
+      <TextEquiv conf="0.9945">
+        <Unicode>FOREVER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1244,2343 2105,2343 2105,3017 1244,3017" />
+      <TextEquiv conf="0.9937">
+        <Unicode>NOVELA POR ANA ROQUE DE DUPREY Irma se mordió los labios, y lanzó a la Miss una mirada de furor. Leila con sin igual gracejo se aprestó a brindar: —En el cielo de mi patria un lucerito brilla, es la estrella primorosa de nuestra enseña querida. El que bien la ama a mí también me ama y el que me la ofende, mi desdén reclama. ¡ Viva Puerto Rico, tierra boricana!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="997,3105 1487,3105 1487,3171 997,3171" />
+    </ImageRegion>
+  </Page>
+</PcGts>

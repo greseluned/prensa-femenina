@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:19:24</Created>
+    <LastChange>2026-12-23T20:19:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0043_1909_oct_22_page7.jpg" imageWidth="3861" imageHeight="6219">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="888,330 2961,330 2961,665 888,665" />
+      <TextEquiv conf="0.9721">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="266,690 3568,690 3568,1493 266,1493" />
+      <TextEquiv conf="0.9740">
+        <Unicode>EMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER Su mujer sabia edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE A LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 934—Dirección Telegrafica: FILIPINAS—Admra., FRANCISCA GESMUNDO Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Extran¬ gero P5.00 semestre. Pago adelantado. Números Sueltos 0 20 céntimos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="394,1561 3514,1561 3514,1679 394,1679" />
+      <TextEquiv conf="0.9870">
+        <Unicode>Año I. Manila, I. F., Viérnes, 22 de Octubre de 1909. Núm. 27.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="270,1804 1892,1804 1892,2083 270,2083" />
+      <TextEquiv conf="0.9892">
+        <Unicode>NIÑOS INFELICES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="270,2083 1892,2083 1892,5224 270,5224" />
+      <TextEquiv conf="0.9956">
+        <Unicode>En uno de nuestros artículos anteriores, hemos aicho, que no hay cosa más dolorosa que ver á los niños desgraciados, á esos niños que han tenido la fatalidad de haber nacido en medio de la ruina y de la miseria; pero ahora hemos comprendido que no son ellos los únicos dignos de compasión. Hay otros, considerados como felices por la generalidad de las gentes, y que á nosotras nos inspiran tanta lástima, por lo menos, como aquéllos. Los niños á que nos referimos, son hijos de padres ricos ó que, al menos poseen los medios de vivir de una ma¬ nera holgada, y en cuyo hogar no existen cir¬ cunstancias anormales que hagan perturbar se¬ riamente la paz doméstica. Estos niños no pa¬ decen hambres ni desnudeces; no sufren mal¬ tratos de obra ni de palabra, sino que, por el contrario, suelen ser mimados hasta el ex¬ tremo por sus padres y allegados. Tampoco se cárece á su vista el espectáculo lamentable de la degradación de los séres á quienes deben amor y respeto; ni aún quizás al de esas disputas conyugales que, aunque no es de gran impor¬ tancia, producen siempre malisimo efecto en las impresionables imaginaciones de los niños, cuan¬ do las presencian de continuo. Sin embargo, lo repetimos: á muchas de estas criaturas de¬ hemos considerarlas como infelices, si no en el presente, por lo menos en el futuro; es decir, que si no son desgraciados mientras son niños, lo serán indefectiblemente cuando sean hombres. Tal vez sea por el espiritu un tanto ligero y frívolo de nuestra raza, ó sea sólo por de¬ fecto de educación; ello es que pocos son los padres y pocas, muy pocas, las madres que se preocupan sériamente de formar el corazon de sus hijos, ée dirigir bien sus incipientes inclina¬ Continua en la página 212</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="270,5224 1892,5224 1892,5442 270,5442" />
+      <TextEquiv conf="0.9816">
+        <Unicode>Un juego de dominós recibirá el que presente tres emvoltorics de la Harina Lacteada Nestle, alimento sin competencia para los niños.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1930,1804 3552,1804 3552,2083 1930,2083" />
+      <TextEquiv conf="0.9977">
+        <Unicode>LA HEROINA DE ALQUEZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1930,2083 3552,2083 3552,5224 1930,5224" />
+      <TextEquiv conf="0.9954">
+        <Unicode>(LEYENDA ARAGONESA) Es una de las leyendas regionales más poé¬ ticas y hermosas de España, y seguramente, la menos conocida. Iguala,—creo yo,—en gran¬ deza á la de los célebres amantes de Teruel, y supera á los sublimes rasgos de Agustina de Aragón y la condesa de Bureta, en la Edad moderna, y en la antigua á la valentía y la entereza de la bíblica Judith, porque estas admi¬ radas mujeres pelearon inflamadas sólo por su fé, por su amor pátrio, mientras que la heroína de Alquézar se vió en el triste y descorazo¬ nador dilema de elegir entre su exaltada pasión amorosa y su ferviente patriotismo, entre la alegría de su alma y la libertad y el triunfo de los suyos.... ¿Es cierto lo que cuenta la leyenda? ¿Es invención de la fantasía popular? No lo sé, ni creo que sea fácil comprobarlo. Lo único que puedo asegurar, es que en el pueblo á que¬ se refiere la tradicional ocurrencia, las gentes señalan todavía la casa en que nació la he¬ roína, el nombre y apellido que llevó, la ha¬ cienda con que vió recompensada su admirable y dramática acción, y el palacio que fué man¬ chado de sangre y testigo de las amarguras de un alma enamorada que sacrificó su feli¬ cidad en aras de su deber.... La primera vez que la oí, en el Alto Aragón, contada por una vieja, que no reparaba en chistosos anacronismos ni en ridículos errores históricos, sentí, á pesar de éstos, una emoción honda, intensísima, perdurable.... Procuraré trasladarla como mejor pueda. En la provincia de Huesca, perteneciente al partido judicial de Barbastro, existe una villa antiquísima de origen y nombre árabes indis¬ Termina en la página 212</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1930,5224 3552,5224 3552,5442 1930,5442" />
+      <TextEquiv conf="0.9873">
+        <Unicode>Hallareis, madres cuidadosas, en la Harina Lacteada Nestle la salud, alegría y hermo¬ eura de los preciosos frutos de vuestro amor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,151 1311,151 1311,232 255,232" />
+      <TextEquiv conf="0.9797">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1311,151 2303,151 2303,232 1311,232" />
+      <TextEquiv conf="0.9427">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,232 2303,232 2303,382 255,382" />
+      <TextEquiv conf="0.9869">
+        <Unicode>MELANCOLIAS. (PENSANDO EN MI PATRIA OPRIMIDA)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="255,382 2303,382 2303,438 255,438" />
+      <TextEquiv conf="0.9620">
+        <Unicode>Para "Fémina"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="255,438 1311,438 1311,1761 255,1761" />
+      <TextEquiv conf="0.9963">
+        <Unicode>ATARDECIA: El sol rojizo cual globo de fuego, enviaba sus últimos rayos hacia un panorama de verdor..... Aquí, las aladas mariposas re¬ voloteando en torno de las flores, para depo¬ sitar en sus corolas el postrer beso del día; allá..... los nacarados jazmines saturando el ambiente con su embriagador perfume; los pájaros preludiando alegres trinos y el horizonte tiñéndose de (azúl) y grana..... Languidecía la tarde; tarde otoñal! Ocultóse por fin en el ocaso, el astro rey, moribundo ya, y nubes vaporosas envolvié¬ ronlo..... Después..... el cielo de un azul purísimo tachonado de estrellas, cual fúlgi¬ dos brillantes, semejaba el manto de la Vir¬ gen Inmaculada; mientras por Oriente aso¬ maba apacible su pálido semblante la Se¬ lemne Diosa, la picarezca emperatriz de la noche, poseedora de los secretos nocturnos, haciendo refractar con sus rayos luminosos sobre las cristalinas aguas de un riachuelo vecino, el cuadro que admiraba.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1311,438 2377,438 2377,1761 1311,1761" />
+      <TextEquiv conf="0.9963">
+        <Unicode>A la sombra de un árbol, sentada, reci¬ biendo los ricos perfumes que traía la brisa, contemplaba los encantos de la Naturaleza y me decía: “En otros paises no dibuja el sol tan ricos panoramas como en mi amada Quisqueya! Meditaba; qué pensaba?..... Ah! en mi patria cautiva, en mi bella tierra subyugada por el extranjero! Pero no, que si el sexo fuerte con su poder no puede rescatarla, nosotras las que imi¬ tando a Juana de Arco, allá en la potente Francia y a nuestra heroina Trinidad Sán¬ chez, aprontaremos con su ejemplo nuestro caudal de fe, amor y patriotismo: Esto pensaba en una tarde Otoñal, al contemplar la hermosura del paisaje; la puesta de sol de mi ciudad; y de entusiasmo el alma llena, jviva mi Quisqueya! jViva la ciudad poética que hace soñar con lo ideal! Así exclamé. PURA PUELLO. Santo Domingo, Octubre 16, de 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="caption" custom="readingOrder {index:6;} structure {type:caption;}">
+      <Coords points="255,1761 2303,1761 2303,1824 255,1824" />
+      <TextEquiv conf="0.5984">
+        <Unicode>C</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="255,1824 2303,1824 2303,3157 255,3157" />
+    </ImageRegion>
+    <TextRegion id="r8" type="caption" custom="readingOrder {index:8;} structure {type:caption;}">
+      <Coords points="255,3157 2303,3157 2303,3245 255,3245" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Otra Vista de la Playa de Boca Chica.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

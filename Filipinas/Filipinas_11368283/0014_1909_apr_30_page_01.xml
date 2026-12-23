@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:03</Created>
+    <LastChange>2026-12-23T20:15:03</LastChange>
+  </Metadata>
+  <Page imageFilename="0014_1909_apr_30_page_01.jpg" imageWidth="1793" imageHeight="2737">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="391,181 1433,181 1433,222 391,222" />
+      <TextEquiv conf="0.9958">
+        <Unicode>REGISTRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="253,246 387,246 387,290 253,290" />
+      <TextEquiv conf="0.8746">
+        <Unicode>Año I</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="536,246 1273,246 1273,296 536,296" />
+      <TextEquiv conf="0.9847">
+        <Unicode>Manila, I. F., Viérnes 30 de Abril de 1909</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1418,255 1576,255 1576,293 1418,293" />
+      <TextEquiv conf="0.9871">
+        <Unicode>Núm: 4.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="290,413 1569,413 1569,742 290,742" />
+      <TextEquiv conf="0.9842">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="721,846 1594,846 1594,1013 721,1013" />
+      <TextEquiv conf="0.9686">
+        <Unicode>REVISTA SEMANAL ILUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="957,1119 1558,1119 1558,1160 957,1160" />
+      <TextEquiv conf="0.9842">
+        <Unicode>POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1038,1196 1472,1196 1472,1240 1038,1240" />
+      <TextEquiv conf="0.9680">
+        <Unicode>Nuestras Hermosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1017,2222 1511,2222 1511,2258 1017,2258" />
+      <TextEquiv conf="0.9737">
+        <Unicode>SRTA. FELICIDAD VILLARICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="554,2392 1549,2392 1549,2463 554,2463" />
+      <TextEquiv conf="0.9831">
+        <Unicode>REDACCION Y ADMINISTRACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="739,2466 1427,2466 1427,2534 739,2534" />
+      <TextEquiv conf="0.9804">
+        <Unicode>Misericordia 123 5ta Cruz</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:graphic;}">
+      <Coords points="111,356 1650,356 1650,2573 111,2573" />
+    </ImageRegion>
+  </Page>
+</PcGts>

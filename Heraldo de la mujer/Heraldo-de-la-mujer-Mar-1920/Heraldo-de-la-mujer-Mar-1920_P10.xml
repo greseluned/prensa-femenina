@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:30</Created>
+    <LastChange>2026-12-23T21:19:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="345,393 412,393 412,446 345,446" />
+      <TextEquiv conf="0.9989">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="977,386 1530,386 1530,442 977,442" />
+      <TextEquiv conf="0.9835">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="972,477 1505,477 1505,561 972,561" />
+      <TextEquiv conf="0.9076">
+        <Unicode>Núnos y Escuelas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="327,603 1220,603 1220,1498 327,1498" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Nos ha obsequiado nuestro distinguido amigo el Lcdo. Huyke, con un ejemplar de su interesante libro “Niños y Escuelas”. Cualquiera que lea dicho libro, comprende ense¬ guida, que Huyke, más que jurisconsulto eminente, más que orador sugestivo y de fácil y hermosa pala¬ bra, más que político luchador, es aún y será siempre Maestro. En sus luchas de la vida en el mare-magnun de asuntos que reclaman su atención, él no olvida la es¬ cuela, en el seno de la cual se educó, y en la cual vivió casi desde la cuna. Por eso al tornar a su hogar cotidianamente, se hace la ilusión que sus hijos son aquellos alumnos que viven en su mente como un recuerdo simpático y dulce, y maestro observador, trata de estudiar en ellos la psicología del niño, y va siguiendo paso a paso, el desarrollo de sus facultades intelectuales, a la vez que tratando de sorprender en la mirada y en el gesto de aquellos seres queridos, las manifestacio¬ nes del sentimiento y los detalles reveladores de la voluntad. Es éste un estudio científico no menos interesan¬ te que cualquier otro que investigue una manifesta¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="649,1519 900,1519 900,1603 649,1603" />
+      <TextEquiv conf="0.9103">
+        <Unicode>Parábola</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="327,1659 1220,1659 1220,3038 327,3038" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Y llenos los hombres de furor salvaje, cegados por una ambición sin ejemplo en el mundo, acabaron por despedazarse en la guerra más horrible que re¬ cuerdan los siglos...... La mujer, esa guardadora del hogar, viendo marchar a sus padres, esposos e hijos a la matanza, revístese de valor, y corre a su lado a auxiliarle en sus horas de dolor y de agonía. Tronaba el cañón, y ella valerosa, corría a recoger al moribundo; y a veces encontraba también la muerte al tratar de socorrer al soldado caído en la refriega. Mas......el Angel de la Pas paseó su larga ves¬ te por sobre ciudades destruídas y cadáveres destro¬ zados...... l Victoria! l Victoria! resonaba por doquier. Los adalides del bando victorioso se reunen, y acuden al banquete regocijados. Se escuchan las notas alegres de música marcial que repercute en los corczones; el chocar de las copas; el chasquido de los platos; la risa sonora y vinosa de los comenzales, los vivas alegres y las carcajadas es¬ tridentes: todo es bullicio y contento en la celebración de tan magna victoria......! El banquete está lle¬ gando a su fin...... Una música melodiosa y suave se escucha, como de violines manejados por manos de ángeles...... Son las mujeres que llegan. Las heroínas de los hospitales de sangre: las vírgenes de las tiendas de aprovisionamiento, las sacerdotizas de la Cruz Roja. Y aquellos guerreros cubiertos de armas. se le¬ vantan llenos de respeto y entusiasmo, y recogiendo todas las preciosas flores del banquete, las ofrecen a las heróicas mujeres; agotando el vocabulario de las más dulces palabras para halagar y ensalzar la be¬ lleza, la gracia y la entereza innegable de aquellas auxiliares de la gran guerra. Ellas reciben los homenajes de los héroes con la</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1252,593 2142,593 2142,1400 1252,1400" />
+      <TextEquiv conf="0.9985">
+        <Unicode>ción cualquiera de la Naturaleza o de los seres. Y casi no atreveríamos a augurar, que no será éste el último libro que escriba nuestro amigo; sobre la psicología del niño, prestando con sus juiciosas y ati¬ nadas observaciones, un gran servicio a la Pedago¬ gía moderna, fundada en la naturaleza, y amoldada a la idiosincracia del niño, en su desarrollo físico, mo¬ ral e intelectual, y no en reglas uniformes e ilógicas a veces, por tratarse de una cosa tan varia y comple¬ ja como es el ser humano, considerado individual y colectivamente. El lenguaje de Huyke, es claro, sencillo y fresco como una hermosa mañana de primavera lo que hace que uno lea siempre con interés creciente, y sienta satisfacción al hacerlo. Nos ha dedicado un capítulo, y nos ha prodigado elogios que no creemos merecer, y por los cuales, aunque sea por su buena intención, le quedamos re¬ conocidos. Reciba, pues, el eximio pedagogo nuestra felici¬ tación más sincera.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="1252,1400 2142,1400 2142,1498 1252,1498" />
+      <TextEquiv conf="0.9683">
+        <Unicode>ANA ROQUé DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1319,1501 2085,1501 2085,1635 1319,1635" />
+      <TextEquiv conf="0.9538">
+        <Unicode>España a la cabeza del Meminismo Consejo Nacional de Amjeres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1252,1677 2142,1677 2142,2382 1252,2382" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Integrado por la Federación Internacional Feme¬ nina, la Unión de Mujeres en España y El Real Pro¬ tectorado de Obreras de Barcelona, se ha constituído el Consejo Nacional de Mujeres, organismo que hace muchos años viene funcionando con grande éxito en todas las naciones civilizadas, y del que solo carecía España. El día 22 del corriente fué elegida su junta direc¬ tiva, por aclamación, en la siguiente forma. Presidenta, excelentísima señora marquesa del Ter; vice presidentas, doña Celsia Regis y la doctora doña Concepción Aleixandre; secretarla general, seño¬ rita Graciela V. de la Puente; tesorera, doña Clemen¬ tina Albeniz; contadora, señorita Paz Caballero de Rodas; segunda secretaria, señorita Elvira Cuéllar; vocales, excelentísima señora marquesa de Lelbas, Viuda de Cifuentes; señorita Encarnación Mateos, Esperanza Maqvibar doña Concepción Ruiz de Miguel, señorita Mercedes Canal y señorita María Priego.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1252,2414 2142,2414 2142,3038 1252,3038" />
+      <TextEquiv conf="0.9948">
+        <Unicode>sonrisa en los labios, y la faz macilenta del que ha sufrido hambre y privaciones mil. —Nos morimos de necesidad, murmuran aquellas voces desfallecidas......! —Venid, participad de nuestro egregio banquete de la victoria... dijeron algunos de los comenzales. Buscaron ellas con avidez aquellos alimentos con el ansia del que se siente morir de inanición...... iSólo los restos, los desperdicios de los manjares veíanse esparcidos aquí y allá!......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1026,3136 1463,3136 1463,3196 1026,3196" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,516 1240,516 1240,589 369,589" />
+      <TextEquiv conf="0.9881">
+        <Unicode>6 HERALDO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,516 2231,516 2231,589 1240,589" />
+      <TextEquiv conf="0.9600">
+        <Unicode>DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="369,589 1240,589 1240,1080 369,1080" />
+      <TextEquiv conf="0.9948">
+        <Unicode>sonas modestas que viven sencillamente, instru¬ yéndose, nutriendo su cerebro de conocimientos útiles, y acomodándonos a lo práctico, huyendo de esos idealismos sin consistencia. Tratando de realzarnos por nuestro valer per¬ sonal, y no por una ostentación necia, empenada en imitar a los millonarios que nos visitan, y que figuran a causa de sus riquezas por derecho propio donde quiera que los vaivenes de la vida los con¬ duzcan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1289,589 2231,589 2231,1080 1289,1080" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Solo así, modestamente, podrá ser Puerto Ri¬ co una república feliz y respetada, a la sombra de la gloriosa bandera de ese gran pueblo. Pero viviendo nuestra vida sencilla y digna, sin seguirle en las manifestaciones de su esplén¬ dida riqueza; aunque tratando de igualarnos a él, en su sentido práctico, su laboriosidad y en su grandeza moral e intelectual. Sólo así......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="369,1080 2231,1080 2231,1351 369,1351" />
+      <TextEquiv conf="0.9825">
+        <Unicode>La campaña Anti-tuberculosa en Puerto Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="369,1351 1240,1351 1240,2947 369,2947" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Después de la instrucción pública y de la emancipación, que tanto afectan a la dignidad de la mujer, el mayor bien social que puede hacer¬ se en favor de ella, así como también del hombre, es librarlos en lo posible del terrible azote de la peste blanca, que diezma nuestra población con sus estragos. Hace falta una estadística demográfica com¬ pleta y escrupulosamente clasificada, que nos dé con exactitud la cifra enorme de los que aquí mue¬ ren de ese formidable azote. No creemos que haya en las Antillas, ni quizás en toda la América Española, país más castigado que Puerto Rico, por ese rarísimo mal, al que ade¬ más de los defectos de alimentación de nuestras clases proletarias, de las tristezas del pauperismo y de las costumbres, más sentimentales que higié¬ nicas, observadas en el seno de las familias igno¬ rantes, donde hay enfermos tuberculosos, influyen las condiciones debilitantes del clima. Esto apar¬ te del centingente aterrador que dá aquí la indus¬ tria del tabaco a esta lamentable afección. En los instantes en que más entristecía mi pensamiento esta desgracia social, que afecta to¬ davía más a la mujer que al hombre, llega a mis manos una publicación peruana titulada EL MER¬ CURIO. en la que hallo un artículo del Dr. Ra¬ bagliatti, que aboga razonada y briosamente en fa¬ vor de una campaña inmediata y patriótica, higié¬ nica y educativa en sentido antituberculoso. “Lima—escribe—posee el triste privilegio de ser una de las poblaciones del mundo donde la tu¬ berculosis hace relativamente en su población ma¬ yor número de víctimas. Se calculan de siete a</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1289,1080 2231,1080 2231,2947 1289,2947" />
+      <TextEquiv conf="0.9490">
+        <Unicode>Culosa en Puerto Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1041,3087 1438,3087 1438,3157 1041,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

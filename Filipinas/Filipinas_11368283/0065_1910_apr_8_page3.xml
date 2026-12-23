@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:51</Created>
+    <LastChange>2026-12-23T20:20:51</LastChange>
+  </Metadata>
+  <Page imageFilename="0065_1910_apr_8_page3.jpg" imageWidth="4115" imageHeight="6073">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="383,595 3601,595 3601,966 383,966" />
+      <TextEquiv conf="0.8754">
+        <Unicode>CADENCJAS LJRJCAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="2872,2095 3638,2095 3638,2229 2872,2229" />
+      <TextEquiv conf="0.9769">
+        <Unicode>MI TRISTEZA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2477,2332 3638,2332 3638,5356 2477,5356" />
+      <TextEquiv conf="0.9824">
+        <Unicode>No nunca impongo mí trísteza: cualquiera tríste puede ser, y esto lo da naturaleza ó la pasión de una mujer. ¿Qué culpa tiene mí cabeza de su temprano atardecer? ¡Mis horas trístes son belleza, flor de mi olvido del placer! ¿Enfermo? ¡y qué! decidme enfermo, enfermo de algo que es mortal, de aberración, de no sé qué... Pero yo sueño, canto y duermo; me dona un bien mi eterno mal, y en mi trísteza está mi fe. Cuando en la vida hay algo tríste se hace más bella la pasión, y en el rosal la rosa existe por melancólica ilusión. La inolvidable hora persiste cuando la fija una afficción: nadie al ocaso se resiste, porque es la luz del corazón. ¡Oh pobres novias, novias muertas de un tríste amor, bocas desiertas de toda risa de cristal! Vosotras sois las novias buenas, porque arómáis de suaves penas el corazón sentimental...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="2848,5405 3568,5405 3568,5490 2848,5490" />
+      <TextEquiv conf="0.9869">
+        <Unicode>BELISARIO ROSAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="111,1026 2058,1026 2058,5478 111,5478" />
+    </ImageRegion>
+  </Page>
+</PcGts>

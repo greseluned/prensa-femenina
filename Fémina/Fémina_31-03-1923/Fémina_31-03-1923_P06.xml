@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:20</Created>
+    <LastChange>2026-12-23T20:49:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,168 1202,168 1202,267 114,267" />
+      <TextEquiv conf="0.9849">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="114,267 1202,267 1202,407 114,407" />
+      <TextEquiv conf="0.9652">
+        <Unicode>INDIANA BO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="page-number" custom="readingOrder {index:2;} structure {type:page-number;}">
+      <Coords points="1202,168 2268,168 2268,267 1202,267" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="114,407 1202,407 1202,3333 114,3333" />
+      <TextEquiv conf="0.9966">
+        <Unicode>ESTAMOS frente a un folle¬ to, cuyas páginas todas, hemos leído con verdadero inte¬ rés y con intenso cariño. Este libro es el interesante diá¬ logo patriótico, del patriota de nuestros poetas Gonzalo O'Neill cuyo título es el epígrafe de estas mal trazadas líneas. No vamos a hacer juicio del ejemplar que con cariñosa dedi¬ catoria ha llegado a nuestras manos. Cuantos elogios tributó la crítica al citado folleto, pueden conside¬ rarse con toda justicia desprovistos de exage¬ ración. Mucho más merece el diálogo de nuestro culto compatriota y amigo, y es que sea leído por todos los antillanos y guarda¬ dos con puro afecto. Gonzalo O'Neill es un buen puertorrique¬ ño que vive hace muchos años en los Esta¬ dos Unidos, ha creado allí una familia. Esto no empece para que él sea tan puerto¬ rriqueño o más, mucho más que muchos que alardean acompaña dicha obra una carta prólogo del gran puertorriqueño Domingo Collazo y por creerlo oportuno vamos a re¬ producir aquí algunos párrafos de dicha carta. “Con frecuencia me he preguntado cómo puede Gonzalo O'Neill restarle a las horas de descanso reparador, y dadas sus múlti¬ ples actividades, el tiempo suficiente para inspirarse a la sombra del laurel de Apolo, y he encontrado la respuesta en el hecho-jEn el admirable hecho!-de que, durante mas de treinta años ha vivido en este medio am¬ biente, hablándonos siempre de Puerto Rico, la amada de su corazón; hablándonos de aquella naturaleza en q. se siente palpitar el fluido de la vida. Y eso de q. un Puertorrique¬ ño neoyorquino como Vd a quien los guijarros del camino desgarraron las carnes en más de una ocasión, continúe impertérrito enamora¬ do de su isla, acusa una nobleza de alma y patriotismo a prueba de desalientos que yo le envidio con egoísmo justificado.” En dos palabras nos dice el prologista, me¬ jor dicho nos pinta el alma toda luz, toda</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1202,407 2268,407 2268,3333 1202,3333" />
+      <TextEquiv conf="0.9957">
+        <Unicode>patriotismo de Gonzalo O'Neill. Nosotras que estamos unidas a él por loslazos de una fraternal y antigua amistad, nacida de los vínculos de parentezco que nos une al Sr. O'Neill conocemos a fondo el patriotismo de él y su desinteresado amor hácia la pa¬ tria chica. Gonzalo es netamente Puertorriqueño. Vamos a complacernos tam¬ bien reproduciendo algunos pá¬ rrafos de dicho diálogo. Borinquen: De esa duda infortunada las razones al oir, podrás tu misma decir si es que está justificada. No pudo a buena fortuna que a tu Patria le cupiera la gloria de que ella fuera Columbia: Por la libertad la cuna? por todas partes del mundo la fama lo va diciendo. Borinquen: Entonces yo no comprendo por qué con dolor profundo vió mi pueblo, y no te asombre, que su libertad murió en la cuna en que nació la libertad de los hombres. Por qué con la impunidad que te da tu poderío le niegas al pueblo mío la luz de su libertad? Por qué, dime, no practicas las máximas que aconsejas? iY por qué siempre te alejas de la moral que predicas! La Oruz que nuestros quebrantos mitiga, y su amor nos da, a donde quiera que va lleva sus preceptos santos. Si en tí la verdad impera, no comprendo la razón por que tu Constitución no va envuelta en tu bandera. Columbia: Es inútil que le arguya. Borinquen: De esos hechos detestables no son los tiempos culpables sino que la culpa es tuya. Columbia: Que protestes no me extraña Borinquen: Tu política inclemente trae a veces a mi mente gratos recuerdos de España; de la abnegada nación que auraque de mí lejos hoy no puedo olvidar que soy parte de su corazón. Reciba el amigo O'Neill nuestra cariñosa felicitación por su lioso obsequio.—MARIA LUISA DE CANINO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="1202,323 2268,323 2268,414 1202,414" />
+      <TextEquiv conf="0.8865">
+        <Unicode>RINQUENA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="954,526 1450,526 1450,1228 954,1228" />
+    </ImageRegion>
+  </Page>
+</PcGts>

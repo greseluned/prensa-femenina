@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:08</Created>
+    <LastChange>2026-12-23T20:48:08</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="141,53 1215,53 1215,133 141,133" />
+      <TextEquiv conf="0.9592">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1215,53 2293,53 2293,133 1215,133" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="141,133 1215,133 1215,828 141,828" />
+      <TextEquiv conf="0.9968">
+        <Unicode>un terciopelo, recuerda la mano cuyo con¬ tacto erisa sus nervios con inefable calo¬ frío; todo perfume despierta una compara¬ ción con el que de ella emana. Si ve el mar de ídigo o de ultramarino, recons¬ truye un paseo romántico en barquilla, como en un verso de Musset; en un retazo de cielo, cree descubrir el paradero de sus ojos, en la titilación de las estrellas, como en una canción de Petrarca; en un bosque silencioso, supone que en traje agreste de ninfa va a salir de una evocación de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1215,133 2293,133 2293,828 1215,828" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Pierre Lous. Todo breve ruido semeja un beso, toda una caricia. El cerebro del amante es un plano en el cual todas las teclas golpean sobre una nota. Sus pala¬ bras rematan siempre en el mismo tema, su conversación es una interminable estrofa de versos monorritmos. Como a Dante en la leyenda griega, Pan le ha enseñado a frasear sus soplos en una siringa de pa¬ sión cuyas cañas suenan perfectamente diciendo la historia de Psiquis y de Amor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="868,877 1611,877 1611,1158 868,1158" />
+      <TextEquiv conf="0.9642">
+        <Unicode>Piedad...! De A. ESTEVEZ CAOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="868,1158 1611,1158 1611,1175 868,1175" />
+      <TextEquiv conf="0.4710">
+        <Unicode>DE AN ESPEDA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="620,1193 1785,1193 1785,2017 620,2017" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Pero Señor! ¿Tu vas a consentir que eternamente, El mundo siga siendo un caos doliente? ¿Un caos mas tenebroso que el del Dante? ¿Un caos mas misterioso y repugnante? ¿Vas a convertir gran Dios, que los Judas sean adorados como los Budhas? ¿Vas a consentir que la tierra sea un brutal campo de guerra? Un comercio Judaico de carne y de pasiones! Un comercio de Panzas, con carne de Pan! Un Jigante e invisible asesino! Que nos hiere friamente, a la vuelta de un camino! ¿Vas a consentir, que la charca inmensa y de lodo No sea por tu poder purificada?....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="620,2052 1785,2052 1785,2263 620,2263" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Por la traducción. B. PORTELA ALVAREZ Santo Domingo de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="868,2280 1611,2280 1611,2526 868,2526" />
+      <TextEquiv conf="0.9710">
+        <Unicode>LA AURORA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="868,2526 1611,2526 1611,2631 868,2631" />
+      <TextEquiv conf="0.9064">
+        <Unicode>a JUA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="141,2526 1215,2526 1215,3192 141,3192" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Hay una hora suprema. Cuando los mil sones de la Naturaleza, motríz del misterio de la Vida, se acallan; cuando los ruidos de las ciudades, del movimiento y actividad urbanos, aún no han comenzado el himno del trabajo; cuando la Luz victoriosa de las sombras lucha y triunfa; y es un cánti¬ co glorioso que se alza en alas de la evolu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1215,2631 2293,2631 2293,3192 1215,3192" />
+      <TextEquiv conf="0.9944">
+        <Unicode>ción, hácia el trono siempre riente de la diosa Esperanza! Ah! el triunfo de la luz sobre las som¬ bras! Símbolo profundo, que ata lo finito á lo infinito! Es uno como mentís que la diosa Natura lanza á la faz de los filósofos escépticos, de los que sólo vierten negras amarguras!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

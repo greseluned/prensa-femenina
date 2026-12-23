@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:06:49</Created>
+    <LastChange>2026-12-23T21:06:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P22.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="451,519 531,519 531,586 451,586" />
+      <TextEquiv conf="0.9976">
+        <Unicode>22</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1544,519 2043,519 2043,586 1544,586" />
+      <TextEquiv conf="0.9851">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1096,617 2048,617 2048,702 1096,702" />
+      <TextEquiv conf="0.9920">
+        <Unicode>MODAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1096,702 2048,702 2048,772 1096,772" />
+      <TextEquiv conf="0.9858">
+        <Unicode>TELAS PROPIAS PARA EL VERANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1096,772 2048,772 2048,1087 1096,1087" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Georgettes Foulards Satín lavable Taffetas Chiffons Crepé de China Muselinas Silk Ginghams Satín Palm Beach Crepés Habutais Lonsines</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1096,1087 2048,1087 2048,1487 1096,1487" />
+      <TextEquiv conf="0.9902">
+        <Unicode>COLORES DE MODA:—Verde, Azul Copenhague, Fan, Color carne, blanco, azul marino, azul añil. En verano conviene usar telas lavables para reuniones en clubs, terrazas, restauranes y roof-gardens, donde se congregan las más graciosas mujeres para gozar de la con¬ versa/ción chispeante y amena.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1096,1487 2048,1487 2048,2456 1096,2456" />
+      <TextEquiv conf="0.9718">
+        <Unicode>Exquisitos trajes blancos para joven citas con encajes y bordados son pro pios para esta calu rosa estación del año. El traje blan¬ co de telas trans¬ parentes, comuni¬ ca algo de aéreo y gracioso a la joven que cual la rosa de la mañana empieza a abrir sus perfu¬ mados pétalos pa¬ ra recibir los besos del ardiente sol. Los trajes este ve rano no se llevan porque ellos primeneses lebenes del juedín y el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1096,2456 2048,2456 2048,2701 1096,2701" />
+      <TextEquiv conf="0.8904">
+        <Unicode>(Continúa en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1096,2701 2048,2701 2048,2894 1096,2894" />
+      <TextEquiv conf="0.9526">
+        <Unicode>Federico Santander.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="476,656 1021,656 1021,1537 476,1537" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="476,1537 1021,1537 1021,2414 476,2414" />
+    </ImageRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="476,2414 1021,2414 1021,2764 476,2764" />
+      <TextEquiv conf="0.9833">
+        <Unicode>an cortos como anteriormente. Las lindas muñequitas que gozan ampo en las vacaciones, usan senc rajecitos de percal de variados col que recorren la campiña formando para sus mamás, o ayudando al hor</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="476,2764 1021,2764 1021,2806 476,2806" />
+      <TextEquiv conf="0.9604">
+        <Unicode>PENSAMIENTO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="476,2806 1021,2806 1021,2894 476,2894" />
+      <TextEquiv conf="0.9665">
+        <Unicode>Los sociólogos y psicólogos de chacan los fenómenos, cuyas caus</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:image;}">
+      <Coords points="1443,1572 2033,1572 2033,2375 1443,2375" />
+    </ImageRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:image;}">
+      <Coords points="1443,2375 2033,2375 2033,2414 1443,2414" />
+    </ImageRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1443,2414 2033,2414 2033,2414 1443,2414" />
+      <TextEquiv conf="0.9006">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1443,2414 2033,2414 2033,2543 1443,2543" />
+      <TextEquiv conf="0.9849">
+        <Unicode>primorosas labores del jardín y el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="1443,2543 2033,2543 2033,2719 1443,2719" />
+      <TextEquiv conf="0.9663">
+        <Unicode>de Villamil en San Juan, se encontra¬ as de todos estos modelos de McCall 25 centavos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="1443,2719 2033,2719 2033,2894 1443,2894" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Federico Santander.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r20" custom="readingOrder {index:20;} structure {type:Seal;}">
+      <Coords points="1021,3094 1445,3094 1445,3164 1021,3164" />
+    </ImageRegion>
+  </Page>
+</PcGts>

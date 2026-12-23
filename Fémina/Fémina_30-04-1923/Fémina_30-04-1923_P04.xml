@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:45:43</Created>
+    <LastChange>2026-12-23T20:45:43</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,193 419,193 419,288 114,288" />
+      <TextEquiv conf="0.9825">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1971,193 2229,193 2229,267 1971,267" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="295,288 2023,288 2023,428 295,428" />
+      <TextEquiv conf="0.9931">
+        <Unicode>La Mujer y su Importante Misión de Madre.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="791,442 1554,442 1554,512 791,512" />
+      <TextEquiv conf="0.9582">
+        <Unicode>De dicado a la Sra. Consuelo M. de Frías.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="104,614 1165,614 1165,2059 104,2059" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Después de leer el editorial de la im¬ portante revista “Femina” que trae vues¬ tra simpática firma al pie, me he sentido tan hondamente emocionada que no he po¬ dido menos que tomar la pluma para darle mi más sincera y humilde felicitación por su oportuno y bien pensado escrito. Pues yo creo como Ud. que perfeccio¬ nando el hogar se perfecciona la familia y la sociedad. Mi humilde opinión es que las mujeres concientes de nuestro país de¬ ben abrir una campuña en pro de esa cau¬ sa que es la causa de la mujer. sobre to lo en nuestro país donde erradamente se ha pensado en ilustrarla demasiado, dejando de educarla. La mujer Dominicana que por iustin to natural es inclinada más al bien que al mal con un pequeño esfuerzo sería lo bas¬ tante para culminar ese gran ideal. La mujer: alma del mundo por ser m¬ dre, tiene derecho a pedir lo que le perte¬ nece ási ella no es educada para esa gran responsabilidad casi divina de ser la direc¬ tora de su hogar, de sus hijos y de toda su familia; quien es responsable de sus erro¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1190,596 2271,596 2271,2035 1190,2035" />
+      <TextEquiv conf="0.9957">
+        <Unicode>res? ¡Si el hombre no recibe en el hogar, nido caliente para todos los amores, una dirección sana, una prédica consciente, y un ejemplo de virtud moralizadora desde su cuna a quien culpar de sus defectos y sus vicios en el futuro? Tenemos ejemplos de casi todos los hombres y también las mujeres que en el mundo han sido grandes por sus glorias que han tenido grandes madres, y no se puede ser grande madre si no hay concien¬ cia de ello. Si Napoleón no hubiera teni¬ do por madre a Leticia! y los Gracos por madre a a Cornelia tal vez no hubieran si¬ do tan gloriosos! En nu¬stro medio donde no todas las mujeres pueden ilustrarse y casi ninguna educarse debemos luchar hasta conseguir de nuestros gobiernos la reforma de la educación de la mujer, y así el feminismo habrá triunfado y el hogar Dominicano en ruina, se habrá salvado. Alli donde la mujer es educada donde tiene y ejerce sus sagrados derechos los hombres son gigantes. ELVIRA ESCOTTO VDA. BERMUDEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="444,2105 1909,2105 1909,2221 444,2221" />
+      <TextEquiv conf="0.9884">
+        <Unicode>A la Memoria de mi Hermano Tomas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="129,2357 1190,2357 1190,3361 129,3361" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Restablecida ya del serio quebranto de salud que me impidió acercarme a su lecho de muerte a darle la eterna despedida, cum¬ plo hoy el triste deber de dedicar algunas lineas a la memoria del bondadoso hermano ido a destiempo. Se fué... dejando hondísima pena en el corazón de sus familiares y en de los que le trataron y conociernn sus bondades. Sin ambiciones, su vida fué un ejem¬ plo de conformidad. Empleado público por más de 20 años, se conformó con el humilde cargo de Algua¬ cil que desempeñó por espacio de 16 años, y rehusando aceptar durante ese lapso de tiempo los ascensos y otros cargos públicos a que le considesaban acreedor por su hon¬ radez, discreción y cumplimiento en el de¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1215,2350 2293,2350 2293,3291 1215,3291" />
+      <TextEquiv conf="0.9976">
+        <Unicode>ber, que siempre tuvo como norma. Se fué... humilde, silencioso, resigna¬ do como buen cristiano. Con la tranquilidad de conciencia de aquel que ha pasado por el mundo sin dejar una queja ni un oprobio en ningún labio, y con el pecho lleno de gratitud para los que, en su lecho, le tendieron una mano amiga. Duerme en paz, hermano mio, que tu recuerdo y tus consejos vivirán siempre en la memoria de esta hermana que siempre supo oirte y quererte. Duerme tranquilamente, y mientras de¬ posito sobre tu tumba las siempre-vivas del recuerdo, elevo mis oraciones porque disfru¬ tes de la eterna paz en el regazo Santo del Señor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1661,3280 2246,3280 2246,3347 1661,3347" />
+      <TextEquiv conf="0.9957">
+        <Unicode>PETRONILA A. GOMEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

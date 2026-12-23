@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="679,428 1765,428 1765,607 679,607" />
+      <TextEquiv conf="0.9732">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1098,1105 1331,1105 1331,1151 1098,1151" />
+      <TextEquiv conf="0.9959">
+        <Unicode>SUMARIO:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="659,1231 1782,1231 1782,1807 659,1807" />
+      <TextEquiv conf="0.9862">
+        <Unicode>"El Medio Ambiente Social", La Directora. "El Arte Medioeval", Delia M. Weber. "Arácnida", Armando Oscar. "Sangre Nueva", Consuelo M. de Frías. "A tu Oído", Miguel A. Guerrero R. "Serpentinas", M. A. Patín Maceo. "Señor, La Paz", El Marqués de Alemtit. "Variedades", "Crónica Social".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1123,1884 1331,1884 1331,1926 1123,1926" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Grabados:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="786,1975 1661,1975 1661,2098 786,2098" />
+      <TextEquiv conf="0.9888">
+        <Unicode>M. A. Patín Maceo. Dos Vistas de la Ciudad de Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="897,2638 1564,2638 1564,2764 897,2764" />
+      <TextEquiv conf="0.9226">
+        <Unicode>Jimptenta Altagracia San Tedro de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:49</Created>
+    <LastChange>2026-12-23T20:36:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="144,133 2268,133 2268,274 144,274" />
+      <TextEquiv conf="0.8887">
+        <Unicode>FEMINA NO. 29</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="533,544 1896,544 1896,684 533,684" />
+      <TextEquiv conf="0.9685">
+        <Unicode>QVI RATE VELIVOLA OCCIDVOS PENEIRAVITA IDOS PRIMVS ETAMERICAM NOBILITAVITT HVMVM</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="533,2508 1896,2508 1896,2719 533,2719" />
+      <TextEquiv conf="0.9469">
+        <Unicode>ASTRORVM CONSVLI, ET IPSO NOBILIS AVSV CHRISTOPHOR TALIFRONTE COLVMB ERAT</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="466,789 756,789 756,2087 466,2087" />
+      <TextEquiv conf="0.7633">
+        <Unicode>CHRISTOPHORUS ANGEL COLONIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1698,789 1946,789 1946,1877 1698,1877" />
+      <TextEquiv conf="0.7288">
+        <Unicode>PRIMINVETA 149</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="756,930 1822,930 1822,2263 756,2263" />
+    </ImageRegion>
+  </Page>
+</PcGts>

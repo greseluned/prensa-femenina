@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="300,389 2105,389 2105,3017 300,3017" />
+      <TextEquiv conf="0.9951">
+        <Unicode>P. Schira &amp; Co. San Francisco Esquina San Justo. Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Mo¬ derno. Telas primorosas de Crepé de la China, etami¬ na Georgette, Punto, Tafeta, combinado todo con cres¬ pón aéreo. Vengan a esta casa las más bellas flores del pen¬ sil riqueño, y saldrán más bellas con tan rico atrezzo. San Juan, - - - Puerto Rico. Clases de Aritmética, Algebra y Latín Para los Estudiantes, Español para los Americanos Por Ana Roqué de Duprey. RIO PIEDRAS. PTO. RICO. Disponible.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="910,460 1968,460 1968,586 910,586" />
+      <TextEquiv conf="0.9938">
+        <Unicode>P. Schira &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="910,586 1968,586 1968,691 910,691" />
+      <TextEquiv conf="0.9972">
+        <Unicode>San Francisco Esquina San Justo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="840,866 2043,866 2043,1410 840,1410" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Mo¬ derno. Telas primorosas de Crepé de la China, etami¬ na Georgette, Punto, Tafeta, combinado todo con cres¬ pón aéreo. Vengan a esta casa las más bellas flores del pen¬ sil riqueño, y saldrán más bellas con tan rico atrezzo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="910,1537 1968,1537 1968,1621 910,1621" />
+      <TextEquiv conf="0.9629">
+        <Unicode>San Juan, - - - Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="399,1761 2018,1761 2018,2273 399,2273" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Clases de Aritmética, Algebra y Latín Para los Estudiantes, Español para los Americanos Por Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="350,2305 878,2305 878,2371 350,2371" />
+      <TextEquiv conf="0.9915">
+        <Unicode>RIO PIEDRAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1651,2319 2045,2319 2045,2378 1651,2378" />
+      <TextEquiv conf="0.9841">
+        <Unicode>PTO. RICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="493,2617 1931,2617 1931,2891 493,2891" />
+      <TextEquiv conf="0.9607">
+        <Unicode>Disponible.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1041,3133 1448,3133 1448,3178 1041,3178" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

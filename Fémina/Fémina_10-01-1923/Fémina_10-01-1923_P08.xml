@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="169,203 1240,203 1240,298 169,298" />
+      <TextEquiv conf="0.9712">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,203 2293,203 2293,298 1240,298" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="169,298 1240,298 1240,438 169,438" />
+      <TextEquiv conf="0.9261">
+        <Unicode>Las Bodas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="169,509 1240,509 1240,1842 169,1842" />
+      <TextEquiv conf="0.9974">
+        <Unicode>En los comienzos de la deliciosa noche del sábado 23 de Diciembre ppdo., en la morada de los estimados esposos Florenti¬ no-Morales, sita en la pintoresca Villa Providencia, celebráronse las bodas de los distinguidos jóvenes amigos Srta. Lolín Espinet, flor que guarda el misterio de sus innumerables encantos en la mas delicada de sus sonrisas y el afortunado galán J. M. Muxó culto y laborioso caballero, al¬ to empleado del Ingenio Santa Fe. Apadrinaron las simpáticas bodas el es¬ timado caballero Luis Florentino y la apre¬ ciable dama Doña Orfelina M. de Sardá, y testigos los señores R. V. Lysen, Tomás Binet, E. J. Hensley, C. Braddick, W. Har¬ per. Dieron esplendor a esta noche en que triunfaba el amor, las distinguidas damas Lucila de Florentino, Polincita Vda. Es¬ paillat, Orfelina de Sardá, Lalita de Her¬ nández, Sra. de Gavino Vega, Sra. de Pa¬ dilla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,509 2293,509 2293,1842 1240,1842" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Y las gallardas y fragantes flores del pensil hignameño, Carmelita Morales, Carmen Espinet, Cruz María y Genivera Prince, Rosa María, Corza e Isabel Espinet, y otras mas que sentimos no recordar. Y transcurrieron varias horas entre el mayor regocijo. Baco, desliaba alegría de su cascada de rubio champagne en honor del dios Cupido, mientras éste, quizás lan¬ zaba dardos de oro sobre el rojo amapola de los corazones. Y ya cerca de las nueve, un carruaje que se deslizó fugazmente por entre el silencio de la noche, inició el desfile de las rosas que asistieron al triunfo de los azahares. Envío:— A Corza, suprema Nadeida, la de ojos de nipona y faz de angel, delica¬ da como el perfume de las violetas, forma¬ da en el mas divino consorcio de lirio y rosa.... A Lolín y Muxó eterna luna de miel. Cronista: J. MARTINEZ CONDE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="169,1842 2293,1842 2293,2087 169,2087" />
+      <TextEquiv conf="0.9803">
+        <Unicode>LA REVISTA "FEMINA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="169,2087 2293,2087 2293,2403 169,2403" />
+      <TextEquiv conf="0.9878">
+        <Unicode>Se complace en felicitar en este dia a sus dignos colaboradores, afirmiciantes, suscritores, Corporaciones, a la prensa en general, y a cuantos en el país alienten ideas de civilización y de patriotismo. Y desea un año nuevo, rico en inefable felici¬ dad a los que de aquel modo contribuyen noblemente a la prosperidad de la tercera República.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="169,2403 2293,2403 2293,2543 169,2543" />
+      <TextEquiv conf="0.9887">
+        <Unicode>FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="169,2543 2293,2543 2293,3350 169,3350" />
+      <TextEquiv conf="0.9944">
+        <Unicode>A nuestra mesa de trabajo ha llegado el Núm. 7 de la preciosa revista cuyo título encabeza estas líneas, y q. sa edita en San Pedro de Macorís bajo la dirección de la muy culta e ilustrada profesora Srta. Pa¬ tronila A. Gómez. El cuerpo de redacción está integrado por las no menos ilustradas Sras. María Luisa Angelis de Canino y Consuelo Mon¬ talvo de Frías. La labor de tan respetables y distingui¬ das damas es por demás laudable, dado el impulso q. viene tomando desde hace tiem¬ po el feminismo en el mundo entero, pro¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,488 1341,488 1341,537 937,537" />
+      <TextEquiv conf="0.9626">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2003,488 2058,488 2058,537 2003,537" />
+      <TextEquiv conf="0.9984">
+        <Unicode>7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:cartoon;}">
+      <Coords points="327,660 1145,660 1145,1501 327,1501" />
+    </ImageRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1356,642 2018,642 2018,1558 1356,1558" />
+      <TextEquiv conf="0.9854">
+        <Unicode>DANTE GABRIEL ROSETTI (DEL INGLES) Por Carmela Eulate Sanjurjo. Soneto XLIX. EL SAUZAL I ame en un bosque y el Amor a mi lado pozo y el agua nuestra imagen espeja po me mira y en silencio me deja, ara toma y el acorde arrancado, nso y sublime en mi pecho ha evocado, tran nuestros ojos que el agua allí refleja, nto divino que a su voz se asemeja, sa muy dulces mis ojos ha arrasado. de mis lágrimas del Amor las pupilas en sus ojos: sus alas al tocarme esta fuente de cálidos excesos, e las aguas tan puras y tranquilas a cabellera, y siento al inclinarme de mi Amada pletóricos de besos. II mor canta entonces un misterioso canto, nse recuerdos de penas y alegrías. que la Muerte apartó en otros días, las de un nuevo renacimiento santo, emplo a lo lejos con palidez de espanto, s, que son árboles y pálidas y frias los despojos de muertas energías, ños obscuros, empañados en llanto. utasmas nos miran, y al ser reconocidos an, lamentando la presencia importuna, torturada palpita en cada beso. su triste suerte exhalan sus gemidos, do: "Pedimos una vez(sólo una." mpasible cantaba su embeleso: (Continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="412,1677 1061,1677 1061,1740 412,1740" />
+      <TextEquiv conf="0.9850">
+        <Unicode>SABIAS MONTAÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="759,1761 1101,1761 1101,1800 759,1800" />
+      <TextEquiv conf="0.9762">
+        <Unicode>A Miguel Meléndez Muñoz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="302,1810 1170,1810 1170,2705 302,2705" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Montañas de Cayey que busco y amo por verdes, y fecundas, y risueñas: propicios como siempre a mi reclamo cantan los manantiales en las peñas; Me da vida la selva con su aroma y en las sombras doradas mi alma toma co no en suave y materno reposorio, soberanos alientos, libre de los tormentos de las luchas estériles y el deseo ilusorio. Generosas montañas, que sabéis de memoria las extrañas leyendas olvidadas en la umbría, y la filosofía de las aguas, y el rastro de la hormiga.... y el astro! Hoy conocéis la maga radio-telegrafía, y más sabias que nunca, antenas de armonía, dialogáis con las torres imponentes que os saludan, bañándose en las aguas potentes de un mar de luz, abierto por la Ciencia y la Poesía! CONCHA MELéNDEZ. Cayey, 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="302,2670 538,2670 538,2705 302,2705" />
+      <TextEquiv conf="0.9841">
+        <Unicode>Cayey, 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="1284,1680 1981,1680 1981,2670 1284,2670" />
+    </ImageRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1036,3126 1453,3126 1453,3171 1036,3171" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="0,582 52,582 52,2915 0,2915" />
+    </ImageRegion>
+  </Page>
+</PcGts>

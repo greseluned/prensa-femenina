@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:55</Created>
+    <LastChange>2026-12-23T21:22:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="922,453 1435,453 1435,502 922,502" />
+      <TextEquiv conf="0.9890">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1968,453 2030,453 2030,502 1968,502" />
+      <TextEquiv conf="0.9996">
+        <Unicode>11</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="288,547 1165,547 1165,652 288,652" />
+      <TextEquiv conf="0.9805">
+        <Unicode>LIGERAS INDICACIONES SOBRE LA GEOGRA¬ FIA BOTANICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="288,652 1165,652 1165,1607 288,1607" />
+      <TextEquiv conf="0.9980">
+        <Unicode>Se ocupa ésta de las causas que motivan la distribu¬ ción de las plantas sobre la tierra. Llámase medío, los agentes que rodean la planta, e influyen en su desarrollo; como el clima, el suelo, el aire, y los seres orgánicos que pueden perjudicarla o favore¬ cerla. Vegetación, es el conjunto de los individuos vegeta¬ les que cubren el suelo. Flora de un país, es el total de especies vegetales que se encuentran espontáneas en él. Hay diferencia entre flora y vegetación. Area de dispersión de una especie, es el espacio que ocupa en la tierra, el cual no siempre depende de la lati¬ tud, pues a veces influyen en esto las líneas isotermas, por eso las plantas abarcan áreas más o menos extensas Son muy raras las especies cosmopolitas. Habitación de una planta es el punto donde reside y prospera. Según él las plantas pueden ser acuáticas, terrestres, selváticas, ribereñas, etc. La patria de una especie es la región donde apare¬ ció primera y espontáneamente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="288,1607 1165,1607 1165,1712 288,1712" />
+      <TextEquiv conf="0.9951">
+        <Unicode>RELACIONES DE LAS PLANTAS CON EL SUELO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="288,1712 1165,1712 1165,2326 288,2326" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Muy estrechas son las relaciones que tienen las plan¬ tas con el suelo donde se desarrollan. El suelo influye en la vegetación y en la flora, por su naturaleza química y por la calidad. El suelo ha de contener todos los elementos para la vida del vegetal. También el subsuelo ejerce influen¬ cia en la vida vegetativa, por su mayor o menor permea¬ bilidad o higroscopicidad, es decir, por su natural dispo¬ sición a absorber o retener las aguas. También el clima influye mucho en la vida de las plantas. Sabido es que el clima varía, no sólo con la longitud, sino también con la altura y situación topográ¬ ficade las localidades.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="288,2326 1165,2326 1165,2364 288,2364" />
+      <TextEquiv conf="0.9831">
+        <Unicode>UTILIDAD DEL ESTUDIO DE LA BOTANICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="288,2364 1165,2364 1165,3045 288,3045" />
+      <TextEquiv conf="0.9969">
+        <Unicode>No es una cuestión baladí el estudio de la Botánica. Nadie puede desconocer el papel importante que desem¬ peña en la cultura, moralización, riqueza y progreso de los pueblos. Se educa al hombre cuando se le pone en aptitud de sobrellevar las luchas de la vida, y cuando se hacen nacer en su alma todos los buenos sentimientos que le inclinan al bien. Nada hay que inspire mejor el senti¬ miento de lo bello, que el estudio de la Naturaleza. Por eso dice el eminente pedagogo Pestalozzi, la¬ mentándose de la indiferencia con que se mira este estu¬ dio en la culta Europa: “La Naturaleza ofrece en abundancia espectáculos encantadores, y sin embargo Europa no ha hecho nada para despertar en los pobres niños el sentimiento de estas bellezas”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1197,547 2080,547 2080,2115 1197,2115" />
+      <TextEquiv conf="0.9973">
+        <Unicode>"En vano sale y se pone el Sol; en vano nos mues¬ tran sus innumerables maravillas el cielo, el bosque, el prado, el valle y la montaña". "Todo eso es letra muerta para nosotros". Otro pensador, M. Camille Flammarión añade: "Estudiar la Naturaleza debe de ser al gran interés intelectual de nuestra vida. Sin este estudio vivimos en un mundo desconocido, sin saber en dónde estamos ni qué somos". "En la contemplación de lo Bello en la Naturaleza, que no es sino el esplendor de lo Verdadero, sentimos afirmarse lo Bueno y brillar en nuestras almas". A este respecto el escritor francés M. Levrette, ex¬ pone lo siguiente: "Cultivemos en el niño el instinto que le inclina a admirar las flores, las plantas y los animales" La nación: moderna que demuestra mayor empeño en despertar en el niño el sentimiento de lo bello, por medio del estudio de la Naturaleza, es los Estados Uni¬ dos. sin duda alguna. El estudio de la Botánica en los países antillanos, es no sólo un medio de elevar el espíritu de las masas hacia todo lo noble y bello, sino el de formar un pueblo con hábitos de investigación y laboriosidad, los cuales le per¬ mitirán explotar en su propecho tantos manantiales de riqueza como existen en nuestra Flora, que se pierden ignorados sin que nadie los sepa utilizar. Enseñemos a nuestros hijos a admirar la hermosa Naturaleza, y ellos serán religiosos y morales. Donde quiera que a las caricias del viento susurre un árbol o se columpie una flor, se oirá el arpa de las frondas elevando al cielo su cántico sagrado. Admiremos a Dios en su grandeza, y rindámosle el único culto digno del hombre pensador, el de amor y ad¬ miración a la Naturaleza, la obra excelsa de su Sa¬ biduría y Poder.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1197,2115 2080,2115 2080,2221 1197,2221" />
+      <TextEquiv conf="0.9931">
+        <Unicode>USTED</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1197,2221 2080,2221 2080,2326 1197,2326" />
+      <TextEquiv conf="0.9804">
+        <Unicode>SUSCRIBASE. O ANUNCIESE. EN CUALQUIERA DE LAS SIGUIENTES REVISTAS:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="table" custom="readingOrder {index:11;} structure {type:table;}">
+      <Coords points="1197,2326 2080,2326 2080,3045 1197,3045" />
+      <TextEquiv conf="0.9715">
+        <Unicode>PRECIOS DE SUBSCRIPCION. "La Hacienda” $3.00 al año. "Everybody's” 2.00 “ “ "El Espejo de la Moda” en español... 1.50 “ “ "The Delineator” en inglés 2.00 “ “ "Pan American Union” en español... 2.00 “ “ "Pan American Union” en inglés 2.50 “ “ “ "América” 3.00 “ “ "Internacional Cinema Trade Review (en 5 idiomas) 2.00 “ “ "El Comercio” 3.00 “ “ “ "Heraldo de la Mujer” 3.00 “ “ Representante para Puerto Rico, JAIME J. PATXOT, P.O. Box 96. ----- San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:Seal;}">
+      <Coords points="1036,3140 1445,3140 1445,3196 1036,3196" />
+    </ImageRegion>
+  </Page>
+</PcGts>

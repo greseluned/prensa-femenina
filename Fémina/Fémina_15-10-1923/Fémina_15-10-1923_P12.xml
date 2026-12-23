@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:15</Created>
+    <LastChange>2026-12-23T20:37:15</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="174,210 466,210 466,344 174,344" />
+      <TextEquiv conf="0.9448">
+        <Unicode>AÑO 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="466,210 2194,210 2194,344 466,344" />
+      <TextEquiv conf="0.8896">
+        <Unicode>"FEMINA" NO. 30</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="page-number" custom="readingOrder {index:2;} structure {type:page-number;}">
+      <Coords points="466,210 2194,210 2194,344 466,344" />
+      <TextEquiv conf="0.8896">
+        <Unicode>"FEMINA" NO. 30</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1706,0 2442,0 2442,133 1706,133" />
+      <TextEquiv conf="0.9159">
+        <Unicode>Archivo General de la Nacién MEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:photograph;}">
+      <Coords points="285,424 2053,424 2053,2940 285,2940" />
+    </ImageRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="161,2964 2219,2964 2219,3210 161,3210" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Srta. Estela Espaillat, “encantadora dama de Santiago, en cuya mirada ingenua, que realzan las mas hermosas lineas, se revela el misterio de un anhelo, de un enamorado trovador que ha de cantar a sus oídos las delicias de un amor casto y sonriente”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

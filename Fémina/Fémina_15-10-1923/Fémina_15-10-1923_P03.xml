@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:49</Created>
+    <LastChange>2026-12-23T20:36:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="300,168 667,168 667,267 300,267" />
+      <TextEquiv conf="0.9459">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="667,168 2400,168 2400,267 667,267" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="300,267 2400,267 2400,438 300,438" />
+      <TextEquiv conf="0.9972">
+        <Unicode>LA SANTA MARIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="300,438 979,438 979,3220 300,3220" />
+      <TextEquiv conf="0.6404">
+        <Unicode>�I</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="979,438 1681,438 1681,3220 979,3220" />
+      <TextEquiv conf="0.9942">
+        <Unicode>¡Tierra!...y de hinojos cayendo la tripulación adusta, sube la plegaria augusta: ila América está naciendo! Vencido está el mar horrendo... Tu triunfo, Colón, áqué iguala? áni en qué cánticos se exhala todo aquel ritmo profundo de tu pecho al ver tu mundo envuelto en tórrida gala? II Aullidos de dragón fiero simulaban las amargas ondas negras en las largas angustias del marinero, y hora el vibrar placentero de harpas bajo la quilla; que allá surge ioh maravilla! con su corte soberana de soles, la americana, la continental Antilla. ¡Catay, el sonado Oriente! tierra que un círculo abarca de dicha y es como arca que volcó el mar esplendente. en cuyas florestas miente savia armoniosa de vida la turba alada encendida; y son cítaras los troncos, himnos los volcanes roncos, y en fuego el amor se anida. Atrás Cuba, en lontananza la libre Antilla, Hispaniola, que sobre su altiva ola y en su tropical holganza la vida atónita alcarza. Tierra de triste querella y del mundo la más bella que jamás sonó el pincel; de Colón y de Isabel predilecto amor, Quisqueya! III Pero en la calma amorosa de aquellas azules noches en que desata sus broches esa poesía grandiosa, el océano traidor osa vengar su derrota cruda, y en la paz con que se escuda, manda á las sirtes ragientes,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1681,438 2400,438 2400,2168 1681,2168" />
+      <TextEquiv conf="0.9944">
+        <Unicode>espolea raudas corrientes y á la catástrofe ruda! Guai! que la astuta sirena vierte ponzona en su canto, y la nave en riesgo tanto, fía Colon á mano agena; Guai! atiende, que á la arena arrastra tu bravo leno; escucha el furioso empeno del espumaraje aleve, y como á la nao se atreve con más iracundo ceno! Muerta la Santa María, que fué carro triunfador y la epopeya nejor que un mundo en sus ritmos cría del monte en la cumbre un día alzáronse sus despojos para ser, de sangre rojos, poder, símbolo y pendón de una civilización y de tiranos antojos. Mientras la huérfana flota corre á dar la extrana nueva que al orbe agite y conmueva; acá en la Antilla remota indomable raza brota á morir por su derecho, y á oponer desnudo el pecho ila primera! á la Conquista; y como débil arista</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1681,2168 2400,2168 2400,2343 1681,2343" />
+      <TextEquiv conf="0.9593">
+        <Unicode>CESAR N. PENSON.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="1681,2343 2400,2343 2400,3220 1681,3220" />
+    </ImageRegion>
+  </Page>
+</PcGts>

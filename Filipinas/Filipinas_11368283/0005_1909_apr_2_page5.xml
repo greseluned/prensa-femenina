@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:24</Created>
+    <LastChange>2026-12-23T20:14:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0005_1909_apr_2_page5.jpg" imageWidth="1790" imageHeight="2726">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="358,376 1274,376 1274,687 358,687" />
+      <TextEquiv conf="0.9909">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA MUJER NUESTRAS HERMOSAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1432,390 1475,390 1475,428 1432,428" />
+      <TextEquiv conf="0.9994">
+        <Unicode>11</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="caption" custom="readingOrder {index:2;} structure {type:caption;}">
+      <Coords points="576,1791 1095,1791 1095,1843 576,1843" />
+      <TextEquiv conf="0.9915">
+        <Unicode>SRTA. FELICIDAD VILLARICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="143,1930 1547,1930 1547,2317 143,2317" />
+      <TextEquiv conf="0.9954">
+        <Unicode>La SRTA. FELICIDAD VILLARICA, es jóven bellísima, rica de in¬ teligencia, de virtudes y de encantos, de tal modo que su apellido sujes¬ tivo queda en ella bastantemente justificado. Es natural de Marilaw, pro¬ vincia de Bulacan é hija de padres honradísimos y prestigiosos. En un festival celebrado en su provincia natal, fué elegida por un gran número de vo¬ tos como REINA DE LA HERMOSURA, cualidad que si es inapreciable, lo es más todavía otra de inmenso valor y excelencia que la hacen dignísima soberana de todos los corazones: la hermosura y la grandiosidad de su alma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="498,739 1167,739 1167,1908 498,1908" />
+    </ImageRegion>
+  </Page>
+</PcGts>

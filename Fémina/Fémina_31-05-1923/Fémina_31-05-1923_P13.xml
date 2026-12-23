@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:37</Created>
+    <LastChange>2026-12-23T20:52:37</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="0,0 2479,0 2479,158 0,158" />
+      <TextEquiv conf="0.9465">
+        <Unicode>Archivo General de la Nación MEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="992,351 1909,351 1909,491 992,491" />
+      <TextEquiv conf="0.9745">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="992,842 1909,842 1909,1052 992,1052" />
+      <TextEquiv conf="0.9914">
+        <Unicode>SUMARIO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="992,1052 1909,1052 1909,1789 992,1789" />
+      <TextEquiv conf="0.9951">
+        <Unicode>EDITORIAL, La Dirección. CLUB FEMENINO DE CUBA, Pilar Jorge de Tella. MI SILENCIO? Miguel A. Guerrero R. TUS CARTAS - OBSESION, M. A. Peguero hijo. A MARIA CRISTINA GODOY, Enrique Cambier. MENTIRAS, Traducción de Alejandro Carrera. TRISTEZAS DEL CREPUSCULO, Beatriz del Dante. CURIOSIDADES DE LA HISTORIA, María di Sorrento. CREPUSCULO, Edmundo Saint-Denís. VARIEDADES - CRONICAS. GRABADOS: Niña, Fedora Mendoza. Varias vistas de Base-Ball.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="595,561 1909,561 1909,2982 595,2982" />
+    </ImageRegion>
+  </Page>
+</PcGts>

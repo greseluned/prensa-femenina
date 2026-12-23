@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:51</Created>
+    <LastChange>2026-12-23T21:16:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="317,414 2219,414 2219,3105 317,3105" />
+      <TextEquiv conf="0.9593">
+        <Unicode>PIANOS HOWARD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="620,589 1971,589 1971,940 620,940" />
+      <TextEquiv conf="0.9787">
+        <Unicode>PIANOS HOWARD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="719,989 1859,989 1859,2000 719,2000" />
+    </ImageRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="570,2035 1958,2035 1958,2578 570,2578" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Esta marca de pianos tiene ya una sólida reputación en Puerto Rico Asi lo demuestran los muchos testimonios que nos han enviado personas cono¬ cedoras, y las cartas satisfactorias escritas por un gran número de poseedores de pianos “Howard”, que lo han usado por largo tiempo. Los pianos que ven¬ demos en Puerto Rico son fabricados especialmente para los trópicos. El piano “Howard” es popularísimo en Cuba. Artistas de fama mundial lo han elogiado. Pida usted todos los informes que desee sobre precios al contado y a plazos a “La Casa Que Vende lo Mejor”. Fieles a nuestro lema, vendemos el piano “Howard” en la seguridad de dejar complacidos a los que deseen obtener un buen piano a precio módice.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="570,2578 1958,2578 1958,2929 570,2929" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Sánchez Morales &amp; Co., Inc. (LA CASA QUE VENDE LO MEJOR) SAN JUAN PONCE MAYAGUEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1029,3175 1475,3175 1475,3262 1029,3262" />
+      <TextEquiv conf="0.9814">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

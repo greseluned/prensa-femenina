@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="218,63 1264,63 1264,168 218,168" />
+      <TextEquiv conf="0.9663">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1264,63 2355,63 2355,168 1264,168" />
+      <TextEquiv conf="0.9816">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="218,168 2355,168 2355,631 218,631" />
+      <TextEquiv conf="0.9811">
+        <Unicode>JOSE RAMON LOPEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="218,631 1264,631 1264,3157 218,3157" />
+      <TextEquiv conf="0.9974">
+        <Unicode>VENCIDO por la implacable guadaña de la muerte descendió hace algunos días a las regiones ignoradas del no ser, el más conspícuo y ático de los periodistas do¬ minicanos, el ilustre polígrafo don José Ramón López. De su pluma puede muy bien decirse: fué espada en el combate y látigo para la tiranía. La desaparición del escenario de la vida, del ilustre hombre público, era esperada por nosotros como un golpe fatal e irreme¬ diable. Cruel dolencia le había postrado hacía tiempo, y haciéndose cada vez mas visible el estrago de su vigoroso organis¬ mo, cayó por fin, como el corpulento roble azotado por la tempestad. Como en justas literarias, los artículos necrológicos pletóricos de alabanzas al ilus¬ tre fenecido han acudido con oportunidad; pero como la mayor parte de los periodis¬ tas han silenciado inexplicablemente el bosquejo de unos rasgos biográficos, que pongan de relieve los subidos quilates de aquel varon insigne, hay como una laguna, como un vacío que debió colmarse para que resaltara como edificante ejemplo, el ansia del hombre que nunca supo sino de fecunda labor progresista, de aquel cora¬ zón siempre abierto para el bien; de aquel cerebro fuente fecunda de pensamientos nobles y grandes. Eso faltó, y es lástima, para pintar una mentalidad y un virtuoso. ¿A qué atribuir esa injustificable indife¬ rencia? José Ramón López ha muerto en una ho¬ ra en que las pasiones políticas rugen de¬ sencadenadas, fieramente desencadenadas... Quizás sus contrarios, en completo desa¬ cuerdo con las opiniones que él sustentó y exteriorizó virilmente, han querido debili¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1264,631 2355,631 2355,3157 1264,3157" />
+      <TextEquiv conf="0.9966">
+        <Unicode>tar el esplendor de esa estrella de primera magnitud que brilló con luz propia, que siempre se atrajo las responsabilidades morales y materiales en sus campañas de la prensa, sin rehuir jamás las consecuen¬ cias. ¡Oh la política dominicana! ¡Como es ella la culpable de mil errores y como debemos a ella el último, el mas grave de todos!.... Hagamos a un lado el interés político y repitamos con el inteligente y atildado es¬ critor Vigil Díaz: “Tu pluma escribió con sangre lo que escribió; lo que pensó tu ce¬ rebro, bueno o malo, lo garantizó tu viril, tu indiscutible valor, y esto es un signo de super-hombría”. “Hombre hecho de una sola pieza: valor y lealtad”, que dijera el no menos ático Félix M. Nolasco. José Ramón López fué el talento mas po¬ deroso que ha producido Santo Domingo en estos últimos tiempos. Cuentista, novelista, polemista, educa¬ dor, autor de libros didácticos, literarios, sociológicos. De aquel cerebro vigoroso sa¬ lieron: “La Alimentación y la Raza”, “Ma¬ nual de Agricultura”, “Geografía de las Antillas”, “Nicia”, “Cuentos Puertoplate¬ ños”, un libro de lectura inédito, y otros que, como sazonados frutos de su esclare¬ cido talento, lega José Ramón López a la cultura de la sociedad. Ningún escritor dominicano ha escrito cosas originales en la cantidad en que las ha producido José Ramón López. Y con todo, ya que hoy la justicia no resplandece al rededor del silencio de su tumba, la historia hará las rectificaciones aquí en la tierra, mientras que el Dios de Jacob, que es el verdadero juez, se encar¬ gará de hacerlo allá en las regiones celes¬ tiales. PETRONILA ANGELICA GOMEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

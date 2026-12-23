@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="193,168 1267,168 1267,281 193,281" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1267,168 2258,168 2258,281 1267,281" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="193,281 1267,281 1267,544 193,544" />
+      <TextEquiv conf="0.8596">
+        <Unicode>Por el Mus</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="193,544 1267,544 1267,3315 193,3315" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Fémina llena su cometido.— Con inmensa satis¬ facción vemos cada vez mas engalanarse las páginas de Fémina con trabajos de plumas femeninas, llenando asi nuestra publica¬ ción su honroso, digno y hermoso cometido. Ayer Eduviges Rosas, Delia Weber, Enri queta de Cruzado; hoy la inspirada pluma de Genoveva Baez y la sensible de Maria Luisa Oliver cuyo sendomino es Asiulai¬ ram, respondiendo atenta y gallardamente al reclamo que a la mujer hiciéramos, exor¬ uan con bellas producciones literarias las nítidas páginas de Fémina; mañana.... guarda silencio, pluma, no adelantes la no¬ ticia, pues el sexo fuerte ratificará su opi¬ uión de que las mujeres somos.. indiscre¬ tas. Y don Rosendo Forteza metiendo en bulla su calle vende con mucha destreza al por mayor y al detalle. Distinguidas bodas—El dia 22.del mes pasado, rodeado de distinguidos amigos, celebró sus nupcias en la ciudad de La Vega nuestro distinguido super¬lira Fabio Fiallo, con la bella y culta dama Carolina Almanzar Vda. García. Los contrayentes, al otro dia de dicho ac¬ to, pasaron a la Capital en viage de recreo, regresando el dia 27 a su residencia en la ciudad de La Vega. Interminable dicha deseamos a los nuevos esposos. Porfirio Herrera y Quiterio Abogados sin rival han conquistado el imperio de la región Oriental. Matrona fallecida—Recientemente ha falleci¬ do en la ciudad Capital la virtuosa y mui estimada señora Dña Margarita Silva de Hernandez, tronco de respetable familia le¬ vantada al calor del trabajo y de la virtud mas acendrada. Al elevar nuestros votos por el descanso del alma de la dama fenecida, rogamos al Todopoderoso dé resignación a sus afligi¬ dos dendos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1267,544 2258,544 2258,3315 1267,3315" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Nueva revista—Hemos recibido el No. 4 d “La Opinión”, revista semanal, de indol politico-social, editada en la Capital po el amigo Sr. A. R. Nanita. Con gusto corresponderemos con el can ge. Tambien, correspondiendo a nuestro can ge, hemos recibido “El Ateneo de Hondu ras” de los meses Octubre y Noviembre publicación mensual, de Honduras, Centre America, cuyo director es el vigoroso pro sista y delicado poeta Froilan Turcios. Damos las gracias al colega. Alfaro Reyes señores Ferretería sin rival. Hay preciosos tocadores y si quereis comprar otros muebles miles hay. Mas, pinturas a escojer tubería, hierro, tornillos barniz, clavos y cepillos para lavar y barrer. El dia 22 del mes pdo., victima de penosa en fermedad, dejó de existir en esta ciudad el estimado joven Eugenio Geraldino. Mientras rogamos a Dios acoja su seno el alma del amigo fenecido llegue hasta el se no del hogar en duelo nuestra mas sentida condolencia. Restablecido.—Celebramos el restablecimien to de salud del estimado joven Máximo Coiscou, quien se encontraba en esta bajo la atención médica del competente Dr. Ai bar, en el Hospital San Antonio. Celebramos que contiuue su mejoria. Material de construcción eléctrico, plomería hallaréis donde Lebrón. Herramientas y motores para los consumidores en calle Separación, quincalla, cristalería y máquinas Remington. Del Connubio.—Recientemente contrageron sus bodas en la Capital el estimado caba llero E. C. Leschhorn, Representante de A tilas Comercial, en esta ciudad, y la gentil y graciosa Srta. Consuelo Ortiz. Eterna luna de miel deseamos a los jove nes desposados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="193,281 2258,281 2258,544 193,544" />
+    </ImageRegion>
+  </Page>
+</PcGts>

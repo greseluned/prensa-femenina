@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:16:35</Created>
+    <LastChange>2026-12-23T20:16:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0030_1909_dec_8_page10.jpg" imageWidth="3930" imageHeight="6050">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="365,339 1993,339 1993,460 365,460" />
+      <TextEquiv conf="0.8550">
+        <Unicode>166 FILI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="365,460 1993,460 1993,908 365,908" />
+      <TextEquiv conf="0.9832">
+        <Unicode>INFORMACIONES UTILES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="365,908 1993,908 1993,1059 365,1059" />
+      <TextEquiv conf="0.9767">
+        <Unicode>EL LIMÓN CONTRA LAS VÍBORAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="365,1059 1993,1059 1993,2650 365,2650" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Pide un diario de S. Paulo, Brasil, que por amor á la humanidad se dé publicidad á este hecho: “Un agricultor fué mordido en la pierna por una víbora de cascabel. Sin impresionarse por este hecho tomó un limón agrio, lo cortó en mitades, á las que adicionó cierta cantidad de sal de cocina y los puso activamente en el fuego, aplicándose las cuando hervían, á manera de cauterio, en las heridas dejadas por la víbora. Repitió la ope¬ ración durante algunos instantes, colocó una ligadura en la parte superior de la pierna, y sín dar importancia al caso prosigió su trabajo durante el día. El agricultor manifestó que después de mordido por la víbora apenas sintió leve peso en la cabeza, el que desapareció en seguida del cauterio. “Hállase probado que el limón ácido tiene esta virtud además de muchas otras que le son atribuidas.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="365,2650 1993,2650 1993,2813 365,2813" />
+      <TextEquiv conf="0.9943">
+        <Unicode>LA MUJER ANTIGUA Y LA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="365,2813 1993,2813 1993,2989 365,2989" />
+      <TextEquiv conf="0.9771">
+        <Unicode>MUJER DE ESPÍRITU MODERNO Terminación de la página 163</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="365,2989 1993,2989 1993,4011 365,4011" />
+      <TextEquiv conf="0.9338">
+        <Unicode>(Se concluírá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="365,4011 1993,4011 1993,4205 365,4205" />
+      <TextEquiv conf="0.9580">
+        <Unicode>LA EDUCACIÓN Y LA ENSEE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="365,4205 1993,4205 1993,4386 365,4386" />
+      <TextEquiv conf="0.9785">
+        <Unicode>NANZA EN LA MUJER Terminación de la página 165</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="365,4386 1993,4386 1993,5469 365,5469" />
+      <TextEquiv conf="0.9955">
+        <Unicode>otros que nos ponen en contacto con la natura¬ leza para conocerla, estudiarla y corregirla: tales son las facultades intelectuales, cientificas, artís¬ ticas, industriales, etc. Todos esos impulsos tienen por agente la voluntad que es preciso guardarse de confun¬ dir con el albedrío ó facultad de escoger entre dos escitaciones simultáneas la que es preferible obedecer. Debiendo nuestros progresos á la cultura de la inteligencia de la razon y de la sensibi¬ bilidad, se debe procurar que esa cultura aumen¬ te y que se acostumbre al individuo á no creer nada que contradiga la ciencia, porque</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1993,460 3682,460 3682,908 1993,908" />
+      <TextEquiv conf="0.9877">
+        <Unicode>MUJERES BALLENERAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1993,908 3682,908 3682,2934 1993,2934" />
+      <TextEquiv conf="0.9970">
+        <Unicode>El femenismo cunde hasta en el mar, como lo demuestra lo ocurrido hace poco en la costa Shetland. con motivo de haber aparecido en ella multitud de ballenas de una de las espe¬ cies más pequeñas. Gran parte de los habitantes de la isla es¬ taban ocupados en la pesca del arenque, y buen número de personas presenciaba su faena desde la orilla, cuando se dejaron ver los cetíceos. Inmediatamente fueron echados al agua nume¬ rosos botes, y entre ellos uno tripulado por la directora de un colegio de señoritas y algu¬ nas de sus alumnas. Los balleneros improvi¬ sados, valiéndose de las armas que buenamente pudieron procurarse, lograron apoderarse nada menos que de ochenta y seis ballenas; pero nadie mostró tanto arrojo ni tanta actividad como las colegialas. Una de ellas, enarbolando un bichero, estuvo acusando á uno de los ce¬ táceos hasta que cayó rendida y sin fuerzas ya sobre su asiento. Según noticias de la isla de Shetland, hacía años que no se cogían allí tantas ballenas de una vez, y desde luego nunca se había dado el caso de que la mayoría de los balleneros perteneciese al bello sexo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1993,2934 3682,2934 3682,3176 1993,3176" />
+      <TextEquiv conf="0.9977">
+        <Unicode>NUESTROS GRABADOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1993,3176 3682,3176 3682,3812 1993,3812" />
+      <TextEquiv conf="0.9885">
+        <Unicode>En este número hemos prometido publicar los fotograbados de nuestras distinguidas co¬ rresponsales las Srtas. Amalia Francisco y Ge¬ noveva Camaclan y de nuestras hermosas favo¬ recedoras de Tayabas, pero por el mal tiempo no se áan podido terminar dichos fotograbados, percance este que sentimia profundamente. Para el próximo número será.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="1993,3812 3682,3812 3682,4144 1993,4144" />
+      <TextEquiv conf="0.9384">
+        <Unicode>À� NUESTRAS CORRES- PONSALES Y FAVORECEDORAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1993,4144 3682,4144 3682,4864 1993,4864" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Suplicamos encarecidamente á nuestras corres¬ ponsales de provincias que hasta la fecha no han llegado a liquidar las subscripciones que están á su cargo á esta Administración, asi como tambien á nuestras favorecedoras que no han satisfecho sus respectivas cuotas por este se¬ gundo trimestre, que nos las remitan tan pronto como sea posible para la buena marcha de nuestro semanario.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="heading" custom="readingOrder {index:16;} structure {type:heading;}">
+      <Coords points="1993,4864 3682,4864 3682,5022 1993,5022" />
+      <TextEquiv conf="0.9606">
+        <Unicode>LA ADMINISTRACION.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1993,5022 3682,5022 3682,5469 1993,5469" />
+      <TextEquiv conf="0.9917">
+        <Unicode>no podría formarse verdadero criterio y dis¬ cernimiento donde no existiese un señalado punto de partida, este punto tanto en lo in¬ telectual como en lo moral y físico no puede ser otro que la ciencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

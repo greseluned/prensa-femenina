@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:03</Created>
+    <LastChange>2026-12-23T20:15:03</LastChange>
+  </Metadata>
+  <Page imageFilename="0012_1909_apr_2_page12.jpg" imageWidth="1815" imageHeight="2740">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="759,214 987,214 987,249 759,249" />
+      <TextEquiv conf="0.9387">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="247,416 1561,416 1561,1154 247,1154" />
+      <TextEquiv conf="0.9846">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANALES DESCUENTO POR PAGO AL CONTADO MAKINA SA PANANAHI MAKINA SA PAGBUBURDA LINGUHAN ANG BAYAD SA BIGLANG BAYARA'Y MAY BAWAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="247,1154 1561,1154 1561,1236 247,1236" />
+      <TextEquiv conf="0.9607">
+        <Unicode>33 Escolta Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="454,1411 1274,1411 1274,1633 454,1633" />
+      <TextEquiv conf="0.9824">
+        <Unicode>CAMAS, CAMAS DE HIERRO Y METAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="189,1693 1543,1693 1543,1803 189,1803" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Si compra Vd. una cama que sea modelo QUIROGA son las más bonitas, fuertes y baratas. Fábrica y despacho Crespo, 22 y 24. Quiapo—Manila—P. O. Box 200.—Tel. 1495.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="189,2000 1550,2000 1550,2387 189,2387" />
+      <TextEquiv conf="0.9759">
+        <Unicode>LA PASIGUEÑA Chineleria y Zapateria ESMERO, PRONTITUD Y ECONOMIA VILLALOBOS 38, QUIAPO MANILA, I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

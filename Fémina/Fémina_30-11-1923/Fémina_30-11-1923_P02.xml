@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="196,249 2229,249 2229,495 196,495" />
+      <TextEquiv conf="0.9901">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="196,495 2229,495 2229,649 196,649" />
+      <TextEquiv conf="0.9916">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADAA LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="196,649 2229,649 2229,859 196,859" />
+      <TextEquiv conf="0.9945">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="196,859 2229,859 2229,1070 196,1070" />
+      <TextEquiv conf="0.9929">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="196,1070 2229,1070 2229,1193 196,1193" />
+      <TextEquiv conf="0.9193">
+        <Unicode>Año 2 San Pedro de Macorís, Noviembre 30 de 1923 No. 32</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="196,1193 2229,1193 2229,1386 196,1386" />
+      <TextEquiv conf="0.9807">
+        <Unicode>"EL FANTASMA FEMENINO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="196,1386 1187,1386 1187,3269 196,3269" />
+      <TextEquiv conf="0.9876">
+        <Unicode>S I Señor, todos los pueblos del mundo han pasado por el crisol del vejámen, es decir, siempre ha existido un grupo de hombres, formados por la tenue e irrestible evolución de la ambición humana, ambición que surca los ámbitos y aún tras¬ pasa los límites de la consideración y respe¬ lo hacia sus semejantes. Y por algo dice el adagio: "El mayor irano es el que ha sido oprimido". Pues bien: en la actualidad puede decir¬ e que todos los hombres a excepción de una exígua minoría—formando causa común—se confabulan para recriminar y criticar desfa¬ roramente, la actuación de la mujer, en el concurso de las cosas políticas; a la mujer, que como ser humano también tiene que entir tantos improperios, de en quien, no an solo debería de hallar amantísimo espo¬ o, tierno padre, afectuoso hermano y leal amigo, bajo el punto de vis a constitutivo de a paz del hogar, sino que también el fiel onsejero, el abnegado guía, en el terreno de la amplia ión de sus derechos. Pero así es la humanidad. ¿Qué ra¬ ón hay, para creer, que una vez la mujer jerza el voto, dejaría de ser tan buena es¬ osa, madre, hermana, etc., por el mero echo de poseer lo que les corresponde por egla de equidad? En lo mínimo dejaría de poseer y ejercer su acento femenil, cono en l momento antes en que dicho pivilegio le uera otorgado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1187,1386 2229,1386 2229,3269 1187,3269" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Pero el FEMINISMO es un fantasma para nuestros refractarios, y pesadilla visio¬ naria insoportable que soñando, los hace so¬ ñar. Que estamos preparadas para dar pe¬ dradas, palos, etc. etc., esto de un lado, y del otro lado, para echarnos a cargo el fusil, el arado y lo que es mas la carga de corre¬ girlos o sea, la de tomar en nuestras manos la del manejo del gobierno. Nada de eso caballeros; entonces ¿qué harían los hom¬ bres? Pasear de lo lindo, porque para el reino del hogar si es verdad que no están preparados ellos. Pero como lo han confesado ya, el mó¬ vil de tantas visiones, temores y dudas no son compatible con el carácter de la ejem¬ plar mujer antillana, y por lo tanto, no cabe en lo posible, el que ésta en un instante de tiempo, se convirtiera en una fiera imbécil, por obra y gracia de un derecho obtenido. Cargad vuestros fusiles, y arad la tie¬ rra. y llevad las riendas del gobierno, que nuestra misión será cooperar al levantamien¬ to de nuestro s atus moral, ayudaros en to¬ do lo que sea posible, en armonía con nues¬ tro carácter de mujer, para completa satis¬ facción de nuestros compatriotas. No compartimos con los hombres sus go¬ zos, sus dolores; sus esfuerzos por la eman¬ cipación social, y para la realización de sus excelsos ideales ¿porqué se empeñan en ha¬ cer ver al mundo que son menos generosos que nosotras? Hasta aquí hemos llegado. PLáCIDA VENTURA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="header" custom="readingOrder {index:8;} structure {type:header;}">
+      <Coords points="196,25 2229,25 2229,217 196,217" />
+      <TextEquiv conf="0.9735">
+        <Unicode>Archivo General de la Nación HEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="196,1410 377,1410 377,1726 196,1726" />
+    </ImageRegion>
+  </Page>
+</PcGts>

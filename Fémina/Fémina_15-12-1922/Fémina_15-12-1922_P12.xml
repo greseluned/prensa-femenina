@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="218,133 464,133 464,193 218,193" />
+      <TextEquiv conf="0.9958">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="327,305 2117,305 2117,540 327,540" />
+      <TextEquiv conf="0.9800">
+        <Unicode>César Iglesias &amp; Co., S. en C.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="531,617 1924,617 1924,681 531,681" />
+      <TextEquiv conf="0.9685">
+        <Unicode>ASERRADERO: TALLER MECANICO DE CARPINTERIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="240,758 2221,758 2221,1410 240,1410" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Especialidades en Puertas de Panel, Puertas Persianas en maderas de Pino, Pitch-Pine, Ciprés y Caoba. Muebles de lujo, en Maderas de Caoba y Forros de Cedro. Tenemos varios estilos y a precios de situación. Camas en maderas de Caoba, Capá y Ciprés, extremadamente baratas. FABRICANTES de Velas Esteáricas, Velas de Sebo y Jabón Corriente. NO COMPRE Ud. sus muebles sin antes visitarnos, ni haga sus pedidos sin antes consultar nuestros precios. Siempre existencia en Maderas de Caoba y Capá.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="295,1628 2167,1628 2167,1754 295,1754" />
+      <TextEquiv conf="0.9807">
+        <Unicode>Calle 10 de Septiembre, Esquina a Calle 14.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="312,1926 2172,1926 2172,2210 312,2210" />
+      <TextEquiv conf="0.9918">
+        <Unicode>COMPAÑA DE MIELES DOMINICANA, C. por A. Importadores, Exportadores Consignatarios.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="369,2357 2125,2357 2125,2494 369,2494" />
+      <TextEquiv conf="0.9886">
+        <Unicode>GRAN ESTACION DE DE PETROLEO CRUDO PARA COMBUSTIBLE EN SAN PEDRO DE MACORIS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="935,2547 1562,2547 1562,2613 935,2613" />
+      <TextEquiv conf="0.9543">
+        <Unicode>COMPRADORES DE:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="320,2670 2186,2670 2186,2901 320,2901" />
+      <TextEquiv conf="0.9900">
+        <Unicode>MELAZA, MIEL DE CAÑA, MIEL DE ABEJAS, AZUCAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="320,2954 2186,2954 2186,3105 320,3105" />
+      <TextEquiv conf="0.9899">
+        <Unicode>FACILIDAD Y FRONTITUD EN EL SUMINISTRO DE PETROLEO A VAPORES QUE USAN ESTE COMBUSTIBLE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="583,3147 1924,3147 1924,3252 583,3252" />
+      <TextEquiv conf="0.9912">
+        <Unicode>DIRECCION TELEGRAFICA: BARNETT, San Pedro de Macorís. AGENCIAS: en Santo Domingo, Azua, Puerto Plata, Monte Cristy.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

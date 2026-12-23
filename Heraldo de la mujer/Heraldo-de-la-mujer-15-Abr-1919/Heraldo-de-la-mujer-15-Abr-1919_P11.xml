@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:33</Created>
+    <LastChange>2026-12-23T21:00:33</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="902,442 1368,442 1368,484 902,484" />
+      <TextEquiv conf="0.9515">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1939,428 1993,428 1993,481 1939,481" />
+      <TextEquiv conf="0.9996">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="221,530 1123,530 1123,702 221,702" />
+      <TextEquiv conf="0.9961">
+        <Unicode>The Gray Lady</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="221,702 1123,702 1123,2961 221,2961" />
+      <TextEquiv conf="0.9956">
+        <Unicode>As he came to a pause, Langdon moved abs¬ trusively, to the electric light switch and stood guard over it lest the room be plunged in darkness. Count Despard muttered something incoherent that lapsed into a groan. Mme. rose slowly, haughtily, to her feet and faced hor accuser, an¬ grily; leveled a tiny automatic, which she had drawn hastily from the folds of her dress. The barrel of o forty four calibre automatic met the smaller one in mid-air. With a crash, Mme. flung her weapon on the table. As you choose, Monsieur, she said in her cold voice. Abut remember, I am a citizin of Fran¬ ce. So, also, are the Count and Countess de Raus¬ mont and Count Despard. You will only bring disgrace on one of your Allies. And you can do nothing with us in the United States” The Chief smiled: "Quite true! France will save us the difficulty of a firing squad. You will be deported. But France will welcome the disgrace as you call it-as far as you are concerned. The authorities have not yet forgotten the murder of Captain Xavier, a soldier of France, or your sub¬ sequent intrigues in Spain, which envolved France in difficulties creating a pro-German sentiment among the Spanish people. As for Frieda von Buelow, the name is enough to satisfy most anyo¬ ne. Count de Rausmont and Count Despard, I can easily see have been your victims.” Enough, Herr Officer, cried Frieda von Buelow, thickly. Aproceed with your business we care not for your petty details. The chief unlocked the door and admitted four deputies. The women were allowed ten minutes and the privacy of Mme's boudoir. The two men were taken into custody at once. The head night clerk the Vandermore was busy registering guests arriving from an early morning train. He glanced up from his books, just long enough to observe the distinguished Mme. Xavier passing through the foyer in the di¬ reccion of the side street entrance; one of a party of ten. The observation did not create any im¬ pression. A week later, he was impressed mightily, with the fact that so delightful and recent a guest as Mme. Xavier had proved to be an accomplished spy in the pay of Germany, and that while wai¬ ting deportation to France, at Ellis Island had mysteriously died.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1187,530 2038,530 2038,702 1187,702" />
+      <TextEquiv conf="0.9927">
+        <Unicode>La Dama Gris</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1187,702 2038,702 2038,2961 1187,2961" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Siguió un instante de silencio, y Langdon de modo inusitado apagó la luz eléctrica, dejando habitación en densas tinieblas. El conde Des¬ ard murmuró algo incoherente que degeneró en gruñido. Madame se levantó pausada y arrogantemente se encaró con su acusador llena de soberbia puntándole con un pequeño automático que sacó se su falda; pero el militar le apuntó a su vez con no de mayor calibre. Con un estallido, Madama tiró su arma sobre mesa. —Sea lo que V. quiera, Señor,-dijo la joven ciamente.-Pero recuerde que soy ciudadana de francia; así también lo son el conde y condesa de ausmont y el conde Despard. ¿Quiere V. perjudicar a sus aliados? V. nada uede hacernos en los Estados Unidos. —El jefe sonrió: Ciertamente, Francia nos sal¬ ará la dificultad de fusilar una partida. V. será eportada. Pero Francia se congratulará de la des¬ racia, como U. la llama, viéndola a V. comprome¬ da. Las autoridades no han olvidado el asesinato el capitan Xavier, un soldado francés; ni sus sub¬ guientes intrigas en España, las cuales crearon ficultades a Francia, por haber infiltrado entre s españoles sentimientos pro-germanos. Y respecto a Frida von Buelow, el nombre es astante para satisfacer al más exigente. El conde Rausmont y el conde Despard, se comprende fácilmente que han sido sus víctimas. —Es bastante, Señor oficial, dijo Frida von uelow con arrogancia. Llene su cometido, no nos portan sus necios detalles. El jefe abrió la puerta y entraron cuatro agen¬ s. El jefe nocturno de la Vandermore estaba cupado registrando a los huéspedes que acababan e llegar en el tren de la mañana. Echó una ojea¬ a sobre Madame, justamente cuando ella atrave¬ aba el foyer, y se dirigía a la puerta de entrada. na de la partida de diez. Pero la observación no impresionó. Una semana más tarde los periódicos publica¬ an la noticia de que una dama tan deliciosamente ermosa como Madame Xavier, había resultado na terrible espía pagada por Alemania, y que ientras esperaba ser deportada a Francia había uerto misteriosamente en Ellis Island.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1054,3105 1433,3105 1433,3154 1054,3154" />
+    </ImageRegion>
+  </Page>
+</PcGts>

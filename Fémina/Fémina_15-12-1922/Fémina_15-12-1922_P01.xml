@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1487,35 2256,35 2256,123 1487,123" />
+      <TextEquiv conf="0.9763">
+        <Unicode>Archivo General de la Nación</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="174,123 2256,123 2256,421 174,421" />
+      <TextEquiv conf="0.9568">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="174,421 2256,421 2256,579 174,579" />
+      <TextEquiv conf="0.9870">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="174,579 2256,579 2256,824 174,824" />
+      <TextEquiv conf="0.9941">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="174,824 2256,824 2256,1070 174,1070" />
+      <TextEquiv conf="0.9959">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="174,1070 2256,1070 2256,1210 174,1210" />
+      <TextEquiv conf="0.9240">
+        <Unicode>El no 1 San Tedro de Macorís, Diciembre 15 de 1922 No. 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="174,1210 2256,1210 2256,1421 174,1421" />
+      <TextEquiv conf="0.9879">
+        <Unicode>EL MEDIO AMBIENTE SOCIAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="174,1421 2256,1421 2256,1596 174,1596" />
+      <TextEquiv conf="0.9806">
+        <Unicode>PAGINA DE LA DIRECTORA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="174,1596 2256,1596 2256,1736 174,1736" />
+      <TextEquiv conf="0.9804">
+        <Unicode>Para el Ledo. J. ORTEGA FRIER. Superintendente de Enseñanza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="149,1736 1178,1736 1178,3175 149,3175" />
+      <TextEquiv conf="0.9961">
+        <Unicode>RECORDARÁN nuestras cordiales lectoras que en edición pasada hubimos de tratar acerca del tema cuyo título encabeza estas líneas, concluyendo por atrever¬ nos a proponer a la mujer en en particular, reglas para la adaptación práctica de los sistemas de profilaxis y de curación social, considerándolos requisitos esenciales para evitar y curar ciertas en¬ fermedades del medio. No basta el hecho de vivir. El hombre, como los pueblos, necesita mejorar, pro¬ gresar, ser útil; es decir, vivir la verda¬ dera vida de ser racional; no la vida del animal que trabajando se conforma con el lecho y el poco de agua y de alimento que le proporcionan o q. a su paso le depara la casualidad. Pero para que el hombre pueda progre¬ sar, por la misma razón de que existe, nece¬ sita tener independiente el cuerpo y el espí¬ ritu, es decir, estar en capacidad natural de procurarse por su propia iniciativa y por sus propias fuerzas, el bienestar a que tiene derecho, sin que ninguna fuerza extraña absorba, disminuya o anule su</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1202,1736 2243,1736 2243,3175 1202,3175" />
+      <TextEquiv conf="0.9960">
+        <Unicode>capacidad de ser útil a los demás hombres. Oreemos, que el grave problema de adap¬ tación de profilaxis social consiste en la resolución de un problema único: combatir el egoismo; ese sentimiento innoble, origen de tantas calamidades en gobiernos y fa¬ milias; que ha existido entre las viejas sociedades, que existe entre las modernas y que trasmitiéndose y fomentándose de generación en generación, amenaza de muerte la moral de las sociedades futuras. ¿Qué actividad individual o social no se ha encontrado invadida por esa insana y depresora pasión? Esa injustificable flaqueza humana, es aquella que en época remotas fomentó batallas entre persas babilonios, griegos y romanos, por imponerse unos a otros sus ideas y sus costumbres; y es la misma que en épocas modernas y ann en nuestra patria, hemos visto manchar nuestro suelo con la sangre derramada entre sus hijos, por arrebatarse unos a otros el mando y la gloria a que aspiraban. Mucho se ha escrito apropósito del egois¬ mo; y algunos escritores sostienen que contra esa gran flaqueza humana la so¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:image;}">
+      <Coords points="174,1701 384,1701 384,2035 174,2035" />
+    </ImageRegion>
+  </Page>
+</PcGts>

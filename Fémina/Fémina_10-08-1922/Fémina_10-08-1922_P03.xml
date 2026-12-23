@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:26</Created>
+    <LastChange>2026-12-23T20:25:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,74 449,74 449,137 228,137" />
+      <TextEquiv conf="0.9327">
+        <Unicode>Págira 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1963,39 2253,39 2253,126 1963,126" />
+      <TextEquiv conf="0.9752">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="667,123 1839,123 1839,309 667,309" />
+      <TextEquiv conf="0.9650">
+        <Unicode>LA VIEFECITA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="667,309 1839,309 1839,1712 667,1712" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Perdara en mi memoria como pálida estampa soñolienta la pobre viejecita aguiñapada que ví por nuestras calles polvorientas. Raído su corpiño, mostró ante mí, la flacidez de un seno, que acaso, mas que hermoso i atractivo, fué una copa de nácar rebosado de néctares maternos i divinos. Ahora ¿qué le importa en su camino el mundo acicalado, si resiste a las nieves de la vida con la frente caída i las manos al pecho sujetando las puntas de una manta enverdecida? Su faz no sujería los filtros de hechiceras, ni la torva acritud de la insidia: imiseria i desamparo: tal llevaba, con temblor de sollozos en el alma, i una luz moribunda en las pupilas! Manuel E. Suncar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="667,1712 1839,1712 1839,1828 667,1828" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Voz de Aliento.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="667,1828 1839,1828 1839,3157 667,3157" />
+      <TextEquiv conf="0.9885">
+        <Unicode>San Pedro de Macorís, R. D., 26 de Julio de Cronila Angélica Gómez, a de la importante revista “Fémina”. Ciuda ida compañera: enido la grata satisfacción de recibir su bien escrita revi mina” la que he leído con el entusiasmo que se siente cu lo que es bueno. e sentido en mi corazón y la he admirado. Y me he senti er que los nobles deseos de mi inteligente compañera se dos. mina”, ofrece a la mujer antillana sus albas páginas, para onada en ellas la viva luz de sus bellas ideas. us ideas que son flores atractivas y lazos sonrosados d entes, de arrullos y melodías. én lo duda? “Fémina” es el ánfora que guardara la ese e no es otro el nombre que puede darse a las ideas que h ro privilegiado. res con flores se pagan” según dijo un poeta en idea afo caré de vez en cuando en el jardín de mi pensamiento uevas para recompensar las que bondadosamente me a de “Fémina”. ntes de poner fin a estas cortas líneas. deseo para la nuev a abierto paso no sín algunas dificultades, toda clase de a le también a la Virgen tenga la vida de esos arbustos bel e una vez arraigados en terreno fértil, dan ópimos fr jamás. a mi inteligente amiga y compañera un abrazo fraternal. María L. Angelis DE C</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="667,3157 1839,3157 1839,3210 667,3210" />
+      <TextEquiv conf="0.7346">
+        <Unicode>Maria E. Angelos DE CA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

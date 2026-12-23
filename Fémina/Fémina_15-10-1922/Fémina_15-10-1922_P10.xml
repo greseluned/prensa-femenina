@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="169,88 1264,88 1264,193 169,193" />
+      <TextEquiv conf="0.9660">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1264,88 2355,88 2355,193 1264,193" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="169,228 1264,228 1264,474 169,474" />
+      <TextEquiv conf="0.9015">
+        <Unicode>Por el Mun</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="169,474 1264,474 1264,3245 169,3245" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Engalana nuestra portada de la presente edi¬ ción la vera efigie de la bella y dulce María Pe¬ demonte, flor que perfuma los vergeles macori¬ sanos, celebradísima reina de las fiestas Inver¬ nales del año 1918. Gobierno Provisional. Celebramos el atinado nombramiento recaido en el señor Juan Bta. Vicini Burgos para el de¬ sempeño de la Presidencia Provisional de la Re¬ pública. Conocidas las especiales dotes administrati¬ vas que posee tan distinguido ciudadano, espe¬ ramos que su labor sea fecunda y encaminada al bien de la patria. Aprovechamos la oportunidad para presentar¬ le nuestros parabienes por el acierto que ha te¬ nido al formar su gabinete, eligiendo para este fin, ciudadanos de reconocida probidad. Cumpleaños. El día 2 de Octubre cumplió seis años de su preciosa existencia el simpático niñito Dimitas, hijo amantísimo de los Frias-Montalvo, quien por una rara coincidencia resultó ser hermano gemelo del “Heraldo Dominicano”, vocero pa¬ triótico que vió la luz pública el mismo día de su nacimiento, bajo la dirección del señor Dimas Frias. Larga y provechosa vida para el pequeño ciu¬ dadano. Gracias. Las damos muy sinceramente a la empresa Zendejas, por haber reproducido en su ilustrado folletito, propagador del “Específico Zendejas”, al pie de una imágen de Ntra. Sra. de Altagra¬ cia, el medallón propiedad literaria de nuestra ilustrada Redactora, Consuelo Motalvo de Frias (Magnolia), publicado en nuestra tercera edi¬ ción. Aristocráticas bodas. El sábado 7 de los corrientes celebraron sus bodas en esta ciudad los distinguidos jóvenes de nuestra élite social, la espiritual y simpática se¬ ñorita Belica Calzado con el correcto y rico ha¬ cendado, señor Juan Santoni. Felicidades mil para su nuevo hogar. Diario de Macorís. Bajo la competente dirección de los señores Horacio A. Febles y Enrique Cambier, verá des¬ de mañana la luz pública en esta ciudad, un nue¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1264,614 2355,614 2355,3210 1264,3210" />
+      <TextEquiv conf="0.9972">
+        <Unicode>vo vocero, publicación imparcial defensor de los intereses generales de la región del Este. Venga cuanto antes el nuevo colega, a laborar por el bien de la tercera República. Condolencia. La presentamos muy sincera a la señora doña Celina L. de Gonzalez, por la sentida muerte de su apreciable y distinguida tia Madame Celina Regel Gilson, recientemente acaecida en Bru¬ xelas. Sencible fallecimiento. Repentinamente ha dejado de existir en la ciu¬ dad Capital el distinguido caballero Don Jorge Cuesta, propietario de la gran fabrica de calzado “La Castellana”. Gracias a su vida laboriosa, el señor Cuesta habia creado una fortuna respetable, que bonda¬ dosamente sabia compartir con muchas perso¬ nas necesitadas. Que Dios haya premiado su noble corazón, mientras reciban sus deudos nuestro pésame. Soluciones recibidas. A nuestra mesa de redacción han llegado las soluciones a la charada No. 1 que publicáramos en nuestro número anterior. Concurrieron al Certamen las señoritas: Alba, domiciliada en San José No. 1; Candida Richiez, Atenas Richiez y Enriqueta M. de Cruzado, de San Cristóbal, Maestra Normal. Efectuado el sorteo resultó agraciada Cándida Richiez. La Mujer Puertoplatense. Según leemos en “Hombre Libre” de Santia¬ go, la mujer puertoplateña, poniéndose a la altu¬ ra de su deber, ofrece su cooperación para tra¬ bajar en pro de la prolongación de carretera Duarte hasta la ciudad de Isabel de Torres. Bien por su empeño en el progreso de la ciu¬ dad Septentrional. Nuevos canges. Ademas de los citados hemos recibido última¬ mente “Hombre Libre” de Santiago, el “Sema¬ nario” y “El Combate” de la Capital y el “Na¬ cional” de Moca. Despedida de la Compañia Adams-Nieva. Para el Cibao se ausentó la aplaudida compa¬ ñia con que encabezamos estas lineas, dejándo¬ nos muy bien impresionados de su temporada. Augurámosle muchos triunfos en su labor ar¬ tística.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

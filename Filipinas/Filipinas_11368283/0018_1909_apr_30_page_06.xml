@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:54</Created>
+    <LastChange>2026-12-23T20:15:54</LastChange>
+  </Metadata>
+  <Page imageFilename="0018_1909_apr_30_page_06.jpg" imageWidth="2720" imageHeight="1876">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1167,1600 1828,1600 1828,1696 1167,1696" />
+      <TextEquiv conf="0.9653">
+        <Unicode>UNA HUERTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="2489,398 2540,398 2540,448 2489,448" />
+      <TextEquiv conf="0.9913">
+        <Unicode>16</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="721,493 2285,493 2285,1570 721,1570" />
+    </ImageRegion>
+  </Page>
+</PcGts>

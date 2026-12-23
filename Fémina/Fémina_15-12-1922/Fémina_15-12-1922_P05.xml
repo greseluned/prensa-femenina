@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:06</Created>
+    <LastChange>2026-12-23T20:40:06</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,119 419,119 419,182 218,182" />
+      <TextEquiv conf="0.9848">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1956,102 2229,102 2229,182 1956,182" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="764,309 1691,309 1691,407 764,407" />
+      <TextEquiv conf="0.9525">
+        <Unicode>LA RIBERA ESTA SOLA....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="744,537 1703,537 1703,2803 744,2803" />
+      <TextEquiv conf="0.9975">
+        <Unicode>La ribera está sola.... algo que emerge de tu sér palpita en este ambiente azul donde la ola te esperaba también para la cita; y por eso, al no verte, rasga el menudo encaje que velaba sus formas, y convierte en montañas de espuma su coraje. La ribera está sola: no has venido y, sin embargo, el ala de la brisa acude a recoger todo sonido, con la vaga ilusión de que es tu risa. Para esperarte viene de los bosques lejanos una trova de amor. La tarde tiene suave calor de nidos para envolver y calentar tus manos. Dime si las ligeras sombras con que cercará tu quebranto la tenue palidez de tus ojeras, velan aun el encanto fascinador de tus pupilas claras; dime si todavía te consume la angustia de ver morir la claridad del día como una flor ya mustia, sin que puedas venir al sitio ameno donde, para rendirte un homenaje, acércase a la peña tremolando su espuma el oleaje como una blanca enseña. Angustiada, sin verte torno a mi soledad, con un reproche para la injusta suerte que, marchitando rosas de ilusión, así permite descender la noche sobre mi corazón....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="744,2803 1703,2803 1703,2947 744,2947" />
+      <TextEquiv conf="0.9834">
+        <Unicode>EMILIO A. MOREL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="744,2947 1703,2947 1703,3031 744,3031" />
+      <TextEquiv conf="0.9653">
+        <Unicode>1915.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

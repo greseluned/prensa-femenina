@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="288,2410 2115,2410 2115,2912 288,2912" />
+      <TextEquiv conf="0.9856">
+        <Unicode>TRAJES PARA JOVENCITAS Tenemos una bonita colección de trajes blincos para jovencitas. 1024—Sujestivo traje para jovenes, modelo de alta no¬ velad, en etamina blanca bordada, el cuello que se ilustra en este grabado es lo más chic en las últimas creaciones de la moda femenina. Es lo mismo atrás que en el frente eigual al modelo. Edades de 14 a 18 años. Precio $7.00. Sombreros elegantes para señoras y niñas, sombrillas, cintas, trajes de baile, adornos, etc. GOVZ ALEZ PADIN &amp; CO. San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1061,3091 1428,3091 1428,3129 1061,3129" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="516,453 1859,453 1859,2357 516,2357" />
+    </ImageRegion>
+  </Page>
+</PcGts>

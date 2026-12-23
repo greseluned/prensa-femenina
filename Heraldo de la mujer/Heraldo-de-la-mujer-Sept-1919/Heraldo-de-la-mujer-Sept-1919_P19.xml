@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:30:16</Created>
+    <LastChange>2026-12-23T21:30:16</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,467 1368,467 1368,516 937,516" />
+      <TextEquiv conf="0.9845">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2013,467 2067,467 2067,505 2013,505" />
+      <TextEquiv conf="0.9505">
+        <Unicode>17</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="270,561 1150,561 1150,884 270,884" />
+      <TextEquiv conf="0.9966">
+        <Unicode>tenían la protección de su lejano tío, aunque ellas no eran hermanas. La cabalgata se puso en camino por una ala¬ meda de brucayos o búcares, cuyas flores rojas alfombraban el suelo, palmas reales y ceibas. Mr. Knight adelantóse con Leila, en tanto que William marchaba al lado de la bella americana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1227,547 2102,547 2102,817 1227,817" />
+      <TextEquiv conf="0.9966">
+        <Unicode>que no se cansaba de admirar la naturaleza explén¬ dida de Puerto Rico. Don Guillermo y Jorge bromeaban con las primas en el auto. Su paseo no fué muy largo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="1822,817 2067,817 2067,877 1822,877" />
+      <TextEquiv conf="0.9937">
+        <Unicode>(Continuará).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="568,919 1815,919 1815,1119 568,1119" />
+      <TextEquiv conf="0.9901">
+        <Unicode>PLUMAZOS NUESTRAS MUJERES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="283,1214 1175,1214 1175,2235 283,2235" />
+      <TextEquiv conf="0.9946">
+        <Unicode>Son las capitaleñas muy distinguidas, en ex¬ tremo sociales, caritativas y muy educadas. Llevan con mucha gracia trajes sencillos, y son sobre todo despreocupadas. No les importa nada que las ponceñas, el prototipo de la elegancia siempre sean ellas. Ni que la mayagñezana tenga de espirituali¬ dad y cultura, rica diadema; ni que la aguadillana, bella y simpática, sea decidora y alegre como unas pascuas; ni que las sangermeñas sean cultas e ilus¬ tradas como Minerva. Ni que la cagñeña baile como una sílfide; y la guayamesa, la arecibeña, la fajardina, huma¬ caeña, bayamonesa y demás bellas de esta hermo¬ sa tierra de los amores. en gracia y gentileza tam¬ bién compitan, con las damas más encumbradas y más bonitas de esta raza privilegiada, que dió a los ojos de todas ellas. las negruras profundas desconocidas, de esos abismos de sentimiento, de inteligencia, de idealidad y de amor, de algo mis¬ terioso y grande, que ríe y palpita, en el fondo de sus pupilas, como promesas dulces y halagadoras,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1244,1200 2125,1200 2125,2164 1244,2164" />
+      <TextEquiv conf="0.9939">
+        <Unicode>de placeres y dichas embriagadoras; de ardientes y sublimes arrobamientos; del vibrar de la vida, ritmos sin cuento .... iQué espirituales, y qué graciosas son esas figulinas de carne rosa, que donde quiera encon¬ tramos revoloteando, alegres y bulliciosas. como hadas de ensueño, como aéreas libéluras, cual bellas y pintadas flores con vida, cual mariposas de alas de oro, de gasa y seda. Es la mujer riqueña muy distinguida, inteli¬ gente y tierna. Dulce cual los nectarios de nues¬ tras flores, y como el azucarado jugo de nuestras cañas. Como madre, modelo de abnegación inmensa. Como esposa, consuelo del ser dichoso que logra cautivarle; y como hija. es cariñosa, fiel y amante, así es amiga: Tesoro hermoso que, con mano pró¬ diga, derramó en esta tierra Naturaleza. Es orgullo de propios, y ornato de América, la espiritual y graciosa puertorriqueña.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="1837,2164 1998,2164 1998,2200 1837,2200" />
+      <TextEquiv conf="0.9878">
+        <Unicode>LOTYS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="327,2298 2117,2298 2117,2638 327,2638" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Clases de Inglés en Río Piedras Las dará Miss Nora Hackley a horas particulares. Puede ir también a Santurce. PRECIOS MODICOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="300,2659 1190,2659 1190,2996 300,2996" />
+      <TextEquiv conf="0.9925">
+        <Unicode>Torrefacción de Café movida eléctricamente E. ISERN.—Prop. F. ISERN. Manager. Café tostado y molido a todas horas. Depósito: Calle Nueva. Humacao. Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1240,2659 2149,2659 2149,2961 1240,2961" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Francisco González Fagundo. ABOGADO y NOTARIO. Teléfono 52. P. O. No... Calle Domingo Quijano. Humacao. Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:Seal;}">
+      <Coords points="1026,3136 1463,3136 1463,3192 1026,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="146,95 384,95 384,151 146,151" />
+      <TextEquiv conf="0.9964">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="444,270 1852,270 1852,386 444,386" />
+      <TextEquiv conf="0.9924">
+        <Unicode>M. ALFARO REYES &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="771,407 1542,407 1542,558 771,558" />
+      <TextEquiv conf="0.9843">
+        <Unicode>APARTADO No. 40. San Pedro de Macorís, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="178,698 1121,698 1121,1589 178,1589" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Grandes almacenes de ferretería, quincallería y almacén de muebles. Material de construcción, artículos sanitarios. Pintura, Barnices. Válvulas, check, tornillos, rema¬ ches, Empaquetaduras, tubería, hie¬ rro, hronce, inyectores y demás res¬ puestos de maquinaria. Haga su pedido hoy mismo. Nuestros precios no admiten compe¬ tencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="248,1929 2058,1929 2058,2456 248,2456" />
+      <TextEquiv conf="0.9897">
+        <Unicode>"LA MODELO" Panadería y Fábrica de Galletas MOVIDA POR FUERZA MOTRIZ GRAN PREMIO Y MEDALLA DE ORO EN LA EXPOSICION DE MILAN, 1920.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="196,2606 2152,2606 2152,2771 196,2771" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Prestamos especial atención a la fabricación de galletas. Garantizamos que no se rompen ni el 2 por ciento por peso; son preferibles a todas las importadas del extranjero y a todas las del país. Escribanos pidiendo muestras y precios.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="191,2845 1820,2845 1820,3084 191,3084" />
+      <TextEquiv conf="0.9849">
+        <Unicode>FERNANDEZ y C Trinitaria, esquina a Duvergé, Villa Velazquez. S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="1163,681 2129,681 2129,1593 1163,1593" />
+    </ImageRegion>
+  </Page>
+</PcGts>

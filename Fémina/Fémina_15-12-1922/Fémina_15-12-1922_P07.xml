@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,119 1202,119 1202,193 218,193" />
+      <TextEquiv conf="0.9602">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1202,119 2293,119 2293,193 1202,193" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="218,228 1202,228 1202,403 218,403" />
+      <TextEquiv conf="0.9768">
+        <Unicode>América de Moya.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1202,228 2293,228 2293,403 1202,403" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Escuelita de la Infancia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="218,403 1202,403 1202,509 218,509" />
+      <TextEquiv conf="0.9424">
+        <Unicode>Inéditos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="1202,403 2293,403 2293,509 1202,509" />
+      <TextEquiv conf="0.9593">
+        <Unicode>Inéditos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="218,509 1202,509 1202,1596 218,1596" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Rumor de castañuelas se esparcía sobre el Parque Colón mientras pasabas, y cual estela de primor dejabas un efluvio eternal de simpatía. Cuantas miradas tras de tí volaron cual vuelan tras la luz las mariposas! Cuantos labios quizás te proclamaron la reina más gentil de las hermosas! Ay sinembargo cuantos corazones callaron con temor sus emociones, mientras llena de orgullo y gallardía, dejabas tras de tí con donosura, el garbo de tu plástica hermosura y un efluvio eternal de simpatía... 1922:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1202,509 2293,509 2293,1596 1202,1596" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Oh lejana escuelita de la infancia grabada llevo en mi alma su memoria, y ella es cual rosa de sútil fragancia en el jardín tedioso de mi historia. Dulce añoranza entre mi pecho vierte al recordar los tiempos que se han ido, mientras el alma con temor advierte que el tiempo que se fué ya está perdido. Oh lejana escuelita de la infancia jamás se apagará dentro del alma. de la flor del recuerdo la fragancia; y aunque todo en la vida ya se olvida recordaré por siempre en dulce calma la imagen más dichosa de mi vida. 1921.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="218,1596 1202,1596 1202,1772 218,1772" />
+      <TextEquiv conf="0.9563">
+        <Unicode>AMA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="218,1772 1202,1772 1202,1877 218,1877" />
+      <TextEquiv conf="0.9074">
+        <Unicode>In</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="714,1877 1698,1877 1698,3140 714,3140" />
+      <TextEquiv conf="0.9931">
+        <Unicode>El Sol que nace tras el verde monte dispara el dardo de su luz divina, tiñendo de rosado el horizonte de la vieja ciudad capitolina. Mezelado en el de la campana que entona el misterioso Ave María, el ruido peculiar de la mañana anuncia con amor que nace el día. Cual bandada de alegres golondrinas del puerto salen las barcas marinos y chilla la sirena de vupor; mientra el clarín del invasor resuena como el eco fatal de una condena, cual la burla macabra del Dolor...... 1922 José Ernesto GARCIA AYBAR. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="1698,1596 2293,1596 2293,1877 1698,1877" />
+      <TextEquiv conf="0.5766">
+        <Unicode>A. A. A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

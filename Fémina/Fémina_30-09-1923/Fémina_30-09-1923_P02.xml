@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="300,140 528,140 528,189 300,189" />
+      <TextEquiv conf="0.9957">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="384,414 1292,414 1292,1617 384,1617" />
+      <TextEquiv conf="0.8834">
+        <Unicode>MARCA REGISTRADA TE AVISO TED LE IMPORTANTE CONSERVAR LOS TRASCOS DEL TAPADOS CON SUS BIOMORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1383,688 2204,688 2204,1340 1383,1340" />
+      <TextEquiv conf="0.9907">
+        <Unicode>En primera oportuni¬ dad compre el “TINTE ORIENTAL” y que¬ dará encantado del re¬ sultado. Hace desapare¬ cer discretamente las canas sin dejar indicios que revelen su uso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="362,1950 1225,1950 1225,3133 362,3133" />
+      <TextEquiv conf="0.9919">
+        <Unicode>CONDICIONES: "Fémina” saldrá dos veces al mes. La colaboración será solicitada. Toda la correspondencia debe ser dirijida a la Directora. Suscripción: Un mes en Macorís $0.50 Un mes en el interior 0 50 Un mes en el extranjero 0.75 Número suelto 0.25 Anuncios: Una página $12.00 Media página 6.00 Un cuarto 3.00 Un octavo 1.50 Administradora, Petronila Angélica Gómez. Oficina: José Reyes No. 11.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1363,1968 2236,1968 2236,3129 1363,3129" />
+      <TextEquiv conf="0.9872">
+        <Unicode>Cuando usted necesite bombas "Goulds" para acoplar con motores eléc¬ tricos, arados y cemento "O. K." no compre sin consultar nuestros precios. JOSE ARMENTEROS &amp; CO., S. en C. San Pedro de Macoris.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="394,414 1292,414 1292,1617 394,1617" />
+    </ImageRegion>
+  </Page>
+</PcGts>

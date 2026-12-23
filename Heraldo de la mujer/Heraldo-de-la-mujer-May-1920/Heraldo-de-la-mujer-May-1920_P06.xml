@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:28</Created>
+    <LastChange>2026-12-23T21:22:28</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="516,603 1981,603 1981,705 516,705" />
+      <TextEquiv conf="0.9912">
+        <Unicode>EL DICCIONARIO ENCICLOPEDICO HISPANO AMERICANO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="382,1691 1230,1691 1230,2126 382,2126" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Hemos leído este Diccionario Enciclopédico hoja por hoja y sinceramente opinamos que es un monumento ele¬ vado a la cultura moderna. Cada una de las Secciones de las distintas materias que constituyen los conocimien¬ tos humanos, está tratada por una eminencia como Me¬ néndez Pelayo para la Literatura y notables sabios ingle¬ ses, franceses, alemanes, italianos, para la arquitectura, escultura, ingeniería, química, pintura, música, etc., ha¬ biendo sido su redacción dirigida por los académicos y críticos más ilustres del idioma castellano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1262,835 2105,835 2105,1954 1262,1954" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Como mujer y como patriota, que sólo anhela el pro¬ greso de su patria en general, y el de la mujer del mun¬ do, y sobre todo el de la puertorrqueña en particular, recomiendo a todas mís paísanas la lectura y asídua con¬ sulta de esta compilación hermosa del progreso humano, desde el origen del desenvolvimiento de los pueblos y de su bello despertar al estudio de la naturaleza, que es ciencia; a sentir y expresar las infinitas harmonías de lo creado, que es arte; al profundo discurrir de la razón hu¬ mana por descorrer el velo del misterio de la vida y el origen de nuestra alma, que es filosofía; y así en todos los ramos del saber, encontramos el valioso acervo que nos han dejado las humanidades desaparecidas, y los importantes problemas en que trabajan los hombres del presente, y en los cuales debe de aportar su grano de are¬ na, la mujer consciente e ilustrada de nuestros días. No es la mujer creada con inteligencia y corazón, solamente para ser ama de llaves ni máquina de reprodu¬ cir. Su misión intelectual es igual a la del hombre; ele¬ var su alma sobre las miserias humanas; ayudar al pro¬ greso de los pueblos, y buscar a Dos y tratar de penetrar los secretos de la vida en ese templo de la naturaleza, divino libro abierto para admiración y estudio. Ningu¬ na mujer puertorriqueña de mediana cultura, debe dejar de poscer este resumen valioso del saber de la Humani¬ dad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="1262,1954 2105,1954 2105,2028 1262,2028" />
+      <TextEquiv conf="0.9700">
+        <Unicode>Ana ROQUE DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1262,2028 2105,2028 2105,2119 1262,2119" />
+      <TextEquiv conf="0.9958">
+        <Unicode>San Juan, mayo 1920.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="414,2347 1393,2347 1393,2421 414,2421" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Corte y Remita Hoy Mismo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="429,2449 1393,2449 1393,2585 429,2585" />
+      <TextEquiv conf="0.9844">
+        <Unicode>THE GROLIER SOCIETY Apartado 1239, San Juan P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="429,2585 1393,2585 1393,2680 429,2680" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Estoy interesado en el Diccionario Enciclopédico Hispano Americano. Sírvase enviarme gratis el opúsculo descriptivo del mismo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="528,2698 1371,2698 1371,2908 528,2908" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Nombre......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1173,2905 1413,2905 1413,2929 1173,2929" />
+      <TextEquiv conf="0.9722">
+        <Unicode>Heraldo de la Mujer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1634,2333 2105,2333 2105,2915 1634,2915" />
+      <TextEquiv conf="0.9946">
+        <Unicode>28 tomos por $5.00 y 20 ctvs. durante unos meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1046,3115 1438,3115 1438,3161 1046,3161" />
+    </ImageRegion>
+  </Page>
+</PcGts>

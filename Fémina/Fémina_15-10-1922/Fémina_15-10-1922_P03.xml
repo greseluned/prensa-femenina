@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="193,74 419,74 419,168 193,168" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1929,63 2191,63 2191,133 1929,133" />
+      <TextEquiv conf="0.9856">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="726,326 1706,326 1706,523 726,523" />
+      <TextEquiv conf="0.9920">
+        <Unicode>LA SITUACION. CORRECCIONES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="176,712 1232,712 1232,3066 176,3066" />
+      <TextEquiv conf="0.9948">
+        <Unicode>En verdad, esta¬ ba muriéndome. Cuantos me veían opinaban que yo era un muerto am¬ bulante, y tan lle¬ gué a creerlo, que me resigné a mo¬ rir. A penas me quedó algún inte¬ rés del ideal y del sentimentalismo. Ni orgullo ni vani¬ dad. Uno de tan¬ tos que se moría. Fué preciso que viniera este resu¬ citador de mori¬ bundos, Dr. Octa¬ vio del Pozo, me extendiera u n a mano sabia y ca¬ riñosa y me saca¬ ra de la tumba. Entonces releí el artículo II de esta serie y encontré que el operario encargado de las correcciones n o las había hecho, o las hizo equivoca¬ damente, y aque¬ llo quedó ininteli¬ gible. Del correc¬ tor de pruebas no tengo queja. He visto las correc¬ ciones autógrafas en la prueba de galera, y están bien. No incurriré en la monotonía de reproducir las co¬ rrecciones. M e limitaré a decir que en los dos últimos párrafos insistía caluro¬ samente en que debemos ensayar para obtener la Restauración de la República libre y soberana el procedimiento diplomático, ya que los demás han fracasado totalmente en mas de cinco años de practicarlos intensamente. DON JOSE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="937,2691 1564,2691 1564,2750 937,2750" />
+      <TextEquiv conf="0.9563">
+        <Unicode>DON JOSE RAMON LOPEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1267,681 2281,681 2281,3112 1267,3112" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Y repito aquí que nuestro caso no es semejante a ninguno de los que le han prece¬ dido en el mundo y que, por lo tan¬ to, hay que resol¬ verlo dentro de líneas propias; lo mas originales po¬ sible. Nuestro caso no tiene puntos de contacto con el de Irlanda, ni con el de Egipto, ni con el de la India O¬ riental. El Imperio Bri¬ tánico ha cedido, y continúa cedien¬ do, ante fuerzas incontrastables, de todo género, principalmente re ligiosas, que se a¬ cumulan contra él. Inglaterra no es solamente la mas poderosa na¬ cióncristiana pro¬ testante sino que a la vez ha llegado a ser la primera nación musulma¬ na del mundo. En el Indostán tiene 70.000,000 de súb¬ ditos musulmanes casi todos de la casta guerrera. En el Egipto con¬ taba con mas de 10.000,000 y en el Asia Menor y en la Arabia, entre RAMON LOPEZ. Protectorados y Mandatos, rige también algunos millones de sectarios de Mahoma. El tratado de paz de Trianón casi acabó con Turquía y con el Sultán que es el Papa de los mohometanos, y estos no se resignan pacífica¬ mente a que a su Soberano espiritual lo despo¬ jen a la vez del Poder espiritual y del Poder tem¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="620,765 1839,765 1839,2631 620,2631" />
+    </ImageRegion>
+  </Page>
+</PcGts>

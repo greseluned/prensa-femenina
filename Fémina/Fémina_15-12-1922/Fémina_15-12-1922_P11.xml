@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="669,309 1765,309 1765,488 669,488" />
+      <TextEquiv conf="0.9755">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="873,2866 1572,2866 1572,2936 873,2936" />
+      <TextEquiv conf="0.9669">
+        <Unicode>PAISAJE NACICNAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:graphic;}">
+      <Coords points="42,1042 2427,1042 2427,2589 42,2589" />
+    </ImageRegion>
+  </Page>
+</PcGts>

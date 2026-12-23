@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="558,589 1971,589 1971,916 558,916" />
+      <TextEquiv conf="0.9776">
+        <Unicode>PARIS BAZAR DE P. GIUSTI &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r1" custom="readingOrder {index:1;} structure {type:cartoon;}">
+      <Coords points="731,905 1790,905 1790,1414 731,1414" />
+    </ImageRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="483,1431 2045,1431 2045,2035 483,2035" />
+      <TextEquiv conf="0.9939">
+        <Unicode>Artículos que se recomiendan por sí solos Trajes, Faldas, Kimonas, Blusas, Batas, Abanicos, Sombrillas, Sombreros elegantísimos, Velos para la cara, Guantes, Cintas, Encajes, Bordados, Adornos de todas clases, Camísas de hílo españolas, Corsets, Pañuelos, Telas fínas de seda y algodón,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="558,2035 1971,2035 1971,2168 558,2168" />
+      <TextEquiv conf="0.9910">
+        <Unicode>OBJETOS PARA REGALO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="887,2168 1611,2168 1611,2329 887,2329" />
+      <TextEquiv conf="0.9872">
+        <Unicode>TODO NUEVO, PRIMOROSO, TODO CHIC, TODO PRECIOSO, VENGA USTED Y LO VERÁ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="392,2519 2125,2519 2125,2873 392,2873" />
+      <TextEquiv conf="0.9953">
+        <Unicode>"HERALDO DE LA MUJER", es el periódico femenino por excelencia. El visita los hogares de las mujeres más cultas, y de los hombres más ilustrados. Toda puertorri¬ queña debe ser suscriptora del periódico que coadyuva a la cultura de la mujer, y defiende sus derechos. Es deber de la mujer moderna ilustrarse y vivir con su época y con su siglo. Y es deber del hombre ayudarla en tan nobles empeños.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1044,3070 1445,3070 1445,3119 1044,3119" />
+      <TextEquiv conf="0.9880">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="399,593 464,593 464,635 399,635" />
+      <TextEquiv conf="0.9951">
+        <Unicode>14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1049,572 1485,572 1485,617 1049,617" />
+      <TextEquiv conf="0.9649">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="558,638 1963,638 1963,789 558,789" />
+      <TextEquiv conf="0.9919">
+        <Unicode>PLUMAZOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="756,800 1775,800 1775,891 756,891" />
+      <TextEquiv conf="0.9912">
+        <Unicode>¡Ay, orgullo, orgullo, orgullo ¿hasta donde llegarás?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="382,958 1267,958 1267,2284 382,2284" />
+      <TextEquiv conf="0.9975">
+        <Unicode>Son los apolonidas en muchas tierras, una plaga, señores o plaga y media. Porque hacen cuatro versitos o siete o nueve, los más imitaciones de otros poetas, muchos se creen, ser unos Byron o Campoamores, o Hugo el Grande, cuando menos, o Tennysones. Algunos piensan, que del empíreo, bajo una luz divina y en medio de su frente se clavó luego, para obli¬ garles, a derramar a torrentes, las mil y una tontadas de sus sonetos. Otros se figuran ser poderosos, porque tener creen en su cerebro, diamantes de luz pura, que irradian fúl¬ gidos, asombrando al mundo con sus efluvios. Y ¿quién les tose? Son seres privilegiados que se destacan sobre el común de las gentes, cual astros es¬ plendorosos de luz ingente. Y en tanto, en tanto, pasean su vanidad y su sopladura, con los bolsillos vacíos y la mente a obscuras. Ser poeta es hermoso. ¿Quién pone en duda que es la Poesía, la manifestación más potente del alma hu¬ mana, que existe y existtirá in eterno a través de las negruras de nuestro infierno? Mas el poeta, el ungido por Dios con el destello prístino de su omnipotencia, es un ser sencillo, sin va¬ nidades tontas, ni ridículos alardes de super-ciencia. Sólo el necio se ufana de lo que sabe. El hombre de talento no es vanidoso, pues que conoce que mucho ignora, y por lo tanto, ¿a qué hacer pinitos de suficien¬ cia, sí solo pudo, con gran trabajo, levantar una punta del velo de MAGNA CIENCIA?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1284,940 2162,940 2162,2200 1284,2200" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Son malos hijos de nuestra tierra, los que reniegan de su bandera. Es la bandera puertorriqueña la bella enseña de un pueblo pobre, de un pueblo triste, de un pueblo noble. Que sólo tiene, en esta vida, esa bandera que es su esperanza, que es su consuelo, su confianza, que a los riqueños hace reir y hace llorar a un tiempo mismo. Pues sus colores tan esplendentes hacen que vibre su corazón de puro amor. Y hacia su estrella resplan¬ deciente va el ideal...... Ella es emblema grande y sagrado de algo elevado puro y honrado: LA DIGNIDAD. Pues sí señor, el que el alma desconoce, es un pu¬ jo materialista. Es el alma la que piensa y exterioriza su pensa¬ miento, por medio del cerebro que es su instrumento. Nunca los nervios podrán, es claro, llevar a cabo actos mentales; propios del yo superior que existe en todos nosotros, seres mortales, Si los nervios fueran el instrumento del pensamien¬ to. ¡Dios soberano! ¡Qué de portentos conseguiríamos de todos lados! De todos los seres que hay animados Pues hasta pensaría el lindo moriviví de nues¬ tros campos, el cual se cree que tiene nervios; y por eso sus hojitas cierra, cuando el hombre lo toca, o lo espanta el trueno de las tormentas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1284,2200 2162,2200 2162,2284 1284,2284" />
+      <TextEquiv conf="0.9452">
+        <Unicode>LOTYS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="667,2364 1009,2364 1009,2428 667,2428" />
+      <TextEquiv conf="0.9715">
+        <Unicode>PADEREWSKY</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="932,2452 1180,2452 1180,2512 932,2512" />
+      <TextEquiv conf="0.9618">
+        <Unicode>Fragmentos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="404,2543 1277,2543 1277,2950 404,2950" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Paderewski que es aristocrático y poético como su patria, dió un concierto en Buenos Aires y fué la nove¬ dad del año y con razón. Paderewski vive hoy en cada corazón bonarense. Los argentinos han temblado de pasión en los conciertos de la Opera. Esas manos inmortales hechas para producir tanta belleza, tanto amor, tanta armonía en el teclado, viven al presente como palomas sagradas en cada imaginación</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1301,2361 2177,2361 2177,2936 1301,2936" />
+      <TextEquiv conf="0.9918">
+        <Unicode>de mujer sensitiva cultivadora del piano. ¡Dichosa inmortalidad la de Polonia! Nos ha le¬ gado a Paderewski el pianista más célebre de los tiempos modernos y nos ha producido a Chopín el genio más grande musical del piano. Paderewski, este rubio, salió educador del senti¬ miento que ha entenebrecido la ópera para sumir la in¬ teligencia de Buenos Aires en la concentración de las fe¬ cundaciones artísticas salidas de sus maravillosas ma¬ nos, y ha enseñado como se piensa.... y como se habla con el piano. .. Juana Cristína Lorenza. Lina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1039,3094 1453,3094 1453,3143 1039,3143" />
+    </ImageRegion>
+  </Page>
+</PcGts>

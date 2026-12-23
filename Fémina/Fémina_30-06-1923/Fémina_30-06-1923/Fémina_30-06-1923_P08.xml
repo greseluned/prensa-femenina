@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:10</Created>
+    <LastChange>2026-12-23T20:47:10</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="94,182 1140,182 1140,263 94,263" />
+      <TextEquiv conf="0.9647">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="94,263 1140,263 1140,368 94,368" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Párrafos oportunos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="94,368 1140,368 1140,1386 94,1386" />
+      <TextEquiv conf="0.9958">
+        <Unicode>A propósito del conceptuoso trabajo del señor Felino A. Vicioso, que publicamos en esta edición, reproducimos estos oportunos párrafos de la tesis para Maestra Normal, sus¬ tentada por nuestra particular amiga la Srta. Laura Bonetty: "El cinematógrafo es también un factor de educación social y puede fácilmente torcerse su objeto, cuando tan solo se represen¬ tan cintas emocionantes, dramas horribles etc., etc., dando por resultado el endurecimiento de la sensibilidad moral en la muchedumbre. Es de necesidad que el Municipio tenga un censor de cines para evitar la proyección de pe¬ liculas immorales o que representen escenas que den por resultado un falso concepto del cumpli¬ miento del deber. Con mayor razón si a los es¬ pectáculos concurren niños pues las sacudidas experimentadas por sus débiles organismos se grabarán e irán formando el carácter y el cora¬ zón de esa futura sociedad y para que ésta tenga sólidas bases morales es muy conveniente que la infancia reciba influencias honestas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="94,1386 1140,1386 1140,1491 94,1491" />
+      <TextEquiv conf="0.8129">
+        <Unicode>¬ Tu Mano :-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="94,1491 1140,1491 1140,1526 94,1526" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Para la dulce y linda Dulce M. Rodriguez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="94,1526 1140,1526 1140,2322 94,2322" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Tu linda mano que santificara la seda alegre de los mananti ales, tiene la idealidad pulida y rara de un ruiseñor cantando entre rosales ... Tu linda mano no destruye rosas; sabe enjoyar muy delicadamente, con inquietud febril de mariposas, la divina tersura de tu frente. ¡Déjamela besar bajo la tarde, mientras mi corazón palpita y arde con íntimo placer; deja que henchido de ternura sutil la ponga sobre mi altiva frente de poeta pobre para robarle su calor de nido...!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="94,2322 1140,2322 1140,2414 94,2414" />
+      <TextEquiv conf="0.8728">
+        <Unicode>¬ Ala de Cisne :-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="94,2414 1140,2414 1140,2456 94,2456" />
+      <TextEquiv conf="0.9813">
+        <Unicode>Para la misma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="94,2456 1140,2456 1140,3262 94,3262" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Palpitante, y suave como un tenue lirio, la niña que es ave clavel y delirio de mi vida grave, pasó con un cirio buscando la clave de un hondo martirio.... Su crencha temblaba como una fulgencia sobre un jazminero.... Mi psiquis esclava le ofrendó esta esencia: jte quiero..., te quiero...!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="94,3262 1140,3262 1140,3333 94,3333" />
+      <TextEquiv conf="0.9821">
+        <Unicode>Antonio Valdez, hijo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="94,3333 1140,3333 1140,3368 94,3368" />
+      <TextEquiv conf="0.9618">
+        <Unicode>Higuey, R. D. 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1170,182 2229,182 2229,572 1170,572" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Página 8 Santo Domingo, Junio 12 de 1923. Srta. Petronila Ang. Gomez, Distinguida Directora de la ilustrada Revista “Fémina”. San Pedro de Macoris.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1170,572 2229,572 2229,660 1170,660" />
+      <TextEquiv conf="0.9833">
+        <Unicode>Culta y noble Srta:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1170,660 2229,660 2229,1884 1170,1884" />
+      <TextEquiv conf="0.9962">
+        <Unicode>El amor a las bellas artes, como el gusto sencillo y delicado es la tierna y fresca am¬ brosia de los espiritus elevados; así, como la benevolencia por los que, haciendo del arte su unica teogonía, luchan en la vida con las rudezas del destino, por hacer luz y ar¬ monía plástica su ideal; es la verdadera ca¬ ballerosidad cristianado los auténticos elegi¬ dos que, con el silicio de la vida han podido tallar su propia estatua. Ayer, hoy, mañana, mi espiritu siempre en tensión como el arpa de los antiguos poe¬ tas, siempre con la armonia de línea, el dul¬ ce tono del color, y suave arpegio de la luz...y, cuando en su lírica Romería des¬ cubre en los zarzales del camino un elevado y noble propósito, deposita en sus manos es¬ partanas la humilde labor de sus ensueños... Esta que adjunto os remito, deseo la inserte en las columnas de la simpática “Femina, verdadero exponente de la cultura nacional, gema de mi pobre humanidad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="credit" custom="readingOrder {index:14;} structure {type:credit;}">
+      <Coords points="1170,1884 2229,1884 2229,2052 1170,2052" />
+      <TextEquiv conf="0.9870">
+        <Unicode>Me suscribo de Vd. su sincero y respe¬ tuoso servidor. RAMON PEREZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1170,2052 2229,2052 2229,2119 1170,2119" />
+      <TextEquiv conf="0.9904">
+        <Unicode>(Colina Sacra)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="heading" custom="readingOrder {index:16;} structure {type:heading;}">
+      <Coords points="1170,2119 2229,2119 2229,2245 1170,2245" />
+      <TextEquiv conf="0.9773">
+        <Unicode>La Bolleza no Muere!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="credit" custom="readingOrder {index:17;} structure {type:credit;}">
+      <Coords points="1170,2245 2229,2245 2229,2414 1170,2414" />
+      <TextEquiv conf="0.9904">
+        <Unicode>Para la gentil y encantadora Srta. Ledo. Natalia Angélica Gareía, dilecta amiga mía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="1170,2414 2229,2414 2229,3192 1170,3192" />
+      <TextEquiv conf="0.9942">
+        <Unicode>La ley natural mató las bellas formas de Cleopatra, de Friné y de Krisís, porque la belleza fisica es pasajera ÿpero quien mata la belleza plastica y armoniosa? ÿPodrá mo¬ rir un cuadro de Leonardo de Vinci, una sin¬ fonía de Beethoven, o un verso de Alfredo de Musset? Jamás jAcaso el salvaje bramido del mar, el dulce susurrar del río y el canto del ruiseñor no viven siempre? Cuándo no tendra una rosa abierta el jardin temprane¬ ro? Cuando no serán hermosos los crepúscu¬ los de verano en el tropico? Jamás! La be¬ lleza no muere. La belleza es eterna como el alma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="1170,3192 2229,3192 2229,3368 1170,3368" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Solución a la Charada No. 11. MARGARITA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

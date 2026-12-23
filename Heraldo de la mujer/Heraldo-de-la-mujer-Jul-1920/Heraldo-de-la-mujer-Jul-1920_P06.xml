@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="369,512 2117,512 2117,624 369,624" />
+      <TextEquiv conf="0.9924">
+        <Unicode>DICCIONARIO ENCICLOPEDICO HISPANO AMERICANO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="387,1280 1530,1280 1530,2284 387,2284" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Es la obra más necesaria, imprescindible, en todos los hogares donde se habla la bella y sonora lengua castellana. Y más aún tratándose de los de Puerto Rico donde la cultur¬ ra de la mujer corre parejas con su belleza y alta distinción social. En los momentosactuales en que el feminismo va abrién¬ dose paso con el fin de llegar al puesto que por derecho le corresponde, ningún factor más importante, que una obra como el Diccionario Enciclopédico, que pueda servirla de porta-standante para con una preparación adecuada, obtener la consecución de sus ideales. Ningún consultor más apropiado, ningún confidente más útil, ningún amigo y director más verdadero que este libro tan admirable. En sus 75 millones de palabras han encontra¬ do cabida las explicaciones de todos los vocablos y modismos de nuestro idioma. Y allí encontrará también la mujer todas las afecciones de su alma, desde la religión hasta las ciencias; desde el teatro de los primeros tiempos hasta el de la época actual; la música en todos sus detalles, la literatura y bellas artes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1634,1235 2085,1235 2085,2996 1634,2996" />
+      <TextEquiv conf="0.9919">
+        <Unicode>28 tomos por $5.00 y 20cts. Durante unos meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="424,2378 1440,2378 1440,2961 424,2961" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Corte y Remita Hoy Mismo Fecha. THE GROLIER SOCIETY Apartado 1239, San Juan P. R. Estoy interesado en el Diccionario Enciclopédico Hispano Americano. Sírvase enviarme gratis el opúsculo descriptivo del mismo. Nombre. Profesión u ocupación Calle y número. Ciudad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1210,2961 1458,2961 1458,2992 1210,2992" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Heraldo de la Mujer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1041,3143 1448,3143 1448,3192 1041,3192" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:image;}">
+      <Coords points="451,688 2067,688 2067,1179 451,1179" />
+    </ImageRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="2367,526 2479,526 2479,789 2367,789" />
+    </ImageRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2362,1421 2479,1421 2479,3041 2362,3041" />
+      <TextEquiv conf="0.9581">
+        <Unicode>picacho nuestro Se neca en cuyas La nente, de la A ron de M curveó las Roc primor su posi tiempo que car Si descubi das del Ot bable, parte se Co mundo. N Antilla bañarla y no te como su bre—es do entr dioso n de un C Ur amapol</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

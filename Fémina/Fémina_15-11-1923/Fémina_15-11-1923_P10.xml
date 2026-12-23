@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,182 1185,182 1185,253 228,253" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="228,253 1185,253 1185,407 228,407" />
+      <TextEquiv conf="0.9870">
+        <Unicode>La Huérfana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="marginalia" custom="readingOrder {index:2;} structure {type:marginalia;}">
+      <Coords points="228,407 1185,407 1185,547 228,547" />
+      <TextEquiv conf="0.9615">
+        <Unicode>Para la gentil Senorita TETé MALLéN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,547 1185,547 1185,2017 228,2017" />
+      <TextEquiv conf="0.9866">
+        <Unicode>—iOh, Dios móo! Tú, cuyo poder admira; Tú que todo lo ves; Tú que todo lo escuchas! ¿Por qué sigues indife¬ ente ante mi profundo dolor? Si alguna vez mis labios osaron ofenderte, mi orazón tuvo siempre valor para amarte. Ven hacia mí, estoy sola en este mundo donde, mas ligero choque, el honor naufraga. El abismo está á mis piés; lo veo; me llena de spanto; las fuerzas se me van; pero yo, confiada n Tu altísima bondad, resistiré á toda pasión ne no sea la de amarte á Ti. El amor de los sentidos, el amor vulgar, nun¬ ha ocupado mi corazón. Yo, Senor, no he sentido mas amor que el Tu¬ o, tal cual eres Por eso, no he querido en mi delirio, imagi¬ arte con forma humana. Los hombres me causan horror; sus pequene¬ as ante las cosas divinas me han hecho odiar¬ s ..... iSálvame, Dios mio! En esta lamentación estaba una noche una iste y desventurada huérfana mientaas des unsaba su débil cuerpo en duro lecho de pajas cas ..... No había aún conciliado bien el sueno, cuando pareció oir una música como bajada del cielo y ne poco a poco se acercaba á su casa. Eran los ángeles que seguían al Senor hasta miserable hogar de la huérfana, donde, si fal¬ ba el pan, sobraba la virtud.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="228,2017 1185,2017 1185,2077 228,2077" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Miguel Baez G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="228,2077 1185,2077 1185,2322 228,2322" />
+      <TextEquiv conf="0.9827">
+        <Unicode>El Mendigo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="228,2322 1185,2322 1185,3178 228,3178" />
+      <TextEquiv conf="0.9943">
+        <Unicode>iHermano! que el desierto de la vida vas cruzando con faz mustia y doliente! iven! que quiero besar tu noble frente y la huella borrar de tu dolor.... Las puertas de mi hogar cerradas siempre al altivo clamor de los infames, se abrirán con amor cuando tú llames en nombre del que es Cristo Redentor. En tí yo veo de Jesús la imagen pobre y humilde que en Belén nació, y el reflejo de un alma cual la mía que dejó en nuestro sér un mismo Dios. iVen Mendigo! No temas, que te amo, como se ama un hermano desgraciado Y iQuizás! del pan que hoy se te ha dado, mañana tenga que pedirte yo! Clemencia Merval (Chilena)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1220,253 2246,253 2246,407 1220,407" />
+      <TextEquiv conf="0.9141">
+        <Unicode>"Funeraria"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1220,407 2246,407 2246,1631 1220,1631" />
+      <TextEquiv conf="0.9943">
+        <Unicode>He leido "Funeraria” y he experimentado a¬ legre sensación, ha avanzado un paso mas mi entusiasmo. “Funeraria”! has llevado mi espíritu lleno de perfumes á un mas allá do se encontraba. Tal vez tu autora mientras te formaba no pen¬ só que llenarías mi alma de placer, por lo bien inspirado de tus versos y el entusiasmo que Fé¬ mina causa en los corazones, entusiasmo que lle¬ va á uno, á alcanzar algo que creia irrealizable! “Funeraria”! Mientras paseaba mi vista por tus bien trazadas líneas, mi corazón deshecho de tristura, se dejaba desbordar por mis ojos cayen do en mi pecho cual pesadas gotas, con sincero afecto! iFémina has trazado en mí, un sendero, el cual debo seguir, y has colocado en mi frente una antorcha que iluminará el camino que ha de con¬ ducirme hasta donde has llegado ó sea al extremo de ablandar tiernos corazones con el suave ritmo de tus versos!!! Ahora os felicito fecunda fuente do surgió “Funeraria” i ruego por el progreso de tan deli¬ cada labor que habeis emprendido.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1220,1631 2246,1631 2246,1705 1220,1705" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Haydee C. de Rivera.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1220,1705 2246,1705 2246,1898 1220,1898" />
+      <TextEquiv conf="0.9614">
+        <Unicode>De "Regalo de Amante"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="1220,1898 2246,1898 2246,2017 1220,2017" />
+      <TextEquiv conf="0.9701">
+        <Unicode>POEMA NO. 30.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1220,2017 2246,2017 2246,2649 1220,2649" />
+      <TextEquiv conf="0.9939">
+        <Unicode>Las flores de la primavera salen; con el apa¬ sionado dolor del amor no dicho; y con su aliento, vuelve el recuerdo de mis canciones antiguas. Mi corazón, de improviso, se ha vestido de hojas verdes de deseo. No vino mi amor, pero su contacto está en mi cuerpo y su voz me llega a través de los campos fragantes. Su mirar está en la triste profundidad del cielo, pero, dónde están sus ojos? Sus besos zigzaguean por el aire, pero sus labios, dónde están? Rabindranath Tugore.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1220,2649 2246,2649 2246,2684 1220,2684" />
+      <TextEquiv conf="0.9027">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="1220,2684 2246,2684 2246,2827 1220,2827" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Charada No. 14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1220,2827 2246,2827 2246,3178 1220,3178" />
+      <TextEquiv conf="0.9838">
+        <Unicode>En una hermosa mañana de florida primavera, tocando un prima tercera dentro de una prima dos ví a todo iquién lo creyera! URANIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:31</Created>
+    <LastChange>2026-12-23T20:42:31</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,112 431,112 431,182 154,182" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2035,112 2266,112 2266,182 2035,182" />
+      <TextEquiv conf="0.9710">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="620,323 1790,323 1790,453 620,453" />
+      <TextEquiv conf="0.9754">
+        <Unicode>SONETOS MONOCORDES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="620,453 1790,453 1790,523 620,523" />
+      <TextEquiv conf="0.9664">
+        <Unicode>Para PEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="372,544 1153,544 1153,624 372,624" />
+      <TextEquiv conf="0.9692">
+        <Unicode>SILUETA HEROICA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="372,624 1153,624 1153,1386 372,1386" />
+      <TextEquiv conf="0.9886">
+        <Unicode>El indio taciturno (q de aquella ínclita raza de de la campiña triste, con tranquilo va cruzando los Nadie sabe qué afán hacia el distante bosque ni saben por qué mira co de las cosas inertes, por Tal vez, siniestramer en el altar nagnánimo de para extirpar los parias Nadie sabe qué piens sus pasos dirigiendo por donde las crueles zarzas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="372,1386 1153,1386 1153,1473 372,1473" />
+      <TextEquiv conf="0.9774">
+        <Unicode>DE LA VIDA NOCTUR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="372,1473 1153,1473 1153,2235 372,2235" />
+      <TextEquiv conf="0.9921">
+        <Unicode>En la penumbral túr dilátase la voz del rumor y mientras se transform en el cielo clarece la lune Cual bárbaros fantas se deshojan los árboles, de sobre el largo camino, de los errantes microbios de Es la vida noctúrnea por sobre los vislumbres Es el misterio augusto de que pávidas resurge a platicar, sumisas, con l que gravita en el cielo co</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="372,2235 1153,2235 1153,2322 372,2322" />
+      <TextEquiv conf="0.9454">
+        <Unicode>PROPOSITOS RISUEL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="372,2322 1153,2322 1153,3041 372,3041" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Yo soy un triste rom bulliciosa ciudad, do no f para gozar en esta dulce las horas de solaz que nu Aquí platicaré con n la maga Poesía.... Vivir repleto de cadencias.... con la delicia azul de un a Perfumaré mi pecho de mi romanticismo rebo y con el suave aroma de Y a los blancos misal sutil reveladora de riente recitaré, dichoso, mis me</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="372,3112 1153,3112 1153,3178 372,3178" />
+      <TextEquiv conf="0.9523">
+        <Unicode>(Del libro en prensa "Can</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="372,3178 1153,3178 1153,3241 372,3241" />
+      <TextEquiv conf="0.9793">
+        <Unicode>S</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:51</Created>
+    <LastChange>2026-12-23T21:16:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="223,438 2058,438 2058,3105 223,3105" />
+      <TextEquiv conf="0.9935">
+        <Unicode>P. Schira &amp; Co. San Francisco Esquina San Justo. Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Mo¬ derno. Telas primorosas de Crepé de la China, etami¬ na Georgette, Punto, Tafeta, combinado todo con cres¬ pón aéreo. Vengan a esta casa las más bellas flores del pen¬ sil riqueño, y saldrán más bellas con tan rico atrezzo. San Juan, - - - Puerto Rico. Clases de Aritmética, Algebra y Latín Para los Estudia tes Español para los Americanos Por Ana Roqué de Duprey. RIO PIEDRAS. PTO. RICO. MARAVILLOSO INVENTO Si quiere usted tener su pelo lacio, brillante y sedoso, y conservar su cateza sana al mismo tiempo, use el procedimiento y productos de Mme. C. J. Walker, los cuales representa en Puerto Rico el señor T. Aguilar, productos que se venden hoy en la quin¬ calla más popular de San Juan, la de Germán Díaz Hermano, situada en ln calle de San Justo esquina a la de la Luna. Advt.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="838,505 1909,505 1909,635 838,635" />
+      <TextEquiv conf="0.9929">
+        <Unicode>P. Schira &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="838,635 1909,635 1909,740 838,740" />
+      <TextEquiv conf="0.9972">
+        <Unicode>San Francisco Esquina San Justo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="771,916 1981,916 1981,1463 771,1463" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Mo¬ derno. Telas primorosas de Crepé de la China, etami¬ na Georgette, Punto, Tafeta, combinado todo con cres¬ pón aéreo. Vengan a esta casa las más bellas flores del pen¬ sil riqueño, y saldrán más bellas con tan rico atrezzo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="838,1603 1909,1603 1909,1677 838,1677" />
+      <TextEquiv conf="0.9577">
+        <Unicode>San Juan, - - - Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="310,1824 1958,1824 1958,2294 310,2294" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Clases de Aritmética, Algebra y Latín Para los Estudiar tes Español para los Americanos Por Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="265,2294 1988,2294 1988,2364 265,2364" />
+      <TextEquiv conf="0.9816">
+        <Unicode>RIO PIEDRAS. PTO. RICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="382,2494 1874,2494 1874,2610 382,2610" />
+      <TextEquiv conf="0.9867">
+        <Unicode>MARAVILLOSO INVENTO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="255,2677 2006,2677 2006,3006 255,3006" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Si quiere usted tener su pelo lacio, brillante y sedoso, y conservar su cateza sana al mismo tiempo, use el procedimiento y productos de Mme. C. J. Walker, los cuales representa en Puerto Rico el señor T. Aguilar, productos que se venden hoy en la quin¬ calla más popular de San Juan, la de Germán Díaz Hermano, situada en ln calle de San Justo esquina a la de la Luna.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1775,2996 1931,2996 1931,3034 1775,3034" />
+      <TextEquiv conf="0.9696">
+        <Unicode>Advt.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1039,3206 1450,3206 1450,3252 1039,3252" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

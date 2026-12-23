@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="305,165 600,165 600,232 305,232" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2090,165 2330,165 2330,225 2090,225" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="473,253 2271,253 2271,488 473,488" />
+      <TextEquiv conf="0.9696">
+        <Unicode>Por el Mundo Social</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="302,600 1329,600 1329,3189 302,3189" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Nuestra Redactora.— Nos escribe nuestra querida re dactora doña Consuelo Montalvo de Frías, que se siente un poco mejor de los quebrantos que inva dieron su salud, i que está deseosa de estar al lado de su esposo, entregada a las faenas del ho gar, i laborando por su querida hija Fémina. Le aconsejamos prolongue su reposo hasta conseguir su total restablecimiento, y le expre samos nuestro deseo de verla pronto risu ña i feliz. De colaboración.— Para nuestra próxima edición te nemos en cartera mui bellos trabajos de plamas femeninas entre ellos una interesante producción en verso, de nuestra distinguida colaboradora Doña Isabel A. Vda, Pellerano, refiriéndose a al gunas estrofas de “Alma Nativa” composición poética del inspirado bardo Ledo Bald maro Ri jo, que publicamos en una de nuestras pasadas ediciones. Hogares de plácemes.—Los esposos Don Antonio Ca sanovas i Doña Constanza de Casanovas, sabo rean la dicha del advenimiento el día 3 del co rriente de un vástago que se llamará Diego. Tambien los esposos Silverio Damato i Toma sita Y. de Damato experimentan el mismo placer con Felicia, hermosa niña nacida el 6 del Cte. Nuestra enhorabuena a los felices padres de Dieguíto i de Felicia. Bautismo.—Tarde de satisfacción fué la del día 8 de este mes, en el hogar de los esposos Don Jo sé Peña, i Doña María G. de Peña con motivo de l bautismo de la robusta i simpática niñita Virina María, sobrinita de nuestra Directora. Dicho acto, que se verificó en nuestra iglesia católica, fué apadrinado por el el Sr. don Rafael Alburqueque i la agradable i gentil Sta. Concep ción Vangrieken. Deseamos para la precoz Ma riita, que viva muchos años, al calor de la dicha i la virtud. Soluciones.—No hubo sorteo de soluciones a la charada No. 12, por haberse recibido solo una solución. Fué adjudicado pues, el premio a la ú nica concursante: Sta. Zoila Patria Martinez, domiciliado en 27 de Febrero No. Felicitamos a esta inteligente Sta., a quien te nemos mucho gusto en enviarle por correo su li bro en premio. El dia 2 del cte.—Se cumplieron dos años de estar legitimamente unidos por los dulces lazos del mas puro amor, los esposos Godofredo Canino i María L. de Canino, esta última entusiasta re dactora de nuestra revista, i ambos, mui estima dos amigos nuestros a quienes deseamos celebren muchos años más de dichosa vida matrimonial.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1356,593 2380,593 2380,3192 1356,3192" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Fraternidad periodística.—Nuestro distinguido colega "Cuna de América”", en su 2o. número del mes de Agosto publica el clisé de la inspirada i joven poetusa Euriqueta Maggiolo de Cruzado, acompa¬ nado de una de las mas hermosas producciones de su pluma, i reproduce a la vez los merecidos elogios que en nuestra edición especial del mes de julio pdo. hicieramos acerca de este estima¬ da colaboradora. Damos las gracias al colega. 10 de Setiembre.—El dia 10 de este mes se cumplió el cuadragésimo sexto aniversario del feliz ha¬ llazgo de los restos del inmortal Descubridor de la América, Dn. Cristóbal Colón. Acerca de tan trascendental acontecimiento o¬ currido en la Catedral de Santo Domingo, publi¬ ca nuestro distinguido colega Listin Diario el re¬ lato que en un interesante i extenso documento dejó escrito el respetable anciano Dn. Jesús Ma. Troncoso q. e. g. e., testigo presencial de los he¬ chos practicados en la realización del citado ha¬ llazgo. Con sumo interés tuvimos el placer de leer de¬ tenidamente este importante relato; pero nos ha¬ sido extrano ver como en ella no aparece el nom¬ bre del peon recluta que providencialmente ha¬ lló los restos. Seguramente que el nombre de este humilde i oscuro inmortal quedó, como han quedado muchas otras importantes cosas, perdi do en la noche de su época, i la omisión de ese nombre, en el relato del respetable Sr. Tronco¬ so, fué por tanto, involuntaria. Apropósito de estas consideraciones ápodrian decirnos los testigos presenciales supervivientes como Pablito Hernandez por ejemplo, qué rela¬ ción tiene con los citados acontecmientos, un su¬ geto que existió en la Capital i aquien nombraban Lolito Flochón? Se nos refiere que aél le atri¬ buyen el hallazgo en cuestión, i se dice que alcon cedérsele el derecho a una petición libre, por el hecho de que fué autor, lo único que pidió fué que le permitieran, en tiempo de máscaras, sa¬ car el aviso de las mismas, operación que él rea¬ lizaba siempre a tambor batiente, como demos¬ tración pública de su mayor gloria. Será cierto esto? Fiestas en "Consuelo"—Aunque tarde, tenemos espe¬ cial gusto en referirnos a las fiestas que se veri¬ ficaron en el ingenio Consuelo, dnrante los dias del 11 al 16 del mes pasado, en honor a la culta i simpática Sta. Carmen Soler, cumplida emplea¬ da de la Superitendencia de Ensenauza, i quien era huesped de los mui atentos esposos Norman. Bailes, giras, banquetes, en obsequio a dicha senorita i en celebración el dia 12, del santo de Dña. Clara de Norman, a quien felicitamos cumplidamente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

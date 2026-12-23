@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:32</Created>
+    <LastChange>2026-12-23T20:42:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="112,158 1202,158 1202,228 112,228" />
+      <TextEquiv conf="0.9551">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1202,158 2392,158 2392,228 1202,228" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="112,228 2392,228 2392,579 112,579" />
+      <TextEquiv conf="0.9705">
+        <Unicode>Ana de las Altimas Producciones del Malogrado Bardo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="112,579 2392,579 2392,824 112,824" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Discurso escrito por el insigne poeta Federico R. Bermídez, para ser leído en una velada escolar infantil, preparada para conmemorar la magna fecha de nuestra Independencia Política.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="story" custom="readingOrder {index:4;} structure {type:story;}">
+      <Coords points="112,824 1202,824 1202,2613 112,2613" />
+      <TextEquiv conf="0.9980">
+        <Unicode>Señores: Sea la nube gris que empaña los azules horizontes de la Patria, no un motivo para el plañir del patriotismo, de ese patriotismo ardiente y generoso que con el sagrado ejemplo del heroismo y el indómito valor nunca vencido, nos infundieron, al nacer los bizarros y gloriosos paladines de nues¬ tras ínclitas cruzadas redentoras. No, se¬ ñores, sea motivo para nuestras exaltacio¬ nes patrióticas este horrendo desfilar de sombras y de abismos que la mezquina in¬ tromisión del poderoso, difundió, en un día de lúgubre memoria, en el bendito y caro suelo de la Patria. No cabe al pueblo vale¬ roso y denodado de El Número, Cachimán, Beler, Cambronal, Santiago, Sabana Larga, Altamira, Puerto Plata y cien mil jalones mas de heroismos estupendos, acojerse, co¬ barde, ante el negro amago de la sombra, a la culpable condición de mísero vencido. Opuesta a la razón de la fuerza la incon¬ trastable fuerza de la razón y manteniendo encendida y latente en nuestras almas la inextinguible llama de la fe en nuestros ideales de Dios, Patria y Libertad, arros¬ tremos con denuedo y dignidad inquebran¬ tables, los cien mil dolores y sacrificios que fuesen necesarios para restaurar la República y devolverla a las generaciones que se levantan, digna, grande, próspera,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="story" custom="readingOrder {index:5;} structure {type:story;}">
+      <Coords points="1202,824 2392,824 2392,2613 1202,2613" />
+      <TextEquiv conf="0.9969">
+        <Unicode>feliz y respetada, como la concibió la men¬ te inmaculada de Duarte el predestinado..! Señores; el gran reloj del tiempo marca un año mas en nuestra vida de pueblo so¬ berano, independiente y libre; fecha mag¬ na es esta, señores, que recuerda a los opresores y tiranos, el modo “cómo se que¬ branta un yugo” y se quiebran férreos es¬ labones! En una noche memorable, a la luz de las estrellas temblorosas y distantes, bajo la vieja arcada del Baluarte, puerta de entrada de la gloria y del honor, una mano valerosa se alargaba en el silencio y unos labios patricios se entreabrían al es¬ trepitoso sonar de un trabucazo, y al vi¬ brante grito de Espartaco, se alza, noble, soberbia y orgullosa la imagen de la au¬ gusta libertad. La República se alzó y en hombros de la gloria se empinó en lo mas alto de la cumbre de la historia y saludó al mundo envuelta en los pliegos de esta va¬ liente heroína de nuestras épicas grande¬ zas: la bandera dominicana! A exaltar el recuerdo de tan gloriosa fecha va encami¬ nado este acto de cultura cívica que aspira a gravar con caracteres eternos el nombre de la Patria de Duarte, de Sánchez y de Mella, en las inmaculadas conciencias de nuestros amables y risueños niños. Séame, pues, permitido, declarar abierta esta velada, unida a vosotros en Dios, Pa¬ tria y Libertad! He dicho.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="112,2613 2392,2613 2392,2789 112,2789" />
+      <TextEquiv conf="0.8969">
+        <Unicode>BUMEROS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="112,2789 1202,2789 1202,3280 112,3280" />
+      <TextEquiv conf="0.9919">
+        <Unicode>DUVE De cuantos abonaron con su sangre en la Re¬ pública la fe del ideal, ninguno mas excelso que el vencedor ilustre de Caciman y El Número. Como soldado invicto en las cámpañas liberta¬ doras del Sur, como patriota austero de encendi¬ da abnegación cívica, su grandeza homérica abrá de culminar siempre en la Historia por la clari¬ dad de la epopeya.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1202,2789 2392,2789 2392,3280 1202,3280" />
+      <TextEquiv conf="0.9934">
+        <Unicode>R GE. Al través de los tiempos, extinto ya el eco de las pasiones políticas, el alma nacional se inclina reverente ante las frías cedizas del heroe, y con¬ sagra a la memoria del patriota y del guerrero el homenaje debido a las preclaras virtudes de los que abonaron con su sangre, en la república, la fe del ideal. MANUEL A. MACHADO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

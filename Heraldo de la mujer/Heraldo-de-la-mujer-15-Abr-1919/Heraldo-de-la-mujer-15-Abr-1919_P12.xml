@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:33</Created>
+    <LastChange>2026-12-23T21:00:33</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="312,396 377,396 377,446 312,446" />
+      <TextEquiv conf="0.9994">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="987,410 1463,410 1463,453 987,453" />
+      <TextEquiv conf="0.9299">
+        <Unicode>"HERALDO DE LA MUJER"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="285,502 1195,502 1195,1098 285,1098" />
+      <TextEquiv conf="0.9980">
+        <Unicode>Noted also, that one Arthur Langdon of St. Cruz, was no longer a guest at the hotel. And remembered that he had been one of a party of ten to leave the Vandermere in the wee, small hours one morning the week before. Severed wires and sundry appliances had been found in the room lately occupied by Mme. inci¬ dently, other wires which night have been disco¬ vered in room 915, directly below the sitting room, of suite H. Langdon had been the occupant of 915. Whereupon, the night clerk made his own de¬ ductions Who shall ask what deductions, Mme. Xavier, alias Brousard, made as to her betrayer?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="528,1228 942,1228 942,1280 528,1280" />
+      <TextEquiv conf="0.9764">
+        <Unicode>IN BRAZIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="283,1319 1190,1319 1190,2957 283,2957" />
+      <TextEquiv conf="0.9967">
+        <Unicode>(The Wo nan's Migazine), (Revista Femeni¬ na) founded by Virgilina de Souza Salles, takes its place among popular magazines in the largest republic of South America, Brazil. The magazine is distinctly pro suffrage, al¬ though fiction, fashion, poetry, art and even co¬ medy, play a prominent part in making the maga¬ zine one of the most attractive periodicals devoted to the various interest of women published in the latin American countries. AMONG WOMEN OF LATIN COUNTRIES Premier Clemenceau of France, not only gives his support to the plan of giving women a voice in the Peace Conferences and the League of Nations, but has declared that he favors the passage of the municipal suffrage measure now pending in the Chambers of Deputies. The Senate in the republic of Perú has appro¬ ved a law to reform civil legislation regarding ma¬ trimony. The law is founded upon eastern morals and philosophy, and has created a disturbance in Perú. In many of the towns where the law would be approved, the women are vigorously working against it. One of the debatable points however, is the fact that the divorce law is to be supplanted by the new law, and according to the adherents of good laws, the real cause of adultary is divorce. The Attorney General of the Territory of Ha¬ waii has been requested to draw up a bill provi¬ ding for the franchise of women. Governor J. C. McCarthy is quoted as favoring woman suffrage. The question will come up in the next session of the Hawaiian Legislature.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,509 2149,509 2149,1144 1240,1144" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Se notó también que ei Sr. A. Langdon de Sta. Cruz no continuó siendo huésped del hotel; y se recordaba que él habia sido uno de los diez para conducirlos a Vandemore en la pequeña estación una semana antes. Varios alambres y herramientas se habían en¬ contrado en la habitación ocupada últimamente, por Mdme., e incidentalmente conectados con ellos se habían descubierto otros en la habitación 915, sita justamente debajo de la sala de recibo de, Madame. la cual había ocupado Langdon. Por todas estas coincidencias, el empleado nocturno hizo sus propias deducciones, y se dijo esta Mme. Xavier, alias Brousard, era una traidora.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1331,2371 2075,2371 2075,2442 1331,2442" />
+      <TextEquiv conf="0.9864">
+        <Unicode>What Every Woman Wants to Know</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1244,2301 2149,2301 2149,2964 1244,2964" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Women's politics, What Every Woman Wants to Know CAN BE FOUND IN "HERALDO DE LA MUJER" and "PICTORIAL REVIEW" (Semi-monthy) (Monthly) IN COMBINATION......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1978,1130 2097,1130 2097,1214 1978,1214" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1054,3115 1430,3115 1430,3157 1054,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

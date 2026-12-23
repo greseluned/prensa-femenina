@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="253,225 1240,225 1240,302 253,302" />
+      <TextEquiv conf="0.9634">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,225 2355,225 2355,302 1240,302" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="253,302 1240,302 1240,456 253,456" />
+      <TextEquiv conf="0.9674">
+        <Unicode>Paisaje.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="253,456 1240,456 1240,1579 253,1579" />
+      <TextEquiv conf="0.9916">
+        <Unicode>En la serena calma de la tarde el horizonte viste azur y grana, Venus asoma en el Oriente ufana, y rojo Febo en Occidente arde. Sus moribundos lampos a la luna envía, cual caricia postrimera, mientras ella, se mira placentera al nítido cristal de honda laguna. Tiende la noche su estrellado manto llena de suave, misterioso encanto, protectora de amores y recelos, esparciendo el milagro de su llanto desde la immensa comba de los cielos nostálgica del sol q. muere en tanto. Consuelo M. de Frías. (Magnolia)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1240,302 2355,302 2355,456 1240,456" />
+      <TextEquiv conf="0.8842">
+        <Unicode>Añotanzas!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,456 2355,456 2355,1579 1240,1579" />
+      <TextEquiv conf="0.9804">
+        <Unicode>Hablábamos de amor... el bosque ameno nos brindaba sus dulces soledades, y el fuego obrasador de las cindades nos embriagaba de delicios lleno. Con su triste mirar de Nazarena sin temor a lejanas impiedades aumentaba las grandes ansiedades del pobre corazón que Ella hizc bueno. Nuestros labios en uno se fundieron y el amor verdadero allí bebieron bajo la copa del azul sereno.... Y jugaban mis manos temblorosas con las blancas y raras mariposas que sujetaban su contorno heleno! MARLO CAMINERO SANCHEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="253,1614 1240,1614 1240,1719 253,1719" />
+      <TextEquiv conf="0.6126">
+        <Unicode>En antiguas ciencias</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="253,1719 1240,1719 1240,2947 253,2947" />
+    </ImageRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1240,1614 2355,1614 2355,1719 1240,1719" />
+      <TextEquiv conf="0.4972">
+        <Unicode>Seal</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="1240,1719 2355,1719 2355,2947 1240,2947" />
+    </ImageRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="253,2947 2355,2947 2355,3157 253,3157" />
+      <TextEquiv conf="0.9862">
+        <Unicode>Vista del Puerte de Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

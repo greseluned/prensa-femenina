@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:03</Created>
+    <LastChange>2026-12-23T20:15:03</LastChange>
+  </Metadata>
+  <Page imageFilename="0013_1909_apr_2_page13.jpg" imageWidth="1836" imageHeight="2737">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="854,131 1109,131 1109,186 854,186" />
+      <TextEquiv conf="0.9229">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="296,285 362,285 362,1144 296,1144" />
+      <TextEquiv conf="0.9403">
+        <Unicode>KATAGALUGAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="400,257 1579,257 1579,386 400,386" />
+      <TextEquiv conf="0.9957">
+        <Unicode>GERMINAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="400,386 1579,386 1579,515 400,515" />
+      <TextEquiv conf="0.9947">
+        <Unicode>COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="400,515 1579,515 1579,643 400,643" />
+      <TextEquiv conf="0.9875">
+        <Unicode>Samahang ganap na filipino sa paggawa ng tabaco't cigarrillo MARQUES DE COMILLAS 4, MANILA, I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="400,643 1579,643 1579,917 400,917" />
+      <TextEquiv conf="0.9826">
+        <Unicode>LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PA NÉULO sa maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamid des publicas —NANGU- NÉUNA sa pagsaclolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalu- god ng boog bayang Filipinas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="400,917 1579,917 1579,1040 400,1040" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Exijanse las marcas: Hingin ninyo ang mga may sag'sag na: GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="400,1040 1579,1040 1579,1171 400,1171" />
+      <TextEquiv conf="0.9956">
+        <Unicode>FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1616,285 1684,285 1684,1144 1616,1144" />
+      <TextEquiv conf="0.9540">
+        <Unicode>K A P I S A N A N</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="400,1327 1579,1327 1579,1437 400,1437" />
+      <TextEquiv conf="0.9844">
+        <Unicode>THE JOE BUSH</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="400,1437 1579,1437 1579,1738 400,1738" />
+      <TextEquiv conf="0.9871">
+        <Unicode>CLEANING &amp; DYEINK WORS con toda clase de colores á toda clase de ropas y téjidos. Garantizado inaltera tina nñ labat nñ bagay na mña kulay sa labat nñ bagay na mña damit at h Sinasagot na hindi kumukupas ang tina. 23—Plaza de Sta. Cruz—Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="327,1910 1616,1910 1616,2258 327,2258" />
+      <TextEquiv conf="0.9803">
+        <Unicode>La Esperanza CHINELERÍA Y ZAPATERÍA DE GENEROSA Y HERMANA SAN PEDRO 99, QUIAPO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="253,2285 1652,2285 1652,2340 253,2340" />
+      <TextEquiv conf="0.9837">
+        <Unicode>Se recibe toda clase de trabajos concernientes al ramo, á precios sin competencia en plaza</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

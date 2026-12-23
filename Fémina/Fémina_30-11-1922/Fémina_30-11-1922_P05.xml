@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:08</Created>
+    <LastChange>2026-12-23T20:48:08</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,91 1212,91 1212,182 196,182" />
+      <TextEquiv conf="0.9664">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1212,91 2271,91 2271,182 1212,182" />
+      <TextEquiv conf="0.9859">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="196,182 2271,182 2271,316 196,316" />
+      <TextEquiv conf="0.9963">
+        <Unicode>La Enfermedad de Amar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="196,316 2271,316 2271,421 196,421" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Por JOSE INGENIEROS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="196,421 1230,421 1230,3157 196,3157" />
+      <TextEquiv conf="0.9965">
+        <Unicode>Amor y timidez son estados de espíritu absolutamente inseparables. Amar es te¬ mor. El amado teme a su amada como el albino teme a la luz; el amor ciega como el albinismo. La teme por sí y por ella. Teme por ser inferior el concepto en que desearía ser tenido, no responder al juicio en que se le estima, romper el propio en¬ sueño con una palabra importuna, con un atrevimiento imprevisor, con un g e s to brusco. La pasión ciega es niebla que empaña, tul que mitiga, respirador que deslumbra; idealiza, las cosas borrando sus contornos las esfuma en penumbras de imaginación, las fragiliza en demasía. En el espíritu ebrio de emociones, la persona amada parece el pólem de una flor endeble que toda leve aura puede volcar para siem¬ pre; caja musical complicadísima cuyo en¬ granaje trabaría un invisible átomo de polvo; telaraña sentimental que se quiebra al calor de toda llama; seda suave de Es¬ mirna que una gota de rocío mancha por toda eternidad. Amar es sufrir agradablemente, el gozar de una ansiedad perenue, de un sobresalto interrumpido. Es mirar al objeto amado y suponer que las miradas pueden ajarlo, tocar su mano temblorosamente, con la inquietud de que sus dedos puedan rasque brajarse entre los propios, oír hablar te¬ miendo que el esfuerzo de las palabras enmudezca su labio. El que ama llora a solas sin saber por qué; es un esclavo del propio miedo. Hombres audaces con otras cien mujeres, se espantan cierto día frente a una. El fenomeno parece extraño. ¿Cómo? ¿El más osado, el más impertinente, el más afortu¬ nado, tiembla ante esa mujer? Es parado¬ jal, pero lógico. El hombre que sabe engañar a mil casquivanas sin amarlas es incapaz de conquistar a la única que ama. Cuando se atreve,—si alguna vez lo ensa¬ ya,—se limita a ofrecer su esclavitud in¬ condicional. Es la historia eterna: Don Juan se arroja humildemente a las plantas de doña Inés anhelando la esclavitud de su amor. Huelga decir que cualquier</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1230,421 2271,421 2271,3157 1230,3157" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Manón hace lo mismo con su caballero Des Criones. En todo conquistador y en toda coqueta hay un germen de don Juan o de Manón. Ovidio y Petrarca sabían que el hombre enamorado no es un ser normal. Stendhal lo repitió. Ahora lo enseñan los médicos del espíritu, desde Mauricio de Fleur hasta Gastón Danville. El cerebro repudia las ilusiones: un ce¬ rebro enamorado piensa a través de ellas. Toda ilusión da un proceso anormal, pro¬ ducto de una perturbación que impide asociar debidamente las sensaciones a las ideas. Ver lo negro blanco y lo blanco negro es propio de quien ama. El espectro de la ilusión posee una gama completa. Todo amor poetiza su objeto; poetizar significa revestir de gratas menti¬ ras. Cualquiera niña cree que su novio tiene talento, búen porte, fortuna, virtu¬ des a granel y porvenir risueño, magúer sea zote, cojo, pobre, vicioso y vagabundo. Y todo galán añrmará que su prometida posee el don divino de la gracia, ojos de ebonita o de zafiro, perfil helénico, y labios pálidos por la anemia. No es merester mucha psicología para adivinar que esos juicios son anormales y provienen de una lógica enfermiza: la fa¬ cultad de juzgar está reducida a cero o poco menos. Por ende no se exagera afir¬ mando que los enamorados son enfermos del espíritu mientras dura su amor. Otras perturbaciones más graves se ob¬ servan en ellos, aproximando su amor a la locura: la obsesión y la idea fija, cuyas de¬ finiciones incompletas pueden leerse en los tratados de patología mental. Los enamorados tienen la idea fija de su amor, las sensaciones recibidas por su cere¬ bro se asocian con otras que se refieren a la persona amada. Si ve un hermoso jar¬ dín, sueña un idilio... pastoral; si oye un rumor de alas entre las ramas supone que los pájaros se aman y desearía aletear como ellos; si su manjar sabe a miel, cree tener entre los propios los otros labios y morderlos como ciruelas maduras; si toca</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:55</Created>
+    <LastChange>2026-12-23T20:15:55</LastChange>
+  </Metadata>
+  <Page imageFilename="0022_1909_apr_30_page_10.jpg" imageWidth="1866" imageHeight="2730">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="340,169 409,169 409,207 340,207" />
+      <TextEquiv conf="0.9986">
+        <Unicode>30</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="894,169 1127,169 1127,207 894,207" />
+      <TextEquiv conf="0.9233">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,240 1000,240 1000,459 278,459" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Notas del Extranjero</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="278,459 1000,459 1000,513 278,513" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Madrid, 31 Febrero 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="278,513 1000,513 1000,1392 278,1392" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Para honrar á la hermosa soberanía de Ita¬ Tia y premiar su abnegación, con motivo de los terremotos, se ha hecho aquí, en España, algo excepcional: crear una banda para la Orden de Beneficencia y concedérsela juntamente con la Gran Cruz. Esta Orden fué creada el 7 de Mayo de 1856 por Isabel II para recompensa de servicios extraordinarios prestados con ocasión de calamidades públicas. En 30 de Diciembre dal siguiente año se dispuso que también sir¬ viese para premiar actos heróicos de caridad y servicios eminentes, realizados durante una calamidad permanente ó fortuita. Hasta ahora ha tenido la Orden las tres categorías siguientes: primera clase, gran placa; segunda clase, ve¬ nera que va suspendida de una cinta de seda; á listas blancas y negras, y se lleva pendiente del cuello, y tercera clase, cruz pequeña, que se lleva suspendida de una cinta muy corta y pendiente de un pasador, del ojal de la so¬ lapa izquierda. La insignia consiste en una estrella de oro, con puntas de esmalte blanco, fileteadas de negro, en cuyo centro hay la fi¬ gura de una matrona con dos nifos, y la ins¬ cripción alrededor del grupo "A la Caridad". En el reverso, se lee: "Beneficencia pública. —Isabel II"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="278,1392 1000,1392 1000,1420 278,1420" />
+      <TextEquiv conf="0.6391">
+        <Unicode>Aborgo además de la arma de la Aguilla</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="278,1420 1000,1420 1000,2329 278,2329" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Anora, además de la gran placa, hay la banda blanca y negra, creada como he dicho, para la Reina Elena. Entre otras damas, están conde¬ coradas con la cruz de primera clase la Prin¬ cesa Luisa de Orleáns; D.a Carolina Ulloa y Calderón, Condesa de Campo Giro; la señorita Concepción Manso de Zúñiga, hija de los Con¬ des de Hervás; D.a Cristina Nilson, Condesa viuda de Casa-Miranda; D.a Ana Ponce, D.a Melchora Tobes Andreaga y D.a Alicia Aramis y Mora. Todos convienen en que la heróica Reina de Italia ha venido, por bien firmes méritos, á aumentar esta brillante lista. Y afiaden que no es de estos dís la abnegación de Elena de Montenegro, sunque nunca haya brillado tan esplendorosamente como ahora. En Italia saben los más humildes, mejor que los encumbrados, cuánta ternura y cuánto amor al prójimo al¬ berga el corazón de la jóven soberana. Realmente notable fué la función á benefi¬ cio de la Asociación de la Prensa celebrada ace pocas noches en el teatro Real. Todas as clases sociales estaban allí amplia y bri¬ amente representadas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="marginalia" custom="readingOrder {index:7;} structure {type:marginalia;}">
+      <Coords points="278,2329 1000,2329 1000,2348 278,2348" />
+      <TextEquiv conf="0.5647">
+        <Unicode>46 43</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="278,2348 1000,2348 1000,2473 278,2473" />
+      <TextEquiv conf="0.9563">
+        <Unicode>El rifio recién nacido toma muy bien y su nutre completamente con la Marina Sacteada lestle.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1026,240 1773,240 1773,322 1026,322" />
+      <TextEquiv conf="0.9890">
+        <Unicode>LA HUERFANA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1026,322 1773,322 1773,420 1026,420" />
+      <TextEquiv conf="0.9649">
+        <Unicode>hermoso caer por darte vuelo! Morir por darte vida!..</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="1026,420 1773,420 1773,448 1026,448" />
+      <TextEquiv conf="0.9319">
+        <Unicode>IV.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1026,448 1773,448 1773,1482 1026,1482" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Triunfaron... Un inmenso gentío invade por todas partes las calles Risas y carcajadas de triunfo se oyen. Venció el pueblo contra el enemigo invasor. La bandera victoriosa del pueblo ya estaba izada en el asta, desde cuya altura ondula magestuosa, llenando de júbilo los corazones. Todo era alegría y algazara Y ¿por qué no habían de gozar de la alegría más pura, del gozo más grande, como son la alegría y el gozo del triunfo y de la victoria, si para alcanzarla han expuesto á la muerte sus pro¬ pias vidas? Más la hermosa y gentil Beatriz la excelente maestra de Alfonso triste estaba, porque en aque¬ lla victoria había perdido á aquel á quien amaba con amor de madre. Murió Alfonso, defendiendo heroicamente su Pátria, como le enseñó su her¬ mana Beatriz; sucumbió él, más triunfó su pue¬ blo... Beatriz, huerfaña de madre, sola en el mundo lloraba la muerte de su hermano. Dos sentimientos diametralmente opuestos se posesionase del corazón de Beatriz. Como hermana llora la muerte del hermano querido; pero como patriota alégrase de que el ser á quien amara como una madre ama á su hijo haya sabido sacrificar su vida en defensa de los derechos inalienables de su Pátria, como ella inculcó á el desde niño. Pero, por fin, triunfa en ella el amor pá¬ trio; enjuga sus lágrimas y se asocia de co¬ razón al general alborozo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1026,1482 1773,1482 1773,1534 1026,1534" />
+      <TextEquiv conf="0.9863">
+        <Unicode>DOLORES C. VELARDE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1026,1534 1773,1534 1773,2255 1026,2255" />
+      <TextEquiv conf="0.9910">
+        <Unicode>A las ocho en punto empuñó la batuta el maestro Rabl y la orquesta ejecutó, con sin¬ gular delicadeza y gran riqueza de bellos ma¬ tices, la admirable sinfonía de Egmont La Pareto, Perea, Titta Ruffo, Mansueto, Ver¬ darguer la Barca y Oliver, cantaron pecíecta¬ mente los dos últimos actos de “El Barbero de Sevilla”, obteniendo á cada paso muy rui¬ dosos y entusiastas aplausos. Cantósé después el tercer acto de “Aida” en el que brillaron grandemente la Orduña, la Parti Leliva, Cigada y Vidal. Puso digno remate á la fiesta la úl¬ tima parte del programa; el gran Titta Ruffo cantó, acompañado al piano por el maestro Po¬ lastri, varias canciones italianas, que hicieron desbordar el entusiasmo de los oyentes, Las dijo¬ todas con arte sin rival, y haciendo en ocacio¬ nes derroches inconcebibles de voz. “Marechai¬ ari, Torna á Torrento y Mari Mari.” constitu¬ yeron un verdedaro é inolvidable encanto.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="credit" custom="readingOrder {index:15;} structure {type:credit;}">
+      <Coords points="1026,2255 1773,2255 1773,2293 1026,2293" />
+      <TextEquiv conf="0.9003">
+        <Unicode>SALOMÓ NUNEZ Y TOPETE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1026,2293 1773,2293 1773,2473 1026,2473" />
+      <TextEquiv conf="0.9741">
+        <Unicode>La Harina Lacteada Nestle se conserva en muy buen estado en los paises tro¬ picales, sin necesidad de cuidado alguno.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

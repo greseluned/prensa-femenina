@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:19</Created>
+    <LastChange>2026-12-23T20:49:19</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,151 1215,151 1215,246 154,246" />
+      <TextEquiv conf="0.9553">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1215,151 2305,151 2305,246 1215,246" />
+      <TextEquiv conf="0.9744">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,246 2305,246 2305,526 154,526" />
+      <TextEquiv conf="0.9880">
+        <Unicode>LA MARIPOSA. (DIALOGO CON MIS NIETOS)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="154,526 2305,526 2305,614 154,614" />
+      <TextEquiv conf="0.9822">
+        <Unicode>A mi compañero Profesor Febrillé.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="154,614 1215,614 1215,3333 154,3333" />
+      <TextEquiv conf="0.9977">
+        <Unicode>—ABUELO, dice Pimpín con seriedad apa¬ rente, Chichí mató una mariposa amarilla muy linda i porque le dije que Dios le casti¬ garía, se llevó las manos a la cara. Sin duda el polvo de las alas de la infeliz mari¬ posa penetró en los ojos, i mira de tanto estrujárselos se le han puesto colorados. ¿No es verdad, abuelito, que es castigo que Dios le ha impuesto por haber matado al pobre animalito? —Sin duda. No debe matarse a los ani¬ males cuando su muerte no reporta alguna utilidad. El buei, la vaca, el novillo, el carnero i la cabra (rumiantes bóvidos), son sacrifica¬ dos por el despiadado matarife; el matadero es responsable de mil crímenes que vienen a darnos carne para el cocido, pelo para el abrigo, cuero para el calzado, cola adhesiva i huesos para peines, botones i otros usos. La muerte de esos animales es una triste necesidad excusable por las utilidades que nos reporta. —Dinos abuelito la historia de la maripo¬ sa, así como nos dijiste la de la abeja. —Oigan pues la historia. Es breve; pero algo interesante e instructiva: Un día una mariposa de pintadas alas depositó un huevecillo en una hoja de un rosal. —¿Cómo la gallina blanca? —Sí; luego ajitó sus doradas alas (la ma¬ riposa) i voló alegre a libar el néctar de las flores. Pasaron unos cuantos días i al cabo de ocho el huevecillo sufrió una primera meta¬ morfosis; es decir una transformación con¬ virtiéndose en un gusanito verde que empezó a roer vorazmente la hoja que le sirvió de cuna, haciendo lo mismo con las hojas ve¬ cinas i bebiendo las gotitas de agua que el rocío de la noche depositaba en ellas. Des¬ truyó hojas i retoños i se nutrió hasta que algunos días más tarde sufrió una segunda metamorfosis volviéndose una crisálida; una especie de gorrito de pico suspendido por un hilo fino al perdúnculo de una flor. No se movía i al parecer estaba muerto i sepultado en un ataud brillante. I así pasó</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1215,614 2305,614 2305,3333 1215,3333" />
+      <TextEquiv conf="0.9974">
+        <Unicode>una semana. Un día de buen sol el gorrito-ataud se rasgó en toda su longitud i joh! así como Cristo salió de su sepulcro i ascendió al cie¬ lo, así mismo surgió de la crisálida o ninfa una mariposa. La linda libélula permaneció al sol unos momentos i secas ya i pintadas i brillantes sus cuatro alas, semejando una flor que se confundía con las gayas del jardin voló de una en otra para buscar su primer alimento. Ha terminado, hijos míos, la historia de la mariposa que Chichí mató. —No mataré ninguna más; pero sí procu¬ raré acabar con los lagartos que persiguen a tan lindos animalitos. —Tampoco debes matarlos. ¿Acaso ma¬ tan al cocinero cuando da muerte a las ga¬ llinas? —Pero la gallina es para comer. —Pues la gallina del lagarto es la maripo¬ sa. Hai una cadena; la del crímen: los fuertes atacan a los débiles i desde el hombre has¬ ta el infusorio que se mueve en la gota de agua cada ser se alimenta de los mas inde¬ fensos. I sólo el tigre, la pantera i otros carniceros matan por el placer de que corra la sangre. Procuren ustedes no imitar esas fieras a fin de que el buen Dios los mire con amor. Se me ocurre para concluir deciros algo sobre los insectos: Dos secciones la integran: 1a. Los coleópteros, los ortópteros i los neurópteros. Estos se alimentan de substan¬ cias sólidas; i si dan ustedes a un abejorro pan se lo comerá. 2a. Himenópteros, lepidópteros, (en es¬ ta es la cabeza la mariposa) hemípteros i dípteros. Todos se nutren con substancias líquidas, aún de sangre como el mosquito. RESUMEN: ¿Qué es una mariposa? Es ella alada flor, que de flor en flor volando la vida va derramando con el polen del amor. L. J. BOBEA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

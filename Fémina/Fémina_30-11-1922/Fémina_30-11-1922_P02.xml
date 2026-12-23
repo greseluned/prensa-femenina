@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:07</Created>
+    <LastChange>2026-12-23T20:48:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="211,70 464,70 464,123 211,123" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="2043,70 2241,70 2241,119 2043,119" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="684,172 1745,172 1745,274 684,274" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Piedra Ardida.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="875,365 1579,365 1579,421 875,421" />
+      <TextEquiv conf="0.9838">
+        <Unicode>CUENTO RUMANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="907,463 1559,463 1559,509 907,509" />
+      <TextEquiv conf="0.9958">
+        <Unicode>POR CARMEN SILVA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="169,554 1212,554 1212,3164 169,3164" />
+      <TextEquiv conf="0.9976">
+        <Unicode>La bella Pauna era altiva, muy altiva. No en vano tenía ojos obscuros, cejas retin¬ tas, y nariz de aguila. Su boca era grano de oro airosamente dibujada, y cuando ha¬ blaba o reía se veía en ella dos filas de dientes deslumbrantes. Sus trenzas negras la ceñían la frente a modo de corona, y muchos la llamaban en tono de chanza Peri de Imparás (hija de emperador), por su alta estatura, por su gallardo y majestuoso andar, y por la elegante cabeza siempre erguida, como si llevara encima de ella alguna cosa. Sin embargo, no era tan altiva como para no volver la cara cuando pasaba Tannas; ni como para no prestarle oídos cuando él la hablaba mientras danzaba el hora. Pero iguay si alguien se atrevía a darle bromas por ello! Inflamábanse sus mejillas, y una hiriente respuesta castigaba al imperti¬ nente. Tannas era muy envidiado por los otros mancebos, y lo fue mucho mas cuando se supo como cosa cierta que estaba compro¬ metido con la altiva joven. Mas sucedió por entonces que invadiese el país enemigo, y Tannas tuvo que mar¬ char hacia el Danubio con el ejército. Pau¬ na tragó sus lágrimas delante de los extra¬ ños, pero ninguno de ellos se atrevió a pre¬ guntarle si no las derramaba en secreto. Supo procurarse el modo de ser una de las primeras que recibiera en la aldea no¬ ticias del ejército, y cuando le llegaron las de las primeras batallas, le fue preciso re¬ costarse junto a la cruz de piedra que hay a la entrada de la aldea jtan desfallecida se sintió, ella, la altiva, la fuerte Pauna! Desde entonces no le fue posible pegar los ojos por las noches, y muy a menudo tenía que dejar encendida la lámpara, pa¬ ra no ver el espantoso fantasma de Tanuas cubierto de heridas, moribundo o muerto. En una obscurísima noche, la joven, ves¬ tida aún, hallábase sentada en el borde de su lecho, ignorando que afuera rondaba su casa, sigilosamente un hombre. Eignora¬ ba también cuan linda estaba, con las ma¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1244,551 2296,551 2296,3171 1244,3171" />
+      <TextEquiv conf="0.9949">
+        <Unicode>nos entrelazadas sobre sus rodillas y sus ojazos negros, abiertos y vagamente fijas en el vacío. De pronto se oyó un golpe en la venta¬ na: la moza saltó del lecho reprimiendo un grito, y se asomó a la ventana tratando de penetrar la obseuridad con su mirada. Parecióle ver a Tannas, y en el mismo instante oyó una voz que la llamaba que¬ damente y con cariño: —Pauna. querida Pauna, sal, ven, no temas, soy yo, Tannas. Pauna tenía ya la mano en el pestillo de la puerta, y apenas salió afuera sintió un brazo que la rodeó con ternura. Pero ella alejó el brazo que la estrecha¬ ba, y dijo: ¿Eres tú, de veras? ¿Nadie pretende bur¬ larse de mí? —Aquí tienes, Pauna, tu anillito, y aquí colgada a mi cuello la medalla. No he po¬ dido resistir mas al deseo de verte, y he venido a cerciorarme de si eras constante. —Y, ¿quién te ha licenciado del ejército? —¿A mí?.... Nadie. —¡Nadie! ¿Y estás aquí? Entonces, aca¬ bó ya la guerra? —Oh, nó; hay guerra todavía, pero yo me he escapado furtivamente, joh, Pauna!, porque te amo. —¿Porque me amas? — dijo ella con una áspera y breve carcajada. — ¿Entónces tú crees que pueda gustarme tener por prome¬ tido un desertor? ¡Vete! —¡Pero Pauna! ¿Este es tu amor? ¡Me mandas a la muerte, a la perdición! —Ve donde quieras, mas oye lo que te digo: no seré nunca tu esposa, porque no puedo aceptar por marido un hombre que desprecio. —¡Tú amas a otro! —No, Tannas. sólo a tí amo, y he pasado por tí muchas noches en vela; pero nunca me imaginé que amaba a un hombre co¬ barde. Y Pauna escondió el rostro entre las manos y lloró. —¡Y yo que pensaba que me recibirías</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

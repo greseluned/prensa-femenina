@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:14</Created>
+    <LastChange>2026-12-23T20:22:14</LastChange>
+  </Metadata>
+  <Page imageFilename="0078_1910_feb_8_page1.jpg" imageWidth="4167" imageHeight="5980">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="833,311 3196,311 3196,419 833,419" />
+      <TextEquiv conf="0.9892">
+        <Unicode>REGISTRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="425,490 725,490 725,586 425,586" />
+      <TextEquiv conf="0.9474">
+        <Unicode>Año I.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1208,460 2892,460 2892,586 1208,586" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Manila, I. F., Martes 8 de Febrero de 1910</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="3259,454 3650,454 3650,556 3259,556" />
+      <TextEquiv conf="0.9850">
+        <Unicode>Núm. 41.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1658,1830 3617,1830 3617,2213 1658,2213" />
+      <TextEquiv conf="0.9554">
+        <Unicode>REVISTA SEMANAL IUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2113,2470 3500,2470 3500,2553 2113,2553" />
+      <TextEquiv conf="0.9845">
+        <Unicode>POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2146,2882 3479,2882 3479,4981 2146,4981" />
+      <TextEquiv conf="0.9889">
+        <Unicode>La mujer del siglo presente no concluye de persuadire que el son bastantes las cualidades todas de una belleza perfecta, el pudor de una niña, la dignidad de una mujer; hoy es preciso unir a este contir¬ gente el de la instrucción, pues parte de la culpa en esas tristes asin ilaciones don¬ de el honore busca algun recreo, por el que no halla en su casa, le corresponde á ella; y elocuente testimonio son esas fami¬ lias cuyos varones apenas si conocen otras diversiones que los de su casa; donde la mujer siempre halla medios en su gracia é instrucción de bacer deleitable la estan¬ cia del marido é hijos en su propia habi¬ tación, sin buscar por otras partes sensa¬ ciones fuertes que marchitan hasta los más puros afectos y rompen los lazos más sa¬ grados. Buhay nñ isang bayan ang babaeng ma¬ talino. Pagsikapan natin ang ating mña kula¬ bong isip ay masinagan nñ maningning na ilaw nñ karunungan, pagka t kung ta¬ yo y mananatili sa kamangmangan ang ating mña anák ay gayon din ang kalula¬ basan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="333,718 1917,718 1917,5741 333,5741" />
+    </ImageRegion>
+  </Page>
+</PcGts>

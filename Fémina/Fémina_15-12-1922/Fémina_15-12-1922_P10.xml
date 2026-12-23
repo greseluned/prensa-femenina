@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="126,63 1202,63 1202,158 126,158" />
+      <TextEquiv conf="0.9841">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1202,63 2392,63 2392,158 1202,158" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="126,158 1202,158 1202,438 126,438" />
+      <TextEquiv conf="0.8292">
+        <Unicode>Por el Mus</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="126,438 1202,438 1202,3245 126,3245" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Homenage al talento.—FEMINA se complace en pu¬ blicar el retrato de la señorita Mercedes A. Heu¬ reaux. Bien merece dicha señorita esa distinción de nuestra parte, por la constante dedicación laboriosa con que obtuvo su Grado de Doctora en Medicina, constituyéndose inmediatamente a un servicio que llena fines tan beneficiosos! La consideramos una de las verdaderas glorias dominicanas. En la farmacia “Normal” del galante Pedro Pérez, perfumes has de encontrar y miles drogas si quieres. Y en Farmacia “Miramar” prepara Virgilio Diaz Alcoholado Malaguetol que según dice Lucía, quita las manchas de sol. Agradecidas.—Lo estamos al apreciado colega “El Esfuerzo”, de Barahona, por los elocuentes y galantes frases de aliento que nos dedica en su edición de 25 de Noviembre pasado. Gracias, gracias, colega, Sabe Ud. Doctor, que Mister Barnett está gravemente enfermo? —Siii iqué tiene? —Pues, una enfermedad que le llaman satura¬ ción. —Oh! ÿY cómo la contrajo? —Fácilmente: metido entre MELAZA, MIEL de CAÑA, MIEL DE ABEJAS y tanto AZU¬ CAR, se ha saturado! —Lévele esta receta: mil gramos de IMPORTACION cuatro mil de EXPORTACION curan la saturación. Sensible fallecimiento.—El día 10 de este mes dejó de existir en la ciudad Capital el Dr. Manuel Arturo Machado, lumbrera insigne de la oratoria, del foro y de las letras. Deploramos la prematura muerte del distin¬ guido hombre de letras y nos asociamos al justì simo dolor de sus deudos. Si te consume la fiebre y deseas una receta. tomarás “Esanofele” que vende Amadeo Barletta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1202,544 2293,544 2293,3245 1202,3245" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Nuevos canges.—Hemos recibido “El Tribuno” y “El Radical” de la Capital, “La Tribuna” de Santiago y “El Buitre” de La Vega. Con gusto dejamos establecido el cange. En la botica “Esperanza” de la ciudad Capital, de todo para curar; Perfumes, polvos, bonanza. Folleto Comercial.—Hemos recibido una Memoria que la Junta Directiva de la Cámara de Comercio presenta a la Asamblea General de Asociados, exponente de su ejercicio en los años 1921-22. Agradecemos el envío de este importante fo¬ lleto, heraldo de la labor comercial-agrícola-in dustrial. Decidme, qué ha recibido doña América de Faxas? organdíes, sedas, gasas y sombreros; gran surtido! Señora de Sánchez.—En días pasados tuvimos el gus¬ to de saludar a la muy culta y gentil dama Amé¬ rica C. de Sánchez, digna esposa del estimado caballero Don Eladio Sánchez, actual Secretario de Hacienda y Comercio. La Señora de Sánchez vino a luscear a su gra¬ ciosa niña Corín, por cuyo motivo fué corta su estada entre nosotros. Café Nadal! qué sabrosos dulces y helados allí! refrescos, licores, y chocolates deliciosos. Específico Zendejas que la sangre bien depuras a quién, dime, tu no curas? a mozos, viejos y viejas. Regreso.—Felizmente ha regresado de la Capital nuestra Redactora Canino, después de dejar a su Sra. madre completamente restablecida. Nos alegramos. Damas, si quereis pasar ratos amenos y bien aprovechados, en la librería de Don Daniel Gon¬ zález encontrareis estas magníficas obras, apro¬ pósito para vuestro sexo; “Una celebridad desconocida” Concepción A¬ renal. “Un Femenismo Aceptable”, “Amor de Madre”, “Marieta”, “Cartas de Mujeres”, Be¬ navente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

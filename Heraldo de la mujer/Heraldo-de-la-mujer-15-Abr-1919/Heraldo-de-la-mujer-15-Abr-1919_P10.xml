@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:33</Created>
+    <LastChange>2026-12-23T21:00:33</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="255,428 290,428 290,470 255,470" />
+      <TextEquiv conf="0.9996">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="858,428 1356,428 1356,470 858,470" />
+      <TextEquiv conf="0.9146">
+        <Unicode>[HERALDO DE LA MUJER]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="345,558 1889,558 1889,691 345,691" />
+      <TextEquiv conf="0.9885">
+        <Unicode>THE WOMAN'S HERALD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="345,691 1889,691 1889,842 345,842" />
+      <TextEquiv conf="0.9817">
+        <Unicode>EDITOR:-GERALDINE MAUD FROSCHER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="320,849 1901,849 1901,916 320,916" />
+      <TextEquiv conf="0.9792">
+        <Unicode>FOR WOMEN -- AMONG WOMEN -- BY WOMEN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="625,1551 1616,1551 1616,1603 625,1603" />
+      <TextEquiv conf="0.9986">
+        <Unicode>The Y. W. C. A. gives practical lessons in Americanization to foreign Women.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="196,1628 724,1628 724,1712 196,1712" />
+      <TextEquiv conf="0.9885">
+        <Unicode>IN THE UNITED STATES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="191,1761 1101,1761 1101,2940 191,2940" />
+      <TextEquiv conf="0.9965">
+        <Unicode>A league of women voters to speed the final enfranchisement of the women of the United Sta¬ tes and to remove all legal discriminations against women, is the big issue of the 50th. Annual Con¬ vention of the "National American Women Suffra¬ ge Association" held in St. Louis at the "Statler Hotel", March 24th to 29th, inclusive. In 1869 Wyoming led all the world in granting full suffrage to women. The convention comme¬ morates the 50th anniversary of the event. In 1869 the "National Suffrage Association" and "The American Suffrage Association" were formed - to be merged in 1890 into the "National American Women Suffrage Association." For 50 years the Association has held annual conventions, making no pause in its educational work. The 1919 convention reviews the long years of struggle and commemorates the many victo¬ ries won. As the most fitting memorial to the half cen¬ tury of campaings the "National American Suffra¬ ge Association" invites the women voters of the country to send delegates to a Woman Voter's Conference, out of which, emerges, a new Natio¬ nal Voter's League.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1274,1628 2048,1628 2048,1712 1274,1712" />
+      <TextEquiv conf="0.9866">
+        <Unicode>INTERNACIONAL WOMAN SUFFRAGE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1148,1761 2053,1761 2053,2792 1148,2792" />
+      <TextEquiv conf="0.9982">
+        <Unicode>On Feb. 13 th. the International Woman's Conference held in Berne, Switzerland adopted resolutions demanding the equal political rights of the women of all nations. Three delegates are to be sent the latter part of March to the Peace Conference to submit the views of the Conference to President Wilson, Pre¬ mier Clemenceau, Baron Sonnino. On the same day, the Inter-Allied Suffrage Congress meeting in Paris adopted a resolution proposed by Mrs. Juliet Barrett Rublee of the United States and seconded by Mrs. W. G. Faw¬ cett of England declaring than the coming peace should be a people's peace which it cannot be if women are not consulted. A delegation called on members of the Peace Conference who promised their support in securing the adoption of the recommendation that the Lea¬ gue of Nations consider the international status of of women and children. By this it woul seem that woman's suffrage is passing the epoch of a national issue and becoming an International issue.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="credit" custom="readingOrder {index:10;} structure {type:credit;}">
+      <Coords points="1148,2792 2053,2792 2053,2940 1148,2940" />
+      <TextEquiv conf="0.9506">
+        <Unicode>¿Quiere Ud. subscribirse a “Heraldo de la Mujers? Si no quiere devuélvalo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1051,3112 1438,3112 1438,3161 1051,3161" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:58</Created>
+    <LastChange>2026-12-23T21:29:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="967,477 1383,477 1383,523 967,523" />
+      <TextEquiv conf="0.9775">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1996,477 2043,477 2043,523 1996,523" />
+      <TextEquiv conf="0.9993">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="283,547 2065,547 2065,702 283,702" />
+      <TextEquiv conf="0.9789">
+        <Unicode>Gramática Castellana "Janer"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="283,702 1155,702 1155,2947 283,2947" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Con una cariñosa dedicatoria, hemos recibido este valioso libro de don Felipe Janer. Además de darle las gracias por el obsequio, le felicitamos efusivamente, porque al fin ha escri¬ to una gramática verdaderamente española. Hasta ahora nuestras gramáticas en uso, eran una jerga, y así andaba el castellano en nuestras escuelas. Sólo en la Universidad se estudiaba bien el castellano. Se encuentra en este libro, un estudio concien¬ zudo del idioma, tendiendo a depurarlo, tanto de los barbarismos resultantes de las frases españolas mal usadas por las personas de escasa cultura, co¬ mo de los mil anglicismos que nos ha traído el nuevo idioma, los cuales parece tomarán carta de naturaleza en nuestro lenguaje. Pero estudiando esta gramática, conoceremos el castizo español, que ninguna persona mediana¬ mente culta debe ignorar. Aunque creemos que hay galicismos, latinis¬ mos y anglicismos, que por derecho propio están hoy enriqueciendo nuestro idioma, por ser a veces la representación gráfica más completa de una idea. Por eso los usamos a diario y no dejan de dar un sello original a nuestro lenguaje antillano, her¬ moseándolo y haciéndolo más expresivo. Nosotros que nos dedicamos a escribir para el público, no tenemos inconveniente en usar las palabras debut, suceptible, accidentado, reporter, record, y otras que matizan hoy nuestro lenguaje, dándole cierta gracia característica, sin pretender hacerlo pasar por castizo; y cuidando de acentuar¬ lo conforme nuestras reglas, para que no disuene la pronunciación. Si fuéramos a usar el clásico lenguaje caste¬ llano en nuestros escritos, resultarían pesados y con cierto sabor arcaico. Así nos parecen hoy los versos y escritos de los autores clásicos. También tenemos muchos provincialismos que creemos no están mal usados: por aquello de que el uso constante. siempre que no choque con los principios esenciales del idioma, puede dar carta de naturaleza a algunas palabras, como guingambó o molondrón, tayote y tantas otras mencs ásperas y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1215,772 2087,772 2087,2936 1215,2936" />
+      <TextEquiv conf="0.9952">
+        <Unicode>más modernas que quimbombó y chayote, cuyo orí¬ gen parece africano. En el mismo caso está puertorriqueño, adjuntar y otras palabras que usamos con bastante propie¬ dad, sin que haya una razón para que el diccio¬ nario de la Academia deje de mencionarlas. Qui¬ zás si obedece eso a un olvido. El señor Janer ha tenido el buen criterio de desterrar las cláusulas inglesas, que no expresan sentido completo, faltando a la etimología de la palabra cláusula, que viene de cláudére que quie¬ re decir cerrar y eompletar. Hace tiempo que se estudiaba la cláusula en nuestras escuelas en in¬ glós, al enseñar español. iSe ven tantas anoma¬ lias en Puerto Rico! Es una lástima que el señor Janer no haya tenido también independencia bastante para corre¬ gir los errores de la Academia, a la que sigue paso a paso. Nos consta, que aunque conoce esos errores, no se ha atrevidoa enmendarle la plana a la docta Corporación. Pero nosotros creemos que en esta tierra ame¬ ricana, tenemos derecho a hacer innovaciones que no perjudiquen a lo esencial del idioma, siempre que esas alteraciones estén acordes con el sentido común. Se ve que la Academia, aunque lentamente, va rectificando sus errores. La última edición trae separado racionalmente el pretérito perfecto. Sus tres formas, tienen tan distintas significaciones y usos, que hace 30 años, los usábamos nosotros separadamente. Ya quitará algún día el artículo, palabra inne¬ cesaria, que nada articula, y que por usarse siem¬ pre agregada al nombre, es un verdadero adjetivo determinante. Sobre todo el lo neutro cécomo puede ser artí¬ culo jamás, si no tiene nuestro idioma nombres neutros, y el oficio del artículo es determinar o se¬ ñalar al nombre substantivo común? El que llamamos articulo lo es un pronombre indefinido que se pone en lugar de nombres, ac¬ ciones, o conjunto de ellas: como lo bueno, lo suyo. Las cosas buenas, los bienes suyos, etc. Vemos que adopta el calificativo determinante que nosotros habiamos adoptado desde el año r884, para los artículos el y la. También vemos que como la Gramática, ha</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1026,3105 1463,3105 1463,3157 1026,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

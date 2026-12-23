@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:58:06</Created>
+    <LastChange>2026-12-23T20:58:06</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="248,438 2020,438 2020,509 248,509" />
+      <TextEquiv conf="0.9696">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="372,631 1884,631 1884,824 372,824" />
+      <TextEquiv conf="0.9620">
+        <Unicode>PARIS BAZAR P. GIUSTI &amp; CO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="446,1368 843,1368 843,1421 446,1421" />
+      <TextEquiv conf="0.9697">
+        <Unicode>ALLEN ST. 27</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1339,1368 1822,1368 1822,1421 1339,1421" />
+      <TextEquiv conf="0.9739">
+        <Unicode>SAN JUAN, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="397,1438 1872,1438 1872,1736 397,1736" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Constantemente recibimos las últimas novedades en TRAJES, FALDAS, KIMONAS, BLUSAS, CORSETS, BATAS Y SOMBREROS. De los últimos estilos y modelos de gran fantasía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="483,1772 1797,1772 1797,2087 483,2087" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Camisas de Hilo Españolas Bordadas y cosidas a mano. En ropa interior tenemos un buen surtido. Especialidad en</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="359,2105 1896,2105 1896,2192 359,2192" />
+      <TextEquiv conf="0.9920">
+        <Unicode>Gran Variedad en Objetos para Regalos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="310,2298 1054,2298 1054,2438 310,2438" />
+      <TextEquiv conf="0.9851">
+        <Unicode>Pianos y Autopianos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="248,2473 1116,2473 1116,2859 248,2859" />
+      <TextEquiv conf="0.9945">
+        <Unicode>DOS MIL INSTRUMENTOS vendidos en veinte años de representación aseguran el Cham¬ peonato en Puerto Rico de la acreditada marca Kholer &amp; Kampbell, de fama mundial. Acabo de recibir 15 instrumentos y uno de ellos puede ser suyo. Dirijase a T. AGUILAR, Luna 61, San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1227,2298 2020,2298 2020,2438 1227,2438" />
+      <TextEquiv conf="0.9808">
+        <Unicode>TIPOGRAFIA "VICTORIA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1140,2438 2033,2438 2033,2859 1140,2859" />
+      <TextEquiv conf="0.9741">
+        <Unicode>Impresos a varias tintas es nues¬ tra especialidad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1054,3070 1438,3070 1438,3140 1054,3140" />
+      <TextEquiv conf="0.9836">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

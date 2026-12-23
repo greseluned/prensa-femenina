@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:53</Created>
+    <LastChange>2026-12-23T20:54:53</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="243,88 1691,88 1691,168 243,168" />
+      <TextEquiv conf="0.9562">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1691,88 2335,88 2335,168 1691,168" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1691,168 2335,168 2335,368 1691,368" />
+      <TextEquiv conf="0.9715">
+        <Unicode>Acuarela Puertorriqueña FLOR DALIZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1691,368 2335,368 2335,3157 1691,3157" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Se publicaba en Caguas “La Democracia,” y esta¬ ba hecho cargo de la di¬ rección de tan importan¬ te diario el notable perio¬ dista y literato Mariano Abril. Un día llegó a la re¬ dacción un artículo lite¬ rario escrito por una ma¬ no de mujer acompañado de una carta en donde la autora residente en Pon¬ ce le decía al director quesi lo consideraba bue¬ no le diera publicidad y si no merecía su aproba¬ ción lo echase en el cesto del olvido. El artículo se publicó con unas iniciales. Pasaron unos dias y la autora escribió dando las gracias y enviando otro artículo de exquisito gus¬ to. A igual que el pri¬ mero no traía firma y hubo necesidad de po¬ nerle en la redacción las mismas iniciales que se habían adoptado para el primero. Nuevos artículos y nue¬ vos inconvenientes para darles nombre de padre. En este estado de cosas Abril le escribió a la no¬ vel escritora que lo era la Srta. Josefina Moll, suplicándole que en vis¬ ta de que no quería que sus trabajos fuesen auto¬ rizados con su firma por lo menos adoptase un nombre de batalla que la diera a conocer en el campo literario. Ella se excusó fundán¬ dose en que no se le ocu¬ rría ninguno y autorizan¬ do a Abril para que le diese el pseudónimo que</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:photograph;}">
+      <Coords points="342,344 1616,344 1616,2266 342,2266" />
+    </ImageRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="342,2266 1616,2266 1616,2596 342,2596" />
+      <TextEquiv conf="0.9914">
+        <Unicode>SRTA. GENARINA POLANCO, De los cármenes de la Ciudad Primada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="342,2596 1616,2596 1616,2666 342,2666" />
+      <TextEquiv conf="0.9536">
+        <Unicode>LAGO AZULADO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="342,2666 1616,2666 1616,3157 342,3157" />
+      <TextEquiv conf="0.9682">
+        <Unicode>Para l'emina, revista de missimpat arena blanca-gris de los alro dores del lago, permitía las ca cias del cisne de figura escultu que a veces seducido por su lleza, parecía agonizar, desp de tanto amor... con esa com fiera fiel del lago siempre azu do....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

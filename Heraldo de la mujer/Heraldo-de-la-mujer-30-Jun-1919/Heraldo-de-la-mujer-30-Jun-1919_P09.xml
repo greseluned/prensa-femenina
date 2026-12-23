@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:32</Created>
+    <LastChange>2026-12-23T21:02:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="367,519 868,519 868,561 367,561" />
+      <TextEquiv conf="0.9888">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1934,484 1996,484 1996,554 1934,554" />
+      <TextEquiv conf="0.9972">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="367,596 1165,596 1165,667 367,667" />
+      <TextEquiv conf="0.9903">
+        <Unicode>PRIMER AMOR DE CHOPIN.—(Conclusión)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="367,667 1165,667 1165,912 367,912" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Ya muerto el ideal de su alma, conocido lo que podía esperar aún de sus mejores amigos, una honda amargura fué cubriendo el corazón de Chopin, y herméticamente cerrado a toda confidencia, e incapaz, por orgullo nativo, de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1185,614 1996,614 1996,895 1185,895" />
+      <TextEquiv conf="0.9957">
+        <Unicode>buscar alivio en una queja, brotaron sobre el pentagrama esas composiciones que por plas¬ mar el dolor de la humanidad, cuyas ilusiones han sido prematuramente tronchadas, se han impuesto y se imponen aún a todos los tempera¬ mentos de verdadera sensibilidad artística.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="714,965 1624,965 1624,1035 714,1035" />
+      <TextEquiv conf="0.9875">
+        <Unicode>LOS CERTAMENES DEL ATENEO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="367,1052 1165,1052 1165,2894 367,2894" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Son los certámenes de nuestro primer Centro literario, o por mejor decir, de nuestro único centro literario, la nota reveladora de que aquí también existe un pueblo que aspira a algo más que a satisfacer los fines prosaicos de la vida. Aquí tenemos poetas de más o menos feliz inspiración; pero ¡por qué tenemos solo poetas? ¡Por qué no hemos de tener novelistas, filóso¬ fos, hombres de ciencia? Es propio de los Ateneos, me diréis, estimular sólo a los poetas. Y bien, la fundación de los Ateneos data de muchos años, y vemos hoy que todo evoluciona y se transforma. Y no teniendo ni pudiendo te¬ ner nosotros por ahora, Academia de Ciencias, ¡Por qué no transformamos nuestro único cen¬ tro cultural de modo que extienda la protección o estímulo a todas las ramas del saber humano? ¡Perdería algo con eso? De ningún modo, ganaría en prestigio y cele¬ bridad, y ayudaría de un modo más eficaz a la cultura patria. Me diréis, “sería perder el tiempo; pues aquí sólo se le da culto a la poesía”, como sucede en los pueblos niños. ¡Y por qué sucede ésto? Porque sólo a la poe¬ sía se estimula; porque cuando se ha hecho al¬ gún ensayo sobre el cuento y la novela, se ha pretendido que se presenten obras perfectas. Los Galdós, las Pardo Bazán y los Zola no se improvisan: son productos del desarrollo lento y propicio de un medio ambiente que los impul¬ sa. ¡Acaso son nuestros poetas premiados otros Víctor Hugo, otros Quintana o Amado Nervo? Muy lejos de eso: son astros que empiezan brillando en nuestro pequeño cielo, y...quizás al guno llegue al cenit. Pues seamos algo indulgentes con los demás géneros literarios, en vista de la necesidad que tenemos de su desarrollo, para poder llamarnos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1185,1052 1996,1052 1996,2894 1185,2894" />
+      <TextEquiv conf="0.9974">
+        <Unicode>pueblo civilizado; y poco a poco, veremos como surge la Novela Puertorriqueña, con toda la es¬ pléndida lozanía de nuestra previlegiada natu¬ raleza. Y surgirá también el estudio de nuestra Flo¬ ra, de nuestro Cielo, de nuestro Suelo tan lleno de riquezas ignoradas e inexplotadas. Nunca hemos podido comprender por qué la novela, ese género literario no menos bello que los otros, y quizás uno de los más útiles y tras¬ cendentales para corregir vicios y propender a la mayor cultura de los pueblos, es mirado entre nuestros hombres de letras con tan marca¬ do desden, cuando es en las naciones que van a la cabeza de la civilización donde la novela ha adquirido esa indiscutible preponderancia que goza en la actualidad en todas partes, menos en Puerto Rico. ¿Cuál será la causa de este fenómeno? ¿Indicará esto que la literatura regional aún está envuelta en los azules sneños de la infan¬ cia? Aquí se admira a los poetas, y se desdeña a los novelistas. Y ¿qué es el novelista sinó un poeta que ex¬ presa en estilo más llano es cierto, pero tam¬ bién más verdadero y no menos bello, lo que el poeta canta en sus estrofas? La Poesía es el traje de corte, el traje regio de la Belleza. Pero la prosa en la novela, es el traje airoso y elegante con que la Belleza y la Verdad se visten para penetrar en el corazón de las socie¬ dades modernas; y llevar lo mismo al palacio que al tugurio, las grandes ideas, y los intrin¬ cados problemas que persigue la humanidad, en pos de su perfeccionamiento necesario e ine¬ ludible. También es misión de la novela levantar pú¬ dicamente la punta del velo que cubre las mi¬ serias humanas y señalar las llagas sociales, pa¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1036,3105 1448,3105 1448,3161 1036,3161" />
+    </ImageRegion>
+  </Page>
+</PcGts>

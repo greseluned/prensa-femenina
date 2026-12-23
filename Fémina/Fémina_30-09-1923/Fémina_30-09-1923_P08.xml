@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="278,133 1311,133 1311,225 278,225" />
+      <TextEquiv conf="0.9864">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1311,133 2303,133 2303,225 1311,225" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,225 2303,225 2303,382 278,382" />
+      <TextEquiv conf="0.9873">
+        <Unicode>NECESIDAD DE CLUBS UNIVERSITARIOS ETC...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="278,382 2303,382 2303,467 278,467" />
+      <TextEquiv conf="0.9955">
+        <Unicode>(Continuación de la 1a. página.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="278,467 1311,467 1311,3178 278,3178" />
+      <TextEquiv conf="0.9978">
+        <Unicode>no nos guíe la pasión o el amor propio. No podemos negar que hay personas re¬ fractarias a todo adelanto; citaremos un caso: Una señora que figuraba entre lo me¬ jor de una población, al hacer el relato de las visitas hechas a sus amigas, se expresa¬ ba siempre en términos idénticos, como lo puede hacer un fonógrafo: “Llegué, toqué, tan tan. Me respondieron: ¿quién es? Les contesté—Yo soy.." Hago punto omiso del resto del diálogo entre esta persona y las de la familia visitada por su trivialidad. Esta dama, durante muchos años, había repetido las mismas frases, en el mismo orden y con la misma prolijidad en cada vez. Si aún vive, puede asegurarse que no las ha alterado. Ademanes, maneras, tra¬ je, gustos, ideas, simpatías y antipatías, todo estaba estereotipado en ella. Era re¬ fractaria por instinto a todo cambio. Si se le hubiese pedido una opinión acerca del proyecto de organizar un club destinado a la educación de las señoras, lo hubiera consi¬ derado como una cosa supérflua. Es más, si lo huciese visto funcionando, hubiera pro¬ testado y jurado que era impropio asistir a esas reuniones que, según su criterio, sólo serviría para malgastar el tiempo, perturbar los espíritus y fomentar la pedantería. Hay que convenir en que el profundo saber, la gran elocuencia, la finura y elegan¬ cia en el estilo no están al alcance de todo el mundo. No pedimos tanto; pero la no¬ ble intención, el esfuerzo, la decencia, la corrección, la sencillez y la sinceridad no están vedados a nadie. Estas cualidades, si no se poseen, seguramente que pueden cultivarse. II Debemos cultivar con preferencia la más bella de las virtudes: el amor a la verdad. La falsedad forma una gruesa costra, perdón por el símil, pero con el tiempo la verdad la rompe y se filtra a través de ella. ¿Qué mérito puede tener el ocuparse de embustes y chismografía cuando la vida es tan corta que apenas alcanza para tratar de todas sus realidades? Hay que convertirse en escultor de cosas reales, racionales y bellas, y no perder el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1311,467 2353,467 2353,3185 1311,3185" />
+      <TextEquiv conf="0.9989">
+        <Unicode>tiempo en asuntos baladíes o malsanos. Al aspirar el aire de la vida activa, debe con¬ quistarse el mérito de juzgarse y conocerse a sí mismo, subyugando la divagación, la vacilación y el desaliento. No hacen falta en un club universitario las que tengan la ambición de brillar únicamen¬ te; ni tampoco las que pretendan mantener las puertas cerradas para el vulgo, trasfor¬ mándolo en una escuela esotérica. Al con¬ trario, la música de las ideas debe ser el patrimonio de los espíritus obliterados por la ignorancia. El deseo de saber hermana a todos los seres humanos. Un club destinado al estudio, que abra hospitalariamente sus puertas a las más ig¬ norantes, representaría en su más alto gra¬ do, el sincero sentimiento de la caridad. Este no es un problema insoluble. Todo se reduce a la selección de programas adecua¬ dos a cada tipo intelectual, los que deberán ser bastante amplios y variados para ajus¬ tarse a todos los gustos, caprichos e inclina¬ ciones. Si éstos saben conservar vivo el interés harán imperecedera la existencia de la sociedad. Indudablemente que es satisfactorio enri¬ quecer nuestra imaginación y disciplinar nuestro espíritu. Mas, si tenemos el dere¬ cho de aspirar a nuestro perfeccionamiento, estamos en el deber de hacer efectivas estas aspiraciones en bien de los demás. Una sociedad organizada bien realizará estos ideales, podemos asegurarlo. No hay que sentarse a esperar a que la oportunidad llegue; hay que estimular las voluntades, unirse para formar un ambiente propicio que proporcione el punto de partida inicial, y que justifique al fin los nobles es¬ fuerzos empeñados. En resumen: los cimientos de toda socie¬ dad o club de señoras deberán ser la mutua y sincera simpatía, la benevolencia, el ver¬ dadero deseo de ayudarse mutuamente, y el amor por el adelanto y mejoras sociales. Estos principios nacidos de un verdadero sentimiento cristiano, han facilitado el cami¬ no a la mujer norteamericana, para obtener éxito en sus grandes organizaciones, que ya se extienden por todas las partes del mundo. Nos faltaba agregar que la disciplina y el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

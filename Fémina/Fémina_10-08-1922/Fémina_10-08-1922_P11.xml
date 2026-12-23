@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="293,239 2169,239 2169,789 293,789" />
+      <TextEquiv conf="0.9790">
+        <Unicode>Fémina Revista Calante y de Intereses Generales.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="887,1929 1567,1929 1567,2406 887,2406" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Embellece nuestra humilde publicación ostentando su mís¬ tica hermosura, como ánfora de perfumes sagrados, de amor y de pureza la inmaculada ima¬ jen de Nuestra Señora de Al¬ tagracia, coronada reciente¬ mente en la Ciudad Capital.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="682,2940 1780,2940 1780,3017 682,3017" />
+      <TextEquiv conf="0.9833">
+        <Unicode>SAN PEDRO DE MACORIS, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="1011,1186 1453,1186 1453,1842 1011,1842" />
+    </ImageRegion>
+  </Page>
+</PcGts>

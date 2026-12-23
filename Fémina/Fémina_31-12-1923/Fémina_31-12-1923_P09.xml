@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,0 2355,0 2355,246 149,246" />
+      <TextEquiv conf="0.9399">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="149,246 2355,246 2355,281 149,281" />
+      <TextEquiv conf="0.8781">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1542,817 1993,817 1993,954 1542,954" />
+      <TextEquiv conf="0.9880">
+        <Unicode>YOLANDA HAZA DEL CASTILLO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1549,1073 1993,1073 1993,1410 1549,1410" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Pimpollito mimado de los esposos Don Luis F. Haza y Dona Rita Indiana del Castillo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="927,2014 1787,2014 1787,2164 927,2164" />
+      <TextEquiv conf="0.9903">
+        <Unicode>Ella es un manojito de Espigas, de la era celeste... a Yolanda de Haza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="935,2207 1777,2207 1777,3003 935,3003" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Parece que unas manos prodijiosas, en un impulso místico y genial, la formaron con pétalos de rosas de la inmensa pradera sideral. Y es que tiene en la albura de su frente y en toda su apariencia de querube, la misma santa castidad sonriente que de su almita hasta lo eténo sube. Manojito de espigas luminosas, hecho como por artes milagrosas en la huerta magnífica de Dios, Antes que lleguen al hogar bendito, con tu carga de luz del Infinito, tú ahuyentarás las sombras del dolor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="935,3003 1777,3003 1777,3094 935,3094" />
+      <TextEquiv conf="0.9753">
+        <Unicode>Feo Richiez Noble.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="date" custom="readingOrder {index:7;} structure {type:date;}">
+      <Coords points="935,3094 1777,3094 1777,3210 935,3210" />
+      <TextEquiv conf="0.9807">
+        <Unicode>Junio 10, 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="330,438 1334,438 1334,1838 330,1838" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="521,2140 793,2140 793,3192 521,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

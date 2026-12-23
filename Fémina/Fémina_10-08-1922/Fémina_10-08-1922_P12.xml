@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="275,74 516,74 516,130 275,130" />
+      <TextEquiv conf="0.9932">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="788,253 1768,253 1768,410 788,410" />
+      <TextEquiv conf="0.9381">
+        <Unicode>"El Almacén"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1014,442 1547,442 1547,512 1014,512" />
+      <TextEquiv conf="0.9716">
+        <Unicode>DE JOSE ZUÑGA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="359,551 2211,551 2211,947 359,947" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Gran existencia de lujosas camas, muebles, espejos, fonógrafos, prendas. Se hacen y estiran bastidores a precios módicos. Cualquier cosa que Ud. desee, nueva, de medio uso o vieja acuda a esta casa. Háganos una visita hoy mismo. Al lado del Centro Español. Teléfono 218, Calle Sánchez, S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="359,1052 2211,1052 2211,1287 359,1287" />
+      <TextEquiv conf="0.9812">
+        <Unicode>Cigarrillos "La Fama", "Habanera", "Sport", "Cremas" Los mejores de todo el país.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="682,1379 1896,1379 1896,1494 682,1494" />
+      <TextEquiv conf="0.9711">
+        <Unicode>COMPAÑA ANONIMA TABACALERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1458,1600 2125,1600 2125,1684 1458,1684" />
+      <TextEquiv conf="0.9754">
+        <Unicode>S. P. de Macoris.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="682,1800 1896,1800 1896,1926 682,1926" />
+      <TextEquiv conf="0.9895">
+        <Unicode>FERNANDEZ HERMANOS &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="987,1964 1594,1964 1594,2056 987,2056" />
+      <TextEquiv conf="0.9942">
+        <Unicode>SANTO DOMINGO, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="359,2094 2224,2094 2224,2305 359,2305" />
+      <TextEquiv conf="0.9789">
+        <Unicode>Agentes exclusivos del famoso cemento "O-K" y de la cerveza alemana marca "Machete".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="592,2350 1968,2350 1968,2445 592,2445" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Importación de Provisiones y tejidos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="811,2547 1768,2547 1768,2677 811,2677" />
+      <TextEquiv conf="0.9604">
+        <Unicode>Farmacia "LANDESTOY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1014,2687 1579,2687 1579,2771 1014,2771" />
+      <TextEquiv conf="0.9938">
+        <Unicode>De J. M. Landestoy G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1145,2792 1438,2792 1438,2848 1145,2848" />
+      <TextEquiv conf="0.9959">
+        <Unicode>FARMACEUTICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="364,2873 2216,2873 2216,3136 364,3136" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Especialidad en las recetas de los Sres. Médios. Productos puros. Drogas frescas. Extenso surtido de Patentizados europeos y americanos constantemente renovados. Trato esmerado. Atención personal de su dueño. Avenida Capotillo. — Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

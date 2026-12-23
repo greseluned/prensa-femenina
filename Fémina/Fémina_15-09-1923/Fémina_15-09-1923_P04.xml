@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:35:34</Created>
+    <LastChange>2026-12-23T20:35:34</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="300,133 667,133 667,217 300,217" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1658,133 2353,133 2353,217 1658,217" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="300,217 2353,217 2353,382 300,382" />
+      <TextEquiv conf="0.9972">
+        <Unicode>CONSIDERACIONES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="300,382 2353,382 2353,2122 300,2122" />
+      <TextEquiv conf="0.9943">
+        <Unicode>EL hombre ha nacido pa¬ ra ser útil á sí mismo y también á los demás; su misión no es vejetar en la indiferencia, ni consumirse en el seno de pasiones rui¬ nes y vulgares. Nó; la dignidad y la per¬ fección humana imponen deberes muy sagrados, que, una vez eludidos, sólo oca¬ sionan nuestra felicidad y desventura. Es innegable que el egois¬ mo reina actualmente; que el positivismo nos invade y la moral yace en olvido. La ganancia, el lucro; el tanto por ciento, he aquí lo que se busca. La sinceridad, el desinte¬ rés y la generosidad son virtudes muy raras en estos tiempos en que la hipocre¬ sía, la ambición y el egois¬ mo se han entronizado aho¬ gando los más nobles senti¬ mientos del corazón huma¬ no. Muchos habitan suntuo¬ sas moradas, lucen ricos vestidos, saborean manja¬ res exquisitos, celebran rui¬ dosos festines: he aquí el producto de la estafa y el engaño. Hay que echar, pues, á un lado la honradez, la virtud; ¿no lo exije así vuestro pro¬ pio bienestar.....? Ah! la voz del infortunio no es capaz de conmover los corazones petrificados; pór llegar al fin propuesto se desoye la voz de la con¬ ciencia, aun a costa de la propia satisfacción, de la satisfacción interna. ¡Cuántos corazones mal¬ vados se ocultan bajo un frac ó una levita! Muchos sonrien afectan¬ do una bondad de que ca¬ recen: esa sonrisa oculta la perversidad. Se adula y agasaja, pero tras el agasajo y la lisonja hay un puñal preste á herir mortalmente. Los buenos abundan po¬ co, los malos abundan mu¬ cho. Así como las enfe¬ medades contagiosas propagan, así se propaga l maldad. Es virus mortífe ra que todo lo envenena. Sin embargo, siempre hay quien piense en los de más, sin que esto sea u¬ obstáculo para pensar en mismo. Es cierto que existen al mas generosas que trabaja con ahinco por el bienesta ageno tanto como por e suyo propio. Para muchos, la concien cia no está muerta. Ella e la guía que los conduce ale jándolos del mal, evitándole las agudas mordeduras de remordimiento.....! ¡Atrás, ruin egoismo, am bición maléfica, odiosa he pocresía! ¡Atrás, séquito de mal! ¡Las almas grandes t desdeñan, las almas noble te desprecian! Dominicana. MERCEDES MOTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="300,2122 2353,2122 2353,2368 300,2368" />
+      <TextEquiv conf="0.9016">
+        <Unicode>-: LA VOLUNTAD:-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="300,2368 2353,2368 2353,2996 300,2996" />
+      <TextEquiv conf="0.9919">
+        <Unicode>La vida es movimiento i acción. El primer deber del hombre es ejercitar su brazo i su mente: quien viole ese deber co¬ mete una inmoralidad. Los órganos se a¬ modorran i el espíritu se envilece. La inercia opaca la vida de los holga¬ zanes, tornándoles incapaces de hacer cosa alguna para sí mismos i para los demás. Cruzarse de brazos es morir de sed junto a las fuentes de la vida. Quien ha¬ ya atentado así contra su dignidad huma¬ na, debe curarse reeducando las funciones de su organismo i de su entendimiento. Para aprender de nuevo a ejecutar lo qu se piensa es necesario olvidar la palabra mañana. Ahora o nunca. Mañana es la men tira piadosa con que se engaña las volum tades moribundas. José INGENIEROS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="300,2996 2353,2996 2353,3070 300,3070" />
+      <TextEquiv conf="0.7159">
+        <Unicode>3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

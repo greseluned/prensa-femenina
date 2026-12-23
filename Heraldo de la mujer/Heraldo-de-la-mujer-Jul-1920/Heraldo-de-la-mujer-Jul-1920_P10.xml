@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="345,438 1240,438 1240,509 345,509" />
+      <TextEquiv conf="0.9969">
+        <Unicode>8 HERALDO DE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="345,509 1240,509 1240,631 345,631" />
+      <TextEquiv conf="0.9470">
+        <Unicode>NOCT</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="345,702 1240,702 1240,2456 345,2456" />
+      <TextEquiv conf="0.9977">
+        <Unicode>A mi lado, luminosa, me acompaña y en la noche del sendero su luz pálida me baña con la lumbre de un lucero. Es tan blanca, que parece si a mi paso se adelanta, algo alado que se esfuma, y a lo lejos languidece, languidece o se abrillanta.... Una noche sus pupilas me miraron —¡Miran hondo sus pupilas de ternura! y al cruzarse las miradas mientras manos se besaron en la sombra, vinculadas por un gesto de amistad y de dulzura. Yo vi entonces sus cabellos y eran negros con reflejos de jacinto, de negror tan indistinto que bien sé, que no habrá negro como el de ellos. Y sus manos eran finas y eran blancas cual palomas que en un vuelo se perdieran por regiones peregrinas, y trajeran las piedades milagrosas del amor y del consuelo. Y eran pálidos sus labios y era pálida su frente como pálido asfodelo que en la sombra del sendero dulcemente perfumara mis agravios. Desde entonces, en el fiero transitar de mi quimera vamos juntos, y en mi noche de amargura la venero, porque es blanca y es tan pura como blanca virgencita que tallaran en la cera. Ella sabe de mis penas, ella sabe de mi duelo,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="345,2456 1240,2456 1240,3122 345,3122" />
+      <TextEquiv conf="0.9919">
+        <Unicode>de oro sobre seda, para adornar los muros de la Kaaba, santuario famosísimo de la Meca. Hay siete de estos cantares premiados, que se llaman Muallakat, y de esos van algunos traducidos en este libro”. “Sobre todo, los del verdadero coloso de la poesía árabe, Antar Ben Scedad”. “La poesía árabe no tiene la riqueza de imágenes de su prosa. Pero estas lecturas orientales tienen el atractivo de sus perfumes, la magia de sus misterios; y el alma, al ponerse en contacto con e Oriente, por medio de sus liras de poeta, se siente hen chida de juventud y de entusiasmo”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1289,702 2107,702 2107,2210 1289,2210" />
+      <TextEquiv conf="0.9976">
+        <Unicode>ella tiene para todas mis tristezas de vencido un manojo de azucenas, un pedazo de su cielo y en su pecho de ternura, un latido.... Y así vamos por la senda dolorosa, yo vencido por el hondo maleficio de mis duelos y ella blanca y luminosa derramando con dulzura sus consuelos como lirios que cayeron en un lago de amargura. Otra sombra misteriosa larga y triste se ha cruzado en mi camino con un gesto de amenaza, y en la cuenca tenebrosa de sus ojos, cuando pasa, hay un raro alumbramiento sibilino... Yo no temo a los furores de la suerte, ni el destino me estremece, ni la sombra larga y triste cuando pasa me hace ver en su amenaza ese gesto que parece un mensaje misterioso del amor y de la muerte. Y es que vamos por la senda dolorosa yo vencido por el hondo maleficio de mis duelos y ella blanca y luminosa derramando con dulzura sus consuelos como lirios que cayeron en mi lago de amargura. Y a mi lado, luminosa, me acompaña y en la noche del sendero su luz pálida me baña con la lumbre de un lucero.....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1289,2210 2107,2210 2107,2350 1289,2350" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Armando D. GARCIA. (Cubano).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1289,2350 2107,2350 2107,2421 1289,2421" />
+      <TextEquiv conf="0.9496">
+        <Unicode>Del libro "Atalayas de Marñil")</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1289,2456 2107,2456 2107,3122 1289,3122" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Así concluye la autora el epilogo de tan hermo¬ bro, al que le seguirá la Antología de Poetas Orient¬ y luego el Folk-lore Oriental que formará el tercero y timo volúmen de la serie. Felicitamos a la autora por la nueva y herr¬ prueba de su ingenio. Puerto Rico debe sentirse orgulloso de esta ilu¬ compatriota, y las mujeres puertorriqueñas deben de con encanto e interés las obras de Carmela Eulate, encontrarán en la Librería de San de Sanjurjo V Es un deber el no desconocer los ingenios de su patri</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1041,3157 1438,3157 1438,3227 1041,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

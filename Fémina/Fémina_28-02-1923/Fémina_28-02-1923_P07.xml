@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:32</Created>
+    <LastChange>2026-12-23T20:42:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="295,196 518,196 518,260 295,260" />
+      <TextEquiv conf="0.9505">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="2040,196 2315,196 2315,277 2040,277" />
+      <TextEquiv conf="0.9860">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="295,277 2315,277 2315,438 295,438" />
+      <TextEquiv conf="0.9798">
+        <Unicode>27 de Febrero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1304,509 2261,509 2261,568 1304,568" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Para mi distinguido amigo don José M. Vallejo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="270,596 1299,596 1299,2150 270,2150" />
+      <TextEquiv conf="0.9962">
+        <Unicode>En estos dias de remembranzas grandes, cabe mejor el sonoro verso que la estrofa elegante. Para cantar EL NUMERO, la lira home¬ rica que a Ulises ensalzara; para BELER, otro Virgilio resucitado; Milton para la epopeya de SANTIAGO; el autor de la Jerusalem Libertada, el sublime Tasso, pa¬ ra las gloaias inenarrables de SABANA LARGA; o esos lienzos argentados plenos de luz donde Miguel Angel chorreaba los colores del iris entre auroras eternales.... Y cantar desde aquí, desde la altura de Santiago desde este Sinaí donde el relam¬ pago de la Libertad fulminó sus rayos; desde donde partieron aquellos centauros de la Fama sobre los caballos apocalípticos que solo sabian abrirse paso por dentio de los cerrados cuadros. Cantar desde aquí la HAZAÑA GRAN. DE, cuando aún faltan trompas de bronce de resonar ardiente, para lanzar al éter, en vibraciones mil aquellas proclamas reden¬ toras de los Héroes que hacían hervir la sangre en ritmo acelerado dentro de los corazones. Con la idealidad de la Patria que se agi¬ ganta en la pupila inquieta, como uno de esos panoramas encantadores que mientras</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1331,607 2353,607 2353,2000 1331,2000" />
+      <TextEquiv conf="0.9894">
+        <Unicode>más se miran más se ensanchan y agran¬ dan!...... La fantasía se exalta, y el flamear de la Bandera Cruzada, mi amada bandera, pone sobre el foco de la visión, un haz luminoso que mientras mas se extiende en la bóveda azul, más brilla, más titila, más alumbra y más se ensancha hacia el Cenit y Arcano. Algo de sol!..... Algo de éxtasis que la palabra no puede traducir en su lenguaje! Algo místico que solo podría interpretar la nota del salterio o el diapasón del ar¬ pa!...... No es dia de papiro ni de plumas este día magno. Es día de trompa áurea, de flauta encantada, de orquesta sinfónica, de cincel mágico, de lienzos rafaelinos, donde la ”Leyenda de las Batallas fuera presen¬ tando sus paginas entre cuadros y cua¬ dros...... Allá......SANTOME Acá......SABANA LARGA!...... Sobre el dorso de la Sierra del Sur, la pirámide de EL NUMERO; donde se mue¬ re el sol, tras de la cinta del Yaque: la obra de Beler inimitable!......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1331,2000 2353,2000 2353,2091 1331,2091" />
+      <TextEquiv conf="0.9463">
+        <Unicode>ERCILIA PEPIN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="date" custom="readingOrder {index:7;} structure {type:date;}">
+      <Coords points="1331,2091 2353,2091 2353,2154 1331,2154" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Santiago, Febrero 1920.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="716,2228 1906,2228 1906,2350 716,2350" />
+      <TextEquiv conf="0.9902">
+        <Unicode>A LA PATRIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="716,2350 1906,2350 1906,2456 716,2456" />
+      <TextEquiv conf="0.9937">
+        <Unicode>EN SU DIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="716,2456 1906,2456 1906,2982 716,2982" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Patria! la mano púdica que los laureles rientes en este día, el tuyo, de rosas esplendentes, sobre tus sienes diáfanas debía reposar, se queda pensativa; no te los brinda: espera saber si bajo el palio triunfal de tu bandera habrá nueva epopeya viril que coronar!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="716,2982 1906,2982 1906,3087 716,3087" />
+      <TextEquiv conf="0.9949">
+        <Unicode>VALENTIN GIRO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:image;}">
+      <Coords points="350,2224 473,2224 473,3248 350,3248" />
+    </ImageRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="2147,2224 2271,2224 2271,3248 2147,3248" />
+    </ImageRegion>
+  </Page>
+</PcGts>

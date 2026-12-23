@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="987,414 1477,414 1477,463 987,463" />
+      <TextEquiv conf="0.9787">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="850,617 2065,617 2065,789 850,789" />
+      <TextEquiv conf="0.9927">
+        <Unicode>P. Schira &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1073,895 1852,895 1852,968 1073,968" />
+      <TextEquiv conf="0.9975">
+        <Unicode>San Francisco, esq. San Justo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="840,1073 2087,1073 2087,1515 840,1515" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Llegados ahora por este correo, esta casa tiene espléndido surtido de Trajes Preciosos de Corte Moderno. Telas primorosas de crepé de China, tamina Georgete, punto, taffeta combinado todo con crespón aéreo. Vengan a esta casa las más bellas flores del pensil riqueño, y saldrán más bellas con tan rico atrezzo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="840,1649 1160,1649 1160,1736 840,1736" />
+      <TextEquiv conf="0.9686">
+        <Unicode>San Juan,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1792,1649 2080,1649 2080,1733 1792,1733" />
+      <TextEquiv conf="0.9874">
+        <Unicode>Pto. Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="345,1947 850,1947 850,2084 345,2084" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Torrefacción de Café MOVIDA ELECTRICAMENTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="419,2119 843,2119 843,2238 419,2238" />
+      <TextEquiv conf="0.9678">
+        <Unicode>E. Isern.-Prop. F. Isern.-Manager.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="325,2284 850,2284 850,2508 325,2508" />
+      <TextEquiv conf="0.9611">
+        <Unicode>Café tostado y molado a totas horas. Depósito: calle Nueva Humacao, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="345,2585 840,2585 840,2666 345,2666" />
+      <TextEquiv conf="0.9761">
+        <Unicode>FCO, GONZALEZ FAGUNDO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="389,2694 796,2694 796,2729 389,2729" />
+      <TextEquiv conf="0.9916">
+        <Unicode>ABOGADO Y NOTARIO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="302,2796 880,2796 880,2926 302,2926" />
+      <TextEquiv conf="0.9820">
+        <Unicode>Teléjono 52. P. O. Box No. Calle Domingo Quijano HUMACAO — PTO. RICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="907,1884 1522,1884 1522,2361 907,2361" />
+      <TextEquiv conf="0.9575">
+        <Unicode>CLASES de Aritmética y Algebra para los estudiantes. ESPAÑOL para los Americanos. Por (AAR)JE de ll. Humacao, P.R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="900,2431 1522,2431 1522,2645 900,2645" />
+      <TextEquiv conf="0.9221">
+        <Unicode>“Marqués y Marquesa” —— “La Mujer en el Arte”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="912,2691 1512,2691 1512,2926 912,2926" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Por la conocida literata puertorriquena CARMELA EULATE SANJURJO. en casa de SANJURJO VIDAL. San Juan, — Pto. Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1619,2112 2117,2112 2117,2266 1619,2266" />
+      <TextEquiv conf="0.9863">
+        <Unicode>DISPONIBLE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1537,2522 2162,2522 2162,2610 1537,2610" />
+      <TextEquiv conf="0.9767">
+        <Unicode>Galería Artística "GUINDULAIN"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1611,2617 2092,2617 2092,2659 1611,2659" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Atanasio Cuadra St. Humacao, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="1539,2715 2167,2715 2167,2922 1539,2922" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Nitidez en los trabajos. Arte y elegan¬ cia en la colocación, retratos al óleo cro¬ mo, ampliaciones y reproducciones a cualquier tamaño. Especialidad en retratos de niños.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="1059,3112 1430,3112 1430,3154 1059,3154" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r20" custom="readingOrder {index:20;} structure {type:image;}">
+      <Coords points="387,617 741,617 741,1733 387,1733" />
+    </ImageRegion>
+  </Page>
+</PcGts>

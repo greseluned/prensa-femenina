@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:30</Created>
+    <LastChange>2026-12-23T21:14:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="652,467 1780,467 1780,596 652,596" />
+      <TextEquiv conf="0.9843">
+        <Unicode>Modas de Primavera</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="359,610 620,610 620,1210 359,1210" />
+      <TextEquiv conf="0.9919">
+        <Unicode>Oh, abril, abril, abril! En esta estación del año, todo es bello, todo es chic. Las nenas son capullitos con sus trajes graciositos de linón o de or¬ gandí o de fino algodón labra¬ do, bien cua¬ drados o mo¬ teados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1780,621 2065,621 2065,1193 1780,1193" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Para caba¬ lleros, es primo¬ roso un traje de buen Foulard, Taffeta o Char¬ messe que armo¬ nice con el color de tu tez, con tus ojos y ca¬ bellos, y con la rosa temprana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="942,1449 1802,1449 1802,1761 942,1761" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Las blusas son un primor de elegancia y de fres¬ cura. Las ellas parecen flores con tan bellas vestiduras. Usarás en su confección el aéreo Georgette, sedas de Jersey, Sa¬ tín lavable blanco Lino o pesa¬ das sedas de sport.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1735,2410 2065,2410 2065,2719 1735,2719" />
+      <TextEquiv conf="0.9904">
+        <Unicode>que en tus mejillas se ve. Un sombre¬ ro sencillito ele¬ gante y muy boni¬ to, completará este locado con que se inicia el verano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="377,2045 930,2045 930,2452 377,2452" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Es la mujer de su casa una gardenia fragante; más si usa un delantal bien cómodo y ele¬ gante, de fino Percal, Cambray, o Ginghams; telas charmantes que embellecen la mujer, y son ellas en nuestros días las nove¬ dades reinantes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="354,2880 2067,2880 2067,3017 354,3017" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Todos estos patrones se venden en San Juan, en casa de VILLAMIL y Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1036,3168 1453,3168 1453,3217 1036,3217" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="362,477 602,477 602,575 362,575" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="1832,481 2018,481 2018,565 1832,565" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="679,642 1735,642 1735,1259 679,1259" />
+    </ImageRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:image;}">
+      <Coords points="362,1379 920,1379 920,1926 362,1926" />
+    </ImageRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:image;}">
+      <Coords points="1807,1389 2043,1389 2043,2266 1807,2266" />
+    </ImageRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="957,1859 1711,1859 1711,2813 957,2813" />
+    </ImageRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:image;}">
+      <Coords points="568,2501 746,2501 746,2715 568,2715" />
+    </ImageRegion>
+  </Page>
+</PcGts>

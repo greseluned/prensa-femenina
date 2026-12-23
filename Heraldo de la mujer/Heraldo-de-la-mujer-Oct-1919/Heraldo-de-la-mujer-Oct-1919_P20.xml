@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="359,519 459,519 459,589 359,589" />
+      <TextEquiv conf="0.9848">
+        <Unicode>18</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="459,519 2144,519 2144,589 459,589" />
+      <TextEquiv conf="0.9648">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="459,589 2144,589 2144,824 459,824" />
+      <TextEquiv conf="0.9367">
+        <Unicode>MODAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="359,1000 2144,1000 2144,1210 359,1210" />
+      <TextEquiv conf="0.9743">
+        <Unicode>Estos preciosos trajes de Otoño que se encuentran en Mc Kall y cuyos patrones se venden a 25 centavos en casa de los Sres. Villamil en San Juan de Puerto Rico - - - - - son muy sujestivos - - - - -</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="359,1280 2144,1280 2144,2894 359,2894" />
+    </ImageRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="359,1280 954,1280 954,2894 359,2894" />
+      <TextEquiv conf="0.9810">
+        <Unicode>El No 9082 es una preciosa blusa cosaca de seda o crepé, muy en boga hoy. El 9086 es una blusa rusa y lo mismo su compañera. Estas blusas resultan bellas y económicas, al alcance de todas las fortunas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="caption" custom="readingOrder {index:6;} structure {type:caption;}">
+      <Coords points="954,1280 1549,1280 1549,2894 954,2894" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Para los niños, use telas de lana, hilo o algodón, conbri¬ llantes colores. Son econó¬ micos y bellos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="caption" custom="readingOrder {index:7;} structure {type:caption;}">
+      <Coords points="1549,1280 2144,1280 2144,2894 1549,2894" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Estos dos preciosos trajes de baile a la parisién son su¬ mamente belllos, etéreos, su¬ jestivos, y apropósito para la temporada de bailes y recep¬ ciones que se aproxima. Deben fijarselas bellas puer¬ torriqueñas en los elegantes peinados y hermoso abanico de los modelos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1054,3105 1425,3105 1425,3157 1054,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

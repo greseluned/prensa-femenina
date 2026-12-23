@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:35:34</Created>
+    <LastChange>2026-12-23T20:35:34</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="253,165 531,165 531,267 253,267" />
+      <TextEquiv conf="0.9608">
+        <Unicode>AÑO 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="749,119 1802,119 1802,312 749,312" />
+      <TextEquiv conf="0.9792">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2010,179 2278,179 2278,277 2010,277" />
+      <TextEquiv conf="0.9813">
+        <Unicode>NO. 27</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:photograph;}">
+      <Coords points="466,523 2013,523 2013,2813 466,2813" />
+    </ImageRegion>
+    <TextRegion id="r4" type="caption" custom="readingOrder {index:4;} structure {type:caption;}">
+      <Coords points="466,2996 2013,2996 2013,3210 466,3210" />
+      <TextEquiv conf="0.9530">
+        <Unicode>Sala. Eugenia Boegart CAPULLO FRAGANTE DE LOS JARDINES DE SANTIAGO DE LOS CABALLEROS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

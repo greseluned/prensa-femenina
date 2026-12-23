@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:33</Created>
+    <LastChange>2026-12-23T20:21:33</LastChange>
+  </Metadata>
+  <Page imageFilename="0072_1910_apr_15_page2.jpg" imageWidth="4100" imageHeight="5992">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1427,5009 2821,5009 2821,5123 1427,5123" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Srta. Rosalia Cobarrubias.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="451,5141 3829,5141 3829,5459 451,5459" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Engalanamos esta pagina de nuestro semanario con la efigie de la Srta. Rosalia Cabarrubias, una de las que componen la guirnalda Zamboangueña. Es artista, y se ha distinguido siempre por su notabilidad en el arte de la pintura.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="512,611 3756,611 3756,4866 512,4866" />
+    </ImageRegion>
+  </Page>
+</PcGts>

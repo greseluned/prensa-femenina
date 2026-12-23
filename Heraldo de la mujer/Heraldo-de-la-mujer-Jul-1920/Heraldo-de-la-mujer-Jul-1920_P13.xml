@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:50</Created>
+    <LastChange>2026-12-23T21:16:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="992,453 1512,453 1512,512 992,512" />
+      <TextEquiv conf="0.9794">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2045,470 2117,470 2117,523 2045,523" />
+      <TextEquiv conf="0.9996">
+        <Unicode>11</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="902,547 1592,547 1592,695 902,695" />
+      <TextEquiv conf="0.9719">
+        <Unicode>MUNDIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="340,779 1225,779 1225,838 340,838" />
+      <TextEquiv conf="0.9775">
+        <Unicode>LA EMPERATRIZ EUGENIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="340,838 1225,838 1225,1112 340,1112" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Hace años que esta anciana señora se hallaba ciega, y un oculista de Madrid le ha batido las cataratas, de¬ volviéndole la vista a los noventa años. Se halla ahora en Madrid en casa de su sobrino el duque de Alba.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="340,1112 1225,1112 1225,1175 340,1175" />
+      <TextEquiv conf="0.9743">
+        <Unicode>ESSAD PASHA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="340,1175 1225,1175 1225,1365 340,1365" />
+      <TextEquiv conf="0.9964">
+        <Unicode>General albanés, fué muerto de un tiro en París, cuando iba a subir a su automóvil, por un joven albanés Avenic Rustem, que lo consideraba un tirano de su pa¬ tria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="340,1365 1225,1365 1225,1442 340,1442" />
+      <TextEquiv conf="0.9969">
+        <Unicode>LOS REYES DE BELGICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="340,1442 1225,1442 1225,1635 340,1635" />
+      <TextEquiv conf="0.9987">
+        <Unicode>Visitarán el Brasil, y se hospederán en el palacio de Guanabara, antigua residencia de la princesa imperial del Brasil. Se están haciendo grandes preparativos para recibirlos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="340,1635 1225,1635 1225,1779 340,1779" />
+      <TextEquiv conf="0.9947">
+        <Unicode>TERMINA EN GINEBRA EL CONGRESO DE SUFRAGISTAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="340,1779 1225,1779 1225,2319 340,2319" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Durante la última semana funcionó en la ciudad de Ginebra el congreso sufragista. El sábado declaró cerra¬ das las sesiones Mrs. Carrie Chapman Catt, en su carác¬ tar de presidenta de la Alianza Internacional del Sufra¬ gio. Entre las resoluciones que se aprobaron durante la sesión de clausura de dicho congreso, figura la de dar un voto de aprobación a veintiún países que desde la ce¬ lebración del congreso anterior han concedido el voto a la mujer. Se espera que la próxima reunión sea en París.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="340,2319 1225,2319 1225,2438 340,2438" />
+      <TextEquiv conf="0.9958">
+        <Unicode>SE DICE QUE HA CAIDO EL REGIMEN DEL SOVIET</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="340,2438 1225,2438 1225,3052 340,3052" />
+      <TextEquiv conf="0.9921">
+        <Unicode>De Tokio han comunicado con fecha 10 del que cur¬ sa que el diario "Asahl Shimbjn" publicó ese día un bo¬ letín extraordinario para dar la noticia de que por la vía de Siberia, y trasmitido por las autoridades de Vladi¬ vostock, había llegado un despacho referente a la caída del régimen del soviet en Moscou y consiguiente implan¬ tación de otro bien diverso. Las informaciones de tal fuente advierten que los rojos fueron derrocados, su ministro de la guerra Leon Trotzky, asesinado, y que el jefe del gobierno, Lenine, pudo salvarse, gracias a la huída. El general Brusiloff, a tales informes sería hoy el jefe de la nueva situación reada en la vieja capital de los moscovitas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="1240,779 2154,779 2154,873 1240,873" />
+      <TextEquiv conf="0.9969">
+        <Unicode>LAS MUJERES DE LA INDIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1240,873 2154,873 2154,3052 1240,3052" />
+      <TextEquiv conf="0.9985">
+        <Unicode>Con motivo de asistir al Congreso Feminista de Gi¬ nebra, en Suiza, la delegada Mrs. Marinalini Sen, una india de las altas castas, hoy la prensa se ha ocupado de la situación de las mujeres hindus. En aquel país de costumbres tan extrañas, como la mujer se desarrolla tan temprano, se casa a los once o doce años, y muchas de ellas son viudas casi niñas, considerándose bajo la in¬ fluencia de un mal espíritu, si se vuelven a casar. Muchas permanecen aún bajo el velo, y cuando van a entrar en una casa, tienen que cuidar de que no las vean los que pasan, y se esconden en cualquier recodo hasta que la calle está desierta. Una princesa mahometana de una educación exqui¬ sita, fué invitada a un mitin de la Cruz Roja, y su es¬ poso era uno de estos hombres que pensaba que ningún ojo masculino debía ver ni la punta de su pié; y al traer¬ la a la casa del Gobierno, donde se celebarba el mitin, extendió una especie de túnel de seda azul, desde el pun¬ to donde se detuvo el carruaje por todo el largo de la escalera, en sus diferentes tramos, hasta la entrada del salon. Esas costumbres raras son muy combatidas por los ingleses que poco a poco van consiguiendo algo para de¬ sarraigarlas. No hace mucho se volvieron a casar 7,800 de esas viudas niñas, ya sin temor al mal espíritu. Mrs. Marinalini Sen es una mujer decidida y con carácter bastante para romper con esas costumbres absur¬ das. Así ella fué casada y viuda muy niña, y al preten¬ der casarse por segunda vez, cuando tenía 27 años, cuen¬ ta ella misma, que tuvo que salir de su casa sin el conoci¬ miento de sus padres. Secretamente se escapó por la pared del jardín, pues la puerta de éste estaba guardada por centinelas como es la costumbre en India entre las familias de alto rango. Ella tuvo que devolver a la familia de su primer esposos los bienes que le habían correspondido, pues esa es la costumbre. Ha sido ella la primera mujer india, que hizo una ascensión en aeroplano, con el Barón de Cator, un aviador belga, hace diez años, cuando aún, imperfecta la aviación, era aventurado hacerla hasta para los hombres. Ella fué la delegada para explicar el verdadero es¬ tado de la India al Gobierno Británico. “Nuestras mujeres—dijo—aunque poco a poco, van adoptando las ideas modernas. Nosotros tenemos ya mu¬ jeres de gran habilidad literaria, mujeres filantrópicas de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:Seal;}">
+      <Coords points="992,3157 1487,3157 1487,3245 992,3245" />
+    </ImageRegion>
+  </Page>
+</PcGts>

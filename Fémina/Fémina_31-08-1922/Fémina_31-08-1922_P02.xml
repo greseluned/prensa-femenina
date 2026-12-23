@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="198,53 496,53 496,158 198,158" />
+      <TextEquiv conf="0.9743">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1983,35 2231,35 2231,158 1983,158" />
+      <TextEquiv conf="0.9742">
+        <Unicode>Pgina 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="768,158 1698,158 1698,333 768,333" />
+      <TextEquiv conf="0.9872">
+        <Unicode>Voces de Aliento.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="date" custom="readingOrder {index:3;} structure {type:date;}">
+      <Coords points="1215,474 2107,474 2107,579 1215,579" />
+      <TextEquiv conf="0.9925">
+        <Unicode>Santo Domingo, Agosto 23 de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="248,579 2231,579 2231,895 248,895" />
+      <TextEquiv conf="0.9756">
+        <Unicode>Señorita Petronila A. Gémez, Directora de "Fémina”, S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="248,895 2231,895 2231,1842 248,1842" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Muy estimada amiga: Le estoy altamente agradecido de la remisión de los dos primeros números de su bella revista "Fémina", en la que usted inteligentemente trata, con la coo¬ peración de sus compañeros de Redacción, de imprimir personalidad a la mujer dominicana en las letras nacionales. Su labor es bien plausible y ojalá que, ayudada por el comercio, cuyos auxilios son en esos casos indispensables, usted pueda asegurar la estabilidad de una publicación que hace honor al país. Correspondiendo a sus deseos, los que satisfago del mejor buen grado, ad¬ junto le remito un pequeño trabajo para ser publicado cuando y como lo juzgue conveniente, con la promesa de enviarle mas tarde otros de mayor valor, si es que mis producciones lo tienen. La felicito con entusiasmo por su vocación a las letras y por su empeño de ser útil al país. Sinceramente le saluda,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1661,1807 2231,1807 2231,1912 1661,1912" />
+      <TextEquiv conf="0.9780">
+        <Unicode>FeliX M. Perez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1636,2228 2231,2228 2231,2368 1636,2368" />
+      <TextEquiv conf="0.9669">
+        <Unicode>A la Srta. Petronila Gómez, Directora de "Fémina".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="297,2403 2281,2403 2281,3017 297,3017" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Después de tantos esfuerzos, el triunfo ha venido a premiar a la Sta. Gómez con la inmensa satisfacción de ver su obra bien acojida en todos los hogares dominicanos. La Revista “Fémina”, la cual ha venido a poner en alto el nombre de la mu¬ jer dominicana, viene a ser como una fuente de virtudes y de manifestaciones relevantes, que merecen los mas sinceros parabienes de propios y extraños. Con este motivo, yo la felicito, a la vez que hago votos porque su obra siem¬ pre marche adelante y no encuentre obstáculos en su camino de triunfo y de progreso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1363,2982 2256,2982 2256,3175 1363,3175" />
+      <TextEquiv conf="0.9820">
+        <Unicode>Mercedes N. de Frómeta. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

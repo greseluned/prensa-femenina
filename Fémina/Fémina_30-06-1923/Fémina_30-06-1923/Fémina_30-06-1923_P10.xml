@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:11</Created>
+    <LastChange>2026-12-23T20:47:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="74,158 1153,158 1153,263 74,263" />
+      <TextEquiv conf="0.9667">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1153,158 2392,158 2392,263 1153,263" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="74,263 2392,263 2392,509 74,509" />
+      <TextEquiv conf="0.9784">
+        <Unicode>Por el Mundo Social.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="74,509 1153,509 1153,3333 74,3333" />
+      <TextEquiv conf="0.9956">
+        <Unicode>La Casa de España y su inauguración— El día 24 de este mes, celebróse con toda la pompa que requería tan importante motivo, la inauguración de la ca¬ sa de España, noble y elevada institución que prestigia y dignifica el nombre de la Madre Pa¬ tria y el de los elementos españoles que llevan consigo la divisa de “paz y trabajo”, en esta república. Felicitamos a los elementos que han puesto tan noble empeño en el prestigio de su raza, muy especialmente a nuestro particular amigo el Sr. Don Benjamín Portela Alvarez, alma y cerebro de la citada institución. Don José Lebrón Morales — Tenemos especial placer en reproducir el muy bonito soneto del inspira do poeta Sr. Don José Lebrón Morales, dedicado sl Sr. José Manuel Govin, Presidente de la Em¬ presa “El Mundo”, de la Habana, en ocasión de la visita que nos hiciera en días pasados esta personalidad. Nuestra súplica— Reiteramos a nuestros amables colaboradores el deseo de que nos envíen sus trabajos para la edición del 15 de Julio próximo, con suficiente anterioridad, pues como dicha edición será doble por tratarse de celebrar el primer aniversario de nuestra revista, necesita¬ mos disponer de tiempo suficiente para prepa¬ rarla Sabremos agradecerlo. Alma...—Con atenta dedicatoria que agradece¬ mos, hemos recibido el nuevo libro de versos así titulado. y cuyo autor es el joven español J. Martínez Conde, estimado amigo nuestro. “Alma....” deja ver en sus páginas, que es de artista el alma del autor, y que de ella surge el arte sutil y bello, para hacer mas llevadera y apacible la vida de “nómada o errabundo; poeta o peregrino” del poeta. Dicho libro está presentado por un bello pró¬ logo del fecundo bardo Emilio Morel. Felicitamos al amigo Martínez Conde y le de¬ seamos un éxito comploto. Sensible fallecimiento— El día 26 del mes que finaliza, después de larga y penosa enfermedad, se dur¬ mió para siempre en la paz del Señor, la estima¬ da señora Altagracia Arysti de Alvarez, esposa de nuestro amigo el señor Don Ricardo Alvarez. Nos unimos sinceramente al duelo del señor Alvarez y demás familiares, y rogamos a Dios por el descanso eterno del alma de la estimada fenecida. Fé de erratas—En nuestra edición anterior se des¬ lizaron dos erratas que deploramos: En la com¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1153,509 2392,509 2392,3333 1153,3333" />
+      <TextEquiv conf="0.9959">
+        <Unicode>posición del poeta Miguel A. Guerrero donde dice: De culpa soberana, debe leerse: Es culpa soberana; en la del poeta Enrique Cambier don de dice: Y pienso en tus ojos, léase: Y pienso que en tus ojos. Pedimos excusa a estos apreciados colabora¬ dores. Van mejorando— Celebramos la mejoría que expe¬ rimentan en su salud los apreciados enfermos José y Teté Mallén, Teté Albizu, Pura Fernán¬ dez y Eduvigis Rois, quieues resultaron heridos por haberse volcado un auto que ocupaban, en la carretera Mella. Deseámosles un cabal restablecimiento, muy especialmente a José, cuyas consecuencias fue¬ ron en él más lamentables que en sus compa¬ ñeros. Colaboración valiosa— Una nueva producción de la puma maestra de Doña Isabel Vda. Pellerano, ha venido a honrar nuestro presente número. Grande es la satisfacción que nos proporciona la colaboración de Doña Isabel, por lo que le estamos muy agradecidas. Nueva revista— Nos participa en atenta tarjeta el señor Rafael V. Montalvo, la próxima aparición en la Capital de una revista titulada “Panfilia”, dirigida por dicho señor Montalvo y redactada por el conocido y competente escritor Lorenzo Despradel (Muley). Buena acogida le auguramos y deseamos al nuevo colega. En el sorteo celebrado entre las soluciones de la charada No. 11 resultó agraciada la señorita Mercedes E. Vargas, domiciliada en San José, (Villa Velazquez), y a quien le fué enviado su li¬ bro por correo. Va con el premio nuestra feli¬ citación. Rogamos a las damas concursantes enviar su dirección clara y completa. Zoraida Aidar— Perfuma las páginas de la presen¬ te edición de nuestrá revista el grabado de la niña Zoraida Aidar, hija de los esposos Simón y Marta Aidar. Zoraida, que es un capullo de gracia y genti¬ leza, acaba de regresar de los Estados Unidos en donde se encontraba hacía algún tiempo cur¬ sando idiomas y su arte predilecto: la música. Su instrumento favorito es el piano, y a su corta edad (14 años) lo maneja con admirable ejecución. Depositamos a los pies de Zoraida las flores de nuestra admiración y simpatía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

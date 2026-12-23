@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:58</Created>
+    <LastChange>2026-12-23T21:29:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,484 1244,484 1244,561 369,561" />
+      <TextEquiv conf="0.9628">
+        <Unicode>10 HERALD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1244,484 2236,484 2236,561 1244,561" />
+      <TextEquiv conf="0.9572">
+        <Unicode>O DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="369,561 1244,561 1244,2122 369,2122" />
+      <TextEquiv conf="0.9981">
+        <Unicode>sido hasta aquí como la Biblia, que cada cual la interpreta a su manera, tenemos, que en nuestro concepto, Nombre, es la parte de la oración que sirve para nombrar seres o parte de seres; objetos o parte de objetos, e ideas abstractas: hombre, mano, casa, puerta, virtud, estudio. Entendemos por seres todo lo que creó natu¬ raleza, y se dividen en orgánicos e inorgánicos; desarrollándose los primeros, por la fuerza vital de su organismo, como niño, ave, árbol. Y los inorgánicos, por la justa posición de sus moléculas, como piedra, montaña, mar. Son objetos todo lo que es producto de las ma¬ nos del hombre, como libro, casa, canción. Las ideas abstractas, no tienen ni forma ni vida, son concepciones de la mente, como estudio, belleza, genio. etc., y se derivan de adjetivos. También hemos visto con satisfacción que el señor Jauer, ha vuelto a tratar de nuestro ablativo, suprimido hacía veinte años en nuestras escuelas. Como el inglés no estudia ese caso, se consi¬ deraban frases todos los complementos de ablativo. Sin tener en cuenta que nuestras frases cas¬ tellanas, tienen su característica especial, que las constituye en verdaderos modismos o idiotismos, en los cuales las más veces el nombre que las for¬ ma, no tiene significación fuera de ellas; y que las preposiciones no ejercen su principal oficio que es regir el caso, pues que no están en caso alguno, son verdaderos adverbios o modos adverbiales: a hurtadillas; a troche y moche, de veras, de balde, de suyo, a sabiendas, etc. Respecto al genitivo, estoy de acuerdo con el parecer de la Academia. Solo expresa posesión o</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1244,561 2236,561 2236,2017 1244,2017" />
+      <TextEquiv conf="0.9966">
+        <Unicode>pertenencia y va regido siempre de la preposición de: el libro de María, el pueblo de Puerto Rico, etc. Los demás complementos con de son ablativos: Murió de hambre: cayó de cabeza: es de día; me levanté de madrugada, son adverbiales. Hombre de talento; barco de vela; conjunto de personas, son adjetivales. La niña de lindo rostro; iris de paz; tratamos de gramática; donación de bienes; asuntos del día, son circunstanciales. La joven está abatida de dolor o por el dolor, es el ablativo agente de la oración pasiva; que cuando expresa una acción moral puede usarse indistintamente con de o con por. En estos cuatro usos del ablative; puede flgu¬ rar la preposición de. Cuando la preposición de se coloca ante los verbos subordinados, como: Tengo deseos de pa¬ sear, es el de, una verdadera conjunción, como todas las preposiciones usadas ante los verbos su¬ bordinados. Es éste un modismo de nuestro idio¬ ma, que podría llamarse hispanismo. Aún no hemos leído toda esta gramática con detenimiento, pero por lo que hemos visto, creemos que será de gran beneficio en nuestras escuelas, pues está explicada con sencillez, es correcta¬ mente española, y contiene enseñanzas útiles y razonadas. Reiteramos nuestra felicitación al compañero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1244,2017 2236,2017 2236,2122 1244,2122" />
+      <TextEquiv conf="0.9771">
+        <Unicode>Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="369,2122 1244,2122 1244,2333 369,2333" />
+      <TextEquiv conf="0.8059">
+        <Unicode>Continúa en la pagina 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="369,2333 1244,2333 1244,2561 369,2561" />
+      <TextEquiv conf="0.9854">
+        <Unicode>Suscribase a HERALDO DE LA MUJER el periódico femenino por excelencia. Anúnciese en HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1244,2333 2236,2333 2236,2508 1244,2508" />
+      <TextEquiv conf="0.9823">
+        <Unicode>Si usted quiere ver prosperar sus ne¬ gocios, anúnciese en este periódico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1244,2508 2236,2508 2236,2561 1244,2561" />
+      <TextEquiv conf="0.8851">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="369,2561 1244,2561 1244,2754 369,2754" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="1121,2652 1497,2652 1497,2757 1121,2757" />
+    </ImageRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="1021,3087 1473,3087 1473,3143 1021,3143" />
+      <TextEquiv conf="0.9809">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2236,982 2479,982 2479,2877 2236,2877" />
+      <TextEquiv conf="0.9815">
+        <Unicode>sino ahí posil esa rama apart to; y los jó Africa que Oxfor A Oxfor cido estudi para in cultad para A gozan aleman acogid alegre mucho in Ger Cu paban inglese aleman introdu inglese La ceptible cativas ción an del lad caen ho Fu un poco nes con más los primida</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

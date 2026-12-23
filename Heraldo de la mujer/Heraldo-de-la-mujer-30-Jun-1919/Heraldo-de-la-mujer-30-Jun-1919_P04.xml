@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:32</Created>
+    <LastChange>2026-12-23T21:02:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="451,484 496,484 496,540 451,540" />
+      <TextEquiv conf="0.9951">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1532,484 2065,484 2065,540 1532,540" />
+      <TextEquiv conf="0.9813">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="451,582 2065,582 2065,719 451,719" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Nuestra Portada</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="451,719 2065,719 2065,1140 451,1140" />
+      <TextEquiv conf="0.9951">
+        <Unicode>La distinguida Señora Cambucha de Sanchidrián, Miembro y Representante en Caguas, de la Alianza Femenina La¬ tino-Americana. Es la musa inspiradora de las obras hermosas que realiza su esposo, el filán¬ tropo puertorriqueño, Sr. Santos San¬ chidrián.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="451,1140 2065,1140 2065,1351 451,1351" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Dr. Sergio Cuevas Zequeira</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="451,1351 2065,1351 2065,1842 451,1842" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Nos ha obsequiado el distinguido puer doctrinas. torriqueño, e ilustrado catedrático de la Universidad de la Habana, con dos folle¬ tos que contienen dosde sus hermosos discursos llenos de erudición y de sabias Damos las más expresivas gracias al antiguo amigo y querido compatriota que tanto enaltece a Puerto Rico en la patria de Céspedes y Martí.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="451,1842 2065,1842 2065,2052 451,2052" />
+      <TextEquiv conf="0.9955">
+        <Unicode>De Administración</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="451,2052 2065,2052 2065,2859 451,2859" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Nuestros subscriptores y anunciantes no pagarán el mes de Mayo que ha esta¬ do suspendido el periódico, por nuestro traslado a San Juan. Aunque la corres¬ pondencia se dirigirá a Río Piedras a la Sra. Ana Roqué de Duprey. — Suplicamos a todas las personas de San Juan, Santurce, Yauco, Aguadilla y otras poblaciones, a quienes se les ha enviado recibos, procuren arreglar sus cuentas con esta empresa que necesita sus entradas, para poder atender a los gastos del periódico. Desde el número próximo estableceremos una “Sección de Correspondencia” con nuestros sus¬ criptores. Las personas que reciban este perió¬ dico y no lo devuelvan, se les considerará suscriptores.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1021,3105 1445,3105 1445,3178 1021,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

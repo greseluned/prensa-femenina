@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:12</Created>
+    <LastChange>2026-12-23T20:24:12</LastChange>
+  </Metadata>
+  <Page imageFilename="0090_1910_jan_22_page6.jpg" imageWidth="3928" imageHeight="5992">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="518,401 652,401 652,479 518,479" />
+      <TextEquiv conf="0.9990">
+        <Unicode>312</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1705,372 2208,372 2208,461 1705,461" />
+      <TextEquiv conf="0.9357">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="530,683 1732,683 1732,815 530,815" />
+      <TextEquiv conf="0.9275">
+        <Unicode>HERMOSURA é HIGIENE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="518,977 1697,977 1697,1067 518,1067" />
+      <TextEquiv conf="0.9904">
+        <Unicode>LA BELLEZA DE LAS MANOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="322,1067 1933,1067 1933,4470 322,4470" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Las manos deben ser objeto de particular aten¬ ción tanto del hombre como de la mujer Son un exponente vivo y constante de la cultura, aficiones y hasta del carácter de la persona. Una rápida inspección, un simple contacto, nos dan á veces idea de la idiosincracia del indi¬ viduo. ¡Qué distinta impresión deja en el ánimo un toque de manos afectuosas, ligeramente ex¬ presivas, al de esas otras frías, secas, que pa¬ recen deslizarse á la más ligera presión! No lo dudamos. Hay manos simpáticas y manos repulsivas, que revelan el carácter. En cuanto á la forma natural tambien varían estos elocuentes y serviciales miembros. Tenemos la mano larga, fina y flexible del pianista. Como tipo de mano de pintor encontramos una, blanca y grande; asi como otra ancha, fuerte y terminada en dedos gruesos y cortos nos dá idea del hombre de trabajo. Naturalmente que todo esto es relativo y que hay numerosas excepciones. Es aventurado tomar cualquier regla en toda su extensión. En cuanto que unas manos sean más ó menos bonitas, no depende exactamente de una forma y dimensiones determinados. La belleza depende de la armonia del conjunto. A una joven pequeñita y gruesa corresponden bien las manos cortas y llenitas; como á una per¬ sona alta y delgada, las manos largas y finas. El tipo ideal no es precisamente una mano de¬ masiado delicada, sino más bien de regulares proporciones. La estructura de la mano, así como el color de los ojos y la forma misma de ellos, tiene algo de inherente que corres¬ ponde con la de muchas generaciones pasadas. La ley de herencia es inevitable y traspasa el campo de la higiene el modificarla. En cam¬ bio ¡qué suma de gracia y de belleza se ad¬ quiere por un cuidado constante! Son infinitos los recursos para lozrar la distinción apetecida. Y no nos referimos á prácticas de alta es¬ cuela fuera del alcance de la mayoría. Todo el mundo, aún las personas menos favorecidas por la fortuna, tienen á su disposición variados medios de conservar y embellecer sus manos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="1359,4482 1815,4482 1815,4554 1359,4554" />
+      <TextEquiv conf="0.9970">
+        <Unicode>(Continuaremos)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="393,4650 1885,4650 1885,4955 393,4955" />
+      <TextEquiv conf="0.9865">
+        <Unicode>Quereis adquirir una comida exquisita y barata? Id al almacen de Vicente E. Ge¬ nato y pedid un JAMON PIÑA Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="2396,677 3186,677 3186,779 2396,779" />
+      <TextEquiv conf="0.9631">
+        <Unicode>PILATOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="2600,947 2954,947 2954,1025 2600,1025" />
+      <TextEquiv conf="0.9912">
+        <Unicode>(Conclusión)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1991,1025 3598,1025 3598,4973 1991,4973" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Diciendo así, abrió la puerta de la celda, y vimos á un hombre alto y flaco, arrodillado, que se incorporó y se volvió. Al rayo solar que cruzaba los hierros de la reja le vimos perfectamente. El envejecimiento prematuro de los locos obliga siempre á descontar diez años de los que parecen tener; calculé que en vez de cuarenta ó más que representaba, sólo con¬ taría treinta y tres ó treinta y cuatro. Lo primero que admiré fué su barba y su cabe¬ llera. Luengas, negrísimas, con algunos hilos canosos, brillantes y finos, caían sobre el pecho desnudo y las espaldas tostadas, enjutas, en¬ volviendo casi el torso. Aquel tusón color de endrina, aquellas vélidas barbazas de solitario, hacían resaltar los grandes ojos morunos, hermo¬ sisimos, y la delicadeza de las facciones, de tipo semítico puro. Mi primer involuntaria excla¬ mación fué: —¡Qué modelo para un Cristo en el desierto, después del ayuno de los cuarenta días! ¿El loco oyó? ¿Entendió? Lo que sé es que giró hacia nosotros sus pupilas amplias, y nos echó una mirada reposada, serena, distante, en que creí ver algo de piedad y de recon¬ vención amorosa.... —¿Está contento aquí?—le preguntamos ma¬ quinalmente. Tendió las manos, largas y exquisitas, aun¬ que curtidas como el resto de su tez, y res¬ pondió apacible: —Donde El quiera que esté, contento estoy, Yo había retirado á la sierra, porque era la vo¬ luntad mi Padre. ¡La sierra es muy hermosa! Hay en ella pájaros, ovejas, árboles, fuentes, y el vivir allí no bastaría para penitencia. ¡Por eso valdrá más estar aquí! Una nube de melancolía veló los ojos vastos y profundos, que se dirigieron hácia la ven¬ tana, hacia el sol y la libertad. —¿Qué vida hacía en la sierra?—pregunte, no sé si á él 6 al director. Fué éste el que contestó. El loco había caido en ensimismamiento, y callaba, contemplán¬ donos fijamente. —Según parece—¿verdad, amigo Manuel?,— en la sierra rezaba muchas horas Otras, se las pasaba, en meditación, al pie de una en¬ cina 6 al lado de un manantial, oyendo correr el sgua. Los pastores le daban de limosna un poco de leche, ó queso duro, 6 cecina de Termina en la página 313</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="460,5051 3496,5051 3496,5429 460,5429" />
+      <TextEquiv conf="0.9788">
+        <Unicode>LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:graphic;}">
+      <Coords points="322,557 1933,557 1933,959 322,959" />
+    </ImageRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:graphic;}">
+      <Coords points="1991,557 3598,557 3598,959 1991,959" />
+    </ImageRegion>
+  </Page>
+</PcGts>

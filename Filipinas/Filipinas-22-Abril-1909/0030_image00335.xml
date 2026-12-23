@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:02</Created>
+    <LastChange>2026-12-23T20:14:02</LastChange>
+  </Metadata>
+  <Page imageFilename="0030_image00335.jpg" imageWidth="1778" imageHeight="2729">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="711,180 944,180 944,235 711,235" />
+      <TextEquiv conf="0.9188">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="87,262 1581,262 1581,1253 87,1253" />
+      <TextEquiv conf="0.9896">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANALES DESCUENTO POR PAGO AL CONTADO 33 Escolta Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="87,1334 1581,1334 1581,1845 87,1845" />
+      <TextEquiv conf="0.9915">
+        <Unicode>CAMAS, CAMAS DE HIERRO Y METAL Si compra Vd. una cama que sea modelo QUIROGA son las más bonitas, fuertes y baratas. Fábrica y despacho Crespo, 22 y 24. Quiapo—Manila—P. O. Box 200.—Tel. 1495.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="advertisement" custom="readingOrder {index:3;} structure {type:advertisement;}">
+      <Coords points="87,1910 1581,1910 1581,2429 87,2429" />
+      <TextEquiv conf="0.9738">
+        <Unicode>LA PASIGUENA VILLALOBOS 38, QUIAPO MANILA, I. F. Chineleria y Zapateria ESMERO, PRONTITUD Y ECONOMIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

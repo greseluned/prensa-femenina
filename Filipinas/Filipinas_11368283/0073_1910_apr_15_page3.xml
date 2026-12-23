@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:33</Created>
+    <LastChange>2026-12-23T20:21:33</LastChange>
+  </Metadata>
+  <Page imageFilename="0073_1910_apr_15_page3.jpg" imageWidth="4142" imageHeight="6007">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1760,457 2307,457 2307,565 1760,565" />
+      <TextEquiv conf="0.9819">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="3674,445 3744,445 3744,541 3674,541" />
+      <TextEquiv conf="0.9991">
+        <Unicode>5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="501,613 1996,613 1996,913 501,913" />
+      <TextEquiv conf="0.8755">
+        <Unicode>CARTAS Í PEPUTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1081,931 2009,931 2009,1231 1081,1231" />
+      <TextEquiv conf="0.9393">
+        <Unicode>Odiemos la bagatela</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="298,1249 1996,1249 1996,5082 298,5082" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Pepita inolvidable: En mí anterior, que yo no sé si te habrá pa¬ recido ultrarroja y fuerte, hablé á tu buen juício sobre los defectos é inconveniencias á que se halla frecuentemente expuesto el pudor mal compren¬ dido. Importa, desde luego, que me perdones toda aspereza ó desnudez de lenguaje. Yo ya voy siendo demasiado vieja y, á lo mejor, me aco¬ mete un achaque de los muchos en que caígo á diarío y, sin saber, causo molestías, pesares y preocupaciones á mi projimo. No quisiera yo que te pusieras al nivel de los espiritus plebeyos, vul¬ garotes y ruines que veu en todo, indefectible¬ mente, una intención deliberada de alfilerear aje¬ nas epidermis. Tú, como edu ada en este siglo de progreso, debes mirar más alto y pensar que las más nimias palabras é indicaciones de la ancia¬ nidad, tienen su raigambre en las dolorosas ex¬ periencias de la vida que siempre se vuelven, por yo ignoro qué milagros del gemóo de la especie, ha¬ cia el anhelo de evitar que nuestros su esores va¬ yan á tientas por este valle de lágrimas y dejen turdigas de carne entre las piedras y zarzas del cumino. Por eso te he querido siempre, mi inolvidable Pepita. Cuando tú eras niña y vestías aun la tra¬ dicional camisola de los parvulos, llegué á co¬ brarte un cariñito tan hondo, tan maternal y tan sincero que, siempre que me obligabas á reñirte ó castigarte por tus travesuras y distracciones, experimentaba una verdadera pena y solia derra¬ mar, á tus espaldas para que no me vioses, ese rocio del espiritu y sangre del corazón que han dado en llamar lágrimas y cuya poesia antigua han suprimido los sabios con sus manipulaciones quimicas. Y ÿ qué vienen estas historietas, preguntarás indudablemente? Sirven para que mis chocheces no te sean tan molestas ni pesadas; sirven para que estas leccion¬ citas de tu vieja maestra penetren en tu corazón sin la acuidad de una aguja ni lo amargo de la hiel, antes bien, sean como un insinuante rayo de luz ó una vaharada de sutil esencia que si alumbra, no quema, y si perfuma, no trastorna los sentidos. Si, aprende á leerme con paciencia. La pa¬ ciencia es á veces el equivalente más proximo de la constancia. Quien da pronto acogida á la fa¬ tiga ó la desesperación en su ánimo, tiene su vo¬ luntad propicia á las renunciaciones más tristes y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2021,643 3736,643 3736,5082 2021,5082" />
+      <TextEquiv conf="0.9933">
+        <Unicode>al abandono de los ideales á obras que pueden darle un empujoncito más hacia arriba á esta hu¬ manidad enamorada del Bien, la Verdad y la Belleza. Es preciso que desde ahora aprendas á ser intensiva en todo. No, tu vida, que es tan her¬ mosa como lo es siempre el capullo de las flores y la sonrisa de la mañana, no ha de tener por modelo la banalidad del aire que roza el agua de la fuente sin tocar las moléculas del fondo. ¿No te dan pena acaso esos corazones frivolos, su¬ perficiales y vagos que ponen toda su atención en la periferia de las cosas, para olvidarse de la pulpa, del meollo y de las simientes?... Fijate, mi adorada niña, en este ejemplo tan gráfico que pongo ante tus ojos. Cuando tenías siete años y era toda tu gloria corretear por el huerto de casa y coger mangas y lansones ¿qué hacías cuando de alguna frutá de oro conseguían adueñarse tus manos? ¿te contentabas con mirarla? ¿quedabas satisfecha ¬aspirando con fruición su aroma deliciosamente campestre? ¬¡Ah, no!—adivino que me contestas—yo le qritaba la cáscara y luego clavaba con avidez mis dientecitos en la carne. Y así era en verdad, Pepita de mis entrañas. Y así tenía que ser, si el deseo era aplacar el hambre y darle algunas onzas más de substancia al cuerpo. Pues bien; esto mismo que hacías con las frutas, estás obligada á hacer con las demás cosas de esta picara vida humana. Tu visión espiritual debe atravesar la corteza de los hechos, la periferia de todas las realidades; hay que meterse mundo adentro, herir la entraña y buscar el sentido y valor de cuanto existe, nos impresiona y circunda. No es el color, el olor ni el sabor de las cosas lo que da alimento al espiritu y le pone en condiciones de resistencia y consistencia. El matiz rosado, la fragancia suave y la sapidez deliciosa son puros accidentes: lo esencial es la substancia misma, lo intrinse o, lo que no aparece á la vista mientras quede intacta la cáscara. No romperla es ser frivola; pero pasar de lella, y cuanto más hondo mejor, es poseer el secreto de una sabiduria por los medios más natura¬ les del mundo. ¡Las mujeres frivolas!... ¡Oh, Pepita de mi alma! Duélate alguna vez la fama que nos hemos echado las hijas de Eva, en su inmensa mayoría. La leyenda de nuestras frivolidades corre por toda la tierra y casí me imagino que ha llegado al planeta Marte... Vosotras que sois jovenes y perteneceís á siglos más avanzados, rectificadla y, si podeís, suprimidla. ¿Cómo?—me preguntarás. Y yo voy á res¬ ponderte enseguida: queriendo. Acuérdate de lo que dicen los sajones que hoy tienen en nues¬ tra casa la sartén por el mango: Where there is a will, there is a way. Lo he hecho traducir á un</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="547,5154 3363,5154 3363,5683 547,5683" />
+      <TextEquiv conf="0.9768">
+        <Unicode>Imperial Livery Stable Los mejores vehiculos que hay en el Extremo Oriente. Cervantes n.o. 380.— Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

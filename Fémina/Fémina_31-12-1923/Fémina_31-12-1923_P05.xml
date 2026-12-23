@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,151 419,151 419,253 196,253" />
+      <TextEquiv conf="0.9719">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="419,151 2229,151 2229,253 419,253" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="716,884 1914,884 1914,1010 716,1010" />
+      <TextEquiv conf="0.9905">
+        <Unicode>ECCE HOMO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="716,1010 1914,1010 1914,1116 716,1116" />
+      <TextEquiv conf="0.8985">
+        <Unicode>A.F.F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="716,1116 1914,1116 1914,2554 716,2554" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Y va por esas calles, perenne distraído, con aire de Cupido y al par de gran señor; y cruza por los parques, al paso, lentamente, mirando o no a la gente que jira en su redor. Poeta de las damas su numen se desfolia, cual una centifolia, en aras del Amor; sus cantos son mensajes de Eros a la Luna, y a todas y a ninguna les rinde su loor. Tras ellas va a los bailes, velorios y martines, cual va por los jardines la abeja a cada flor; y en ronda o serenata... jquién sabe cual inspira las trovas de su lira de viejo trovador! Ni estorbos ni caídas arredran al poeta que el rumbo hacia la meta orienta sin temor, pues sueña con las musas lo mismo que soñaba, y tal como “cantaba” aún “canta el ruiseñor”. Son Lauras y Grazzielas sus novias ideales, y atizan cien vestales el fuego de su amor; y es tal su gentileza de gran señor en Cortes, que ignora los deportes y es alma del Sport....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="716,2554 1914,2554 1914,2694 716,2694" />
+      <TextEquiv conf="0.9663">
+        <Unicode>FED. HENRÍQUEZ CARVAJAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="716,2694 1914,2694 1914,2824 716,2824" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Abril de 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="196,277 2229,277 2229,3154 196,3154" />
+    </ImageRegion>
+  </Page>
+</PcGts>

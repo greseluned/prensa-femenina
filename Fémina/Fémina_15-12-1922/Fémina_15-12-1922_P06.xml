@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="174,70 459,70 459,158 174,158" />
+      <TextEquiv conf="0.9913">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1996,70 2256,70 2256,158 1996,158" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="198,228 1091,228 1091,368 198,368" />
+      <TextEquiv conf="0.9601">
+        <Unicode>ALA LIBERTAD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="521,386 818,386 818,456 521,456" />
+      <TextEquiv conf="0.8249">
+        <Unicode>O</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="198,456 1091,456 1091,1614 198,1614" />
+      <TextEquiv conf="0.9922">
+        <Unicode>¡Libertad, libertad! No eres aquella vírgen, de blanca túnica cenida, que ví en mis suenos pudibunda y bella. No eres, no, la deidad esclarecida que alumbra con su luz, como una estrella los lóbregos abismos de la vida No eres la fuente é perenne gloria que dignifica el corazón humano y engrandece esta vida transitoria. No el angel vengador que con su mano imprime en las espaldas del tirano el hierro enrojecido de la historia. No eres la vaga aparición que sigo con hondo afán desde mi edad primera, sin alcanzarla nunca... Mas áqué digo? No eres la libertad, disíraces fuera, ilicencia desgrenada, vil ramera del motín te conozco y te maldigo!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="198,1614 1091,1614 1091,1701 198,1701" />
+      <TextEquiv conf="0.9369">
+        <Unicode>G. Núñez de Arce.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1190,228 2256,228 2256,368 1190,368" />
+      <TextEquiv conf="0.9849">
+        <Unicode>SIMIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1190,368 2256,368 2256,438 1190,438" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Para el Poeta PORFIRIO HERRERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1190,438 2256,438 2256,1701 1190,1701" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Ligera y suave como bruma leve Sobre el follaje de la selva umbría, Se fué borrando de mi fantasía La dulce imagen de mi ensueno breve. Como una sombra que al azar se mueve Perenne cruza por la mente mía, Escueta imagen de crueldad impía Rememorando su existencia aleve. Como esa imagen fragil cual la bruma Es la ventura de inconstancia suma, Mas la otra imagen de pausado vuelo, Es mi destino que forjó el anhelo De estar comigo tan cabal y atento Como un hermano de mi pensamiento! Macorís, de Oriente, Septiembre 15, 1922. Josá E. FERNÁNDEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1190,1701 2256,1701 2256,1772 1190,1772" />
+      <TextEquiv conf="0.5996">
+        <Unicode>Figura 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="595,3070 1822,3070 1822,3175 595,3175" />
+      <TextEquiv conf="0.9600">
+        <Unicode>Puente sobre el ní Jacagua, en la Carretera Duarte.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:graphic;}">
+      <Coords points="310,1894 2095,1894 2095,3034 310,3034" />
+    </ImageRegion>
+  </Page>
+</PcGts>

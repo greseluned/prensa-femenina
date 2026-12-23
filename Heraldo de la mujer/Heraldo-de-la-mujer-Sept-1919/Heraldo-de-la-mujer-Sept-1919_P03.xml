@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="555,688 1849,688 1849,944 555,944" />
+      <TextEquiv conf="0.9697">
+        <Unicode>¡ALERTA!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="555,944 1849,944 1849,1263 555,1263" />
+      <TextEquiv conf="0.9931">
+        <Unicode>De interés para el bello sexo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="300,1477 2001,1477 2001,1831 300,1831" />
+      <TextEquiv conf="0.9952">
+        <Unicode>ZELITA en la curación de las pecas y manchas del cutis, han empezado ya a lan¬ zarse al mercado muchas IMITACIONES de nuestro producto con nombres más o menos sugestivos; pero en beneficio de nuestra numerosa clientela nos apresuramos a advertirle, que no acepte bajo ningún concepto SUSTITUTOS de nuestra</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="300,1831 2001,1831 2001,2028 300,2028" />
+      <TextEquiv conf="0.9646">
+        <Unicode>Pomada "ZELITA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="300,2028 2001,2028 2001,2329 300,2329" />
+      <TextEquiv conf="0.9971">
+        <Unicode>pues de seguro no obtendrán el resultado satisfactorio que obtienen con la nuestra. Muchas CREMAS CUTANEAS debido a los ingredientes que entran en su elabo¬ ración HACEN SALIR VELLOS en el cutis, los cuales como es muy sabido afean notablemente el rostro femenino.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="300,2329 2001,2329 2001,2575 300,2575" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Si su farmacéutico no tiene la Pomada ZELITA Pídala directamente</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="300,2575 2001,2575 2001,2891 300,2891" />
+      <TextEquiv conf="0.9882">
+        <Unicode>JUANA DIAZ DRUG CO. JUANA DIAZ, PTO. RICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1039,3084 1448,3084 1448,3129 1039,3129" />
+      <TextEquiv conf="0.9882">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

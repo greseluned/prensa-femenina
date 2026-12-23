@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:30</Created>
+    <LastChange>2026-12-23T21:14:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="473,635 1777,635 1777,2845 473,2845" />
+      <TextEquiv conf="0.9949">
+        <Unicode>PIANOS HOWARD Esta marca de pianos tiene ya una sólida reputación en Puerto Rico Asi lo demuestran los muchos testimonios que aos han enviado personas cono¬ cedoras, y las cartas satisfactorias escritas por un gran número de poseedores de pianos "Howard", que lo han usado por largo tiempo. Los pianos que ven¬ demos en Puerto Rico son fabricados especialmente para los trópicos. El piano "Howard" es popularísimo en Cuba. Artistas de fama mundial lo han elogiado. Pida usted todos los informes que desee sobre precios al contado y a plazos a "La Casa Que Vende lo Mejor". Fieles a nuestro lema, vendemos el piano "Howard" en la seguridad de dejar complacidos a los que deseen obtener un buen piano a precio módice. Sánchez Morales &amp; Co., Inc. (LA CASA QUE VENDE LO MEJOR) SAN JUAN PONCE MAYAGUEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r1" custom="readingOrder {index:1;} structure {type:Seal;}">
+      <Coords points="1039,3091 1445,3091 1445,3136 1039,3136" />
+    </ImageRegion>
+  </Page>
+</PcGts>

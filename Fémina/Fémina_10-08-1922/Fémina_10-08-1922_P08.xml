@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:26</Created>
+    <LastChange>2026-12-23T20:25:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,63 545,63 545,137 228,137" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="545,63 2256,63 2256,137 545,137" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,1316 2256,1316 2256,1386 228,1386" />
+      <TextEquiv conf="0.9892">
+        <Unicode>UNA VISTA DE PLAYA DE MUERTO, S. P. DE MACORIS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="228,1386 2256,1386 2256,1842 228,1842" />
+      <TextEquiv conf="0.9485">
+        <Unicode>Romúntica.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="228,1842 2256,1842 2256,1912 228,1912" />
+      <TextEquiv conf="0.9512">
+        <Unicode>A ELLA....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="228,1912 2256,1912 2256,1982 228,1982" />
+      <TextEquiv conf="0.9449">
+        <Unicode>Para "Fémina"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="228,1982 2256,1982 2256,2964 228,2964" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Ya la clara luna cuando a tu faz besa, En las noches blancas que invitan a amar, No imprime en tí un tono de dulce Princesa Digna de un poema del mejor juglar.... Ya el sol que anacara la nivea azucena Brindándo en sus oros cascada de luz, No envidia tu ardiente pupila morena Que era cualrlucero de un cielo andaluz. Hoy la clara luna cuando a tu faz besa, Deja en tus mejillas su pena cautiva Con un tono pálido de tristeza tal, Que cuando a su célico imperio regresa, En un mar de nubes boga fujitiva Derramando lágrimas de luz celestial....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="228,2964 2256,2964 2256,3070 228,3070" />
+      <TextEquiv conf="0.9947">
+        <Unicode>José Martinez Conde.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="317,203 2211,203 2211,1242 317,1242" />
+    </ImageRegion>
+  </Page>
+</PcGts>

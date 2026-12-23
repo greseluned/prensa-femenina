@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:30</Created>
+    <LastChange>2026-12-23T20:54:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <ImageRegion id="r0" custom="readingOrder {index:0;} structure {type:photograph;}">
+      <Coords points="310,407 2434,407 2434,2522 310,2522" />
+    </ImageRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="364,2603 2385,2603 2385,2817 364,2817" />
+      <TextEquiv conf="0.9906">
+        <Unicode>SANTO DOMINGO, R. D.—Interesante fotografía, tomada al pié de los muros del gran Alcázar de Colón, en el momento de la inauguración del Primer Comité de la Confederación de la Prensa Hispanoamericana, a iniciativa de Don José Manuel Govin, Presidente de la Empresa “El Mundo” de la Habana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

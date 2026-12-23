@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="121,133 1202,133 1202,203 121,203" />
+      <TextEquiv conf="0.9810">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1202,133 2293,133 2293,203 1202,203" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="731,309 1797,309 1797,438 731,438" />
+      <TextEquiv conf="0.9567">
+        <Unicode>NOCHE......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="731,438 1797,438 1797,526 731,526" />
+      <TextEquiv conf="0.9659">
+        <Unicode>Para el Poeta Mario Caminero Sánchez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="731,526 1797,526 1797,1316 731,1316" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Es noche veraniega que encanta y diviniza Un tropel que se pierde de irradiaciones bellas, Y el alma de la luna del cielo se desliza Como una serpertina de un carnaval de estrellas. Y por el mar desfilan, idílicas, veloces.... —En marcha hacia la playa y disipando brumas, Al par que el oceano prorrumpe en raras voces— Vandadas de gaviotas en carrozas de espumas. Enjoyan de esmeraldas los cocuyos, la noche; Forman un coro místico la brisa y las palmeras En tanto el mar nervioso palpita en su extensión... Y mientras el recuerdo aumenta su derroche Y el alma resignada se embriaga de quimeras, En un minuto vive un siglo el corazón...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="731,1316 1797,1316 1797,1456 731,1456" />
+      <TextEquiv conf="0.9214">
+        <Unicode>JOSÚ MARTÍNEZ CONDE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="731,1456 1797,1456 1797,1544 731,1544" />
+      <TextEquiv conf="0.9427">
+        <Unicode>Agosto-1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="508,1807 1227,1807 1227,1912 508,1912" />
+      <TextEquiv conf="0.9625">
+        <Unicode>SOLUCION a la charada No. 4— A Lasconi.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="508,1912 1227,1912 1227,2000 508,2000" />
+      <TextEquiv conf="0.9887">
+        <Unicode>ALDAMA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="508,2000 1227,2000 1227,2438 508,2438" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Es el alma lo inmortal, que alienta a todos los seres, y que suele en las mujeres tener mucho de ideal. A la dama parisién dícesele aquí también madama, según entiendo; y es ALDAMA, ya comprendo ciudad principal. iMuy bien!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="508,2438 1227,2438 1227,2508 508,2508" />
+      <TextEquiv conf="0.9838">
+        <Unicode>MAGNOLLA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="508,2508 1227,2508 1227,2578 508,2578" />
+      <TextEquiv conf="0.9640">
+        <Unicode>CHARADA N� 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="508,2578 1227,2578 1227,2929 508,2929" />
+      <TextEquiv conf="0.9924">
+        <Unicode>La todo, tres cuarta es; iqué bien se vive allí! la prima dos, según la ví. Y a la dos cuatro, ya lo ves iré a parar siguiendo así; y entonaré una vez y diez el prima dos primera que aprendi.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="marginalia" custom="readingOrder {index:13;} structure {type:marginalia;}">
+      <Coords points="508,2929 1227,2929 1227,2999 508,2999" />
+      <TextEquiv conf="0.9802">
+        <Unicode>MAGNOLLA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="1277,1807 1921,1807 1921,1912 1277,1912" />
+      <TextEquiv conf="0.9856">
+        <Unicode>ROMBO ACRÓSTICO CENTRAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1277,1912 1921,1912 1921,1982 1277,1982" />
+      <TextEquiv conf="0.9752">
+        <Unicode>Solución: Colón.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="heading" custom="readingOrder {index:16;} structure {type:heading;}">
+      <Coords points="1277,1982 1921,1982 1921,2228 1277,2228" />
+      <TextEquiv conf="0.9287">
+        <Unicode>C D O S PALMA SON N</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1277,2228 1921,2228 1921,2964 1277,2964" />
+      <TextEquiv conf="0.9910">
+        <Unicode>Tasito dice que ofrece en esta rara ocasión a precios de quemazón todo lo que aquí aparece: Adornos para vestidos, Saten Liberty, escogidos calcetines, medias finas, alambre, hilo Japonés para en máquina y a mano bordar con humor muy sano: canamazo, buen piqué; miles prendas masculinas: surtido rico y variado de cuellos, pantaloncillos, finos fluses, camisillas: eso sí; pero al contado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

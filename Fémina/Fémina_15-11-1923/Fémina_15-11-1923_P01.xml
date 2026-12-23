@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="107,151 402,151 402,260 107,260" />
+      <TextEquiv conf="0.9358">
+        <Unicode>AÑO 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="602,116 1666,116 1666,305 602,305" />
+      <TextEquiv conf="0.9229">
+        <Unicode>"FEMINA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="page-number" custom="readingOrder {index:2;} structure {type:page-number;}">
+      <Coords points="1867,151 2154,151 2154,260 1867,260" />
+      <TextEquiv conf="0.9921">
+        <Unicode>NO. 31</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="568,2638 1658,2638 1658,2733 568,2733" />
+      <TextEquiv conf="0.9126">
+        <Unicode>Sata. Mosa Colombina Manofields.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="362,400 1889,400 1889,2582 362,2582" />
+    </ImageRegion>
+  </Page>
+</PcGts>

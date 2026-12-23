@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:28</Created>
+    <LastChange>2026-12-23T21:22:28</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="300,491 2038,491 2038,2315 300,2315" />
+      <TextEquiv conf="0.9930">
+        <Unicode>PARIS BAZAR P. GIUSTI &amp; Co. Articulos que se recomiendan por si solos. TRAJES, FALDAS, KIMONAS, BLUSAS, BATAS, ABANICOS, SOMBRILLAS, SOMBREROS ELEGANTISIMOS, VELOS PAÑA LA CARA, GUANTES, CINTAS ENCAJES, BORDADOS, ADORNOS DE TODAS CLASES, CAMISAS DE HILO ESPAÑOLAS, COR ETS, PAÑUELOS. TELAS FINAS DE SEDA Y ALGODON OBJETOS PARA REGALO TODO NUEVO, PRIMOROSO, TODO CHIC, TODO PRECIOSO, VENGA UD. Y LO VERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="325,2410 2013,2410 2013,2733 325,2733" />
+      <TextEquiv conf="0.9926">
+        <Unicode>“HERALDO DE LA MUJER", es el perídico femenino por excelencia. El visita los hogares de las mujeres más cultas, y de los hombres más ilustrados. Toda puertorriqueña debe ser suscrip¬ tora del perídico que coadyuva a la cultura de la mujer, y defiende sus derechos. Es deber de la mujer moderna ilustrarse y vivir con su época y con su siglo. Y es deber del hombre ayudarla en tan nobles empeños.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="325,2845 1145,2845 1145,2968 325,2968" />
+      <TextEquiv conf="0.9783">
+        <Unicode>Boletín Histórico de Puerto Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1182,2813 2013,2813 2013,2985 1182,2985" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Redactado por nuestro historiador Dr. Cayetano Coll y Toste, contiene la Historia de Puerto Rico. ¿Podrá faltar obra tan interesante en la biblio¬ teca de un intelectual puertorriqueño? Advt.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1054,3073 1435,3073 1435,3115 1054,3115" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

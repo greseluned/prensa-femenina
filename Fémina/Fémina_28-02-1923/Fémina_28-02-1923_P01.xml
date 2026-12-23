@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:31</Created>
+    <LastChange>2026-12-23T20:42:31</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="843,263 1711,263 1711,403 843,403" />
+      <TextEquiv conf="0.9602">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="583,474 1996,474 1996,579 583,579" />
+      <TextEquiv conf="0.9905">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="830,614 1772,614 1772,789 830,789" />
+      <TextEquiv conf="0.9924">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="384,824 2194,824 2194,965 384,965" />
+      <TextEquiv conf="0.9933">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,989 2281,989 2281,1052 293,1052" />
+      <TextEquiv conf="0.9264">
+        <Unicode>Año 1 San Pedro de Macorís, Febrero 28 de 1923 No. 14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="372,1087 2206,1087 2206,1228 372,1228" />
+      <TextEquiv conf="0.9924">
+        <Unicode>27 DE FEBRERO DE 1844.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1909,1256 2256,1256 2256,1301 1909,1301" />
+      <TextEquiv conf="0.9923">
+        <Unicode>Página de la Directora</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="248,1316 1277,1316 1277,3210 248,3210" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Y AQUELLOS íclitos varones su¬ pieron guardar en las rocas de sus pechos aquel triásico secreto, que habían jurado en la tarde del 16 de Julio de 1843, para en la memorable noche del 27 de Febrero del siguiente año, de común acuer¬ do, romper con decidida valentía el igno¬ minioso yugo de la dominación haitiana, bajo cuyo peso hacia 22 años gemia la pa¬ tria de los dominicanos. El dia anterior, el 26 (dice el historiador A. Tejera en unas notas traducidas de la Historia de Haití) nada habian concertado los insurgentes respecto al pabellón que iba a adoptarse, y se reunieron esa tarde con el propósito de disponer sobre el par¬ ticular. "Opinaron algunos que era necesario desechar los colores de la bandera haitiana pero Joaquin Puello fué de parecer que convenia emplearse esta, alegando que po¬ dian presentarse incidentes serios y com¬ prometedores si se arbolaba otra. "Deje¬ mosla tal como está, y cuando se reuna la Constituyente, entonces el pueblo sabrá a que ateuerse y podremos sustituirla. "Pongamosle una cruz blanca” dijo uno de los congregados, proposicion que fue aceptada a unanimidad. I aquellos esforzados paladines, con el ansia suprema de ser libres, colocaron so¬ bre el odioso pabellon de las dos franjas, la magistral cruz blanca, símbolo de paz y redencion. I aferrados al ideal hermoso de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1301,1316 2343,1316 2343,3210 1301,3210" />
+      <TextEquiv conf="0.9968">
+        <Unicode>su fe y de sus grandes esperanzas, sacrifi¬ cando sus bienes de fortuna, y exponiendo sus vidas a la saña de los dominadores, fundaron una republica completamente libre, sin restricciones, y en la que la jus¬ ticia y el derecho, consolidados, habian de servir de base fundamental a sus grandes aspiraciones de ciudadanos libres i civili¬ zados. 27 DE FEBRERO DE 1923. Hoy que se inicia una nueva era de re¬ construccion politica; aligerado el peso de extraña intervencion que nos agobiaba, re¬ flexionemos en este aniversario, sobre la grandiosa epopeya del 44; meditemos sobre la grandeza de aquel esfuerzo heroico reali¬ zado por esos gallardos campeones que se adelantaron a su época en pensamiento y en accion, y ofrendemos sobre su tumba, como homenaje de recordacion y gratitud, la promesa de un noble i patriotico propo¬ sito de colocarnos en el concierto de las grandes naciones, fomentando la agricul¬ tura como verdadera base de la riqueza de los pueblos; favoreciendo las industrias nacionales, como estímulo al trabajo que vigoriza y salva a las naciones; estrechando en fin, cada vez mas los vinculos de la con¬ fraternidad, para que reinando una paz fe¬ cunda y bienhechora, se verifique una sa¬ ludable reparacion politico¬social, que irá en provecho y progreso de nuestra vida na¬ cional, y llegaremos a sentirnos orgullosos de tener una patria tal como la soñaron nuestros gloriosos antepasados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="258,1273 466,1273 466,1600 258,1600" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:20</Created>
+    <LastChange>2026-12-23T20:49:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,182 1240,182 1240,267 228,267" />
+      <TextEquiv conf="0.9586">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,182 2268,182 2268,267 1240,267" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,267 1487,267 1487,456 228,456" />
+      <TextEquiv conf="0.8652">
+        <Unicode>Funeraria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="228,456 1487,456 1487,561 228,561" />
+      <TextEquiv conf="0.9938">
+        <Unicode>En la muerte de Ramón Tió.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="228,561 1487,561 1487,1614 228,1614" />
+      <TextEquiv conf="0.9938">
+        <Unicode>La muerte, esa cariátide de la blanca mortaja, bajando del Enigma, al hombro la hoó fatal, dijo a tu oido en voz ultraterrena y baja el cuento doloroso que todos saben ya..... Flores descoloridas, donde el dolor encaja como un rubor clorótico, triste y sentimental, cayeron como lágrimas, lentamente, en tu caja al doliente conjuro del Requiet cat in pace! Sobre el túmulo triste que guarda tus despojos irán en angustiosa romería los ojos de aquellos que te amaron en la vida, a llorar, y yo, en la pesadilla de este dolor acerbo, como póstumo rezo, interrogo con Nervo: “Adónde van los muertos, Señor, adónde van....?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="228,1614 1487,1614 1487,1701 228,1701" />
+      <TextEquiv conf="0.9962">
+        <Unicode>M. A. PEGUERO HIJO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="228,1701 1487,1701 1487,1807 228,1807" />
+      <TextEquiv conf="0.9760">
+        <Unicode>Marzo 27-23.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="228,1807 1240,1807 1240,2017 228,2017" />
+      <TextEquiv conf="0.9924">
+        <Unicode>INSTANTANEA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="228,2017 1240,2017 1240,2122 228,2122" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Sábado de Gloria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="228,2122 1240,2122 1240,3262 228,3262" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Lapso breve de tiempo queda, para que vibre en los aires el metálico sonido de las campanas rompiendo ruidosamente el au¬ gusto silencio de los Días Santos. Sus vo¬ ces de bronce harán saber que el milagro maravilloso de la Resurrección quedó rea¬ lizado, que Cristo, más grande y poderoso que la impiedad de sus verdugos, ha aban¬ donado su sepulcro para remontarse á lo infinito entre resplandores de fuego y aureo¬ las de luz...... El mundo católico, á través de veinte si¬ glos, guardando en el alma como testimo¬ nio la pálida y lapidaria figura del hombre Diós, se hallará desde bien temprano den¬ tro de los templos para commemorar los úl¬ timos episodios del épico Drama de la Pa¬ sión. Después, como de costumbre, se cerrará el periódo cuaresmal de los misticismos aus¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1284,1929 2305,1929 2305,2350 1284,2350" />
+      <TextEquiv conf="0.9946">
+        <Unicode>teros: las algazaras bulliciosas, los regoci¬ jos tranquilos, las expansiones fraternales, volverán en nada de tiempo acompañado con el rumoroso ruido de cada día momen¬ táneamente interrumpido por el paréntesis que abre la piedad y cierra el trabajo...... B. PORTELA ALVAREZ. El Duende del Almirante</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1284,2350 2305,2350 2305,2456 1284,2456" />
+      <TextEquiv conf="0.9435">
+        <Unicode>MI SOLEDAD TE ESPERA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1284,2456 2305,2456 2305,3262 1284,3262" />
+      <TextEquiv conf="0.9962">
+        <Unicode>MI SOLEDAD TE ESPERA En horas de angustioso desaliento mi voz es una nota quejumbrosa que solloza tu nombre en el silencio. Son mis manos como alas de paloma que se agitan llamándote en el viento; te veo en las remotas lejanías marchar acongojado en el sendero.... Yo sé que todo te hablará de mí: las rosas, el crepúsculo, el silencio, y solo mirarás en el camino mis ojos enlutados de recuerdos; mi corazón no escuchará tu clara voz que en el aire parecía un ruego, y tu vida será toda de angustias y mi vida será toda un recuerdo. N. MARIA LEFEBRE. (Hondurena.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="1611,737 1884,737 1884,1789 1611,1789" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="151,32 1227,32 1227,158 151,158" />
+      <TextEquiv conf="0.9570">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,32 2459,32 2459,158 1227,158" />
+      <TextEquiv conf="0.9609">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="151,158 1227,158 1227,333 151,333" />
+      <TextEquiv conf="0.9222">
+        <Unicode>"TRISTI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="151,333 1227,333 1227,1982 151,1982" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Estoy hojeando las páginas de un her¬ moso libro, de pronto mis labios lanzan una estrepitosa carcajada y otra, y otra mas, después...... un lágrima. Es que la historia que leo es el trasunto fiel de mi existencia: dudas y temores, re¬ gocijos y llantos......! Las sensaciones del amor no son otra co¬ sa que una triste quimera de lo ideal, para apego de la vida. Cadencias dulcísimas del alma, ensue¬ ños eternos de la mente, placeres infinitos del corazón la pureza es lo real. Tras los lampos crepusculares de la dicha vieue la amargura con su cortejo fúnebre. Cuan¬ tas veces llorando se ríe...... y una lá¬ grima de placer es una eternidad de sufri¬ miento! Cuantas veces esas ingratas reflexiones que punzan el alma, forman altares de em¬ belesos en la mente...... y tras de espe¬ ranzas lisonjeras, convierten la existencia en hondo abismo. Oh, es que la verdad es inexorable. Las fantasías no pueden turbar las realidades del espíritu. Las auras de la desventura que son las que vienen a veces a consolar el corazón, despiertan en la mente ideales de esperanzas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,333 2459,333 2459,1982 1227,1982" />
+      <TextEquiv conf="0.9967">
+        <Unicode>La dicha y la desgracia viven juntas. En las canas del anciano, en las sonrisas tiernas de la infancia, en las olas que le¬ vanta el rubor, en el rostro de la inocen¬ cia, en el cáliz de los placeres, doquiera estampa sus besos la amargura. La dicha, el dolor y el desengaño, he aquí los eslabones que forman la cadena de la vida. La duda que se opone al desenvolvimien¬ to de las mas tiernas inspiraciones mata toda felicidad en el corazón. El dolor seca la savia que forma el encanto de las almas, y el desengaño que consume las pasiones arrobadoras y rompe el botón de cuyo seno brota el inagotable néctar de amores eter¬ nos. ¡Oh, santa ilusión! Apenas he terminado de leer la última página de este libro y he visto toda mi vida reflejada en ellas. Parece talmente que el autor la ha vivido y se ha compenetrado de ella. Nosotras adoramos los libros porque ellos son nuestros buenos amigos, confidentes y consejeros. A veces en nues¬ tra calle de amargura hemos encontrado lenitivo a nuestras penas en un buen libro. ¡Oh, sublime poder del libro...... Ben¬ dito seas!......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="151,1982 1227,1982 1227,2368 151,2368" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Solución a la Charada No. 1.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="151,2368 1227,2368 1227,2508 151,2508" />
+      <TextEquiv conf="0.9847">
+        <Unicode>A Magnolia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="151,2508 1227,2508 1227,2824 151,2824" />
+      <TextEquiv conf="0.9701">
+        <Unicode>Creo que tiene Fe¬ el minero cuando mi-na y mira ásabes por qué? por encontrar a Fe mi-na.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="151,2824 1227,2824 1227,3105 151,3105" />
+      <TextEquiv conf="0.9831">
+        <Unicode>Luz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1227,1982 2459,1982 2459,2368 1227,2368" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Charada No. 2.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1227,2368 2459,2368 2459,2824 1227,2824" />
+      <TextEquiv conf="0.9892">
+        <Unicode>Prima dos por la grandeza según el buen entender, y tercera es un hebreo, dulce nombre de mujer. La todo por el verjel, ostentando su belleza. Y ahora lector, según veo: áes verso, flor o mujer?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="1227,2824 2459,2824 2459,3105 1227,3105" />
+      <TextEquiv conf="0.9861">
+        <Unicode>Magnolia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

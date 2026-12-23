@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="193,239 441,239 441,323 193,323" />
+      <TextEquiv conf="0.9365">
+        <Unicode>AÑO 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="764,203 1614,203 1614,351 764,351" />
+      <TextEquiv conf="0.9482">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1549,74 2355,74 2355,228 1549,228" />
+      <TextEquiv conf="0.9497">
+        <Unicode>Archivo General de la Naciñ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1797,193 2194,193 2194,333 1797,333" />
+      <TextEquiv conf="0.9074">
+        <Unicode>MEMORANA NO. 32</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:photograph;}">
+      <Coords points="258,484 2087,484 2087,2975 258,2975" />
+    </ImageRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="389,3080 2025,3080 2025,3259 389,3259" />
+      <TextEquiv conf="0.9464">
+        <Unicode>Srta. Envestina Cómez Pérez Triunfadora en el Certámen de Ojos Maravillosos de la revista capitale�a "La Opinión".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

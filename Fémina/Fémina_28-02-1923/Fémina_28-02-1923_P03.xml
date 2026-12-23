@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:31</Created>
+    <LastChange>2026-12-23T20:42:31</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="248,193 1264,193 1264,263 248,263" />
+      <TextEquiv conf="0.9873">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1264,193 2355,193 2355,263 1264,263" />
+      <TextEquiv conf="0.9741">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="248,263 2355,263 2355,438 248,438" />
+      <TextEquiv conf="0.9943">
+        <Unicode>PATRIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="248,438 1289,438 1289,3245 248,3245" />
+      <TextEquiv conf="0.9975">
+        <Unicode>NINGUN sentimiento humano eleva el espíritu del hombre a mayor altura, inflamando su corazón de orgullo, que el amor al patrio suelo, ya sea la nativa tierra el mas pequeño país como la mas poderosa nación del mundo. Santo Domingo es uno de los estados de mas estrechos límites y no existe un solo dominicano que no sienta el mas grande amor por su historia, por sus glorias y por todos los tesoros que él comprende. ¿Qué montañas son mas bellas y hermo¬ sas que las que entre valles de espléndida verdura pa¬ recen alcanzar el cielo? ¿Qué ríos de transparen¬ tes aguas, de apacibles co¬ rrientes, brindan a su sed mas dulce halago? ¿Qué cielo, de raras tona¬ lidades, a veces azul, a veces sombrío, tiene mas encanto que ese pedazo de la bóveda del firmamento cuyo sol parece solo alumbrar sus tierras y sus mares? ¿Qué otras mujeres mas bellas que aquellas en cu¬ yos ojos encendió Dios la luz de la gracia y en cuyo corazón infiltró el mas grande amor a las alegrías y venturas del hogar? ¿Qué otros hombres mas valientes y celosos de su honor que aquellos que en desenfrenada lucha viven reclamando el imperio del de¬ recho, de la igualdad y la justicia? Esos grandes, nobles y edificantes senti¬ mientos prevalecen, cuando no se degenera para convertirse en fenómeno que no ha sido aun clasificado por la zoología, en to¬ do humano ser; pero en el espíritu de todo dominicano se manifiesta con mas fuerza, con mas grande intensidad. Tal vez esto ocurra por su humildad, por la escasez de sus recursos, por la pequeñez de su territorio, que todos los dominicanos veamos en ella como una madre bondadosa y tierna, pero pobre y exhausta de fuerzas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1289,438 2355,438 2355,3245 1289,3245" />
+      <TextEquiv conf="0.9957">
+        <Unicode>para prestarnos su ayuda en la prosperi¬ dad de nuestra hacienda y en el desenvol¬ vimiento de nuestro porvenir. No obstante, así queremos a esta santa y venerada madre que se llama República Dominicana, sobre cuyo suelo nos regaló Dios la vida, llena de encantos, de los que no han dirfrutado muchos seres de la tierra. Esa patria tan pequeña en sus fronte¬ ras, tan limitada en su población, tan po¬ bre en sus recursos se ampara bajo la som¬ bra de una bandera, que es el mas hermoso palio que pudiera crear la fe y el pa¬ triotismo de sus hijos: en el centro una cruz blanca, signo imperecedero de la única cierta doctrina, y en¬ tre las dos franjas trans¬ versales, alternando, el azul de los cielos y los mares y el rojo de los crepúsculos y las cimas encendidas de los volcanes. Esa es nuestra noción de Patria y tal como la senti¬ mos la revelamos. Para nosotros no hay sol mas ardiente, luna mas clara, ni estrellas mas brillantes que nos vean desde el infi¬ nito; agua mas pura, flores mas perfumadas ni aire mas sano que el que nos regala la gran naturaleza; manjares mas apetito¬ sos, diversiones mas animadas ni relaciones llenas de mas grande humor que las que nos brinda nuestro pueblo. Bendita esta tierra que todos los domini¬ canos llamamos “nuestra Patria nuestra” como si no fuera suficiente llamarla una sola vez “nuestra”, cuando la idea de per¬ tenencia la resume esa palabra pronuncia¬ da o escrita una sola vez, pero cuando la ratificamos nos parece que, personificada, tomamos sus manos y las estrechamos en nuestro corazón, sintiendo la necesidad de protestarle nuestro afecto, repitiendo: “Pa¬ tria, nuestra Patria nuestra. FéLIX MA. PéREZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

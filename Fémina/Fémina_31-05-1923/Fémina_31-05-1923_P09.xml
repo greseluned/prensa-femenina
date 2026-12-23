@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:37</Created>
+    <LastChange>2026-12-23T20:52:37</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="233,165 1349,165 1349,242 233,242" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="233,242 1349,242 1349,386 233,386" />
+      <TextEquiv conf="0.9454">
+        <Unicode>CRISTO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="233,386 1349,386 1349,2122 233,2122" />
+      <TextEquiv conf="0.9913">
+        <Unicode>Ved en la cruz el mártir de su amor infinito.... ies el Dios del perdon!.. Sangra la augusta corona del dolor sobre su frente, y eternamente abiertos itiende á los hombres los amantes brazos!.... Amémonos en El, y redentora, su dulce ley de amor haga la vida reino de Dios, de paz y de ventura.... iAmemonos en El, hombres, hermanos!.... Amemonos, y el fuego de nuestro amor extinga rencores miserables, diferencias de clasee y de razas. de sectas y de cultos.... Borré nuestra bondad y tolerancia todo humano delito.... icondene nuestro espiritu piadosa castigos y torturas y crueldades!...... Inagotable nuestro amor, conquiste la alta prerrogativa de los reyes, y sea patrimonio de todos el perdón; que haga en los campos de abrojos y de espinas brotar hermosas flores!.... Hagamos la sencilla vida de los obcuros, y el esplendor y fausto que resaltar nos haga, escribe en que tengamos itesoros de bondad...Hermanos, hombres, ide la humildad y del amor tan solo existe la opulencia! Vedlo en la cruz....al mundo el esplendor de su bondad cegara...... ies el mártir sublime de su amor infinito!.... iel Dios de la piedad!....Sangra la augusta corona del dolor sobre su frente, y eternamente abiertos tiende á los hombres los amantes brazos!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="233,2122 1349,2122 1349,2175 233,2175" />
+      <TextEquiv conf="0.9950">
+        <Unicode>VICENTE MEDINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="233,2175 1349,2175 1349,2333 233,2333" />
+      <TextEquiv conf="0.8918">
+        <Unicode>CHABADANO 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="233,2333 1349,2333 1349,3017 233,3017" />
+      <TextEquiv conf="0.9898">
+        <Unicode>CHARADANO. TO A MARIA DEL MAR CARIBE. Reclinada en prima dos saboreaba una total la simpática Margot; mas de pronto tres primera el sol, y en su cabellera un vivo rayo enredó, y la todo casi entera sobre el velador quedó. Reclinada en prima dos saboreaba una total la simpática Margot; mas de pronto tres primera el sol, y en su cabellera un vivo rayo enredó, y la todo casi entera sobre el velador quedó.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="233,3017 1349,3017 1349,3070 233,3070" />
+      <TextEquiv conf="0.9085">
+        <Unicode>Magnolia. bién</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1349,165 2323,165 2323,491 1349,491" />
+      <TextEquiv conf="0.9505">
+        <Unicode>Fémina A "FEMINA" Y A SUS DIGNAS ORGANI¬ ZADORAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1349,491 2323,491 2323,2122 1349,2122" />
+      <TextEquiv conf="0.9931">
+        <Unicode>La simpática revista “Fémina” como rosa que entreabre su corola, perfumando el ambiente, ha venido enaltecedora, despe jando de la mujer su mente y sacando mi alma del letargo en que yacía, he sentido inspiración! Como no ser así? Toda mujer domini¬ cana siéntese orgullosa con la obra realiza¬ da por las dignas e inteligentes damas que integran el personal de esta revista ilustra¬ da llena de amena lectura. iComo no laborar con entusiasmo junto a esas que valerosamente quieren con su ilustración, ennoblecer el feminismo! Yo como dominicana, que lleva dentro de sí, el ideal del progreso de mi sexo, para bien de esta patria, deseo larga vida a tan simpáti¬ ca revista, a la vez que felicito con todo el calor de una joven alma, a esas obreras in¬ fatigables, que sin duda, han conquistado ya los verdes laureles que da la constancia y el esfuerzo. Quisiera ser poetisa para cantarles con dulzuras y armonías, sus glorias; para decirles cuán grande es la misión que vues¬ tro espíritu ha emprendido. Adelante pues; nada os arredre! Yo pido a “Fémina” y a sus lectores con humildad, indulgencia y favor para mi pora capacidad, para mi pobre lenguaje; que acepten esta dedicatoria de su admi¬ radora: Pera María Puerto Sínguez</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1349,2122 2323,2122 2323,2175 1349,2175" />
+      <TextEquiv conf="0.9760">
+        <Unicode>PORA MARIA PUELLO SANCHEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1349,2175 2323,2175 2323,2333 1349,2333" />
+      <TextEquiv conf="0.9741">
+        <Unicode>FABULA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1349,2333 2323,2333 2323,2824 1349,2824" />
+      <TextEquiv conf="0.9798">
+        <Unicode>En la estatua de corcho y otra de oro el mar cayeron al profundo abismo: e hundió la que valía gran tesoro la otra se salvó del cataclismo. De la santa Justicia con desdoro entre los hombres ví pasar lo mismo: quel que vale se hunde en mar ignota el hombre corcho en cambio siempre flota.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1349,2824 2323,2824 2323,2929 1349,2929" />
+      <TextEquiv conf="0.9893">
+        <Unicode>PENSAMIENTO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1349,2929 2323,2929 2323,3175 1349,3175" />
+      <TextEquiv conf="0.9794">
+        <Unicode>Conando la mujer se estaciona y no adelanta, conces desciende, y descendiendo la mujer, tam¬ n desciende necesariamente el hombre. Aque¬ es la ley del progreso, ésta la ley del equilibrio. Antonio de los Ríos y Rosas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="credit" custom="readingOrder {index:14;} structure {type:credit;}">
+      <Coords points="1349,3175 2323,3175 2323,3210 1349,3210" />
+      <TextEquiv conf="0.6649">
+        <Unicode>27 Nobres de 2002 y 2003</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:graphic;}">
+      <Coords points="233,3105 1240,3105 1240,3210 233,3210" />
+    </ImageRegion>
+  </Page>
+</PcGts>

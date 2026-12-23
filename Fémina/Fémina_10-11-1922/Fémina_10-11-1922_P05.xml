@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,168 449,168 449,239 218,239" />
+      <TextEquiv conf="0.9688">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1953,133 2229,133 2229,239 1953,239" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1011,884 2087,884 2087,1070 1011,1070" />
+      <TextEquiv conf="0.9469">
+        <Unicode>A TU OIDO......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1011,1070 2087,1070 2087,3175 1011,3175" />
+      <TextEquiv conf="0.9965">
+        <Unicode>Suspiro, y se llena mi pecho de nobleza, cuando miro la sublime creación de tu belleza. Discretamente, trasponiendo el umbral de mi ternura, se presiente el pálido rumor de tu finura. En mi tono se aclaran las líneas imprecisas, y se adivina el adorno de tus labios floridos en sonrisas. La Primavera desata sus perfumes y destellos: y viven en tu cabellera y en la suave idealidad de tus cabellos. Por tus pupilas buscan mis versos nuevos derroteros; son tranquilas, y tienen el fulgor de los luceros. Y sin agravios, de mi pasión en el exceso: morir en la gloria de tus labios bajo la fina caricia de tu beso...... Miguel A. Guerrero R. Setbre. 30 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="399,288 2038,288 2038,1796 399,1796" />
+    </ImageRegion>
+  </Page>
+</PcGts>

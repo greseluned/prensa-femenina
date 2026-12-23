@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:58:06</Created>
+    <LastChange>2026-12-23T20:58:06</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="930,414 1383,414 1383,460 930,460" />
+      <TextEquiv conf="0.9313">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="278,547 1425,547 1425,2042 278,2042" />
+      <TextEquiv conf="0.9974">
+        <Unicode>SHOULD YOU ANTICIPATE A CHANGE in your drug-store connections or desire additional facilities THE AMERICAN PHARMACY on NOYA HERNANDEZ ST. Invites you to become one of its patrons. Situated in the heart of the city, managed by the most expert pharmacist of this district, and using only best drugs obtainable, this Pharmacy is speciall fitted to fill your prescriptions, of which we make a speciality. ISERN &amp; BENITEZ. WE SELL CASH</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1470,926 2055,926 2055,1533 1470,1533" />
+      <TextEquiv conf="0.9834">
+        <Unicode>¿—Sufre Usted de Dolor de Cabeza—¡ Usando MENTHOLATUM quedará Ud. radicalmente aliviada, no importa cuán re- belde ni de que naturaleza sea el dolor.— NUNCA FALLA MENTHOLATUM Aplíquese con abundancia en forma de masaje por toda la frente y sicnes. Si no tiene Ud. MENTHOLATUM en su casa, ocurra enseguida a la Farmacia más cercana, TODAS LÓ VENDEN. Unicos fabricantes: The Mentholatum Company, Inc. Buffalo, N. Y. - - E. U. de A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1470,1589 2055,1589 2055,2564 1470,2564" />
+      <TextEquiv conf="0.9886">
+        <Unicode>Se acabaron los calvos Maravillosa preparación inofensiva, hecha con plan¬ tas del país. Bálsamo N� 1, 2 y 3. Las damas que pierden ei cabello con frecuencia, y que quieran lucir una hermosa cabellera, y el que quiera combatir la calvicie, dirijase al señor A. C. ROQUE, ho¬ tel “Nacional,” San Juan, y los dejará complacidos. Boletía Histórico de P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1470,2564 2055,2564 2055,2915 1470,2915" />
+      <TextEquiv conf="0.9828">
+        <Unicode>Es la historia de Puerto Rico en vo¬ luminosos cuadernos bimestrales, pu¬ bicados nor nuestro erudido historiador Dr. Cayetano Coll y Toste. $2.00 al año, pago adelantado. Ea ninguna casa de un padre de fa¬ milia puertorriqueño, debe faltar. Los que lo deseen, dirijanse a esta Redacción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="278,2112 1425,2112 1425,2908 278,2908" />
+      <TextEquiv conf="0.9772">
+        <Unicode>SU CARA ES HERMOSA Pero su Nariz? Antes Después MEN MALA OPINION SUYA POR EL ASPECTO DE SU CARA, pues eso perjudicará su bienestar. De la mala o buena impresion que causa constantemente de¬ pende el éxito o el fracaso de su vida. ¡ Cuñl ha de ser su destino final? Con mi Nuevo Aparato "Trados” (Modelo 22) pueden corregirse ahora las narices defec¬ t osas sin hacer operación quirrigica, prorto, con securid d y permanentemente. Es un método agre¬ duble y que no interrumpe la ocupación diaría del individuo. Escriba hoy mismo pidiendo librito gratis, el cual le explicará la manera de corregir las naríces defectuosas sin costarle nada si no da resultados satisfactorios. Dirijanse a M. TRILETY, Especialista en defectos de la cara, 257 Ackerman Bldg., BINGHAMTON, N. Y., E. U. A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1063,3094 1425,3094 1425,3133 1063,3133" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="1525,488 2013,488 2013,940 1525,940" />
+    </ImageRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="278,2112 1425,2112 1425,2908 278,2908" />
+    </ImageRegion>
+  </Page>
+</PcGts>

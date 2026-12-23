@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+        <RegionRefIndexed index="21" regionRef="r21" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,119 1240,119 1240,193 228,193" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,119 2293,119 2293,193 1240,193" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,228 2293,228 2293,474 228,474" />
+      <TextEquiv conf="0.9740">
+        <Unicode>--VARIEDADES--</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="228,474 1240,474 1240,649 228,649" />
+      <TextEquiv conf="0.9823">
+        <Unicode>ESTAFETA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="228,649 1240,649 1240,772 228,772" />
+      <TextEquiv conf="0.7978">
+        <Unicode>Sr. Losá Enricos Ariber</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="228,772 1240,772 1240,1351 228,1351" />
+      <TextEquiv conf="0.9885">
+        <Unicode>Sr. Jose Enrique Aybar, Procurador General de "Plus Ultra” Tenemos el gusto de acusar a Ud. recibo de la cordial y estimulosa tarjeta que en nombre de la sociedad intelectual "Plus Ultra” nos dirige. Agradecemos a Ud. tal fineza, y en espe¬ ra de lo que en ella nos promete, quedamos, como siempre, a sus gratas órdenes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="228,1351 1240,1351 1240,1456 228,1456" />
+      <TextEquiv conf="0.3891">
+        <Unicode>A SEGURADO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="228,1456 1240,1456 1240,1877 228,1877" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Sr. D. Moreno Jimenez. Acusamos recibo de su carta de fecha 1o. del que cursa y de los versos de la singular poetisa Uruguaya, que serán publicados en el próximo número. Gracias por sus alentadoras frases.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="228,1877 1240,1877 1240,2017 228,2017" />
+      <TextEquiv conf="0.9905">
+        <Unicode>P. A. G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="228,2017 1240,2017 1240,2192 228,2192" />
+      <TextEquiv conf="0.9646">
+        <Unicode>CHARADA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="228,2192 1240,2192 1240,2789 228,2789" />
+      <TextEquiv conf="0.9952">
+        <Unicode>En el SEGUNDA del Progreso, cada hora es nada, y si Don Justo por eso pierde su tiempo y se enfada descifrando una charada que está PRIMA DOS TRES, la anterior, yo lo confieso (con perdón de mis lectores) estaba todo, ya ves? Mas, vendrán otras mejores. No ofenden ni a una PRIMA TRES mis travesuras, señores.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="228,2789 1240,2789 1240,2894 228,2894" />
+      <TextEquiv conf="0.9746">
+        <Unicode>MAGNOLIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="228,2894 1240,2894 1240,3140 228,3140" />
+      <TextEquiv conf="0.9821">
+        <Unicode>Panadería “La Modelo” en ella siempre hallarán ricas galletas y pan como bajadas del cielo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="1240,579 2293,579 2293,649 1240,649" />
+      <TextEquiv conf="0.9838">
+        <Unicode>CHARADA No 6.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1240,649 2293,649 2293,719 1240,719" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Para Justiniano Bobea.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1240,719 2293,719 2293,1140 1240,1140" />
+      <TextEquiv conf="0.9932">
+        <Unicode>PRIMA SEGUNDA DOS TERCIA CUARTA siempre con TODO con gran primor, hasta que un día por una carta descubrió en ésta secreto amor. Desde ese instante bajo estos Cielos, nunca anduvieron juntas las dos Y yo pregunto: áSería por celos? Nadie responde: lo sabe Dios!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="heading" custom="readingOrder {index:16;} structure {type:heading;}">
+      <Coords points="1240,1140 2293,1140 2293,1245 1240,1245" />
+      <TextEquiv conf="0.9597">
+        <Unicode>LASCONI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1240,1245 2293,1245 2293,1316 1240,1316" />
+      <TextEquiv conf="0.9918">
+        <Unicode>13 de Diciembre de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="heading" custom="readingOrder {index:18;} structure {type:heading;}">
+      <Coords points="1240,1316 2293,1316 2293,1456 1240,1456" />
+      <TextEquiv conf="0.9701">
+        <Unicode>CUADRADO ACRÓSTICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="1240,1456 2293,1456 2293,1807 1240,1807" />
+      <TextEquiv conf="0.9775">
+        <Unicode>1—un poeta 2—un verbo 3—un sustantivo 4—nombre propio 5—un verbo 6—una ciudad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="paragraph" custom="readingOrder {index:20;} structure {type:paragraph;}">
+      <Coords points="1240,1807 2293,1807 2293,2789 1240,2789" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Cuéntase que cierto día una joven se quejaba, y amargamente lloraba porque un gran dolor sentía en mitad del corazón, al saber que no podía viajar en un carro Ford. Al llegar yo en ocasión pregunté: qué fue Colasa? sabes quien vende en su casa. barato, pero con tasa el Carro Ford y el Camión? es aquel senor amabíe que llaman Mister Leschhorn. Diná oyó la cuestión y dijo: senor qué pasa? también yo tengo en mi casa para carros un montón de gomas. Para motores tengo las piezas mejores a precios de quemazón.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r21" type="paragraph" custom="readingOrder {index:21;} structure {type:paragraph;}">
+      <Coords points="1240,2789 2293,2789 2293,3140 1240,3140" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Cielos! San Pedro y San Pablo han entrado en la farmacia y cuentan con mucha gracia que hay medicinas sin par y remedios de Nyal que curan con eficacia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

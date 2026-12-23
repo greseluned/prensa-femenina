@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:30:16</Created>
+    <LastChange>2026-12-23T21:30:16</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P22.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="647,1708 1944,1708 1944,1842 647,1842" />
+      <TextEquiv conf="0.9451">
+        <Unicode>Pianos "HOWARD"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="679,1894 1909,1894 1909,2852 679,2852" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Concidos en todas partes del mundo. Elogiados por los artistas más famosos. Fabricados especialmente para los paises tropicales El HOWARD es el piano elegido por la mayoría de los grandes Conservatorios de música. EN PUERTO RICO HAY MAS DE UN MILLAR EN USO VISITENOS SANCHEZ MORALES &amp; Co. Inc. (LA CASA QUE VENDE LO MEJOR) San Juan, ---- Ponce, ---- Mayaguez</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1041,3094 1448,3094 1448,3136 1041,3136" />
+      <TextEquiv conf="0.9892">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="736,681 1872,681 1872,1673 736,1673" />
+    </ImageRegion>
+  </Page>
+</PcGts>

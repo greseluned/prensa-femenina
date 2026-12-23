@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:11</Created>
+    <LastChange>2026-12-23T20:52:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,88 2323,88 2323,246 255,246" />
+      <TextEquiv conf="0.9055">
+        <Unicode>Arquivo General de la Nación Memoria</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="255,246 2323,246 2323,414 255,414" />
+      <TextEquiv conf="0.9908">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="255,414 2323,414 2323,965 255,965" />
+      <TextEquiv conf="0.9811">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER. DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal. REDACTORES: MARIÁL ANGELIS DE CANINO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,965 2323,965 2323,1140 255,1140" />
+      <TextEquiv conf="0.9858">
+        <Unicode>MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="255,1140 2323,1140 2323,1210 255,1210" />
+      <TextEquiv conf="0.8828">
+        <Unicode>Año 1 F San Tedro de Macorís, Mayo 31 de 1923 1 Mao, 20</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="255,1210 2323,1210 2323,1491 255,1491" />
+      <TextEquiv conf="0.9530">
+        <Unicode>-MUJER-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="255,1491 2323,1491 2323,3210 255,3210" />
+      <TextEquiv conf="0.9974">
+        <Unicode>Q Tí, animadora, sólo a tí. Siempre que se habla de mejoramiento social nos referimos. al hombre como si éste fuera el único elemento, olvidando que hay otro factor igualmente importante: la mujer. Parte de nuestra regeneración so¬ cial, así como parte de nuestro progreso moral, radican preferentemente en la mujer: es ella la mano cariñosa que enjuga muchos desalientos y es la voz tenue que aconseja muchas obras. ¿Quién ignora la participa¬ ción tan grande que tiene el amor en la vida entera? Nadie habrá que desconozca el poder maravilloso que encierra el amor en todos los actos de nuestra existencia: por el amor hemos bebido con labios calcinados la cris¬ talina lágrima que rodando por las mejillas de una madre llama al arrepentimiento: el amor nos ha llevado por la senda de la mi¬ seria musitando la canción de la vida mien¬ tras en el seno de la mujer que nos consue¬ la, una cabecita angelical queda dormida: el amor, en fin ha puesto en nuestra mano el clavo doloroso del desaliento, mientras en el confín, un pañuelo se agita y dos ojos lloran. Por esto pues, si hemos de refor¬ mar nuestra sociedad presente nuestros primeros pasos deben encaminarse hacia la educación de la mujer. Sea la ESCUELA la que haga de la mujer el sér dócil y cari¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

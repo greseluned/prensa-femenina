@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:15</Created>
+    <LastChange>2026-12-23T20:37:15</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,172 491,172 491,232 228,232" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2053,165 2263,165 2263,225 2053,225" />
+      <TextEquiv conf="0.9946">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1111,698 1393,698 1393,800 1111,800" />
+      <TextEquiv conf="0.8362">
+        <Unicode>INO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="803,954 1686,954 1686,2677 803,2677" />
+      <TextEquiv conf="0.9942">
+        <Unicode>¡No! ¡Yo no soy futura podredumbre! ¡No vine de la sombra, ni entre la sombra vivo, ni voy hacia la sombra! Nada hay en mí perecedero o frágil; no tengo de paloma, ni de cóndor, ni nada en absoluto que el gérmen de la Pálida corrompa! Mi pensamiento no es el pensamiento del que todo lo ignora, del que es barro tan solo, y en el barro tan solo evoluciona! ¡No! Yo surgí del caos poliforme en época remota! ¡Por eso nace en mí y en mí palpita la primitiva fuerza de las cosas! A traves de los siglos, mi bagaje se ha llenado de auroras, y voy hacia las épocas futuras así; inmortal! imperturbable! sola!.... ¡No! ¡Yo no soy futura podredumbre! ¡No vine de la sombra, ni entre la sombra vivo, ni voy hacia la sombra!....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1026,2771 1649,2771 1649,2898 1026,2898" />
+      <TextEquiv conf="0.9971">
+        <Unicode>MARIBLANCA SABAS ALOMA. Santiago de Cuba.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

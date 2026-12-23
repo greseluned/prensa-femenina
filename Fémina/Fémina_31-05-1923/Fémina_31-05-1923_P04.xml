@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:11</Created>
+    <LastChange>2026-12-23T20:52:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="169,119 424,119 424,179 169,179" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2010,74 2229,74 2229,151 2010,151" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1349,186 2077,186 2077,288 1349,288" />
+      <TextEquiv conf="0.7823">
+        <Unicode>--LULU-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1180,372 2241,372 2241,1856 1180,1856" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Estaba triste, sola, humedecidos los ojos con lágrimas de dolor, y me-acerqué a ella para in¬ dagar la causa de su tristeza. Reservada como pocas, anduvo rehacia en abrirme su corazón, y yo, al verla de ese modo no tuve palabras para consolarla. Un día en que estaban las mesas colmadas de labores, y el cielo de color cenizo, anunciaba menuda lluvia, se le escapó del alma un suspiro que al ilegar a los labios, se exhaló en esta dolo rosa queja: —Por qué no cantará Lulú? Lulú era su canario. Ah!—dije para mí—ya encontré la causa de su tristeza. Es el silencio de su parlero pajarito color de oro, que ya no alegra, como solía, su modesto hogar con sus melodiosos trinos. Ya ella no cosía en la máquima silenciosa oyendo complacida los dulces gorgeos de su aureo pajarito. Este había enmudecido. —¿Por qué Lulú estará mudo?—se pregun¬ taba.—Cómo.haré para que vuelva a henchir la sala con las armonías de su canto? Yo no puedo vivir si no canta mi canario! La vecina, amiga, como ella, de las aves y las flores, y su buena amiga, quería que pasara esa nube de tristeza y buscaba otros pájaros y los ponía cerca de la dorada jaula en donde esta¬ ba el que había enmudecido. Pero ay! todo en vano! Diríase que era contagioso el mutismo de la mimada avecilla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="419,1905 875,1905 875,1986 419,1986" />
+      <TextEquiv conf="0.9833">
+        <Unicode>YO EN MI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="188,2070 1041,2070 1041,3122 188,3122" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Yo siempre estoy en mí y soy el mísmo encuéntreme en el llano o en la cumbre. Yo ilumino al caído en el abismo, mas yo de nadie necesito lumbre. Mío es mi gozo y mi dolor es mío lloro yo solo si es preciso el llanto, y si hay que reir, solo yo río para que nadie se immiscuya en tanto. Solo así, como en vértice engreído, rayo rabioso o iris sonreído no me conmoverán: lisonja o rabia. Que esta forma de ser debe ser buena, ya que no me levanto en base agena, ni agena es la raiz que me dá savia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="620,3112 1049,3112 1049,3168 620,3168" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Enrique CAMBIER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1173,1947 2251,1947 2251,3147 1173,3147" />
+      <TextEquiv conf="0.9934">
+        <Unicode>En la solitaria calle no se oyen ahora las sentidas y alegres notas del piano del hogar ve¬ cino, que por duelo ha guardado profundo silen cio; pero sí se escucha, en cambio, el aleteo de un ave que trina para saludar y bendecir la Na¬ turaleza. Qué falta hacen esas notas! Cómo alegraban el espacio los acorées de aquel wals.....! Y mudo el piano ya.... Lulú tornó a can¬ tar..... Hasta un día de sol espléndido, de olor a rosas primaverales, en que aprisionadas las blancas teclas del piano del hogar vecino por las ágiles manos de la triguena sonadora, se pobló de nuevo el aire en la solitaria calle, y una casca¬ da de armonías despertó en mí el recuerdo de las últimas notas de aquel wals..... xxx Lulú tenía celos del piano y, egoista inocen¬ te, causaba con su prolongado y melancólico silencio el pesar y el hastío que llenaban otra vez de lágrimas de dolor los ojos de la sensible duena del pajarito color de oro. Ah! los celos de las mujeres y de las aves.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1703,3178 2216,3178 2216,3234 1703,3234" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Luisa O. PELLERANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="213,3192 322,3192 322,3234 213,3234" />
+      <TextEquiv conf="0.9528">
+        <Unicode>1921.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="169,232 1034,232 1034,1831 169,1831" />
+    </ImageRegion>
+  </Page>
+</PcGts>

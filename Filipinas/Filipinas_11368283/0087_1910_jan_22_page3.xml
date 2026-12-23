@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:11</Created>
+    <LastChange>2026-12-23T20:24:11</LastChange>
+  </Metadata>
+  <Page imageFilename="0087_1910_jan_22_page3.jpg" imageWidth="4048" imageHeight="6086">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="992,402 3036,402 3036,742 992,742" />
+      <TextEquiv conf="0.9691">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="360,767 3631,767 3631,1716 360,1716" />
+      <TextEquiv conf="0.9847">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabla edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directore, CONSTANCIA POBLETE—Tel., 3803—Dirección Telegrafica: FILIPINAS,—Administradora, ROSARIO LAM Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Ex¬ terior P5.00 semestre. Pago adelantado. Números Sueltos 0 10 céntimos. Redaccion y Administracion, Escolta 75, Cuarto n.o 5 Todos los cheques y giros postales se extenderán á la orden de FILIPINAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="482,1777 3599,1777 3599,1893 482,1893" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Año I. Manila, I. F., Sábado, 22 de Enero de 1910. Núm. 39.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="360,2039 1951,2039 1951,2282 360,2282" />
+      <TextEquiv conf="0.9971">
+        <Unicode>EL SERVICIO DE CORREOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="360,2282 1951,2282 1951,5118 360,5118" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Hace días que, varios colegas de la capital y de provincias han hablado acerca del mal servicio que los correos de algunas provincias tienen, y, no obstantes las quejas siguen siempre siendo tan frecuentes y continuas y es por tanto deber nuestro hacernos eco tambien del clamor público para que los defectos de orga¬ bización sean corregidos. Diariamente casi, recibimos cartas de nues¬ tras subscriptoras en donde nos alegan que mu¬ chas de ellas no reciben más que una ó dos veces nuestra revista. Realmente, el correo que es un ramo impor¬ tante y que debiera merecer tanta atención de parte de los autoridades, vemos con senti¬ miento que está completamente abandonado en muchos municipios. No sabemos si por falta de instrucciones es¬ pecíficas de los Jefes del Servicio Central de Correo es por lo que eso sucede, pero la verdad es que las muchas deficiencias que se cometen en el despacho de la correspondencia en mu¬ chos de los pueblos nos ocasionan grandes per¬ juicios asi como tambien al público á quien se debe dar toda la consideración debida. Y si es que están en manos de las autori¬ dades municipales, como sabemos que lo están, el arreglo del buen servicio de los despachos de las correspondencias en sus respectivas ju¬ risdicciones recomendamoses efioszmente para que en adelante se corrijan las anomalías que se observan constantemente para el bien común. Madrs, quereis criar á vuestros hijos sanos y robustos para que en el día de manana sean dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2032,2039 3611,2039 3611,2282 2032,2282" />
+      <TextEquiv conf="0.9968">
+        <Unicode>LA MUJER CASADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2032,2282 3611,2282 3611,5118 2032,5118" />
+      <TextEquiv conf="0.9951">
+        <Unicode>SUS DEBERES Y SUS DERECHOS (Dedicada á las lectoras del FILIPINAS) La mujer casada debe reflexionar bien las obligaciones que su estado la impone, los de¬ beres que una madre de familia está obligada á cumplir estrictamente y los derechos que la asisten en el seno del hogar. La mujer en el hogar, es la que reina y ordena los quebaceres domésticos. La limpieza, el órden general, la economía y el buen gusto tienen que ser ordenadas y regidas con tran¬ quilidad de espíritu, dulzura de carácter y suavidad en las palabras, y siempre con la anuncia del esposo para la conformidad y buena armonia de ambos. La mujer no debe imponer leyes ni tratar con despotismo al esposo como con frecuencia se vé cuando éste es de escasa instrucción y cultura ó cuando no ha sido favorecido por la fortuna. Antes de emprender cualquier ne¬ gocio ó slguna obra que es necesaria la inter¬ vención del esposo, la mujer está obligada á consultarle antes, como tambien participarle sus penas y desazones, ein concitar con ello el ánimo contra la persona que la ha ocasionado la desazón. La esposa nunca debe privar á su esposo hores de soláz y expanción, sobre todo des¬ pues de un fatigoso día de trabajo. Una madre de familia no debe tambien posponer los que¬ haceres de su casa á la ociosidad ó á los vi¬ cios del juego, y la completa disipación del poco sueldo que su esposo encuentra con su trabajo. Evitarle todo disgusto, shorrarle quejas ó Continua en la página 310</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="344,5161 3611,5161 3611,5508 344,5508" />
+      <TextEquiv conf="0.9784">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Telésono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

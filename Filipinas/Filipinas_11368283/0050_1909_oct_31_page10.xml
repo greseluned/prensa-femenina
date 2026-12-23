@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:07</Created>
+    <LastChange>2026-12-23T20:20:07</LastChange>
+  </Metadata>
+  <Page imageFilename="0050_1909_oct_31_page10.jpg" imageWidth="3888" imageHeight="6153">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="311,400 2002,400 2002,554 311,554" />
+      <TextEquiv conf="0.8780">
+        <Unicode>222 "FILIPI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="311,554 2002,554 2002,1015 311,1015" />
+      <TextEquiv conf="0.9737">
+        <Unicode>CONOCIMIENTOS UTILES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="311,1015 2002,1015 2002,4861 311,4861" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Cuando se mete una varilla por la jareta de una cortina conviene poner en la panta de la pri¬ mera un dedal, porque de este modo entra más fácilmente y no rasga la tela. Las manchas de barro del calzado de color se quitan frotándolas con un pedazo de patata cruda. Después se limpia el calzado como de ordinario. Dorado del marfil y del vidrio.—Prácese el di¬ bujo que haya de dorarse con un pincel de pelo ae camello mojado en cloruro de oro, y póngase después el marfil ó vidrio sobre la hoca de un fraseo en el que se esté produ¬ ciendo hidrógeno, lo cual se consigue echundo ácido sulfúrico diluido sobre recortaduras de zine. El hidrógeno reduce el cloruro de oro convirtiéndolo en oro metálico, que muy pronto adquiere su brillo característico. Por supuesto, la capa le oro que se forma es sumamente delgada. Un jabon liquido muy bueno y sumamente ba¬ rato en relación á su utilidad, puede hacerse con la siguiente fórmula: Hidróxido de sodio—— 40 gramos Hidróxido de potasio—— 40 — Aceite de algodón——— 500 cénts. cúbicos Alcohol———— 250 — Agua destilada para hacer 2.500 En un recipiente tal como una hotella con tapón de vidrio, se disuelven los hidróxidos de potasio y sodio en 250 centimetros cúbicos de agua destilada, se añade el alcohol y luego se va agregando en tres ó cuatro veces, el aceite de algodón, removiendo bien la mezela después de cada adición, y continuando luego movión¬ dola hasta que la saponificación parece completa. Entonces se añade el agua restante y se mezela todo. Las únicas precauciones que se necesitan para que el jabón salga bien hecho, son emplear ingre¬ dientes de primera calidad y tener la seguridad de que la saponificación es completa antes de añadir el agua. Esta última no debe contener sales solubres de las tierras alcalinas ó de los metales pesados, por cuya razón, conviene em¬ plear agua recien destilada. Las manchas de te desaparecen por muy rebeldes que sean, aplicándolas una mezela á partes igua les de una yema de huevo y glicerina Cuando se seca se lava y no queda mancha ninguna.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="311,4861 2002,4861 2002,5538 311,5538" />
+      <TextEquiv conf="0.9751">
+        <Unicode>"LA PERLA" FABRICA DE BIZCOCHOS Y DULCES Plaza de Santa Cruz, núms. 96 y 98.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2002,554 3655,554 3655,738 2002,738" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Dos benemeritas de la humanidad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2002,738 3655,738 3655,3692 2002,3692" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Continuación de la página 221 maestros antes de que el niño entrara á la escuela de la señorita Maguire, quien con bon¬ dad inagotable supo descubrir las cualidades intelectuales de su discípulo, que habían es¬ tado ocultas para otros, aunque no pudo mo¬ dificar siquiera su defecto. La consulta al Dr. Witmer fué también ex¬ traordinaria, por ser la primera vez, en este país, en que se buscara á un psicólogo para obtener su diagnóstico sobre defectos de pro¬ nunciación y lectura. Después de largo examen, el Dr. Witmer descubrió que Charles Giman, como se llamaba el muchacho, había adolecido siempre de un defecto en la vista, sin que sus padres ni maes¬ tros lo sospecharan. A la distancia de tres piés el muchacho veía todas las cosas dobles; care¬ sía de poder para dirigir los dos ojos coordi¬ nadamente sobre el mismo punto del espacio, cayendo la visión de ojo derecho un poco más haja que la del izquierdo. De este modo una página impresa siempre era confusa para él; y cada vez que intentaba escribir. las palabras se duplicaban hajo supluma. Nunca había men¬ cionado esta peculiaridad por pensar que era el proceso natural de la visión. Había pasado siete años en la escuela sin que nadie descu¬ briera que no podía ver. Auxiliado primero con gafas y sometido más tarde á una operación, desapareció el defecto de la visión doble en lo que escribía ó leía, pero su pronunciacion y escritura continuaron tan malas como antes. El oculista había removido el “defecto” pero no el “efecto” del defecto, que estaba en el pensamiento del muchacho, y fué en este punto que el psicólogo vino en su ayuda, mostrando cual era ese defecto y la manera de remediarlo. (Se concluirá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2002,3692 3655,3692 3655,4276 2002,4276" />
+      <TextEquiv conf="0.9925">
+        <Unicode>Viejos, ya se ve, estáis débiles, porque el tiem¬ po os ha gastado; más no os desespereis. Los quimi¬ cos acaban de descubrir un alimento el más nutri¬ tivo, conservativo y reconstituyente de cuantos se conocen hoy día. Son los. célebres bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="2002,4276 3655,4276 3655,4522 2002,4522" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Precioso regalo de Navidad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2002,4522 3655,4522 3655,5476 2002,5476" />
+      <TextEquiv conf="0.9934">
+        <Unicode>A todas aquellas que paguen por ade¬ lantado su subscripción por seis meses empezando desde el mes de Noviembre, se les regalará un precioso calendario pin¬ tado á la acuarela para el año 1910. LA ADMINISTRACIÓN. El clima de los tropicos y el aire que se introduce en la lata después de abierta no alteran las buenas cualidades de la Harina Lacteada Nestle.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

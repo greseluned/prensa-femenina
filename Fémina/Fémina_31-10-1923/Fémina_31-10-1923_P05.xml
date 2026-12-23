@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:53</Created>
+    <LastChange>2026-12-23T20:54:53</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,0 2305,0 2305,158 149,158" />
+      <TextEquiv conf="0.9040">
+        <Unicode>Archivo General de la Naciña HEMEROTEC</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="149,158 2305,158 2305,368 149,368" />
+      <TextEquiv conf="0.9879">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="149,368 2305,368 2305,1035 149,1035" />
+      <TextEquiv conf="0.9962">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER. DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal. REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="149,1035 2305,1035 2305,1140 149,1140" />
+      <TextEquiv conf="0.9261">
+        <Unicode>Año 2 San Pedro de Macorís, Octubre 31 de 1923 Nro. 30</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="149,1140 2305,1140 2305,1351 149,1351" />
+      <TextEquiv conf="0.9850">
+        <Unicode>"FORTALEZA DEL SEXO DEBIL"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="149,1351 2305,1351 2305,1421 149,1421" />
+      <TextEquiv conf="0.9822">
+        <Unicode>POR CRISTOBAL DE CASTRO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="149,1421 1190,1421 1190,3192 149,3192" />
+      <TextEquiv conf="0.9975">
+        <Unicode>UN reciente discurso del admirable Lloyd George ha señalado agudamente la fortaleza espiritual y física de la mujer en esta guerra sin ejemplo. El primer ministro inglés ha recorrido campos y ciudades, granjas agrí¬ colas y fábricas de cartuchos, campamentos de prisioneros y hospitales de heridos ofici¬ nas de correos y salas de costura para uni¬ formes militares. En todos estos sitios ha comprobado la heroica seriedad femenina; ha visto a la mujer inglesa sustituyendo al hombre sin esfuerzo, pero sin jactancia. Mujeres labradoras, ganaderas, veterina¬ rias, enfermeras, carteras, obuseras, tran¬ vieras, revisoras de tren, centinelas en las prisiones. Mujeres jóvenes, mujeres viejas, mujeres casi niñas aún. Viudas de la gue¬ rra, novias sin novios por la guerra, huérfa¬ nas de la guerra, acuden al arado, al carro, al pastoreo, a las barcas de pesca, a las minas, reanudando la producción que se había interrumpido por falta de hombres. Y ésto que ha conmovido a Lloyd George en Inglaterra, pudo así mismo conmover a Painlevé en Francia, a Boselli en Italia, a Michaelis en Alemania, y a los estadistas y pensadores rusos, austriacos, belgas, servios y búlgaros en sus respectivos países. La hora fuerté del sexo débil ha sonado con vibraciones que se prolongarán por mu¬ chos años, quien sabe si por siglos, anun¬ ciando el advenimiento de una verdad prác¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1190,1421 2305,1421 2305,3192 1190,3192" />
+      <TextEquiv conf="0.9966">
+        <Unicode>tica que ya era para muchos poetas y pen¬ sadores una verdad teórica; la desaparición de jerarquías sexuales, la mas absurda abe¬ rración quizá de nuestra historia social! ¿Por qué, ni en qué ha de ser la mujer inferior al hombre? La maldiciente y rega¬ ñona escuela de Eurípides, fundada en el ocioso espíritu de los gineceos, llegó a to¬ mar valores filosóficos con el fácil repudio de las esposas romanas; valores satíricos con las preciosas ridículas de Moliere; valo¬ res económicos con las derivaciones malthu¬ sianas; valores antropológicos con amaña¬ das estadísticas de Moelius; valores litera¬ rios con los agrios estudios de Strimberg y las tendenciosas comedias de Ibsen. Precisamente en estos últimos tiempos, cuando ya se acusaba reciamente la manu¬ mision intelectual de la mujer con tantos libros, conferencias, cátedras y periódicos inspirados o regentados por intelectualida¬ des femeninas; cuando también se insinua¬ ba su emancipación económica con tantas nuevas profesiones exclusivamente o princi¬ palmente femeninas, como las institutrices, mecanógrafas, contables, et.., cuando se empezaba a implantar su independencia so¬ cial con tanta y tanta “chambre meublée” cuartitos baratos y vida femenina aparte del hogar paterno, precisamente entonces sur¬ gen,—pseudo ironía o pseudo ciencia—, las dos caretas antifeministas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

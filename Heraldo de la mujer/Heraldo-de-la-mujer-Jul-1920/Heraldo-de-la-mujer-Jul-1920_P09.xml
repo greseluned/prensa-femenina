@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="992,446 1497,446 1497,495 992,495" />
+      <TextEquiv conf="0.9893">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2058,446 2117,446 2117,495 2058,495" />
+      <TextEquiv conf="0.9635">
+        <Unicode>7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="942,537 1554,537 1554,617 942,617" />
+      <TextEquiv conf="0.9671">
+        <Unicode>BIBLIOGRAFIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="1116,635 1644,635 1644,698 1116,698" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Por Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="481,698 1056,698 1056,765 481,765" />
+      <TextEquiv conf="0.9874">
+        <Unicode>CANTICAS DE AMOR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="419,786 1158,786 1158,845 419,845" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Los Poetas Orientales.—Traducción del Arabe</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="454,881 1121,881 1121,937 454,937" />
+      <TextEquiv conf="0.9936">
+        <Unicode>POR CARMELA EULATE SANJURJO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="345,968 1235,968 1235,1607 345,1607" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Nuestra amiga de siempre, nuestra muy admirada e ilustre escritora puertorriqueña, Carmela Eulate nos obsequia hoy con un precioso libro de su brillante pluma, Cántigas de Amor, al que acompaña una dedicatoria, que nos ensalza y que agradecemos. Este libro nos ha llenado de alegría al saber que la eximia paisana, ha podido recobrar la vista que estuvo a punto de perder por su amor a las letras. Recorría el Africa para estudiar el árabe, y sufrió un desprendimien¬ to de retina que la había tenido casi ciega dos largos años. Fué allí admirablemente asistida por una joven a quien dedica el primer verso de esta obra; el cual es una bella muestra del talento e inspiración de Carmela:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="493,1645 1088,1645 1088,1698 493,1698" />
+      <TextEquiv conf="0.9922">
+        <Unicode>A ISABEL SINTES MORTEO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="600,1733 992,1733 992,1789 600,1789" />
+      <TextEquiv conf="0.9815">
+        <Unicode>El Angel de Casablanca</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="493,1821 1093,1821 1093,2642 493,2642" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Por la blanca ciudad africana Su paso desliza Una bella y graciosa figura De blanco vestida; Las personas que nunca la han visto Bien pronto la admiran Por su rostro de líneas perfectas Y dulce sonrisa, Pero ignoran el alma que encubre Figura tan linda, Aureo vaso en que Dios ha encerrado Su esencia divina No la han visto en su hogar venturoso Serena y activa A sus padres y hermanos cuidando Con ansia solícita. No la oyeron decir sus plegarías A Dios dirigidas,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="352,2687 1240,2687 1240,3052 352,3052" />
+      <TextEquiv conf="0.9968">
+        <Unicode>despliega en etéreos encajes sobre las redondas piedras, un remolino, un repliegue blanco y espumoso de las on¬ das rizadas por la brisa. A una orilla del anchuroso es¬ tero se levanta cubierta de boscage tupidísimo la monta¬ ña; esmaltada de bellísimas flores multicolores que riva¬ lizan con las polícromas e inquietas mariposas, lo bordea por la otra orilla extensa y accidentada pradera; pueblan el aire los trinos y gorgeos de innumerables avecillas co¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1262,709 2149,709 2149,1344 1262,1344" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Con dulce emoción fervorosa De su alma de niña No la han visto, incansable enfermera, En noches y días Junto al lecho en que yace postrada, Cuidando una amiga. Isabel, cual su santa patrona, La Reina de Hungría, A los pobres enfermos que sufren Consuela y alivia. ¡Isabel! tu recuerdo por siempre Perdura en mi vida; Fuiste el ángel que Dios compasivo Mandóme en mi cuita...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1882,1337 2097,1337 2097,1382 1882,1382" />
+      <TextEquiv conf="0.9939">
+        <Unicode>CARMELA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="marginalia" custom="readingOrder {index:14;} structure {type:marginalia;}">
+      <Coords points="1304,1382 1735,1382 1735,1435 1304,1435" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Casablanca, junio de 1916.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1267,1470 2152,1470 2152,2645 1267,2645" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Hay que admirar en Carmela, esa facilidad para el estu¬ dio de los idiomas; pues además de poseer con bastante corrección el francés, inglés, alemán, italiano y portu¬ gués, que ha procurado conocer, para poder apreciar sus literaturas, ahora domina el árabe, ese lenguaje dulce y poético de los caballerosos Abderramanes q. tanto esplen¬ dor dieron al Califato de Córdova, y de los cuales dice la autora de Cántigas de Amor: “La poesía de los árabes es ante todo lírica, pues ellos carecían de los grandes elementos históricos que, creando las epopeyas, han dado asunto a la inspiración de griegos y latinos”. “El carácter de los árabes se distinguía por la va¬ lentía y la disputa”. “En su poesía se marca esa tendencia. Sus prime¬ ras expansiones poéticas fueron versos aislados que se cantaban y se retenían por tradición”. “Hasta el sexto siglo de nuestra Era, no aparece en todo su esplendor el genio poético de los árabes; pero en esta fecha fué la manifestación jamás superada por sus otros poetas de los que constituyeron luego sus modelos clásicos”. “Existe la tradición relatada por Noldeke, en su Beitrage zur Kanntniz, der Poesie der alter Araber, de que cuando alguna composición era admirada grande¬ mente por los oyentes, se ponía escrita luego con letras</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="credit" custom="readingOrder {index:16;} structure {type:credit;}">
+      <Coords points="1772,2957 2080,2957 2080,3003 1772,3003" />
+      <TextEquiv conf="0.9854">
+        <Unicode>ASIUL AILEMA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="marginalia" custom="readingOrder {index:17;} structure {type:marginalia;}">
+      <Coords points="1272,3003 1777,3003 1777,3055 1272,3055" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Campos de Penn, Junio de 1920.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r18" custom="readingOrder {index:18;} structure {type:Seal;}">
+      <Coords points="1039,3175 1453,3175 1453,3227 1039,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

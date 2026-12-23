@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:11</Created>
+    <LastChange>2026-12-23T20:47:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="139,133 379,133 379,186 139,186" />
+      <TextEquiv conf="0.9938">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="578,375 1735,375 1735,467 578,467" />
+      <TextEquiv conf="0.9633">
+        <Unicode>Farmacia "La Salud"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="793,498 1502,498 1502,544 793,544" />
+      <TextEquiv conf="0.9894">
+        <Unicode>DE EDO. ARISTIDES DEPRAT</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="535,565 1775,565 1775,621 535,621" />
+      <TextEquiv conf="0.9823">
+        <Unicode>"Padre Billini" esquina "Santomé". Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="221,667 2095,667 2095,947 221,947" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Constante surtido de drogas, patentizados, productos químicos y cualquier artículo de tocador y novedad. Las recetas son preparadas con cuidadosa atención a cargo de un experto con diez y seis años de práctica. Precios bajos es nuestro lema. Comprando Ud. en esta farmacia sus medicinas, no se verá apurado cuando le falte el efectivo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="305,1112 1024,1112 1024,1308 305,1308" />
+      <TextEquiv conf="0.9580">
+        <Unicode>Farmacia "Central"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="379,1351 942,1351 942,1400 379,1400" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Del Lic. J. B. Marrero S.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="223,1463 1106,1463 1106,1705 223,1705" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Existencia de Productos frescos Europeos y Americanos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1205,1087 2095,1087 2095,1740 1205,1740" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Ureña &amp; Aguiar Importadores, Comisionistas. Representantes de Casas Americanas y Europeas. Oficina: "Arzobispo Meriño" No. 77. P. O. Box No. 223. Santo Domingo, Rep. Dominicana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="228,1880 1106,1880 1106,2452 228,2452" />
+      <TextEquiv conf="0.9936">
+        <Unicode>El Guante Rojo de José E. Fernández (TASITO) Establecimieto de Fantasía. Calle Rafael Deligne No. 37 S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1205,1884 2095,1884 2095,2357 1205,2357" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Dr. Juan E. Diaz V. Cirujano Dentista. Calle Sánchez No. 89.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="352,2568 977,2568 977,2761 352,2761" />
+      <TextEquiv conf="0.9810">
+        <Unicode>Lic. Quiterio Berroa ABOGADO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="216,2820 1106,2820 1106,3192 216,3192" />
+      <TextEquiv conf="0.9917">
+        <Unicode>CONSULTAS: Redacción de minutas de actos judiciales, de contratos, de memo¬ riales. Traducción en estos idiomas: español, inglés, francés.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1445,2568 1859,2568 1859,2670 1445,2670" />
+      <TextEquiv conf="0.9158">
+        <Unicode>"Cafe Nadal"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1240,2747 2067,2747 2067,3161 1240,3161" />
+      <TextEquiv conf="0.9914">
+        <Unicode>El mejor surtido en licores. Ventas al por mayor y al detalle. Avenida España esq. Hostos. S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:08</Created>
+    <LastChange>2026-12-23T20:48:08</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,91 1227,91 1227,193 196,193" />
+      <TextEquiv conf="0.9525">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,91 2417,91 2417,193 1227,193" />
+      <TextEquiv conf="0.9595">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="196,193 1227,193 1227,814 196,814" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Mirad, tras breve lucha, cómo se esfuma el sombrío capuz de la funesta Noche; se deshace en girones de negrura oscureciendo el brillar de las estrellas, para dar paso á la incipiente claridad del día. Miradla! Ya viene. El cielo se tiñe de tin¬ tas fantásticas; se decora de mudables ro¬ pajes en que abundan los polícromos tonos del rosado, con efectos de amarillo y de violeta sobre fondo azul. El hemisferio parece despertar. Abre los</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1252,214 2293,214 2293,695 1252,695" />
+      <TextEquiv conf="0.9959">
+        <Unicode>ojos, se despereza y ríe. Es el Sol que asoma su estera de oro por los lejanos confines del Oriente! Es el triunfo del Bien sobre el Mal; es el Fénix de la vida que renace. Es la trom¬ pa del aliento que resuena al frente de los héroes luchadores. Es la Libertad! la bella Resurrección consoladora!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1252,695 2293,695 2293,814 1252,814" />
+      <TextEquiv conf="0.9723">
+        <Unicode>Pedro M. Arehambault.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="791,1003 1691,1003 1691,1109 791,1109" />
+      <TextEquiv conf="0.9696">
+        <Unicode>Paisaje de Luna.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="196,1214 1240,1214 1240,3038 196,3038" />
+      <TextEquiv conf="0.9958">
+        <Unicode>En el parque antiguo, la luz de la luna envuelve en un velo de plata el terciopelo del césped y el ramaje de las acacias en flor. En las avenidas que guardan cariñosa¬ mente las huellas de los tacones rojos, se encuentran las armas de Harpagón y de Ronsard. El avaro sueño enserrar en su viejo ar¬ cón el velo de plata, y el poeta evoca el ritmo gentil de las pavanas y los gestos graciosos de las marquesas. Y este fué el coloquio de sus almas. —Tengo—dice Harpagón—joh triste poe ta!, un tesoro infinito. Gozo largamente cuando mi cuerpo se oculta bajo las mone¬ das, y gozo el éxtasis cuando timagino los placeres y el poder que poseo; y me río de los ricos modernos que truecan estas volup¬ tuosidades por la banalidad de sus pala¬ cios, de sus trajes y de sus sports. —Es pobre tu tesoro, miserable avaro! Yo tengo la rubia cabellera de mi amada; sumerjo en ella mis manos, mi rostro, mi alma, y mis ojos contemplan una floresta de oro, un río de oro, una montaña de oro. —Compré a un noble decaecido un bos¬ que, donde duerme un lago que se dijera encantado. Sobre el agua, glauca y silen¬ ciosa, los cisnes, abiertos los castos abunicos de sus alas, parecen grandes flores sin ta¬ llos, y los albos nelumbios recogen en los cálices sus canciones de muerte. Y nunca lo miro, porque las miradas pueden robar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1267,1214 2301,1214 2301,2978 1267,2978" />
+      <TextEquiv conf="0.9966">
+        <Unicode>le algo de su encanto. —Los ojos de mi amada son dos lagos de turbadoras aguas azules de riberas violetas. Bogan en ellos los orgullosos cisnes del en¬ sueño y florece un nelumbio virginal: su alma. —A un rey en el destierro compré un manto de púlpura. Mirarlo es sentir una caricia deliciosa. —De la mas rica púrpura son los labios de mi amada; y si la beso, las rosas de sus mejillas afrentan el manto real. —Tengo un ánfora griega colmada de vino de Ohipre del q. se escanciara en la úl tima fiesta venusina. El vino produce u¬ na dulce embriaguez y en el asa del ánfo¬ ra un mágico artista cinceló a Afrodita. —El perfume de mi amada en un divino filtro que embruja y el ritmo de su cuerpo emula a todas las ánforas y a la gloriosa Helena. —Son mías todas las minas ocultas en la tierra profunda, fuentes inagotables de tristeza y dolor. —Mi alma es una mina y mi amada es el minero que arranca de sus entrañas la esmeralda, el rubí, el diamante de mi Ver¬ so; y piadosa los cerrama por el mundo para dicha de mendigos y de reyes. —Soñador— solloza el avaro vencido. Y las dos almas se esfuman en las ave¬ nidas del parque antiguo, que la luz de la luna envuelve en un velo de plata.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1267,2978 2301,2978 2301,3038 1267,3038" />
+      <TextEquiv conf="0.9775">
+        <Unicode>Tulio M. Cestero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

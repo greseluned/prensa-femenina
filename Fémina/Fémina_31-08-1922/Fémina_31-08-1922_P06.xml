@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,67 493,67 493,137 228,137" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2035,32 2271,32 2271,137 2035,137" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:cartoon;}">
+      <Coords points="620,147 1872,147 1872,1691 620,1691" />
+    </ImageRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="793,1782 1715,1782 1715,1922 793,1922" />
+      <TextEquiv conf="0.9385">
+        <Unicode>Water Purisima</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:cartoon;}">
+      <Coords points="620,1922 1872,1922 1872,1971 620,1971" />
+    </ImageRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="620,1971 1872,1971 1872,3105 620,3105" />
+      <TextEquiv conf="0.9936">
+        <Unicode>A Frany Juanito de Utrera. El monje cuyas eran las barbas blanquecinas, triste, como un moderno Francisco de Asís, dijo mientras sus apostólicas manos sobre las ruinas terrenales alzaron su viejo Crucifijo.... Para llegar a tí, para que los trigales del verso tengan toda la pureza del trigo del Señor, la pureza con que calmar los males que prodiga el pecado y soporta el mendigo, Los Santos Evangelios y el Crucifijo santo te dirán cómo tiemblo hilvanando con llanto la mística alabanza de ternura y de luz..... Y no habló mas el monje De sus nublados ojos rodó el sacro poema, y cayendo de hinojos hizo pausadamente la señal de la eruz! Armando OSCAR. 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="620,3105 1872,3105 1872,3157 620,3157" />
+      <TextEquiv conf="0.8856">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

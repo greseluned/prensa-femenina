@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="203,253 1240,253 1240,337 203,337" />
+      <TextEquiv conf="0.9496">
+        <Unicode>Página5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,253 2231,253 2231,337 1240,337" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="203,337 1240,337 1240,526 203,526" />
+      <TextEquiv conf="0.9536">
+        <Unicode>NIEBLA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="203,526 1240,526 1240,649 203,649" />
+      <TextEquiv conf="0.9546">
+        <Unicode>Para FÉMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="203,649 1240,649 1240,1537 203,1537" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Dudé.... I surgió en la obscuridad de mi pensa¬ miento incierto, la visión de uua eterna so¬ ledad... Entre sombras de olvido, vi deshecho el trono que en mi alma levanté al Amor, estrujada i sin vida la flor de mi cariño que no aromaba ya ... I ante la magnitud del sufrimiento, se doblegó mi alma i sangró mi corazón..... La fiesta eterna de mi risa se inte¬ rrumpió de súbito, i en mis labios dejó co¬ mo recuerdo un doloroso rictus ..... Lágrimas de dolor tornaron noche obs¬ cura la aurora de mis ojos, y no vi en el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,579 2251,579 2251,1526 1240,1526" />
+      <TextEquiv conf="0.9859">
+        <Unicode>porvenir sino sombras....sombras....e in¬ mensa soledad!..... Creí.. I la mansedumbre de su mirada esenia, con derroche de luz iluminó mi pensamien¬ to y puso en fuga la dantesca visión... Una sola palabra de sus labios fer¬ vientes fue rocío deífico que fecundo la en¬ tristecida flor de mi cariño... I ante la magnitud de mi felicidad fu¬ tura volvió a ser mi boca, la dicha, eterna fiesta, y con una sonrisa venturosa y plá¬ cida-jhosanna!-dije al porvenir... NATALIA GARCIA. 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="203,1537 1240,1537 1240,1631 203,1631" />
+      <TextEquiv conf="0.8898">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="203,1631 1240,1631 1240,3280 203,3280" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Pensamiento Negro Pensamiento tenáz y sombrío que persigues mi bien...... si me invades el alma, me llena de frio la vida tambien..... Cuál horrible tantasma te siento te siento venir..... y la vida tan negra presiento que quiero morir..... Creo a veces que estoy en un cielo de dichas y amor..... y que allí de las aves el vuelo se escucha mejor... Mas, de nuevo tenáz pensamiento persigues mi bien ...... y tan negra es tu forma,que negra presiento mi vida también..... MERCEDES DE LEGREAUX. (Turquesa de Bellamar) S. P. Macorís, Setiembre 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1240,1631 2251,1631 2251,1877 1240,1877" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Qué tienes que así levantas los brazos..?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1240,1877 2251,1877 2251,3280 1240,3280" />
+      <TextEquiv conf="0.9944">
+        <Unicode>¿Qué tienes que así levantas los brazos para aprisionar el vacío? ¿Por qué tiemblas en el fondo de tu mirada? ¿Quieres decir algo que no has dicho nunca? Tu corazón está triste, cami¬ nante? Las flores se levantan de la tie¬ rra para verte, pero tus ojos tristes de todas las timideces, esquivan sus miradas. Tu corazón está triste caminan¬ te... La luz del Universo es toda tu¬ ya y la alegría de la Tierra es para tí. Tu frente se desmaya como una rosa marchita, y te vas al desierto.. Tu corazón está triste; cami¬ nante? DELLA WEBER. Santo Domingo, 1921.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="203,1631 1314,1631 1314,3280 203,3280" />
+    </ImageRegion>
+  </Page>
+</PcGts>

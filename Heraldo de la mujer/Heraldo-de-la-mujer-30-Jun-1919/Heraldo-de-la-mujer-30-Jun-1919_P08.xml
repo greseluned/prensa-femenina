@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:32</Created>
+    <LastChange>2026-12-23T21:02:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="426,488 473,488 473,558 426,558" />
+      <TextEquiv conf="0.9981">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1492,488 2043,488 2043,558 1492,558" />
+      <TextEquiv conf="0.9836">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="803,638 1639,638 1639,719 803,719" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Busto de Bronce POR LA HIJA DEL CARIBE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="803,719 1639,719 1639,1431 803,1431" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Caballero de empresas ya lontanas nació para otros siglos más viriles: odió la adulación de los serviles, y fué orfebre de bellas filegranas. Tuvo por leyes el deber austero, por armas la honradez recta, intachable, su carácter bravío e indomable en Toledo templó su fuerte acero. Se vá con él la tradición híspana, aromas de leyendas, hidalguía, ¡un girón de la patria castellana......! Lo que fué siempre de los nobles guía, lo que aventó furiosa tramontana, ¡por lo que diera yo la sangre mía!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="803,1431 1639,1431 1639,1537 803,1537" />
+      <TextEquiv conf="0.9688">
+        <Unicode>ATI, POR DIEGO VICENTE TEJERA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="803,1537 1639,1537 1639,2848 803,2848" />
+      <TextEquiv conf="0.9805">
+        <Unicode>as muerto? Nó: la muerte tras sí lleva el ol y aún te recuerde yo. uerte, dulce madre, tu forma ha destruído, pero tú imagen no. ah! sí tu en mí espíritu no has muerto todavi mañana...... ¿ vivirás? í, mientras respire, lo juro, madre mía, no morirás jamás. as, aunque el destino te doblegó en mal hora fué vano su rígor. oría un tiempo fuíste, serás mi culto ahora tu síempre eres mi amor! igo a todas partes, contigo noche y día me sentirás vivír, n tanto que yo aliente, lo sabes, madre mía, no puedes tu morir. n vivirás commigo cuando mi sien no lata que íré a buscarte en Díos, rayo de su gloría, que ardiente te arrebata, será para los dos. nporta que hoy pregunte con afligido acento mi madre ¿ en dónde está? nporta que mis labios respondan al momen mi madre ha muerto ya! adorarla siempre, del pecho en lo profund tu imagen llevo yo: madres, madre mía, se mueren para el mun para sus hijos nó.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1026,3105 1463,3105 1463,3171 1026,3171" />
+    </ImageRegion>
+  </Page>
+</PcGts>

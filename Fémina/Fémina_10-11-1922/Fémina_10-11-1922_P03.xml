@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,151 464,151 464,232 228,232" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1963,133 2253,133 2253,232 1963,232" />
+      <TextEquiv conf="0.9733">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="615,1487 1894,1487 1894,1572 615,1572" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Vista parcial de la Ciudad de Santo Domingo, Parte Este.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="987,1796 1542,1796 1542,1898 987,1898" />
+      <TextEquiv conf="0.8609">
+        <Unicode>-- Atacnida</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="726,1968 1802,1968 1802,2954 726,2954" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Tejedora de ensueños, paciente y primorosa tejedora, tu tienes la atracción sujerente de la curiosidad y guardas, complaciente, una página inédita, ingénua y sentenciosa. Tu eres la novia eterna de la filosofía del vivir; hace mucho, la oscuridad— tu hermana— ávida de estudiarte se asoma a tu ventana y te ve resignada tejiendo día por día. Tu recuerdas las manos de una mujer bendita, recuerdas cada instante, la pálida abuelita que en épocas lejanas con su dolor, tejía... Y cuando la callada, la torva segadora de ternura y de vidas te aprisione traidora, será en tus propias redes... tejidas día por día!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="741,3017 858,3017 858,3073 741,3073" />
+      <TextEquiv conf="0.9490">
+        <Unicode>1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1361,3003 1777,3003 1777,3066 1361,3066" />
+      <TextEquiv conf="0.9626">
+        <Unicode>ARMANDO OSCAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="342,302 2159,302 2159,1424 342,1424" />
+    </ImageRegion>
+  </Page>
+</PcGts>

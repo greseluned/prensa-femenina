@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:51</Created>
+    <LastChange>2026-12-23T21:16:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="464,495 2001,495 2001,621 464,621" />
+      <TextEquiv conf="0.9754">
+        <Unicode>MODAS DE VERANO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="992,635 1455,635 1455,698 992,698" />
+      <TextEquiv conf="0.9942">
+        <Unicode>JUNIO 1920</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1071,726 1572,726 1572,824 1071,824" />
+      <TextEquiv conf="0.9785">
+        <Unicode>Telas de Moda</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1071,824 1572,824 1572,1614 1071,1614" />
+      <TextEquiv conf="0.9848">
+        <Unicode>Organdy PARA TRAJES, ADOR NADO CON BORDA¬ DOS Y ENCAJES. Gingham PARA LOS TRAJES DE PLAYA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1592,737 2013,737 2013,2133 1592,2133" />
+      <TextEquiv conf="0.9476">
+        <Unicode>945 Transfer Design No. 1025</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1170,2168 2075,2168 2075,3119 1170,3119" />
+      <TextEquiv conf="0.9910">
+        <Unicode>PARA BLUSAS ES MUY POPULAR ORIOLE TELA ROSA CON MATIZ ANARANJA¬ DO, DE SEDA, PROPIA PARA SPORT. PARA LOS NIÑOS Gínghams, Chambrays Y OTRAS TELAS DE ALGODON PRI¬ MOROSAS PARA TRAJES DE NOVIA LAS MEJO¬ RES TELAS, AEREAS, FINAS, RICAS, VELOS, CREPES, ETC. EN CASA DE VILLA MIL. EN SAN JUAN, SE VENDEN TODOS ESTOS PATRONES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1039,3192 1453,3192 1453,3241 1039,3241" />
+      <TextEquiv conf="0.9881">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="382,747 1044,747 1044,891 382,891" />
+      <TextEquiv conf="0.9320">
+        <Unicode>MCCALL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="382,891 1044,891 1044,1607 382,1607" />
+      <TextEquiv conf="0.9758">
+        <Unicode>FASHIONS for JUNE 1920 The Egyptian Note</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="382,1712 1106,1712 1106,3080 382,3080" />
+      <TextEquiv conf="0.9374">
+        <Unicode>9022 Transfer Design No. 690 9425 8862 Transfer Design No. 690 9388 Transfer Design No. 949 9 900 9317</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="362,747 1044,747 1044,1607 362,1607" />
+    </ImageRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:graphic;}">
+      <Coords points="1587,747 2013,747 2013,2133 1587,2133" />
+    </ImageRegion>
+  </Page>
+</PcGts>

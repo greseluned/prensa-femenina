@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:09:26</Created>
+    <LastChange>2026-12-23T21:09:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,438 424,438 424,495 369,495" />
+      <TextEquiv conf="0.9970">
+        <Unicode>2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="350,438 2159,438 2159,495 350,495" />
+      <TextEquiv conf="0.9917">
+        <Unicode>2 HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="350,495 2159,495 2159,660 350,660" />
+      <TextEquiv conf="0.9921">
+        <Unicode>NOVELAS PUERTORRIQUEÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="350,660 2159,660 2159,845 350,845" />
+      <TextEquiv conf="0.9832">
+        <Unicode>ANA ROQUE DE DUPREY</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="350,845 2159,845 2159,982 350,982" />
+      <TextEquiv conf="0.9920">
+        <Unicode>En dos elegantes tomitos se publicarán las siguentes:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="350,982 2159,982 2159,1579 350,1579" />
+      <TextEquiv conf="0.9978">
+        <Unicode>EL REY DEL MUNDO (Premiada) FLOR DEL PANTANO LUZ Y SOMBRA UNA LECCION DE ASTRONOMIA LAS HIJAS DEL SOL (Cuento) LA SERENATA DE LOS ANGELES ANDINA (Cuento) EL HADA DEL SORATA (Cuento) LA VIRGEN DEL MAR (Leyenda) FIABELLA EL RAMO DE JACINTOS UN LANCE DE CARNAVAL GOOD BYE FOREVER SIN ALMA EL SECRETO DE UNA SOLTERA (Premiada) LA FIESTA DE REYES (Premiada)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="350,1579 2159,1579 2159,1877 350,1877" />
+      <TextEquiv conf="0.9988">
+        <Unicode>El 30 por 100 del producto de cada tomo se dedicará a obras de beneficencia. Lo que corresponda al primer tomo, será entregado al Instituto de Bienestar Social, para ayudar con algo a la implantación de la Casa Reformatoria de jóvenes desamparados. Las personas que deseen suscribirse al primer tomo, se servirán avisarlo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="350,1877 2159,1877 2159,2070 350,2070" />
+      <TextEquiv conf="0.9978">
+        <Unicode>SU PRECIO SERA UN DOLLAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="350,2070 2159,2070 2159,2315 350,2315" />
+      <TextEquiv conf="0.9972">
+        <Unicode>ATENCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="350,2315 2159,2315 2159,2947 350,2947" />
+      <TextEquiv conf="0.9985">
+        <Unicode>Se suplica a las personas a quienes se les ha enviado el periódico y lo han aceptado re¬ teniéndolo, remitan el importe de la subscripción, para poder atender a los gastos de im¬ prenta que por las circunstancias actuales, son muy crecidos. A las señoras que les hemos enviado recibos esperamos de su corrección y honora¬ bilidad, los satisfagan pronto. Los que recibieren este periódico y no lo devuelvan, o avisen de su no aceptación, se les considerará suscriptores. Sólo a personas que gozan de buena reputación por su honradez, o que conocemos, nos decidimos a enviárselo, confiando en que no serán capaces de defraudar una empresa naciente y patriótica que debe protegerse en todo país civilizado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="credit" custom="readingOrder {index:10;} structure {type:credit;}">
+      <Coords points="350,2947 2159,2947 2159,3034 350,3034" />
+      <TextEquiv conf="0.9779">
+        <Unicode>LA ADMINISTRACION.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="350,3034 2159,3034 2159,3192 350,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

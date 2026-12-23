@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:12</Created>
+    <LastChange>2026-12-23T20:46:12</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="126,179 1195,179 1195,260 126,260" />
+      <TextEquiv conf="0.9549">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="126,260 1195,260 1195,393 126,393" />
+      <TextEquiv conf="0.9925">
+        <Unicode>El Poeta está triste....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="marginalia" custom="readingOrder {index:2;} structure {type:marginalia;}">
+      <Coords points="126,393 1195,393 1195,638 126,638" />
+      <TextEquiv conf="0.9864">
+        <Unicode>A mis compañeras de arte, Srtas. Ana Josefa Castidad E. Ramirez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="126,638 1195,638 1195,740 126,740" />
+      <TextEquiv conf="0.9682">
+        <Unicode>PARA FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="126,740 1195,740 1195,2894 126,2894" />
+      <TextEquiv conf="0.9904">
+        <Unicode>El Poeta está triste....; le he visto atravesar por la alameda silenciosa, como la sombra de un alma moribunda; los dar¬ dos del Dolor le han puestro triste; vaga, como un errante misterioso, por los paises melancólicos de los sueños imposibles; lle¬ va, en su viaje de amarguras infinitas, to¬ das las penas de las almas huérfanas..... El Poeta está triste....; sus rosales interiores están mustios; la primavera de sus cantos pasionales, se convierte en oto¬ ño de lamentos; las Musas ya no le visitan, el sonoro madrigal, aprisionado en el líri¬ co palacio de su númen, es un cautivo del dolor de lo imposible, porque el Poeta ama en silencio, porque forja caravanas de sue¬ ños, bajo la fiebre torturante que empur¬ pura la blancura de esas almas virginales, que se angustian en la espera, casi eterna, de un amante que no llega!...... El Poeta está triste....; no es miste¬ rio su tristeza; ama y sueña con la glo¬ ria de un amor casi imposible y su alma, cuando llega enfiebrecida, ante la imágen del amor que le lacera, a decir sus hondas cuitas, a cantarle sus querellas y a decirla sus anhelos, siente penas y en las penas, nacen ansias de tristezas solitarias. ¡Pobrecito del Poeta!....; Alma tris¬ te, alma enfarma por el crímen del amor en el silencio, que no sabe de alegrías; ni ha gozado de la gloria que dormita en la copa enrojecida de unos labios, ¿quién no siente tu tristeza, al mirarte cuando pasas, como imágen de la muerte, por la alameda silenciosa, favorita de tus penas?...... Zorlo A. ULLOA Bona. Merzo 25 de 1922</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="126,2894 1195,2894 1195,3034 126,3034" />
+      <TextEquiv conf="0.9621">
+        <Unicode>CHARADA No. 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="126,3034 1195,3034 1195,3298 126,3298" />
+      <TextEquiv conf="0.9914">
+        <Unicode>De fábrica tres primera en el barco prima dos; para barniz dos i prima i mi todo en la tercera muy sabroso con arroz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="126,3298 1195,3298 1195,3368 126,3368" />
+      <TextEquiv conf="0.9695">
+        <Unicode>LUZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="page-number" custom="readingOrder {index:8;} structure {type:page-number;}">
+      <Coords points="1195,179 2268,179 2268,260 1195,260" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Página 14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1195,260 2268,260 2268,491 1195,491" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Necesidad de Ilustración en la Mujer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="1195,491 2268,491 2268,547 1195,547" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Continuación de la 1a. Página.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1195,547 2268,547 2268,2578 1195,2578" />
+      <TextEquiv conf="0.9963">
+        <Unicode>gar, rompiendo por su propia iniciativa los antiguos moldes que impedían el desarro¬ llo de su inteligencia, ha comprendido la necesidad de ilustrarse, y se ilustra, para desempeñar con mejor acierto y más efica¬ cia, su noble, difícil e importantísima mi¬ sión de Madre. Porque es innegable, que todos los errores y preocupaciones que azotan a la sociedad, uacen de cada individuo; que ca¬ da individuo, en su hogar, recibió direc¬ ción de uua madre que cuando pequeño le formó el carácter, sembrando en él, esas impresiones que no se borran jamás. Ahora bien; cuál mujer llenará más efi¬ cazmente su delicada misión de madre? La que por falta de ilustración encerrando sus deberes en un estrecho círculo cree cumplirlos, limitándose a conservarle al niño vida física? o la que reconociendo la amplitud de su ministerio se empeña en darle al niño vida mora!? Incuestionablemente, la mujer ilustra¬ da ve ante sus ojos mundos más elevados, y educará mejor cuando mayor sea el cau¬ dal de conocimientos que posea. Dad pues a la mujer luz, mucha luz para que no sea la mujer pasiva y mecáni¬ ca de otra época, sino la mujer activa y de voluntad propia, que con su ejemplo y sus consejos sepa dirigir los sentimientos de aquel niño, sentimientos que lo acompaña rán hasta adulto y lo harán un elemento útil o no perjudicial, y un ser moral que sabrá responder a las exigencias de la so ciedad civilizadora.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1195,2578 2268,2578 2268,2701 1195,2701" />
+      <TextEquiv conf="0.9822">
+        <Unicode>SOLUCION A LA CHARADA No. 8. a Magnolia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1195,2701 2268,2701 2268,3298 1195,3298" />
+      <TextEquiv conf="0.9910">
+        <Unicode>Para admirar la claridad de dia y las bellezas de gentil Natura, asomó la Violeta cierto dia su humilde faz raborizada y pura. Y su frente amorosa, agradecida, hácia Tatá volvió con gracias mil porque pensaba que su buena amiga la cuidaba del uno al otro Abril. Nunca pensó Violeta que Magnolia cantara con fineza sin igual las pobres rimas que en sus horas glorias suelen su pecho en veces inspirar!......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

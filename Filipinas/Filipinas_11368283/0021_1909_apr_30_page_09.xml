@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:55</Created>
+    <LastChange>2026-12-23T20:15:55</LastChange>
+  </Metadata>
+  <Page imageFilename="0021_1909_apr_30_page_09.jpg" imageWidth="1774" imageHeight="2727">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="742,188 960,188 960,226 742,226" />
+      <TextEquiv conf="0.9503">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1480,194 1520,194 1520,226 1480,226" />
+      <TextEquiv conf="0.9987">
+        <Unicode>29</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="92,316 825,316 825,431 92,431" />
+      <TextEquiv conf="0.9946">
+        <Unicode>El amor y la amistad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="92,431 825,431 825,540 92,540" />
+      <TextEquiv conf="0.9911">
+        <Unicode>PENSAMIENTOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="92,540 825,540 825,1254 92,1254" />
+      <TextEquiv conf="0.9887">
+        <Unicode>El amor existe en todo, y todo lo llena en el Universo. La creación misma es un acto del amor influito de Dios. El amor es la atracción. Es el arquitecto del Universo. El amor mútuo de los átomos, de las mu¬ léculas, de los cuerpos y de los astros se llama atraccion universal. La atracción de un alma á otra es amor. La amistad es una forma desinteresada de amor. Sólo hay una clase de amor; pero existen de él mil diferentes copias. Entre una mujer y un hombre jóven es casi amposible una amistad sincera; si subsiste la mútua simpatía, bien pronto la amistad se transforma en amor. Esta regla tiene excepciones, pero escasísimas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="92,1254 825,1254 825,1459 92,1459" />
+      <TextEquiv conf="0.9876">
+        <Unicode>LA HONRA (PENSAMIENTO DE SCHILLER)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="92,1459 825,1459 825,2386 92,2386" />
+      <TextEquiv conf="0.9920">
+        <Unicode>Iban el AGUA y el FUEGO Caminando por la tierra, Y en su jornada, la HONRA Fué su gentil compañera. Al marchar, se preguntaron, Con previsora prudencia, Cómo encontrarse podrían Si por error ó por fuerza, El AGUA, el FUEGO ó la HONRA Se apartaban de la senda. Y el FUEGO dijo al instante: —Pronto daréis con mis huellas; Allí donde miréis humo, i Allí me tendréis en vela! Y habó el AGUA:—Si me pierdo, Buscadme por las riberas; Donde halléis aves que canten, Flores y frondas espesas, Allí me tendréis copiando Soles, luceros y estrellas. Y la HONRA exclamó pausada Con infinita tristeza; —Jamás corráis en mi busca, Aquel que una vez me pierde iNunca en la vida me encuentra!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="92,2386 825,2386 825,2454 92,2454" />
+      <TextEquiv conf="0.9765">
+        <Unicode>ROSA DE CÓRDOBA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="860,316 1605,316 1605,431 860,431" />
+      <TextEquiv conf="0.9898">
+        <Unicode>PAGINA LITERARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="860,431 1605,431 1605,540 860,540" />
+      <TextEquiv conf="0.8086">
+        <Unicode>LA MUERRANA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="860,540 1605,540 1605,1623 860,1623" />
+      <TextEquiv conf="0.9934">
+        <Unicode>LA HUERFANA (Conclusión) A tu Pátria, es decir á Filipinas has de con¬ sagrarla un amor grande cuyas raices han de hallarse bien arraigadas en tu alma y en tu co¬ razón. Fomentarán este amor tu afición á la lectura de la vida de nuestros héroes, la gene¬ rosidad de tu alma, este sentimiento magnánimo que consiste en amar el bienestar y la felicidad de los otros, cual se ama el suyo, y perfeccio¬ nase hasta tal punto este sentimiento que llegue al heróico grado de desear la felicidad de los demás á costa del sacrificio propio. —Y hubo ya alguien que asi amara á la Pátria? —Si. —¿Quién es? —Rizal; nuestro héroe, nuestro maestro en la escuela del patriotismo. —Prosigue, mi querida hermana. —Dios, bendice al patriota, porque el verda¬ dero patriotismo es un don divino. Vas á ser pues patriota hermanito mío, defendiendo con valor los derechos de tu pueblo, instruyéndote y educándote á tí mismo, de tal modo que tu conducta honre el suelo que te vió na¬ cer. Cuando tus gobernantes, tus conciuda¬ danos, tu Pátria, se hallan en peligro, deber tuyo y deber sagrado es, salvarla, aunque por ella tengas que sucumbir. Oye, hermanito mío, y esto lo dice, no yo, sino Rizal. ¡Oh! ¡qées Continía en la página 30.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="860,1623 1605,1623 1605,1677 860,1677" />
+      <TextEquiv conf="0.9882">
+        <Unicode>La Poesia de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="860,1677 1605,1677 1605,2454 860,2454" />
+      <TextEquiv conf="0.9905">
+        <Unicode>nes influye doblemente en el equilibrio de los hechos humanos. El hombre por sí solo es nu sér incompleto, triste, solitario. Acertando á ele¬ gir mujer buena, de esas que exhalan el aroma de la felicidad, se siente el hombre menos rudo. menos fiero, más apto para la sensibilidad y la indulgencia, más fácil y accesible para ad¬ mitir el consejo, la inspiración, la impresión, rara vez torcida, de la mujer, y la delicadeza de esos rasgos con que, esposas y madres, re¬ suelven el hermoso problema de la cultura del alma. Resumiendo, oigamos á Lamartine: La mujer es origen de las grandes acciones. Y á Balzac. La mujer es el ser mas perfecto: es¬ una creacion entre el hombre y el angel. CECILIA GÉRCíA. El niño que se acostumbra á tomar la HA RINA LACTEADA NESTLE, jamás aceptar cualquier otro alimento</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

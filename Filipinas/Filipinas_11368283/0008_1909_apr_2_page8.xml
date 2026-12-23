@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:24</Created>
+    <LastChange>2026-12-23T20:14:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0008_1909_apr_2_page8.jpg" imageWidth="1802" imageHeight="2718">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="250,174 942,174 942,234 250,234" />
+      <TextEquiv conf="0.8456">
+        <Unicode>70 FIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="971,239 1744,239 1744,397 971,397" />
+      <TextEquiv conf="0.9941">
+        <Unicode>PAGINA LITERARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="971,397 1744,397 1744,478 971,478" />
+      <TextEquiv conf="0.8378">
+        <Unicode>LA HUERFANA — 0:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="971,478 1744,478 1744,530 971,530" />
+      <TextEquiv conf="0.7068">
+        <Unicode>I</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="232,250 971,250 971,2433 232,2433" />
+      <TextEquiv conf="0.9831">
+        <Unicode>School, á las dignísimas maestras de instrucción pública y á todas las mujeres nacidas en este hermoso país. No sostengo que todas, absolutamente todas las alumnas de las escuelas públicas, todas las pupilas del Dormitory y todas las maestras son perfectas, inta¬ chables: al fin humanos son; pero no es justo tampoco que por faltas cometidas por algunas, tal vez inconsu cientemente, sean puestas en la picota del ridiculo y condenadas al vilipendio á millares de jóvenes que, impulsadas por el afán de instruirse, frecuentan las es¬ cuelas del Gobier o; á numerosas pupilas del Dormitory, que, deseando enriquecer más y más la inteligencia con las preciadas galas del saber humano, dejan su propio y,tranquilo hogar y abandonan sus amantisimos padres para venir desde provinci s. á estudiar en Manila alo. jándose en tan acreditado establecimiento, y á centenares de maestras que consagra sus e ergias, sus actividades y su saber en el cultivo de las inteligencias de las que mafiana serán esposas, madres y ciudadanas que influirán poderosamente en los destinos de nuestra idolatrada Patria. Y, jválgame Dios! jse nos ha salido un crítico in¬ signe, como que se oculta bajo el pseudóuimo de Silvano (ó silvante) que mancha y envilece las virtu¬ des más puras, las acciones más inocentes!.. jAh, y no le parece bueno el conspicuo “Sil¬ vano” que las filipinas se asimilen á las costum¬ bres y manera de ser buenas de las mujeres de otras latitudes, sin más razón que por ser aqui ex¬ trafi s ó exóticas aquellas, y sin embargo no se le ocurre una palabra de censura á casi todos los filipi¬ nos que imitan todo, cuanto ven á los europeos, á los americanos y hasta á los chinos, tanto en la indun mentaria, como en sus costumbres y hasta sus vicios; de lo que se deduce que,el señor de “Silvano” cree que todo lo que es bueno para el varon no lo es para la mujer, sistema de embudo que será muy cómodo; pero no es nada equitativo, además de ser un boxerismo puro que en el cosmopolitismo de los pueblos civilizados no puede ni debe prosperar. Y le voy á citar al Sr. “Silvano” un ejemplo: las japon nesas más linajudas, comenzando por su emperatriz han adoptado el traje de las europeas, y el imperio del Sol Naciente usa como lenguaje oficial el inglés, más no por eso se hunde la tan celebrada nación, nise pierde un átomo de la dignidad japonesa. A las modas que inventan diariamente las francesas, se sujetan volum¬ tariamente las mujeres de otras naciones europeas incluso las americanas, y sin embargo, no se tiene moticia de haber aparecido jamás hombre alguno que haya dicho algo que se parezca á los dislates del máguinoo “Silvano. jSi será raro este silvado, digo este hombre! Y ya que de crítico mordaz quiere actuar por qué “Sr. Silvano, no dirije V. sus acerbas censuras á sus congeneres que dilapidan salud, tiempo y dinero en los eslones de bailes de pago y otros lugares infecciosos que tanto abundan en esa capital? Queridisimas hermanas máas del magisterio, amigas carismas del Dormitory, nifas encantadoras de las escuelas públicas, cuando tengais la desgracia de encontrar á vuestro paso con hombres del cacúmen del Sr. Silvado, ó con revistas tan apradables como Banjon, volved vuestra mirada á otra parte, para libraros de la nánsesa que tales entes producen, arro¬ jadles el desprecio más soberano y proseguid vues¬ vtro camino. JUSTINA LILVANAG, Alejander. Pagesanghan, Laguna, 20 de Abril de 1909. Madres, quereis criar á vuestros hijos sanos, cohustos para que en el día de mafiana sean dignos apoyos de la Patria querida? Alimentados con las afamados biscochos de LA FORTUNA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="989,527 1744,527 1744,1498 989,1498" />
+      <TextEquiv conf="0.9946">
+        <Unicode>Amanecía; la aurora esparciendo por doquier luz, alegría y vida, embelleciendo la natura¬ leza, hermoseándola y adornándola con las mil preciosidades con que la vemos engalanada, y ante cuya contemplación llénase el alma, de una alegría plácida y tranquila é inúndase el corazón de sensaciones puras. Sí, amanecía la mañana de aquel día alegre para unos y triste para otros. Mientras que en una choza, para un ser que constituía la vida de otros tantos séres, no amanecía; llegaba el ocaso de su existencia, el fin de su jornada; morir dejando en los brazos de la orfandad á una celestial jóven y á un tierno niño. Más, habla antes de morir. Aquellas palabras deben ser acogi¬ das con respeto y amor, ellas han de estar grabadas en el corazón de aquellos á quienes se dirije, aquella voz no ha de perderse en la inmensidad del espacio; en su lado estaban la jóven y el niño. —Me muero, hija del alma. —Madre, tranquilícese. —Hijo, á ese niño que en tu brazo tienes. has de amarle con aquel amor con que yo te amé; te has de afanar en darle la educación é instrucción que yo te dí, y... procura, y esto sea mi recuerdo á tí, hacerle, hija del alma.... amante para su Dios y útil para su Pátria! Y diciendo esto, expiró.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="989,1498 1744,1498 1744,1623 989,1623" />
+      <TextEquiv conf="0.9778">
+        <Unicode>Gastronomos, quereís comer cosas riquísi¬ mas? robad los renombrados bizcochos de LA FLOR¬ TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="989,1623 1744,1623 1744,1780 989,1780" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Higiene y medicina domestica</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="989,1780 1744,1780 1744,2433 989,2433" />
+      <TextEquiv conf="0.9886">
+        <Unicode>MAL ALIENTO.—Infusión de Salvía, 250 gra¬ mos; Glicerina pura, 30 gramos; Tintura de mirra é idem de espliego, ana. 12 gramos; li¬ cor de Labarraque, 30 gramos. M. S. A. Para lavados de la boca. Estas fórmulas son paliativas, solo en el caso de que la fetidez sea bucal. Para curar esta repulsiva afección que anula toda belleza, se necesita remontarse á las causas del mal olor y tratar de suprimirlas. PARA HACER DESAPARECER LAS MAN¬ CHAS DE LAS PECAS—Por la noche se lava la cara, y después de haberla enjugado, se frota ligeramente con un lienzo embebido de leche de almendras. Haciendo esto con frecuencia, des¬ aparecerán las manchas. La Harina Lacteada Nestle se conserva en muy buen estado en los paises tro¬ picales, sin necesidad de cuidado alguno.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

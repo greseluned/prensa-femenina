@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:14</Created>
+    <LastChange>2026-12-23T20:37:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="203,168 1264,168 1264,246 203,246" />
+      <TextEquiv conf="0.9016">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1264,168 2256,168 2256,246 1264,246" />
+      <TextEquiv conf="0.9862">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="203,246 1264,246 1264,403 203,403" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Los Muertos Etc... (Continuación de la 1a. pág)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="203,438 1264,438 1264,3245 203,3245" />
+      <TextEquiv conf="0.9971">
+        <Unicode>naciones de nuestra América, para echar las bases inconmovibles de la Potencia más for¬ midable del Mundo; puesto que todos los pueblos que se van a hermanar y a fundir en un gran Pueblo de Hermanos, son de igual origen, y atados están por los sagrados nexos de la misma Tradición, y de la misma Habla. Martí—Sí; Santo Domingo, como es geográficamente el Centro del Mundo, ha¬ brá de ser mañana—en breve—el mismo foco de luz que un día fué; cuando desde su Universidad Primada de la América irradia¬ ba la luz a todo el Continente; de allí salí yo con mi antorcha de Libertad y de Amor en la fulmínea diestra, armado dei Derecho; de allí también—de otro extremo de la Isla salió Bolívar con su fardo enorme de res¬ ponsabilidades sobre la ancha espalda de los Hércules para trepar con él o éllas sobre “El Chimborazo” y “Los Andes” enhiestos. Hostos—Yo solo espero en el silencio de la tumba dominicana donde aún vive su vi¬ da inextinguible mi ánima gigante; la gran fusión nacionalísima del Gran Pueblo Domi¬ nicano, para entonces, contigo de la mano —invitar a Bolívar que aún vive en Vene¬ zuela, y en Chile y la Argentina, y en el Brasil y en Paraguay, y en Colombia y en Ecuador, y en Méjico mismo y Centro América, como en Cuba y Puerto Rico vi¬ vimos nosotros para la Obra América y ha¬ cer en un solo día lo que en el año 1822 deseó hacer El Libertador de la América nuestra, siendo desairado por esos Estados Unidos del Norte América que hoy teme¬ mos.... Martí—Tienes razón; pero, “La Fuerza Cónscia” de que tu hablabas cuando no po¬ días ser entendido, Triunfa, porque ya hay muchos hombres plenos de razón que saben traducir perfectamente, nuestras parábolas y apotegmas. La “Fuerza Cónscia” hoy es irresistible en nuestra América. Hostos—Contribuye tú desde tu Cuba rica, a dar igual riqueza material a estos otros pueblos, para que, una vez que el pan del cuerpo no nos obligue a las obscenida¬ des del hambre, podamos insuflar el pan del alma a las gentes y hacerlas mirar y cami¬ nar hácia la Ley del Ideal, creando la Gran Potencia de la América.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:photograph;}">
+      <Coords points="1264,281 2256,281 2256,1754 1264,1754" />
+    </ImageRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1264,1754 2256,1754 2256,1824 1264,1824" />
+      <TextEquiv conf="0.9678">
+        <Unicode>PEDRO V. DURAN y PEPEN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1264,1824 2256,1824 2256,1929 1264,1929" />
+      <TextEquiv conf="0.9798">
+        <Unicode>Alegre y simpático niñito que hace feliz el hogu de sus amantes padres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1264,1929 2256,1929 2256,2350 1264,2350" />
+      <TextEquiv conf="0.9618">
+        <Unicode>Martí—Somos "Veinte Hermanas", concurrenta manos, y doscientos dedos; poco mos—muy bien—trocarnos en centáuro pulpo uniendo todas nuestras potencias; consunidos nó; solos.... seremos un gusano seda.... PROF. AMIAMA GOMEZ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1264,2350 2256,2350 2256,2473 1264,2473" />
+      <TextEquiv conf="0.9837">
+        <Unicode>INVIERNO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1264,2473 2256,2473 2256,3245 1264,3245" />
+      <TextEquiv conf="0.9932">
+        <Unicode>El invierno de las almas es muy triste, pues sabrás que cuando roba la calma no se consigue jamás. El Invierno—la estación—, en mi Patria no es muy triste y muy pronto se reviste de bellezas la creación Más del alma los inviernos, iQué horribles y tristes son!... Sumerjen en el Averno nuestro propio corazón! C. E. Maggiolo de Cruzado San Cristóbal, Septiembre de 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

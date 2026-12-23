@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:30</Created>
+    <LastChange>2026-12-23T20:54:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="293,151 816,151 816,225 293,225" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="816,151 2333,151 2333,225 816,225" />
+      <TextEquiv conf="0.9406">
+        <Unicode>Párina 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="293,260 816,260 816,1624 293,1624" />
+      <TextEquiv conf="0.9971">
+        <Unicode>tante de la Liga Inter¬ nacional de Mujeres Ibéricas e Hispanoame¬ ricanas, a menos que tengan un nombramien to firmado por la Presi¬ denta de esta Institu¬ ción. Las personas y socie¬ dades que deseen in¬ gresar a la Liga debe¬ rán dirigirse con este fin, a la Presidenta del Comité de Cooperación Internacional del lu¬ gar, a donde dichas personas o sociedades estén establecidas. Ninguno de los Comi¬ tés de esta institución está autorizado para fa¬ cilitar listas de las so¬ ciedades o personas q. figuren en la Institu¬ ción, todas estas listas deberán ser remitidas únicamente a la Presi¬ denta, que es la encar¬ gada de regir los desti¬ nos de la Liga. De Feminismo Internacional.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="293,1624 816,1624 816,1754 293,1754" />
+      <TextEquiv conf="0.9812">
+        <Unicode>MI ALMA!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,1754 816,1754 816,3168 293,3168" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Para mi esposo. Mis ojos vivarachos i abrasadores, no es¬ cudriñan mas allá del horizonte que limita el mar apacible i ge¬ neroso de tu alma. Pero tu eres para mí, lucero que ilumi¬ na con suave i tenue luz, elinsondable fon¬ do de mi alma. Ven a mí, amado, con esa noble i má¬ gica aureola que nim¬ ba tu cabeza. Ven, quémateen la lumbre abrasadora de mis ojos, i sentirás como tristezas. Siéntate a mi lade te instante bajo el sere bes de color encendid amor mi alma, que al mado!, se siente extre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="840,242 2358,242 2358,2705 840,2705" />
+      <TextEquiv conf="0.9953">
+        <Unicode>JOSE MANUEL GOVIN. A su llegada a España, el Sr. José Manuel Govin acaba de ser vivamente festejado, con motivo de la constitución el día 9 de Mayo ppdo., en Santo Domingo, del primer Comité de la Confederación de la Prensa Hispano-Americana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="840,2705 2358,2705 2358,2810 840,2810" />
+      <TextEquiv conf="0.9650">
+        <Unicode>ESTAFETA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="840,2810 2358,2810 2358,3168 840,3168" />
+      <TextEquiv conf="0.9848">
+        <Unicode>Contemplo en es¬ no azul del cielo, nu¬ o, que enardecen de contemplarlas joh a¬ necer.... G. F. DE P. Srita. Petronila Angélica Gómez. Sras. Consuelo M. de Frias i Maria L. de Canino. Con la timidez que manifiesta la aveci¬ lla al entonar el primer canto; con la mo¬ destia de la casta violeta que bajo el follaje</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="940,438 2221,438 2221,2284 940,2284" />
+    </ImageRegion>
+  </Page>
+</PcGts>

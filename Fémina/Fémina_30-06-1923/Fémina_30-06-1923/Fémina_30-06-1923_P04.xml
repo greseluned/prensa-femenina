@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:40</Created>
+    <LastChange>2026-12-23T20:46:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,165 399,165 399,232 114,232" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1971,151 2204,151 2204,225 1971,225" />
+      <TextEquiv conf="0.9710">
+        <Unicode>Página.4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1725,1116 2186,1116 2186,1508 1725,1508" />
+      <TextEquiv conf="0.9435">
+        <Unicode>Poraida Aldar. Espiritual i simpática niña, que cada día va haciendo mas notables progresos en el arte de Beethoven.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="848,2603 1517,2603 1517,2694 848,2694" />
+      <TextEquiv conf="0.9581">
+        <Unicode>ANHELO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1482,2722 1815,2722 1815,2785 1482,2785" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Para FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="117,2834 1170,2834 1170,3312 117,3312" />
+      <TextEquiv conf="0.9921">
+        <Unicode>En las tibias mañanas de verano, el sol me besa, y con su beso, siento encenderse la sangre en mis arterias, siento mi vida en plena flora¬ ción!.... En la paz infinita del crepúsculo, cuando duerme el Sol, y la Luna se despierta, mi alma soñadora viaja y se recrea, y llega en sus anhe¬ los a pisar los umbrales de la Feticidad.... En la triste y silente calma de la noche, sien¬ to la caricia ultra exquisita del claro plenilunio,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1202,2824 2261,2824 2261,3291 1202,3291" />
+      <TextEquiv conf="0.9840">
+        <Unicode>y muchas veces, adormilada quedo al contacto suavísimo de sus hilos de plata que tejen ensue¬ ños en mi derredor!... Sin embargo!.... Yo despierto en las tibias inañanas de verano.... sueño en la paz infinita del crepúsculo.... y me duelmo en la sílente calma de la noche, con el anhelo vehemente de ver mis ojos—como la noche negros— en las tranquilas lagunas de sus ojos glaucos! ... NATALIA ANGíLICA GARCíA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="129,309 1676,309 1676,2508 129,2508" />
+    </ImageRegion>
+  </Page>
+</PcGts>

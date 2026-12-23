@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:14</Created>
+    <LastChange>2026-12-23T20:22:14</LastChange>
+  </Metadata>
+  <Page imageFilename="0077_1910_apr_15_page7.jpg" imageWidth="4088" imageHeight="6098">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="164,323 2248,323 2248,476 164,476" />
+      <TextEquiv conf="0.9693">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2248,323 3679,323 3679,476 2248,476" />
+      <TextEquiv conf="0.9971">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="307,518 1962,518 1962,4116 307,4116" />
+      <TextEquiv conf="0.9898">
+        <Unicode>blemente ricos en un año. Desapareció ya aquella fineza en Mr. John. Se volvió más serio y frio. Ni una palabra de cariño impetuoso. Pero jnada de insolencia! María devoraba lágrimas de amargura por el derrumbe de su ilusióa. La dejaba ir sola, pero, enando estaban en Manila, apenas salian juntos, como si él tuviera verguenza. —Voy otra vez á Manila, le dijo poco des pués de volver. Lo requiere nuestro negocio. Pero ella, que sentia ya dolores de la maternidad, se opuso. —No seas tonta Dejame ir—le dijo seca mente.— Y se marchó Mr. John, sin interesarse apenas por el niño que llevaba en las entrañas. Ella, que quería que el primer vástago naciera á completa semejanza de él, que todas las no ches forjaba planes, recibió el primer golpe de desengaño. Hace dos semanas, Mr. John no escribia. Al fin, ella, que siempre iba al correo, recibió una carta. Después de leerla, cayó sin sentido, en el mismo post office. Decia asi: —Mary: No me esperes más. Salgo hoy para América, mi pais, donde tengo una prometida con quien voy á casarme. No podremos congeniar nunca por nuestro carácter antagónico y nuestra diferencia de raza. Dejame que me lleve, como recuerdo tuyo, tus joyas y todo tu dinero. Caida con amor de nuestro niño.—John.——Miserable!—dijo al volver en si. Poco después, llagaba al pueblo Guillermo, de vacaciones. El no la habia olvidado. Ahora que ella estaba desolada, debía consolarla. Al verle, la pobre, se deshizo en lágrimas. —Soy muy desgraciada, dijo. —No, yo te vengaré. Le perseguiremos ante los tribunales—contestó el indignado joven. —¿Para qué? El no me amaba y hoy le desprecio, es un infome. Es inútil buscarle. ¿Crees que mi amor y mi honor tienen precio?... ¿Pobre mujer! Ahora, ya es muy tarde para ser amada. Le queda, como único consuelo en su vida rota, aquel pequeño hijo, sin padre, á quien arrulla llena de amor matenal. CONSOLACION AMADA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="307,4177 1962,4177 1962,4330 307,4330" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Dibujos para bordados</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="307,4330 1962,4330 1962,4939 307,4939" />
+      <TextEquiv conf="0.9924">
+        <Unicode>En la siguiente página encontrarán nuestras lectoras grabados de dibujos preciosos en forma de orlas propios para pañuelos y mangas de camisa y para velos y tapis, asi como tambien iniciales para manteles, sábanas y pañolitos. Todos son de estilo moderno, y que no duda¬ mos serán del agrado de las diligentes lectoras de este semanario.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2003,518 3679,518 3679,4482 2003,4482" />
+      <TextEquiv conf="0.9956">
+        <Unicode>LOS PROBLEMAS DE LA VIDA Precauciones contra la escarlatina Es opinión muy extendida entre las madres de familia que la escarlatina, enfermedad epide¬ mica y contagiosa, sólo se trasmite durante el pe¬ riodo de erupción, y sobre todo en el de escama¬ ción, sirviendo la escama epidemica de vehiculo del virus escarlatinoso. Un médico francés, M. Comby, apoyándose en numerosas observaciones, demuestra en �Archives de Médicine denfants,� que dicha forma de con¬ tagio no es la más peligrosa; que en la inmensa mayoría de los casos, la escarlatina se contrae al principio, antes del periodo, emanadas de la nariz, la boca y la garganta de los enfermos, mucosida¬ des que contienen el microbio escarlatinoso. Importantes son desde el punto de vista de la profilaxia de la escarlatina, las consecuencias á deducir de la nueva noción. Respecto de la escarlatina, como de la fiebre tifoidea como de todas las demás enfermedades contagiosas el portador del virus adquiere ahora una importancia extraordinaria. Recordamos una vez más que los microbios no se adhieren á los muros, á los entarimados y á los techos; viven y se desarrollan en las secreciones y excreciones, y son transportados por el enfermo y las personas que con el tienen contacto directo. A la luz de esta enseñanza, la desinfección de locales pasa á ser cosa secundaria; en cambio hay que procurar á toda costa y ante toda, la desinfección de los objetos manchados por las se¬ creciones y excreciones; hay que limpiar y desin¬ fectar frecuentemente las cavidades naso-faringeas, bueales y auriculares. Un aislamiento seguro y prolongado, limitará las probabilidades de contagio. Entre las medidas de acepsia á adoptar por las personas su contacto con el enfermo, figura¬ rán el uso de blusas, el lavado de manos y de la cara. La antisepsia se limitará á las ropas y otros objetos manchados por el contacto del es¬ carlatinoso. Y á proposito de esto de la antisepsia dire¬ mos que no conviene entregar las ropas á la acción de la estufa de vapor, ni á las pulvera¬ ciones de sublimado corrosivo, porque sobre que ambos procedimientos deterioran los objetos, no destruyen á fondo los microbios. Bastan para dar al traste con ellos, el agua hirviendo y la legia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="2003,4482 3679,4482 3679,4939 2003,4939" />
+      <TextEquiv conf="0.9863">
+        <Unicode>Quereis adquirir una comida exquisita y baraía? Id al almacen de VICENTE E. GENATO y pedid un JAMON PIÑA. Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="572,5031 3352,5031 3352,5580 572,5580" />
+      <TextEquiv conf="0.9850">
+        <Unicode>Imperial Livery Stable Los mejores vehiculos que hay en el Extremo Oriente. Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

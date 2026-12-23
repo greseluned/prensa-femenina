@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:33</Created>
+    <LastChange>2026-12-23T20:21:33</LastChange>
+  </Metadata>
+  <Page imageFilename="0070_1910_apr_8_page8.jpg" imageWidth="4128" imageHeight="6019">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="462,409 578,409 578,506 462,506" />
+      <TextEquiv conf="0.9562">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1891,349 2419,349 2419,463 1891,463" />
+      <TextEquiv conf="0.9918">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="636,554 1915,554 1915,716 636,716" />
+      <TextEquiv conf="0.9827">
+        <Unicode>SECCION DE LABORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="462,795 2089,795 2089,1872 462,1872" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Hasta hoy dia, hemos observado que los ma¬ nuales que se han publicado sobre esta materia conceden demasiada importacia á la teoría, descui¬ dando lamentablemente la práctica, y á corregir esta falta es por lo que hemos querido lanzar estas lineas que esperamos fuesen bien recibidas por nuestras diligentes compatriotas que se preocupan de la elegancia y distinción de sus muebles y ropa blanca de casa de uso particular y especial. Como la costura es entre todos los trabajos femeninos el que más ocupa y preocupa á toda ama de casa, le daremos lugar preferente en esta sección, después seguirán las demas labores útiles todas para una mujer diligente y laboriosa.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="462,2016 2089,2016 2089,2149 462,2149" />
+      <TextEquiv conf="0.9811">
+        <Unicode>PARA LOS USOS DOMESTICOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="462,2149 2089,2149 2089,2408 462,2408" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Ropa, de cama.—Mantelería.—Servicio de té. Ropaje de cocina.—Servicio de tocador.—Diversas aplicaciones de la ropa blanca vieja.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="462,2408 2089,2408 2089,2498 462,2498" />
+      <TextEquiv conf="0.9683">
+        <Unicode>ROPA DE CAMA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="462,2498 2089,2498 2089,5002 462,5002" />
+      <TextEquiv conf="0.9878">
+        <Unicode>Para el ropaje de la cana se necesitan dos cosas: Sábanas y fundas para la almohada. Sábanas.—Para confeccionar las sábanas, se requiere una tela especial, de hilo ó de algodon, fuerte y consistente y deben tener unos dos metros ó menos de longitud. Las telas que se usan para sabanas tienen diversa anchura; pero sí no se encuentran del ancho necesarío, deben procurar buscarse de la mítad, en cuyo caso debe comprarse doble canti dad á fin de que solamente tengan una costura en el centro. Es necesarío, cuando se hacen de dos pa¬ ños, se unan éstos á punto por encima con hilo fuerte y puntada corta y muy señida, teniendo cuidado de hilvanar bien los paños con el objeto de que no salga alguno encogido y al llegar al final esulte más corto, en cuyo caso se tendría nece¬ ridad de deshacer la labor. Una vez terminada sa costura, se abre bien, rayándola con la uña, e hacen dos dobladillos en las extermidades que no tienen orilla. El del embozo debe tener cine¬ centimetros de ancho, el del otro extremo, dos centimetros solamente. Los dobladillos deben es¬ tar muy bien hechos y con puntadas menuditas Despues de todo esto, si son sábanas corrientes de tela ordinaría se marcan en la extremidad derecha, junto al dobladillo superior; y si son fi¬ nas se bordan generalmente con letras de 10 e 12 centimetros de alto, ejecutadas á plumetis cordoneillo, arenilla ó cualquíera de los puntos usados generalmente en el bordado, y colocadas en el medio del embozo á unos 20 centimetros de distancia del dobladillo. Para de almohada — Generalmente las almo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="462,5002 2089,5002 2089,5086 462,5086" />
+      <TextEquiv conf="0.8679">
+        <Unicode>Fundas de Almonada — Generalmente las almonadas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="462,5086 2089,5086 2089,5507 462,5507" />
+      <TextEquiv conf="0.9886">
+        <Unicode>Hiérvase "trece cucharadas" de agua y mezclad á ella una cucharada de HARINA LACTEADA NESTLE, sin necesidad de poner leche, es suficiente para una comida de un niño de 6 meses de edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="2159,494 3810,494 3810,2004 2159,2004" />
+      <TextEquiv conf="0.9925">
+        <Unicode>hadas suelen tener 70 centimetros de largo. ParÁ hacer las fundas debe tomarse la medida de la altura de aquella á que se destinen, y se toma doble cantidad de una tela que tenga 80 centi¬ metros de ancho. Se hacen dobladillos en ambas extremidades de unos tres ó cuatro centimetros de ancho; des¬ pués se unen las orillas á punto por encima te¬ niendo cuidado de que el dobladillo superior so¬ bresalga tres ó cuatro centimetros sobre el in¬ ferior á fin de colocar en éstos botones, y en aquel, ojales, y poderlo montar al abrocharlos, La marca se coloca en el ángulo superior derecho. Como las sábanas, las fundas de lujo se bordan con letras menores colocadas en el centro, ó me¬ jor aun en un ángulo, y se guarnecen con un vo¬ lante de nansú, con dobladillo á vainica, y una puntilla al canto de almagro ú otro encaje, ó éstoneado con grandes ondas. Cuando la tela es ordinaria es mejor no poner adorno ninguno.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="2159,2004 3810,2004 3810,2149 2159,2149" />
+      <TextEquiv conf="0.9931">
+        <Unicode>MARGARITA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2159,2149 3810,2149 3810,2558 2159,2558" />
+      <TextEquiv conf="0.9904">
+        <Unicode>La HARINA LACTEADA NESTLE es ún alimento sano y nutritivo que todas las madres sensatas suministran á sus hijos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="2159,2558 3810,2558 3810,2829 2159,2829" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Higiene y Belleza</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="2159,2829 3810,2829 3810,5086 2159,5086" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Los niños que crecen poco, es sobre todo por la mala costumbre de fumar. Los niños que se desea sean altos, que no fumen hasta la mayor edad. El dormir en mala posisión retarda el cre¬ cimiento. Debe dormirse siempre en el lecho y lo más extendido posible. En cuanto á la alimenta¬ ción, las féculas dan buenos elementos de desarrollo al cuerpo. La bella estatura de los escoceses se debe atribuir en gran parte á la predilección que sienten por el “oatmeal porridge," que no es otra cosa más que harina de maiz. Recientemente se han conseguido maravillosos resultados para el crecimiento, aun en personas de más de 20 años, con el empleo de una bebida hecha con semillas de cereales. Los fosfatos na¬ turales que contienen son excelentes. Para hacerlo se ponen á hervir 4 cuartillos de agua, maiz, trígo, cebada en partes iguales. Al primer hervor se quita el agua y se pone otra. Se deja hervir un rato: se cuela después y se pone en un frasco del cual se toma un vasito en ayunas y otro después de cada comida. Es saludable y bueno. Algunas veées el desarrollo del cuerpo es bastante irregular. Espalda encorvada, vientre des¬ proporcionado, el torax hundido, hombros encogi¬ dos, etc. Además de la gimnasia, que es uno de los medios más eficaces y puestos en hoga para el desarrollo del cuerpo humano, conviene em¬ plear tratamientos especiales en los diferentes casos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="2159,5086 3810,5086 3810,5507 2159,5507" />
+      <TextEquiv conf="0.9899">
+        <Unicode>No alimenteis más que con la HARINA LAC TEADA NESTLE á vuestros hijitos si quereis verlos robustos y hermosos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

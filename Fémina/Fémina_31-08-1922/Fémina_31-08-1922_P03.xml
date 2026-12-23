@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,74 419,74 419,151 196,151" />
+      <TextEquiv conf="0.9325">
+        <Unicode>Págira 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1931,74 2204,74 2204,137 1931,137" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2055,330 2241,330 2241,2926 2055,2926" />
+      <TextEquiv conf="0.9365">
+        <Unicode>SENTADOS, de iguierda a derecha 1 Monseñor Miguel A Vuysteke. Obispo de Curazao; 2 Monseñor Felipe Rincón G., Arz bispo de Caracas; 3 Excomo. e Iltmo Doctor Semastán Leties de Vasconcellos. Arzobispo de Damietta y De erado Apostólico; 4 Monseñor Adolfo A. Nouel. Arzobispo de Santo Domingo; 5 Iltm y Revúmo señor O¬ bispo de Cabo Halitano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="211,386 1996,386 1996,2877 211,2877" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,32 1227,32 1227,137 154,137" />
+      <TextEquiv conf="0.9805">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,32 2474,32 2474,137 1227,137" />
+      <TextEquiv conf="0.9702">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,137 1227,137 1227,386 154,386" />
+      <TextEquiv conf="0.8567">
+        <Unicode>Por el Mu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="154,386 1227,386 1227,2736 154,2736" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Del Amor. Han hecho mutua promesa de amor en esta ciudad, los distinguidos jóvenes Sr. Pedro Velazquez y Srta. Adela R Bobea. Que pronto vean realizados sus sueños de ventura. Pro Parque "Salvador". Como somos fervientes simpatizadoras de todo lo que contribuya al ornato de las ciudades, hemos visto con pesar el aban¬ dono de que es objeto el antiguo parque "Salvador", y aunque se le han hecho al¬ gunas reparaciones, no encontramos esto suficiente, tratándose de un lugar en donde están expuestos a la veneración los bustos de los Padres de la Patria; además de en¬ contrarse dicho parque frente a nuestro modermo templo, que realza con sus ga¬ liardos paredones la pintoresca entrada de la ciudad del Higuamo. Ya era tiempo. Hemos visto con placer la actividad des¬ plegada en estos días, por el Departamento de Sanidad, procediendo a la limpieza de patios y calles. Así, se cumple. Nuevo Interventor de Aduana. A hacerse cargo de la Interventoría de Aduana de este puerto, ha venido recien¬ temente de la ciudad Capital, el señor Rafael Alburquerque, quien hace tiempo viene desempeñancóo con mareado acierto, este mismo cargo en distintas Aduanas. Lo celebramos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,386 2474,386 2474,2736 1227,2736" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Para la 4a. edición. Tenemos en cartera delicados trabajos literarios de distinguidas damas macori¬ sanas. Composición poética. Tenemos el gusto de reproducir en nuestras páginas la bellísima composición poética intitulada “La Canción del Bos¬ que”, como recuerdo a su autora la Brta. Doctora en Medicina, Evangelina Rodri¬ guez, quien busca hoy en la patria de Victor Hugo, luz y mas luz que derramar mas tarde en el suelo de su patria Domi¬ nicana. Subsanando. Por la premura de entregarnos nuestra pasada edición, en los trabajos de colabo¬ ración femenina se deslizaron algunas fal¬ tas de puntuación, que esperamos el lector haya subsanado. “Fémina" triunfanie. Damos las gracias a nuestros favorece¬ dores por la buena acogida que han tenido la amabilidad de dispensar a nuestra hu¬ milde publicación. Llamamos la Atención. Suplicamos a nuestros lectores fijarse en las condiciones publicadas en 4a. página, omitidas involuntariamente en nuestra edición anterior. Erratas En el Editorial donde dice despoje, léase despojada y donde dice sin el menoscabo léase sin menoscabo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="1128,2940 1351,2940 1351,2996 1128,2996" />
+    </ImageRegion>
+  </Page>
+</PcGts>

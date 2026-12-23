@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:02</Created>
+    <LastChange>2026-12-23T20:41:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="151,133 419,133 419,228 151,228" />
+      <TextEquiv conf="0.9452">
+        <Unicode>Página.7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="419,133 2229,133 2229,228 419,228" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="151,228 2229,228 2229,579 151,579" />
+      <TextEquiv conf="0.9276">
+        <Unicode>:x: Trébol de mi jardín :x: PARA "FEMINA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="151,579 2229,579 2229,754 151,754" />
+      <TextEquiv conf="0.9914">
+        <Unicode>VAGABUNDA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="151,754 2229,754 2229,1842 151,1842" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Vagabunda muchacha de la trenza de oro y de sonajas negras en grácil tamboril: me hablaron de tus noches y del beso sonoro que dejaste en los labios de un hombre femenil.... Me hablaron de tus flancos y del rubio tesoro que cubren tus vestidos con empeño sutil; del surco que en tu frente dejó el puñal de Eudoro cuando le traicionaste con el cómico Gil.... Vagabunda muchacha de la trenza lijera: que no me miren nunca tus ojos de hechicera; que no toques la puerta de mi chiribitil..... pues para la pureza de mi sábana pobre, eres tú cual la onda traicionera i salobre de un mar que siempre espera lo que no ha de venir.... !</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="151,1842 1237,1842 1237,2017 151,2017" />
+      <TextEquiv conf="0.9685">
+        <Unicode>Golondrina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="151,2017 1237,2017 1237,3157 151,3157" />
+      <TextEquiv conf="0.9878">
+        <Unicode>Pomo de perfume de Coty de Francia: L tu esbeltez me atrae, tu candor me besa, p cuando la locura de mi petulancia er me obliga a decirte mi amor de tigresa.... c La pasión risible del que a su elegancia L le atribuye, loco, virtud que embelesa, d no podrá decirte lo que mi arrogancia d le ha dicho a tus dulces labios de cereza... p Pomo de perfume, rico de incentivos: L por los luminares de tus ojos vivos te mi pecho se llena de roja lascivia ... q I si soi el hombre que ama tu dulzura, p ¿por qué no me brindas toda tu locura, y i el encanto rosa de tu carne tibia......? h</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1237,1842 2229,1842 2229,2017 1237,2017" />
+      <TextEquiv conf="0.9775">
+        <Unicode>La novia en la ventana..</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1237,2017 2229,2017 2229,3157 1237,3157" />
+      <TextEquiv conf="0.9814">
+        <Unicode>La novia en la ventana...... Nadie pasa para admirar el traje que su mano, n la alcoba desierta de la casa, onfeccionó soñando en lo lejano...... La novia en la ventana...... Es una gasa esvaída su faz, y en el arcano el enorme cariño que la abrasa, alpita la visión de un sueño vano...... La novia en la ventana...... Yo quisiera ener la misma faz del calavera ue trastornó su vida encantadora, ara allegarme a su presencia huraña decirle: jmi espíritu te engaña; iere mi corazón,—hiérelo ahora......!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1237,3157 2229,3157 2229,3210 1237,3210" />
+      <TextEquiv conf="0.9788">
+        <Unicode>Higuey, R. D. ANTONIO VALDEZ, hijo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="151,579 419,579 419,1842 151,1842" />
+    </ImageRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:image;}">
+      <Coords points="1956,579 2229,579 2229,1842 1956,1842" />
+    </ImageRegion>
+  </Page>
+</PcGts>

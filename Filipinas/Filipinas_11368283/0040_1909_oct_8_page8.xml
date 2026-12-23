@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:17:17</Created>
+    <LastChange>2026-12-23T20:17:17</LastChange>
+  </Metadata>
+  <Page imageFilename="0040_1909_oct_8_page8.jpg" imageWidth="3782" imageHeight="6246">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+        <RegionRefIndexed index="21" regionRef="r21" />
+        <RegionRefIndexed index="22" regionRef="r22" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="488,450 613,450 613,525 488,525" />
+      <TextEquiv conf="0.9711">
+        <Unicode>196</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1691,437 2182,437 2182,525 1691,525" />
+      <TextEquiv conf="0.9654">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="393,675 1180,675 1180,762 393,762" />
+      <TextEquiv conf="0.9819">
+        <Unicode>ABANICOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="393,762 1180,762 1180,868 393,868" />
+      <TextEquiv conf="0.9066">
+        <Unicode>Portabanicos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="393,868 1180,868 1180,962 393,962" />
+      <TextEquiv conf="0.9423">
+        <Unicode>Sombreros</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="393,962 1180,962 1180,1056 393,1056" />
+      <TextEquiv conf="0.9338">
+        <Unicode>Costuteros</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="393,1056 1180,1056 1180,1131 393,1131" />
+      <TextEquiv conf="0.8887">
+        <Unicode>Hilos y Algodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1388,675 2500,675 2500,762 1388,762" />
+      <TextEquiv conf="0.9239">
+        <Unicode>BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1388,762 2500,762 2500,962 1388,962" />
+      <TextEquiv conf="0.9925">
+        <Unicode>LA PUERTA DEL SOL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1615,993 2273,993 2273,1106 1615,1106" />
+      <TextEquiv conf="0.9968">
+        <Unicode>49 Escolta 49</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="2787,675 3495,675 3495,1106 2787,1106" />
+      <TextEquiv conf="0.8885">
+        <Unicode>GRAN SURTIDO EN Peluctas com y sin pledras Grepes-Postígos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="647,1237 1558,1237 1558,1349 647,1349" />
+      <TextEquiv conf="0.9819">
+        <Unicode>La Educacion de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="688,1405 1520,1405 1520,1493 688,1493" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Continuación de la página 195</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="284,1505 1899,1505 1899,4210 284,4210" />
+      <TextEquiv conf="0.9963">
+        <Unicode>sado que la mujer, con una educación sólida y profunda, unida á los atractivos de que tan pródiga se ha mostrado con ella la naturaleza, podía aumentar hasta el infinito esos goces de que tan ávido se muestra. La educación de la mujer, moralmente con¬ siderada, debía ser, partiendo precisamente del egoismo del hombre, objeto de un estudio pro¬ fundo, de una predilección marcada, y la pri¬ mera de todas las atenciones de la sociedad. El hombre ha mordido desesperadamente la cadena en más de una ocasión. Groceros uto¬ pistas han creido que la sociedad podría existir sin la mujer, figurándose en su nécio orgullo que la humanidad la componían ellos solos; pero una vez arrancada la venda, y cuando han comprendido que la mujer es la mitad del género humano, y que sin ella la vida, la so¬ ciedad y la familia son imposibles, se encuen¬ tra mucho más inexcusable aún su apatía para perfeccionar la base, ya que tanto orgullo ma¬ nifiestan en contemplarse á sí mismos, que creen ser la cúspide del gran edificio social. Por lo tanto, el hombre es el primero á quien debe interesar que la educación de la mujer, sea una verdad; pero una educación séria, inteligente y razonada para que pueda servir sólida base á las virtudes públicas y pri¬ vadas, haciendo de este modo que la hija, la esposa y la madre ocupen el lugar que les co¬ rreponde en la sociedad y en la familia. Que la sociedad esté interesada en la edu¬ cación de la mujer es una verdad tan palmaria, que casi nos parecería una redundancia ocu¬ parnos de ella, si no la viéramos tan desco¬ nocida. El dilema estí claro hasta la evidencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="450,4360 1747,4360 1747,4522 450,4522" />
+      <TextEquiv conf="0.9743">
+        <Unicode>CARMEN FARIÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="heading" custom="readingOrder {index:15;} structure {type:heading;}">
+      <Coords points="703,4566 1475,4566 1475,4660 703,4660" />
+      <TextEquiv conf="0.9819">
+        <Unicode>DENTISTA MUY AFAMADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="927,4841 1687,4841 1687,4928 927,4928" />
+      <TextEquiv conf="0.9778">
+        <Unicode>Escolta N.o 75, (altos)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="272,5097 1883,5097 1883,5490 272,5490" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Viejos, ya se ve, estáis débiles, porque el tiem¬ po os ha gastado; más no os desespereis. Los quími¬ cos acaban de descubrir un alimento el más nutri¬ tivo, conservativo y reconeti nyente de cuantos se conocen hoy día. Son los, célebres bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="heading" custom="readingOrder {index:18;} structure {type:heading;}">
+      <Coords points="2341,1237 3200,1237 3200,1349 2341,1349" />
+      <TextEquiv conf="0.9815">
+        <Unicode>Una Ciudad de Suenos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="heading" custom="readingOrder {index:19;} structure {type:heading;}">
+      <Coords points="2349,1405 3200,1405 3200,1493 2349,1493" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Continuación de la página 195</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="paragraph" custom="readingOrder {index:20;} structure {type:paragraph;}">
+      <Coords points="1948,1493 3582,1493 3582,4210 1948,4210" />
+      <TextEquiv conf="0.9877">
+        <Unicode>y tambien como debían serlo con los métodos primitivos de eìos días, y llegó el momento en que no se podía hacer más Una por una las minas dejaron de trabajar; la gente rica —la que no había gastado su riqueza como la había conseguido—invirtió su dinero en las fértiles tierras entre León y Querétaro; y los que pudieron salir de allí se fueron á otros lugares; y Guanajuato se entregó á dormir. Aporentemente el suyo era un sueño sin en¬ sueños de que no debería despertar. Si roñaba era una pesadilla; si despertaba, era á la po¬ breza y á la tribulación. Las colinas en donde se habian amontorado tantas riquezas, eran ahora grandes masas de rosas estériles, que no po ían dar provecho alguno, en las que no crecería el maíz, y sin aíz el pueblo no podía vivir! Algo más que pavoroso era el futuro! Huce pocos años se descubrieron nuevas minas en los alrededores, y los americanos y otros extranjeros principiaron á venir aquí. Trajeron no solamente capital sino nuevos métodos para trabajar aquéllas, maquinaria nueva y moderna y nuevos métodos de economizar, de manera que lu que se considerab, como moterial des¬ preciable en tiempos idos, pudieráseles hacer valiosos Los que estaban dispuestos á gastar su dinero, pagaron aquí y allí precios enormes por minas aparentemente exhaustan—y que lo eran en efecto consideradas desde el punto de vista mexicano. El sistema de cianuro para reducir las gangas, fué trafá rquí. de manera que se abandonaron c si completamente los métodos del “patio” así es que únicamente uno de los antiguos “patios” está en opera¬ Termina en la página 198</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r21" type="heading" custom="readingOrder {index:21;} structure {type:heading;}">
+      <Coords points="2390,4135 3116,4135 3116,4204 2390,4204" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Termina en la página 198</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r22" type="paragraph" custom="readingOrder {index:22;} structure {type:paragraph;}">
+      <Coords points="1948,4229 3582,4229 3582,5509 1948,5509" />
+      <TextEquiv conf="0.9943">
+        <Unicode>O el hombre se cree con la ciencia infusa, y hablamos de la más importante de las ciencias, la ciencia de la vida, la ciencia del corazon, la ciencia del sentimiento, ó necesita que su corazón, su inteligencia de niño, su razón de hombre se lo forme una madre, en cuyo caso mal podrá hacer todo esto un sér frivolo, li¬ gero, incapaz de ocuparse de nada sério, cuya educación imperfecta no le permite comprender la alta mision que está llamada á llenar en el mundo. La mujer sin una educación sólida, si un rasgo de heroismo, si una ráfaga del fuego sagrado de la virtud inculca en su hijo, se lo debe al sublime instinto maternal, y, por lo mismo que es solo el instinto y no la razon quien la guía está sujeta á caer en el error.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:59</Created>
+    <LastChange>2026-12-23T21:29:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="248,474 2095,474 2095,544 248,544" />
+      <TextEquiv conf="0.9938">
+        <Unicode>HERALDO DE LA MUJER 15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="248,544 1140,544 1140,614 248,614" />
+      <TextEquiv conf="0.9632">
+        <Unicode>CAGUAS Y SU PROGRESO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="248,614 1140,614 1140,2438 248,2438" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Es admirable el adelanto que va obteniendo la hermosa ciudad del Turabo. Elementos pro¬ gresistas como el señor Sanchidrián, los esposos Arcelay, y tantos otros, cuyos nombres no recor¬ damos, impulsan toda idea altruista, y realizan el bien a manos llenas, dando un hermoso ejemplo de imitación. Adelante. C—ONDOLENCIA. La damos muy sentida a los esposos Aponte¬ Riera, de Humacao, por la nueva desgracia que les hiere con la muerte de su hijo Frank. E-L COLEGIO NE AGRICULTURA DE MAYAGUEZ Y LA ESCUELA POLITéNICA DE SAN GER¬ MÁN. Son dos centros docentes que hacen honor a Puerto Rico. Cada día sus progresos son ma¬ yores. E---UGENIO DESCHAMPS. Acaba de motir ese notable intelectual domi¬ nicano. Los buenos se van. F---EMINISMO. Es un valioso triunfo para nuestra causa que la Italia inmortal haya concedido el voto a la mu¬ jer. Quedan Francia y España con la despótica. Turquía en espectativa. Veremos.... H---IMENEO. Han realizado su sueño de amor en Barran¬ quitas, la distinguida señorita Isolina del Toro y el señor de Jesús Villamil. Deseamos para ellos que sea la vida una senda de flores. I---NSTITUTO JOSé DE DIEGO. Atendiendo a la crisis porque pasa la instruc¬ ción en Puerto Rico, por la falta de maestros, esta filantrópica institución ha abierto sus puertas a los niños pobres. Así se hace patria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="248,2438 1140,2438 1140,2613 248,2613" />
+      <TextEquiv conf="0.9928">
+        <Unicode>CHARADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="248,2613 1140,2613 1140,2964 248,2964" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Sinónimo es mi prima de algo muy inmenso, que es manso o poderoso con furias de titán. O refleja del cielo los mil celajes bellos, for¬ mados en el éter, do esfumándose van. Y que contempla alerta soldado diligente, des¬ de 2a., 3a. y 4a., sin reposar jamás.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1215,579 2095,579 2095,649 1215,649" />
+      <TextEquiv conf="0.9533">
+        <Unicode>M---ONSEÑOR JONES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1215,649 2095,649 2095,2403 1215,2403" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Un tanto mejorado de la grave enfermedad que le aquejaba, el señor Obispo ha marchado a Nueva York. Que recupere pronto su salud son nuestros deseos. L--A SOCIEDAD PROTECTORA DE LA JUVENTUD. Hermosa sociedad que se está cristalizando con miras benéficas. Lo aplaudimos. S—EÑORA AMALIA MARÍN DE MUÑOZ. Habiendo pasado una pequeña temporada en Puerto Rico la distinguida esposa de Muñoz Ri¬ vera, se marcha para Estados Unidos. Que lleve dichosísimo viaje son nuestros deseos. T—EATRO Y ESCUELA DE HUMACAO. Don Manuel Argñeso, siempre amante de su ciudad natal, ha contribuído con una fuerte can¬ tidad para la construcción del hermoso teatro que se va a levantar en terrenos de la sucesión Otero. También va a edificar por su cuenta una escuela. Está de enhorabuena la bella ciudad oriental. V---ENUS Y LOS ÓLTIMOS TEMBLORES. En agosto hemos tenido una erupción del Ve¬ subio, temblores en San Salvador y en Puerto Ri¬ co, coincidiendo con el acercamiento del planeta Venus a nuestra tierra. Y todavía hay personas que ponen en duda que los temblores se deben, las más de las veces, a la mayor atracción que ejercen los planetas cuando se acercan a nosotros, debido a las ondu¬ laciones de sus órbitas. ¿Por qué no estudiarán eso con detención? Nosotros lo venimos obser¬ vando hace años, y cada día los hechos vienen confirmándonos esta verdad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="1215,2403 2095,2403 2095,2473 1215,2473" />
+      <TextEquiv conf="0.9890">
+        <Unicode>MARGARITA DEL PRADO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1215,2473 2095,2473 2095,2964 1215,2964" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Tan sólo le acompaña su cuca 2a. y 4a., mien¬ tras su esposa 1a. y 4a., y 3a., y 4a., su hija, ron¬ can de lo lindo en su casa del palmar. Mi todo es un emblema de airosa sencillez; y es flor, mujer e isla. donde el mar deposita, la prenda misteriosa de perlas exguisitas, que encan¬ to prestan luego al pecho de mujer. Se publicárán les nombres de las personas que envíen la solución.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="992,3105 1487,3105 1487,3192 992,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

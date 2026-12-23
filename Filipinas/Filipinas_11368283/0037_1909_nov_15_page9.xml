@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:17:16</Created>
+    <LastChange>2026-12-23T20:17:16</LastChange>
+  </Metadata>
+  <Page imageFilename="0037_1909_nov_15_page9.jpg" imageWidth="3888" imageHeight="6113">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1606,275 2111,275 2111,355 1606,355" />
+      <TextEquiv conf="0.9338">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3266,263 3394,263 3394,336 3266,336" />
+      <TextEquiv conf="0.9991">
+        <Unicode>237</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="241,538 1874,538 1874,721 241,721" />
+      <TextEquiv conf="0.9948">
+        <Unicode>LA HEROINA DE ALQUEZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="241,721 1874,721 1874,990 241,990" />
+      <TextEquiv conf="0.9887">
+        <Unicode>(LEYENDA ARAGONESA) (Continuación)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="241,990 1874,990 1874,4988 241,4988" />
+      <TextEquiv conf="0.9079">
+        <Unicode>(Continúa en la página 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="241,4988 1874,4988 1874,5184 241,5184" />
+      <TextEquiv conf="0.9758">
+        <Unicode>Una cucharita de Harina Lacteada Nestle mezclada con siete cucharitas de agua</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="241,5184 1874,5184 1874,5367 241,5367" />
+      <TextEquiv conf="0.8838">
+        <Unicode>(Continúa en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1913,538 3546,538 3546,721 1913,721" />
+      <TextEquiv conf="0.9935">
+        <Unicode>A LA HADA NOCTURNA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1913,721 3546,721 3546,990 1913,990" />
+      <TextEquiv conf="0.8619">
+        <Unicode>REMITIDO Proteined Made divina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1913,990 3546,990 3546,4988 1913,4988" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Protejen, Hada divina, con benéfica influencia la pobre y triste existencia de una jóven filipina. En sus ojos sin cesar de día y noche rielan dos lágrimas que revelan hondo y amargo resar. Y tan profundo dolor que en su pecho se anidó solamente se causó por un contrariado amor Ella jóven é inocente amó á un mancebo faláz y este le quitó la paz tratándola infcuamente. Y su padre se enteró de squel amor tan funesto; y presto, pero muy presto remedio al punto aplicó. Desde entonces la infeliz quedó de su amante aislada y llora desconsolada su caida y primer desliz. Y si se hubiera reunido tanto llanto derramado hoy estaría formado un lago ya muy crecido. La noche es tiempo precioso que cuando en la tierra entrona á tados nos proporciona el descanso y el reposo. Más ella, por suerte impía, de noche desencadena la horrible y amarga pena sujeta durante el día Por eso, Hada divina. ejercita aquí tu influencia para endulzar la existencia de esa jóven filipina. Para calm r su dolor y olvidar su desve tura pretende con gran locura</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1913,4988 3546,4988 3546,5184 1913,5184" />
+      <TextEquiv conf="0.9504">
+        <Unicode>A toda madre cuidadosa se la salud de sus nifios no lograreís que tomen estos otro alimentos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1913,5184 3546,5184 3546,5367 1913,5367" />
+      <TextEquiv conf="0.9335">
+        <Unicode>Millos ho lograrens que comen estos otro amiento más que la Harina Lacteada Nestle, tanta os la fé que tienen se su bondad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

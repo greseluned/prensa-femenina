@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:39</Created>
+    <LastChange>2026-12-23T20:46:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="213,165 446,165 446,217 213,217" />
+      <TextEquiv conf="0.9952">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="508,302 1896,302 1896,417 508,417" />
+      <TextEquiv conf="0.9934">
+        <Unicode>M. ALFARO REYES &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="826,438 1589,438 1589,589 826,589" />
+      <TextEquiv conf="0.9763">
+        <Unicode>APARTADO No. 40. San Pedro de Macorís, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="248,667 2182,667 2182,965 248,965" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Grandes almacenes de ferretería, quincallería y almacén de muebles. Material de construcción, artículos sanitarios. Pintura, Barnices. Válvulas, check, tornillos, remaches, Empaquetaduras, tubería, hierro, bron¬ ce, inyectores y demás respuestos de maquinaria. Haga su pedido hoy mismo. Nuestros precios no admiten competencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="508,1059 1936,1059 1936,1193 508,1193" />
+      <TextEquiv conf="0.9762">
+        <Unicode>Rosendo Forteza</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="744,1217 1686,1217 1686,1319 744,1319" />
+      <TextEquiv conf="0.9904">
+        <Unicode>Importador Almacenista.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="414,1424 2030,1424 2030,1628 414,1628" />
+      <TextEquiv conf="0.9812">
+        <Unicode>Ventas al por mayor y al detalle. Calle "27 de Febrero" No. 6. — San Pedro de Macorís, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="711,1964 1740,1964 1740,2077 711,2077" />
+      <TextEquiv conf="0.9958">
+        <Unicode>COLUMBUS STEAMSHIP CO. INC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="317,2291 2149,2291 2149,2417 317,2417" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Vapores de carga en servicio regular entre los puertos de la República y el de New York, U. S.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="930,2442 1515,2442 1515,2505 930,2505" />
+      <TextEquiv conf="0.9796">
+        <Unicode>Para informes dirijase a</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1185,2519 1986,2519 1986,2687 1185,2687" />
+      <TextEquiv conf="0.9945">
+        <Unicode>FREDERIC SCHAD. ACTING GENERAL AGENT.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="325,2919 1232,2919 1232,3112 325,3112" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Calle San Francisco No. 11. Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

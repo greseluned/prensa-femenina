@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:37</Created>
+    <LastChange>2026-12-23T20:52:37</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="255,151 1297,151 1297,239 255,239" />
+      <TextEquiv conf="0.9664">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1297,151 2333,151 2333,239 1297,239" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,239 2333,239 2333,386 255,386" />
+      <TextEquiv conf="0.9682">
+        <Unicode>MENTIRAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="255,386 2333,386 2333,491 255,491" />
+      <TextEquiv conf="0.9850">
+        <Unicode>Traducción de Alejandro Cabrera Reyes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="255,491 1297,491 1297,3199 255,3199" />
+      <TextEquiv conf="0.9955">
+        <Unicode>(UNA tarde de febrero. Un parque de Budapest. El sol ha estado irradiando ar¬ dientemente todo el día; pero ahora va des¬ cendiendo rápidamente hacia el ocaso y un suave viento silba a través de los árboles, bajo los cuales caminan enlazados un joven de diez y nueve años de edad y una donce¬ lla de quince abriles. Ella lleva un par de patines colgando del brazo, atados por una fina correa de zuela amarillenta. No muy distante un reloj da una campanada. Ella se llama Paula; él se llama Niklos). Paula.—Dios mío, son las siete y me¬ día! (Trata de separar su brazo del com¬ pañero). Niklos.—No, no te vayas todavía. Paula.—Debo irme; déjame, me rega¬ ñarán si llego tarde para la cena. Niklos.—¿A qué hora cenan en tu casa? Paula.—A las ocho. Déjame ir, Ni¬ klos; son las siete y media ahora. Niklos.—Siento un ardiente deseo de que me beses antes de separarnos; un dulce y ligero beso. Paula.—(Seriamente). No, no debo besarte. Niklos.—Entonces yo te besaré. Paula.—No, Niklos, no lo hagas. Niklos.—Dime, Paula, ¿álguien ha be¬ sado tus rojos labios antes de ahora? Paula.—No, nadie. Niklos.—¡Qué satisfacción! Yo seré el primero entonces. Paula.—No, no.... tú no debes.... (Pero cuando él ha oprimido sus labios ella no se resiste). Niklos.—¿Me amas, Paula? Paula.—Te amo más que a mí misma, Niklos. Si nto una onda extraña que reco¬ rre todo mi sér; un ardiente deseo de estar junto a tí todo el tiempo; un algo inexplica¬ ble, irresistible y dulce; algo como si pudiera dar mi vida por tí.... Te amo tanto, Ni¬ klos..... (Se besan otra vez enloquecidos). Ahora, déjame ir. Niklos.—Te acompañaré a tu casa. Paula.—No, a la casa no; te permitiré hasta la plaza Ferenz. Niklos.—Como tú dices; mi dulce y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1297,491 2333,491 2333,3199 1297,3199" />
+      <TextEquiv conf="0.9923">
+        <Unicode>encantadora Paula. (Caminan hacia la casa). Paula.—(Así que van caminando). Di¬ me, Niklos, ¿me amas de verdad? Niklos.—Te lo dije antes, que te amo. Paula.—Dímelo otra vez. Me encanta oirte decirlo. Desearía que tú nunca dijeras otra cosa más que eso. Niklos.—Te amo, te amo, te amo, te amo.... (Sigue diciendo te amo hasta que llegan a la calle Vorosmarty). Paula.—Tengo miedo; me regañarán en casa. Es demasiado tarde. Niklos.—No temas; nada sucederá. Dios no permitirá que tú sufras por mi culpa. Paula.—¡Oh, Dios.....! Dudo si El no estará enojado con nosotros. Si yo estu¬ viera en su lugar y mirara que la gente sólo pensara en mí cuando estuvieran en necesi¬ dad, diría: “Sí, ahora ustedes mé necesi¬ tan..... les daría la espalda y me iría hacia la cocina..... Niklos.—(Gravemente). Dios es justo y misericordioso. Si tienes fé en El nada te suecderá. [Se siente orgulloso de sí mis¬ mo al expresar con éxito tan alto sentimien¬ to]. Paula.—[Extasiada]. Tú eres muy noble, Niklos. Niklos.—[Vanamente]. No lo creas así. Unicamente tengo un buen corazón. No permitiría que tú sufrieras por mi culpa en caso de que tus padres llegaran a saber que habías andado conmigo. Sin embargo, cuando tú seas mi esposa, entonces me juzgarás mejor. Serás la mujer más feliz sobre la tierra. Pondré a tus pies las estre llas..... las..... las..... [Piensa que ha em¬ pezado muy alto y termina menos emócio¬ nado] todas las cosas que tu corazón de see..... un automóvil..... un hogar precio¬ so..... sirvientes..... caballos..... etc. Paula.—¿Y me amarás tanto como me amas ahora? Niklos.—Más, mucho más..... No te amaré, te adoraré como una sagrada deidad. (Continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

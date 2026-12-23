@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:58</Created>
+    <LastChange>2026-12-23T21:29:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="248,491 2107,491 2107,596 248,596" />
+      <TextEquiv conf="0.9713">
+        <Unicode>HERALDO DE LA MUJER II</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="248,596 2107,596 2107,754 248,754" />
+      <TextEquiv conf="0.9943">
+        <Unicode>MUNDIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="248,754 2107,754 2107,912 248,912" />
+      <TextEquiv conf="0.9754">
+        <Unicode>Selecciones por ATEME.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="198,912 1128,912 1128,2982 198,2982" />
+      <TextEquiv conf="0.9974">
+        <Unicode>EL SUENO DE CECIL RHODES. No fué solamente Rhodes un hombre de acción, sino que fué un hombre de visión. Supo conocer el valor del suelo africano, y de ahí resultó Rhodesia. El fué quien alimentó la posibilidad de un ferrocarril del Cabo al Cairo, y esa posibilidad se ha llevado a efecto. El fué quien se apercibió del peligro de las ramas de la raza germánica, que se desarrollaban aparte, y que podían verse envueltas en el conflic¬ to; y para prevenir el peligro. fundó becas para los jóvenes del Canadá, Australia, Nueva Zelanda, Africa del Sur, Estados Unidos y Alemania, para que fuesen educados juntos en su alma mater: Oxford. Antes de que Rhodes abriese las puertas de Oxford con su llave de oro, éstas habían permane¬ cido cerradas para los extranjeros. Hasta allí los estudiantes americanos que cruzaban el Atlántico, para ir a estudiar a Oxford, encontraban tantas difi¬ cultades para trabajar allí y graduarse, que se iban para Alemania donde eran cordialmente recibidos, gozando de iguales privilegios que los estudiantes alemanes. Por consecuencia de esto, por la fría acogida de las Universidades Británicas, y del alegre recibimiento de las Universidades alemanas, muchos de los estudiantes americanos eran "made in Germany", y por lo tanto, hechura de Alemania. Cuando volvían a los Estados Unidos y ocu¬ paban puestos en las facultades, los viejos colegios ingleses, tomaban la forma de las Universidades alemanas. Métodos de instrucción alemanes se introducían, y en las bibliotecas superaban a los ingleses, los libros alemanes. Las becas de Rhodes, hicieron cambiar per¬ ceptiblemente la atmófera de las instituciones edu¬ cativas, y ojalá hubiera sucedido esto una genera¬ ción antes, para que los profesores hubieran caído del lado británico en mayor número de los que caen hoy. Faé un puente que construyó Rhodes—aunque un poco tarde—entre los anglo-sajones, y los sajo¬ nes continentales. Pero ese puente no lo pasarán más los alemanes, porque sus becas han sido su¬ primidas por el Consejo de Dirección del Fondo,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1140,912 2082,912 2082,2982 1140,2982" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Rhodes y esos quince estudiantes alemanes que recibían $ 1,250 al año cada uno, han pasado a las manos de 15 estudiantes ingleses. La Universidad de Oxford se cerró para los alemanes, y ha permanecido abierta para los ame¬ ricanos. La idea de Rhodes fué educar juntos a jóvenes de diferentes nacionalidades. Despues de terminada la guerra, si ese odio que se profesan desaparece, los alema¬ nes irán a Inglaterra, y para que la mutualidad sea completa, los ingleses volverán a Alemania, y de todos modos, ambos fraternizarán en las Uni¬ versidades americanas, que serán el lazo de unión de todos. LAS MUJERES MEDICOS ESTABLECEN HOSPITALES. La Asociación Nacional de Mujeres Médicos de Nueva York, ha establecido y está sosteniendo cuatro hospitales en Francia y uno en Servia, y ha enviado a Europa más de cien mujeres para pres¬ tar sus servicios. CRUZ ROJA EN SERVIA. Diecinueve doctoras americanas están actual¬ mente en los Balkanes, ayudando a la Cruz Roja Americana, en su trabajo de cuidar a los enfermos e inválidos. Pertenecen al Hospital de Mujeres de Nueva York y se encuentran en Servia, Monte¬ negro y Albania. LA REINA YLATSEPSUT. Fué esta antigua reina egipcia, la que fomen¬ tó el comercio en su país, con los países extranje¬ ros; disponiendo expediciones a la tierra de Punt¬ la moderna Somalilandia,—las que importaron in¬ cienso a cambio de alfarería y de otros artículos de Egipto. LA DEVOCION DEL SOL. La reina Thyi, la insigne esposa del espléndi¬ do monarca Ameotes III, e hija de un príncipe si¬ rio, fué la reina, que al llegar a Egipto, llevó con ella la devoción al Sol. Su hijo Ameotes IV, al subir al trono, a los</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="992,3087 1487,3087 1487,3175 992,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

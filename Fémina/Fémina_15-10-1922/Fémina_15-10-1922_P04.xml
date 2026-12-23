@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="196,91 471,91 471,158 196,158" />
+      <TextEquiv conf="0.9878">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2008,70 2256,70 2256,158 2008,158" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="930,309 1512,309 1512,438 930,438" />
+      <TextEquiv conf="0.8577">
+        <Unicode>¿Dónde Qotás?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="203,509 1225,509 1225,2207 203,2207" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Estrella, ite has ido al cielo? Paloma, áte vas de vuelo? ¿Dónde estás? Ha tiempo que no te miro; áte fuistes como un suspiro y para siempre jamás? Vivaracha muchachita, áes que Puck te ha dado cita en recóndito jardín? ¿Es que partes al llamado de algún tierno enamorado serafín? Primorosa musa mía, mensajera de alegría, dulce flor, ¡por qué ocultas el semblante a los ojos de tu amante soñador? ¿Es que tienes un palacio de diamante, de topacio, en un mágico país? ¿Es que algún genio te manda a Bagdad, a Samarkanda o a París? ¿O en el carro de algún mago, o en un cisne, sobre un lago, como un ramo de jazmín, vas brindando tu delicia, mientras suave te acaricia un amado Lohengrin? Deliciosa chiquitina que en tu risa cristalina das la gama del amor; mariposa pintoresca,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1244,509 2281,509 2281,2105 1244,2105" />
+      <TextEquiv conf="0.9946">
+        <Unicode>siempreviva siempre fresca, de perfume embriagador. Yo sabía que por tí la luz del día recelosa estaba y fiera; que por tí sufre y se irrita la envidiosa señorita Primavera ¿Pero dónde estás, mi vida? Si en un bosque estás perdida, ó en un negro torreón, donde el vivo amor te prende de algún genio, de algún duende de la corte de Oberón; si un osado caballero como un ángel prisionero te llevó. mi Zoraida, mi Fatima, quien te busque y te redima, seré yo. Pero mándame un nuensaje con tu enano, con tu paje, con el viento, con el sol, o aromado con tu aroma que lo traiga una paloma tornasol. ¿Vuelves? ¿Vienes? Estoy triste. Más cruel dolor no existe que el no verte nunca más. Dime, perla, margarita, primorosa muchachita, ¿donde estas?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1244,2105 2281,2105 2281,2192 1244,2192" />
+      <TextEquiv conf="0.9865">
+        <Unicode>RUBEN DARIO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="196,2375 1225,2375 1225,3150 196,3150" />
+      <TextEquiv conf="0.9959">
+        <Unicode>poral. El Islamismo está inquieto, alborotado y, si no recibe una satisfacción, se revelará con¬ tra Inglaterra. Esta lo sabe, y se está prepa¬ rando a evitar el conflicto o a triunfar de él. En el problema dominicano no hay en favor de nosotros sino la débil presión de la opinión pública mundial, tan atemorizada ante la fuerza de los Estados Unidos, que aún no se ha atrevido a entrar y a manifestarse oficialmente en los Gabinetes. Ahora es cuando comienza esa opinión a pene¬ trar en la conciencia del pueblo estadunidense y a alarmarlo haciéndole sospechar que en su nom¬ bre se ha perpetrado un atentado contra el dere¬ cho que, en lo porvenir, puede hacer daño a sus intereses morales y materiales. De ahí que este sea el momento propicio para</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1259,2368 2298,2368 2298,3150 1259,3150" />
+      <TextEquiv conf="0.9948">
+        <Unicode>entrar en tratos diplomáticos, aprovechando el momento en que flaquea la conciencia del pode¬ roso que nos ha sojuzgado. Todavía no me da la salud para disertar larga¬ mente, y aquí me detengo fatigado. Pero excito a mis compatriotas a reflexionar reposadamente hasta que queden convencidos de que este es un momento de diplomacia aprovechable y no de radicalismo sin juicio, con un sentimentalismo arrebatado. JOSE RAMON LOPEZ. —Este fué su último artículo y su último con sejo de ciudadano honrado. (De “Pluma y Espada”)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

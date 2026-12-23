@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,74 419,74 419,165 196,165" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1906,74 2229,74 2229,165 1906,165" />
+      <TextEquiv conf="0.9680">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="972,288 1468,288 1468,407 972,407" />
+      <TextEquiv conf="0.8592">
+        <Unicode>En la Nuta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="759,442 1559,442 1559,1238 759,1238" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Enfermo de tristeza me he sentido a la vera de un árbol del camino cumpliendo la sentencia del Destino bajo un dulce crepúsculo encantado. Sobre el verde follaje, fatigado, contemplando un arroyo cristalino disipa mi tristeza el marfilino encanto de tu amor idealizado.....! Ni un rayito de sol en el sendero, estoy enfermo de dolor, y quiero bajo un atardecer amarillento dirijir la mirada hacia el vacío donde trémula gota de rocío me acompañe a llorar mi sufrimiento!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="759,1238 1559,1238 1559,1333 759,1333" />
+      <TextEquiv conf="0.9933">
+        <Unicode>MARIO CAMINERO SANCH</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="759,1333 1559,1333 1559,1501 759,1501" />
+      <TextEquiv conf="0.9644">
+        <Unicode>De "Motivos Románticos".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="228,1677 1297,1677 1297,1807 228,1807" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Kakaismo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="228,1807 1297,1807 1297,3070 228,3070" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Cual es la K más alta? La kbeza. Y la más usada? La kmisa. Y la más fea? La kna. Y la más baja? La knalla. Y la más santa? La kridad. Y la más agra¬ dable? La kriñosa. Y la más amarga? La klabaza. Ya más dulce? La kña Y la más ardiente? La klentura. Y la más cómoda? La kleza. Y la más mullida? La kma. Y la más habitada? ksa. Y la más señalada? La ktegoría. Y la más culta? La ktedra. Y la más céntrica? La kpital. Y la más horrible? La kala¬ midad. Y la más fastidiosa? La ktaplas¬ ma. Y la más desagradable? La kuina. Y la más desdichada? La kzuela. Y la más insoportable? La knícula. Y la más infame? La klumnia. Y la más larga? La kbuya. Y la más insegura? La kra¬ bela. Y la más expuesta? La krabana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1297,1677 2253,1677 2253,1807 1297,1807" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Logogrifo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1297,1807 2253,1807 2253,3070 1297,3070" />
+      <TextEquiv conf="0.9979">
+        <Unicode>En el nombre que te entrego Ocho letras has de hallar; Que combinándolas bien, Un naipe de ellas saldrá, Lo que espera amante ausente, Lo que el artista ama más, Lo que tiene todo libro, Lo que sirve al gavilán, Lo que produce un incendio, Lo que en cada pueblo hay, El lugar donde recibo, Lo que forma al paño dá Y otras cosas que sería Prolijo hacer relatar; Nombre es el de un político De una fama universal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="121,151 1195,151 1195,228 121,228" />
+      <TextEquiv conf="0.9668">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1220,151 2301,151 2301,228 1220,228" />
+      <TextEquiv conf="0.9612">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="121,228 1195,228 1195,1993 121,1993" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Actitud beneficiosa de la mujer.—Con atenta dedi¬ catoria hemos recibido el poema trágico ti¬ tulado BULTRAQIA, escrito por Hortensia Marquez. Dicho folleto está puesto en ven¬ ta, y el productivo será destinado a contri¬ buir a la compra de la casa que por iniciati¬ va del “Paladion” será donada a la vda. del ilustre finado Dn. Manuel A. Machado. Aplaudimos la iniciativa del Paladion, y la actitud de la Sra. Marquez. Timpe Lange y Co. ofrecen ricas vajillas, y famosas mantequillas. Preciosa cristalería, lavabos, ollas, cerveza con mucha delicadeza el despacho, y cortesía, hilo, medias, calcetines, servicio para festines en su gran Ferretería. Bautizes.—El dia 27 del mes pasado fué dia de regocijo para el hogar de los esposos Vargas—Santana, con motivo del acto bau¬ tismal de sus nietos Ana Victoria y Gilda Ofelia Carbucia, y Nestor Julio Saladin. Apadrinaron a los simpaticos cristianos los señores Dn. Elias Vargas, Dn. Santia¬ go Ricart, Dña. Dolores de Vargas y Dña. Mercedes de Gomez. Larga y feliz existencia deseamos a los inocentes pequeñuelos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1220,228 2301,228 2301,1993 1220,1993" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Nueva maestra.—Altamente elocuente es la nota que acaba de dar en la escuela Nor¬ mal Teórica la Srita. Angélica Concha gra¬ duada Maestra Normal despues de un bri¬ llante examen de tesis. Cumplidamente felicitamos con entusias¬ mo a esta talentosa joven capitaleña. Fijaos en el anuncio de Timpe, Lange. &amp; Co. Subsanando.—El “Diario de macoris” de fe¬ cha 20 del mes pasado publicó la siguiente nota: “En la nitida y eleganto revista Fé¬ mina que circula hoy, aparece repetida la palabra “Ineditos” en la pagina que suscri¬ be el joven J. Ernesto Garcia Aibar, moti¬ vo por el cual nos suplica la Directora Pe¬ tronila A. Gomez, pedir excusa al autor tan amablemente como a los lectores, por la li¬ gereza de composición que asi se desea sub¬ sanar. Fijaos en el anuncio de Fernandez Hermanos, de Sto. Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="121,1993 2301,1993 2301,2403 121,2403" />
+      <TextEquiv conf="0.9738">
+        <Unicode>--VARIEDADES--</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="121,2403 1195,2403 1195,3255 121,3255" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Solución a la Charada No. 6 RO—SA—LI—A Acertijo. Me arrancaron de mi casa y me llevaron muy lejos, después me hicieron pedazos y me encarcelaron luego; por si era todo ello poco hasta me prendieron fuego, y cuando estaba acabando me arrojaron por los suelos. Allí acabé, y unos golfos al verme, me recogieron.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1220,2403 2301,2403 2301,3255 1220,3255" />
+      <TextEquiv conf="0.9685">
+        <Unicode>Solución al Cuadro Acróstico HAMLET. Homero Abrian Música Lázaro Estaba Toledo Solución al Charada de Magnolia MOSTRENCA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P21.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="374,565 2110,565 2110,1870 374,1870" />
+      <TextEquiv conf="0.9942">
+        <Unicode>P. SCHIRA &amp; Co. San Francisco esquina San Justo Llegados ahora por este correo, esta casa tiene un esplén¬ dido surtido de Trajes Preciosos de Corte Moderno, Telas primorosas de Crepé de China, etamina Georgette, Punto, Taffeta, combinado todo con crespón aéreo. Vengan a esta casa las más bellas flores del pensil riqueño, y saldrán más bellas con tan rico atrezzo. San Juan. Puerto Ríco.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="374,1870 2110,1870 2110,2263 374,2263" />
+      <TextEquiv conf="0.9968">
+        <Unicode>DISPONIBLE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="374,2263 2110,2263 2110,2880 374,2880" />
+      <TextEquiv conf="0.9882">
+        <Unicode>CLASES DE ARITMETICA Y ALGEBRA PARA LOS ESTUDIANTES ESPAÑOL PARA LOS AMERICANOS Por ANA ROQUE DE DUPREY. Rio Piedras. Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1049,3062 1440,3062 1440,3108 1049,3108" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="483,660 907,660 907,1793 483,1793" />
+    </ImageRegion>
+  </Page>
+</PcGts>

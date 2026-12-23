@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:32</Created>
+    <LastChange>2026-12-23T20:21:32</LastChange>
+  </Metadata>
+  <Page imageFilename="0067_1910_apr_8_page5.jpg" imageWidth="4075" imageHeight="6032">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="159,416 2311,416 2311,567 159,567" />
+      <TextEquiv conf="0.9698">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="261,603 1903,603 1903,4458 261,4458" />
+      <TextEquiv conf="0.9891">
+        <Unicode>has aconsejado á tus amigas, que la comida fuese de mujeres solas como ciertos ejercicios es¬ pirítuales; si todo eso has hecho, has dicho ó has pensado, perdóname que te diga entonces que no anduviste correcta, que tu noción del pudor era falsa, completamente falsa, y que, sin duda, contra tu voluntad misma, has hecho creer al sexo fuerte,—y contigo las otras—que soís unas señoritas cortas de genio é incom¬ prensiblemente desdeñosas para con los hombres y refractarias á la vida y cultura social. Mi querida Pepita: no huyas de la amistad sincera ni del trato cortés y amable. Si oyes una flor de galanteria, págusela con un egra¬ cias, dicho noblemente al dadivoso. Si te ofrecen su mano en signo de amistosa cordialidadad los caballeros, dá la tuya también sin regateos ni muestras de repulsión y despego—”Hay cada maníta floja y como desganada que produce la impresión de un copo de algodón en rama.! Tampoco te recluyas en el cuarto de dormir de la dueña de la casa ó en el tocador de alguna de sus hijas. ¿Qué amistad ni qué re¬ lación social es esa que se pretende estrechar en el encierro y la soledad? Las flores deben estar al sol y al aire para que crezcan lozanas, y tí, que eres una sampaguíta del campo, menos debes amar y apetecer la obscuridad. Antes de terminar esta carta, primera de la seríe, voy á advertirte una cosa: que procures convencer á tus amigas de que es más peligroso huir del hombre que mirarlo cara á cara. La fre cuencía del trato anula toda conspiración en la sombra y mata los malos apetitos que la privación fatalmente engendra. ¿Y luego es tan triste eso de comer solas, solas en la mesa, como sí todas estuvióramos viudas ó buérfanas de padre y madre y no tuviéramos un sólo hermano á la vera!... Y ahoro quédate con Dios, mi querida Pepita. Ya te escribiré otro día sobre algo que debo tam¬ bién censurar amablemente, como lo hago. No te olvides de esta pobrecita vieja, de tu antigua maestra de labores, que, por no per¬ der la costumbre, se dedica en su ancianidad á regar tiestos de malvarrosa y jazmin, á cuñdar un perrito muy mono y muy blanco que se llama “Chichi” y á tirarles migás de pan y paláy á una decena y media de gallos y gallinas. Y como las viejas apenas si aciertan á besar, me abstengo de enviarte el beso de rñbrica para bendecirte en cambio como una madre. Siempre tuya,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="261,4458 1903,4458 1903,4596 261,4596" />
+      <TextEquiv conf="0.9760">
+        <Unicode>FLORINDA LIGAYA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="261,4596 1903,4596 1903,5224 261,5224" />
+      <TextEquiv conf="0.9790">
+        <Unicode>Clínica Odontológica DE Francisco de Guia Ciudad de Cebú, Cebú.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="261,5224 1903,5224 1903,5549 261,5549" />
+      <TextEquiv conf="0.9831">
+        <Unicode>Una cucharita de la HARINA LACTEADA NESTLE mezclada con siete cucharitas de agua hervida, es un buen alimento para un niño de dos meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1993,621 3578,621 3578,778 1993,778" />
+      <TextEquiv conf="0.9942">
+        <Unicode>LA MUJER EN LA FAMILIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1952,778 3610,778 3610,3312 1952,3312" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Animada por el deseo de ser útil a las leo¬ toras de este símpático semanario y de cooperar en la árdua tarea emprendida por su fundador, me he decidido á escribir una seríe de artículo sobre la misión que la mujer está llamada á dess empeñar en el seno de la familia, es decir en el dulce hogar, y los deberes que su condición le impone. Me propongo describir la vida tal como es, ó al menos tal como á mi inteligencia se presenta, sin trazar cuadros fantásticos á las jóvenes cuya existencia comienza. Desgraciadamente, no hay en este mundo dicha completa; y hacer creer lo contrario, á la juventud, sería tanto como conde¬ narla á maldecir algun dia su suerte y á buscar con perjuicio propio, una felicidad que siempre huye de nosotros. La inocencia de la vida y la fé de la igno¬ rancia cuando por la realidad, la instrucción y el entendimiento no se hallan en aptitud de ver la verdad en orden á todas las cosas, suelen ser las más funestas consejeras. Frecuentemente sucede, que muchas mujeres encuentran insoportable la vida estando sujetas al yugo de la familia; y es, las más de las veces, por falta de conocimientos y preparaciones que debe tener para soportar con fortaleza mayor las adversidades inevitables de la existencia. ¿No sería, pues, mucho nuejor presentar la vida como es, sin vanos atavios, para que nada nos sor¬ prenda durante su curso? Asi no veremos reinar el disturbio en nuestros hogares y estaremos pre¬ venidas de antemano para cualquier adversidad que nos depare la existencia. EL EN A MAGREBAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="1952,3312 3610,3312 3610,3402 1952,3402" />
+      <TextEquiv conf="0.9192">
+        <Unicode>ELENA MATIMIJMAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1952,3402 3610,3402 3610,3667 1952,3667" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Por cada doce envoltorios de las latas de la HARINA LACTEADA NESTLE alimiento insusti¬ tuble para los niños, se regala un hermoso estuche.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1952,3667 3610,3667 3610,4222 1952,4222" />
+      <TextEquiv conf="0.9749">
+        <Unicode>Dr. Mariano A. Galian CONSULTAS De 7 ú 9 a. m. De 3 ú 4 p. m. Gunao 32, Kiapo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1952,4222 3610,4222 3610,4645 1952,4645" />
+      <TextEquiv conf="0.9747">
+        <Unicode>JOVENES. ¿quién de vosotros no es capáz de mayor sacrificio por conservar su juventud y vigor? Ninguno. Pues bíen; sía ningun sacrificio y sólo tomando bízcochos de LA FORTUNA podeís con¬ servaros síempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1952,4645 3610,4645 3610,5224 1952,5224" />
+      <TextEquiv conf="0.9656">
+        <Unicode>"LA PERLA" FABRICA DE BISCOCHOS Y DULCES. PLAZA DE SANTA CRUZ, Núms, 96 y 98.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1952,5224 3610,5224 3610,5549 1952,5549" />
+      <TextEquiv conf="0.9618">
+        <Unicode>MADRE, quereís criar á vuestros hijos sanos y robustos para que en el dia de mañana sean dignos apovos de la Pátria querida? Alimentadlos con los fabricados bizeochos de La FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

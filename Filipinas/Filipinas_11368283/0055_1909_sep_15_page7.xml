@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:08</Created>
+    <LastChange>2026-12-23T20:20:08</LastChange>
+  </Metadata>
+  <Page imageFilename="0055_1909_sep_15_page7.jpg" imageWidth="3861" imageHeight="6159">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="251,339 3571,339 3571,677 251,677" />
+      <TextEquiv conf="0.9916">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="251,677 3571,677 3571,1386 251,1386" />
+      <TextEquiv conf="0.9839">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTO UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sbia edifica de la nada su casa; mas a mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 934—Dirección TELEGRÁFICA: FILIPINAS—Admra., FRANCISCA GESMUNDO Precios de subscripción: P.0.30 al mes en Manila, y P.1.20 trimestre en provincias.—Pago adelantado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="251,1386 3571,1386 3571,1632 251,1632" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Año I. Manila, I. F., Miércoles, 15 de Septiembre de 1909. Núm. 22.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="251,1632 1873,1632 1873,2125 251,2125" />
+      <TextEquiv conf="0.9969">
+        <Unicode>INFLUENCIA DE LAS LETRAS EN LA EDUCACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="251,2125 1873,2125 1873,5081 251,5081" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Hoy, que observamos que va difundiendo en¬ tre nuestras compatriotas la afición á las letras, es necesario, pues, que nos ocupemos de este asun¬ to de vital importancia para la educación actual. Cuando vemos que la literatura contemporá¬ nea tiende por lo general á manifestarse siempre bajo las formas que mejor halaguen los sentidos, sin tener en cuenta la utilidad y el verdadero sentimiento; cuando vemos que las producciones dramáticas, la novela, el libro de filosofía pasan por encima de los principios y van derechamente á producir efecto, á conmover y no á persuadir, á deleitar y no á instruir y convencer, no po¬ demos dejar de investigar las causas que pro¬ ducen tal fenómeno; y contemplamos una mul¬ titud de ellas que mútuamente se fomentan y secundan, sucediendo así que las costumbres pro¬ vocan dichas formas de la literatura y esa lige¬ reza de la literatura influye en las costumbres de una manera por demás deplorable. Debemos, pues, dar el grito de alería á las madres á fin de que por el amor que profesan á sus hijos vean de neutralizar los funestos efec¬ tos de esas corrientes de disolución que reinan en la atmósfera social; y no se fíen por el solo título de muchas producciones en que á veces, haciéndose ostentación de un rigorismo muy pró¬ ximo á la gazmoñería, se difunden las ideas más perniciosas é inmorales y se sacrifica todo á la forma seductora, graciosa, sensual, embria¬ gadora. ¿De dónde procede esta tendencia? Del afán que se siente de placeres. El placer lo propio que el dolor es un medio de espansión concedido al alma, pues que á la par que admirar podemos obras inmortales, arran¬ cadas de lo más hondo del amargo sentimiento, arrancadas del dolor más concentrado, nos es permitido contemplar obras que engendra el ec¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="251,5081 1873,5081 1873,5512 251,5512" />
+      <TextEquiv conf="0.9761">
+        <Unicode>Lermina en la pagina 205 Una cucharita de la Harina Lacteada Nestle mezclada con siete cucharitas de agua hérvida, es un buen alimento para un niño de dos meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1911,1694 3571,1694 3571,2063 1911,2063" />
+      <TextEquiv conf="0.9962">
+        <Unicode>LA MUJER ANTIGUA Y LA MUJER DE ESPIRITU MODERNO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1911,2063 3571,2063 3571,5081 1911,5081" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Conferencia pronnnciada en "La Union Ibero Ameri¬ cana" por la insigne escritora D.a Concepción Jimeno de Bloquer. (Conclusión) Entre las mujeres antiguas existieron las terribles amazonas del Termodonte; la truculeuta Blasta, que con milicia mujeril marchaba á la conquista de Bo¬ hemia para arrojar á los hombres de su reino; las belicosas Semiramís y Artemiss; las dragonas que vestian casco y coraza La mujer nueva gusta de las gasas, las cintas y los encajes; en vez de armarse como la antigua para el combate, lanza un noble jgrito que repercente en la conciencia universal, el grito de guerra á la guerra! La mujer nueva no pretende cercenar sus deberes; los amplía: no es la pedante que entabla pugilato mental; es la mujer digua que no se conforma con ser eri..tura subalterna, reeeptáculo inerte. La mujer de espiritu moderno hace algo más que divertir y divertirse; conviértese en elemento socio¬ lógico muy impertante. La Eva contemporánea es más que criatura sensi¬ tiva ce impetuosos impulsos é instintos, inciertos; sabe encontrar el poema de la existencia en la vida afec¬ tiva enlazada á la vida intelectual; es la colaboradora espiritual del artista y el hombre científico, de su antigua coriosidad ha surgido su afán investigador. Mad. Curie colabora con su marido para descubrir vastos horizontes á la Fisiologiía, á la Terapeutica, á la Física, á la Química, y cuando él muere la catedra de laboratorio del sabie naturalista ocúpala dignamente. La mujer intelectual, consciente, volitiva, alienta nobles audacias, magnos ideales: amante de la Cien¬ cia, analiza, investiga, no deja inexplorado ni un átomo de la materia, ni un problema social, ni una chispa del pensamiento. Si, la mujer se ha transformado; pero transforma¬ cion no es deformaclón. La fisonomía moral de la mujer se ha modificado, pero muy favorablemente. Luisa de La Valiére exclamó: Je suís la faibles.e meme; la mujer nueva no quiere escudarse en la de¬ bilidad; no evita responsabilidades. Ella ha destruido el concepto aristolélico que hacía considerar a la mujer reflejo del varon, débil eco suyo, sér relativo todo lo mas complementario. Termina en la página 172</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1911,5081 3571,5081 3571,5512 1911,5512" />
+      <TextEquiv conf="0.9874">
+        <Unicode>Por cada doce envoltogios de las latas de la Harina Lacteada Nestle alimento insus¬ tituible para los niños, se regala un hermoso es¬ tuche.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

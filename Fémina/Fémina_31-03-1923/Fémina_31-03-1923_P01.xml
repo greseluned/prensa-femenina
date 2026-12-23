@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:19</Created>
+    <LastChange>2026-12-23T20:49:19</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="248,70 2305,70 2305,210 248,210" />
+      <TextEquiv conf="0.8535">
+        <Unicode>Archivo General de la Naciña Hemeros</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="248,210 2305,210 2305,456 248,456" />
+      <TextEquiv conf="0.9925">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="248,456 2305,456 2305,877 248,877" />
+      <TextEquiv conf="0.9948">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER. DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="248,877 2305,877 2305,1123 248,1123" />
+      <TextEquiv conf="0.9959">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="248,1123 2305,1123 2305,1280 248,1280" />
+      <TextEquiv conf="0.9371">
+        <Unicode>Año 1 San Tedro de Macorís, Marzo 31 de 1923 No. 16</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="248,1280 2305,1280 2305,1649 248,1649" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Acerca del Sentido de la Palabra EDUCACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="248,1649 1264,1649 1264,3245 248,3245" />
+      <TextEquiv conf="0.9971">
+        <Unicode>E DUCACION es una palabra muy común por lo muy usada y cono¬ cida, tanto por los humildes co¬ mo por los de encumbrada posi¬ ción. Sinembargo; cuán pocos conocen el verdadero sentido de tan sencilla palabra! es muy corriente confundirla con la instruc¬ ción, aunque muy lejos están la una de la otra. Se puede ser altamente instruido y poco o nada educado, o por el contrario, ser un modelo de educación y poco o nada instrui¬ do. La educación es necesaria a todas las personas y muy esencialmente a la mujer, por ser ella la encargada de dirijir el hogar, con la dulzura, prudencia y adnegación que debe poseer, sobre todo como madre, en cuyo caso está obligada a transmitir con a¬ cierto tan delicada materia, pues no se crea que es tan fácil educar, dado lo difícil que es penetrar el corazón humano y el compli¬ cado organismo moral de las personas. Mas, las madres, celosas vigiladoras de sus hijos, pueden estudiar facilmente las inclinaciones de los pequeñuelos, y corregir y guiar por el mas recto sendero la impre¬ sionable alma de los llamados a ser los fu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1264,1649 2305,1649 2305,3245 1264,3245" />
+      <TextEquiv conf="0.9977">
+        <Unicode>turos fundadores de los hogares del mañana. Yo que soy joven aun, no culpo los erro¬ res que comete la inconsciente juventud, sino a los débiles o mal preparados padres, que no han dedicado el tiempo necesario a estudiar y encaminar el carácter de sus hijos e indicarles el camino de la virtud; porque son los padres, ayudados por los maestros, los encargados de dirigir a sus recomendados. Deben educarse los hijos, con relación a su sexo, en debida forma, tanto por el pro¬ pio, cuanto por el ageno bienestar, ense¬ ñándoseles a amar a sus semejantes, para que los malos sentimientos tales como el egoísmo, la envidia y otras análogas pasio¬ nes corruptoras de la sociedad, no arraiguen en sus tiernos corazones, y veremos como esas almas inocentes bien impresionadas por las máximas de su buena madre, marcharán con paso firme por el camino más recto para llegar al verdadero punto que se persigue, que es la solución del problema que, a mi criterio encierra el verdadero sentido de la sencilla palabra educación. ENRIQUETA MAGGIOLO DE CRUZADO. [VIOLETA]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="248,1649 496,1649 496,2000 248,2000" />
+    </ImageRegion>
+  </Page>
+</PcGts>

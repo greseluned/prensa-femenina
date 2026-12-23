@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="126,119 1195,119 1195,189 126,189" />
+      <TextEquiv conf="0.9533">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1195,119 2261,119 2261,189 1195,189" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="126,189 2261,189 2261,344 126,344" />
+      <TextEquiv conf="0.9965">
+        <Unicode>VOZ DE ALIENTO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="126,344 1195,344 1195,1540 126,1540" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Señorita Petronila Angélica Gómez, San Pedro de Macorís. He tenido el gusto de recibir y leer su amena revista “Femina”. Gracias por su distinción. He sentido una gran satisfacción en ver que una mujer con el afán de perfección, tienda a un ideal excelso: cultivar el inte¬ lecto por medio de una revista en la cual colabore la pluma femenina. Ese deseo de sobresalir, de sacar a la mujer intelectual dominicana de ese letargo en que se en¬ cuentra, es lo que mas me hace aplaudir su edificante empeño. Casi siempre, en torno de los espíritus superiores—los que sienten la poesía de la vida—giran espíritus mediocres, queriendo evitar su paso; ellos mueren con su veneno</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1195,344 2261,344 2261,1540 1195,1540" />
+      <TextEquiv conf="0.9955">
+        <Unicode>fatal: el desprecio. Quién no cultiva su mente, vive una vi¬ da que no es vivir, es la misma de Sancho Panza, prototipo del apetito. Ese con¬ flicto de espíritus que existe entre Don Quijoten y Sancho; entre señor y lacayo; entre intelectual y mediocres, en el que usted encontrará á su paso; pero su admi¬ rable é indiscutible constancia, sabrán vencerlo. Forjando ideales, acariciando ensueños, á manera del Caballero de la triste Figura, alcanzará usted en no lejano día el fruto de su obra. Aprovecho la oportunidad para enviarle varios trabajos de escritoras nacionales y crea que haré todo lo que le sea dable por el progreso de su revista, su aftm. S. S. y amigo, Ledo. E. HERNANDEZ LL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="126,1540 2261,1540 2261,1919 126,1919" />
+      <TextEquiv conf="0.9935">
+        <Unicode>INTIMAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="126,1919 1195,1919 1195,2978 126,2978" />
+      <TextEquiv conf="0.9958">
+        <Unicode>I Salté a la nave, desplegué la blanca vela al viento, y nos deslizamos en el tranquilo río q. nos lleva al ancho océano de la vida. Las flores de la orilla besaban la corrien¬ te y embalsamaban la brisa, y el lánguido resplandor de la luna jugaba con las nie¬ blas azules que se alzaban de las aguas. Yo recline, tranquilo, la cabeza en el ti¬ bio regazo de mi lindo timonel. El timonel era la niña de mi amor, pura y luminosa como un rayo de la aurora. Y me quedé así dormido en el seno de la dicha. II Empero amaneció; nublóse el cielo; bra¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1195,1919 2261,1919 2261,2978 1195,2978" />
+      <TextEquiv conf="0.9889">
+        <Unicode>mó la onda; se cubrió de espumas el océa¬ no; desatóse, desecho, el vendabal, y abrí los ojos. Pero.... ádónde estoy? ¡Lidia! grité.... El timonel no era ya Lidia, la niña de mi amor, pura y luminosa como un rayo de la aurora. El timonel era una figura sombría y te¬ rrible, sin luz en los ojos, con luto en la faz. Pensé huir. Aquella fría mirada me he¬ laba el corazón. Mas jay! que estaba en plena inmensidad! —Quién eres?—exclamé al fin, lleno de angustia. Y respondió: —Soy el dolor. RUGENIO DESCHAMPS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="126,2978 2261,2978 2261,3227 126,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

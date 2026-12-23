@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:02</Created>
+    <LastChange>2026-12-23T20:14:02</LastChange>
+  </Metadata>
+  <Page imageFilename="0027_image00332.jpg" imageWidth="1888" imageHeight="2724">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="364,128 1171,128 1171,191 364,191" />
+      <TextEquiv conf="0.9433">
+        <Unicode>34 FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="366,212 936,212 936,286 366,286" />
+      <TextEquiv conf="0.8981">
+        <Unicode>NÉITI NÉ LANÉT</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="marginalia" custom="readingOrder {index:2;} structure {type:marginalia;}">
+      <Coords points="366,286 936,286 936,422 366,422" />
+      <TextEquiv conf="0.9889">
+        <Unicode>MAIKLING DULANG KINATHA NI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="366,422 936,422 936,545 366,545" />
+      <TextEquiv conf="0.9704">
+        <Unicode>CONSTANCIA POBLET</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="261,545 1038,545 1038,2438 261,2438" />
+      <TextEquiv conf="0.9886">
+        <Unicode>(Karugtong) Ang mga lalaki—Ang mga babae. Ang mga babae—¿Ang mga babae? Liwayway—Magdahandahan kayo. Ang mga lalaki nga ang siyang una unang hindi nag¬ sisidalo sa mga pulong. Ang mga lalaki—Kayong mga babae ang..... Ang mga babae—Kayong mga lalaki. Luis—Aba, mag isa isa kayo. ¡Kay hirap nga naman nitong makipagtalo ka sa mga babae! ¡Tulong ulong! Bulaklak—Kayo nga itong tulong tulong eh, sasabihin ninyong kami. Liwayway—Bakit kuug saan tuloy napapa¬ roon ang salitaan, ab. Sabihin nga ninyo G. Anselmo kung alin alin ang pinagbubuhatan nang pagkamatay ng isang kapisanan. Anselmo.—Dahil sa mga kasaping babae na siyang unsunang nagsasawa ng pagdaló sa mga pulong. Ligaya.—Nagkakamali kayo. Patricio.—At saka ang hindi ikatutuloy ng kapisanang itó, sakali't ang Bb. Mapagsikap ang siyang magtatag, dahil sa walang kaya. Liwayway.—¿Walang kaya? ¿sino? Patricio.—Ang Bb. Mapagsikap, Bulaklak.—Dahil sa babae ¿ano po? ¿Bakit di kayong mga lalaki ang magtatag? Ligaya.—Ngayon po bat babae ay inaakala na ninyong walang kaya sa pagbubuo at pa¬ mamatnubay ng isang kapisanan? Liwayway.—Sa lakás ng katawan ay talo nga, ang babae ng lalaki, sa pagkat siya y sadyang guinawa ni Naturang mahina, datapwa't sa ningas ng puso sa pag-sintá sa kinamulatang lupa, kung minsa y humihignit pa ang babae kay sa lalaki. Luis.—Hindi na kami makikipagsagutan sa inyo, Bb. Liwayway. Anselmo't Patricio.—Kayo ng mga babae ang may katowiran Bulaklak.—Hindi ganyan. Hindi sa pagkat babae ang inyong nakakatalo ay ayaw ninyong tutulan. Ang katowira'y hindi sa babae't hindi sa lalaki. Sakal t káyo y may matowid ay inyong isalaysay at ng aming matatap. Ligaya.—Sa pagnatowiranan ay lumalabás ang kaliwanagan, ang wika nga. Liwayway,—Kayo namáng mga lalaki y ta¬ lagang ganyan, pagka mangasasahol na sa kakatowiranin ay sasabihing paoyam na:—“hindi kami makikipagtutulan sa inyo t dahil kayo y babae”. Luis, titindig at wari y pagalit.—¿At ibig nga ba ninyo ang discusion.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1054,218 1803,218 1803,2411 1054,2411" />
+      <TextEquiv conf="0.9833">
+        <Unicode>Ang mgu babae magtatamanan at bago megs salitas. Si Bulaklak. Kay dali palá magpantung ang tainga ni¬ tong si G. Luis. Liwayway.—Napatindig tuloy ahl Ligaya.—At kinastila pa tayo: "discusión" daw. Kaonting lamig, G. Luis, umupo po kayo. (Uupo si Luis na iingos-ingos.) Patricio.— ¡Nakapag-iinit nga naman kayong: magsalital Anselmo.— Yes, it is true. Si Liwayway sa kanyang mga kasama.— ¡Uy, bagong palabás naman iyan, nag inglés naman si mang Anselmo! Bulaklak.—Kundi ba naman kung saan na¬ roon yata ang inyong mga pag-iisip; wala na¬ man kaming sinabing ano man sa inyong sukat ikagalitkundi angkayolamangay magmatowid... Patricio.— Si Bb. Liwayway ang siyang kung ano pa ang idinugtong eh Ligaya— Mangatowiran kayó. Luis.— Ang babae, Bb Ligaya, ay hindi maa¬ aring makapamatnubay ng isang kapisanan é samahan, sapagka't walang kaya. Liwayway.— Iyangkakulangan ng kayang iyan ang ibig naming maalaman kung bakit at kung anong dahil. Anselmo.— Sapagka't ang babae'y nauukol lamang sa bahay, at ang pangangasiwa ng isang kapisana'y kinakailangang magyao't dito sa bahay-bahay; ng kasapi. Bulaklak.—¡Kay labong katowiran niyan! Luis.—¡Malabo kung malabo! datapwa't inu¬ ulit ko sa inyo, Bb. Bulaklak, na walang kaya ang babaeng makapagtaguyod ng isang kapi¬ sanan. Ligaya.—¿At bakit walay Buklatin ninyo at basahin ang kasaysayan ng iba't ibang lu¬ pain at makikita ninyong hindi lamang kapi¬ sanan ang naitaguyod ng babae kundi kaha¬ rian. Nariyan ang Egiptong pinamumunuan ni Semiramis; ang Españang pinanguluhan ni Isabel "la Católica;” ang Inglaterrang pinanga¬ siwaang malaong panahon ng reina Victoria. Sa mga ipinakitang katalinuhan ng mga ba¬ baeng ito'y ¿maitatangui pa kaya ninyong wa¬ lang kaya ang babae? (Itutuloy-) Viejos. ya se ve, estaís débiles, porque el tiem po os ha gastado; más no os desespereis. Los quími¬ cos acaban de descubrir un alimento el más nutri¬ tivo, conservativo y reconstituyeute de cuantos se conocen hoy día. Son los célebres biscochos de LA FORTUNA. MGA INA: ibig ninyong lumakás at lumu¬ sog ang katawán ng inyong mga sangol? In¬ yong ipakain ang "HARINA LACTEADA NESTLE.” Subukin ninyo ang HARINA LACTEADA NESTLE. Iyan ang pogkaing magaling at di¬ makasisira sa inyong mga sanggol.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

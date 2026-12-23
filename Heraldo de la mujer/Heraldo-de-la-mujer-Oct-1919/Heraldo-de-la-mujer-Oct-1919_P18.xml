@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,582 444,582 444,617 369,617" />
+      <TextEquiv conf="0.8003">
+        <Unicode>I 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1026,547 1438,547 1438,596 1026,596" />
+      <TextEquiv conf="0.9393">
+        <Unicode>HERALDO DELLA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="357,635 1267,635 1267,719 357,719" />
+      <TextEquiv conf="0.9958">
+        <Unicode>LOS ENANOS EN LA HISTORIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="357,719 1267,719 1267,2922 357,2922" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Hasta ahora que sepamos, no se ha descubierto pue¬ blo alguno de gigantes, mientras que si nos atenemos a las afirmaciones de algunos autores, Stanley encontró en Africa un pueblo de enanos; pero ni las afirmaciones de este explorador, ni las de Herodoto, habían fijado la atención pública, hasta que el itaiano Miani se pre¬ sentó en Alejandría con un grupo de enanos recogidos más, allá de Hartouna. Se dice que Herodoto fijaba la existencia de una raza enana hacia las fuentes del Nilo. Esto hizo a Stanley explorar esa región veinte siglos más tarde, para no dejar en ridículo al "Padre de la Historia”. Pero Stanley no encontró a esos enanos en la gran selva congolesa. Sir Harry Johnston fué el primero en suministrar informaciones precisas acerca de esta raza misteriosa, a la que se llamó Okapi Johnstoni. Pero en 1905 el coronel Harrison, trajo de la selva de Ituri, llamada selva de Stanley, en la cual vivió cua¬ tro meses, seis pigmeos o enanos, de los cuales dos eran mujeres. El más alto de todos apenas medía 5 piés. Fueron conducidos a Alejandría y de allí a Brindis. Hay que tener en cuenta que desde la más remota antiguedad, se ha sentido marcado afecto hacia los ena¬ nos, pudiendo decirse que ha existido un comercio espe¬ cial para conseguir éstos de un modo artificial, por medio é un tratamiento alcohólico, en virtud del cual se producían seres humanos de baja estatura. La posesión de los enanos pasó a ser moda frené¬ tica en la época del Renacimiento, cuando caballeros y damas encopetadas ambicionaban tenerlos. El Papa, Alejandro Borgia poseía una docena de ellos, y se cita la comida famosa del cardenal Vitalli, que fué servida por treinta y cuatro enanos. Fué célebre igualmente el enano Hudson, favorito de Carlos I, que solo tenía dieciocho pulgadas de alto, el cual fué promovido a Baronet; y como Mr. Croff se burlase un día de su pequeña estatura, se desafí con él, y mató de un pistoletazo, al cortesano inglés. En Puerto Rico tuvimos hace tiempo una familia de enanos blancos que vivía en la calle de San Sebas¬ tiían. Y otra morenita enana recorrió la isla poco des¬ pues. ros, y el contínuo susurrar de sus gigantescas palmeras y árboles corpulentos. Y como la juventud siempre tiene deseos de bailar, al tocar Violeta un bullicioso two step, hasta el cincuen</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1267,617 2169,617 2169,698 1267,698" />
+      <TextEquiv conf="0.9949">
+        <Unicode>EN UNA CORTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1267,698 2169,698 2169,1094 1267,1094" />
+      <TextEquiv conf="0.9949">
+        <Unicode>El juez, ¿Qué ha pasado, señores? Un acusado. Que este señor me puso un nomina¬ tivo, y yo que tengo un genitivo muy fuerte, le dí un dativo, y le rompí el vocativo. Otro acusado. Y yo vengo con el acusativo, señor juez. Juez. Y yo declino este caso mandándolos a paseo en un automovilitivo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1267,1094 2169,1094 2169,1221 1267,1221" />
+      <TextEquiv conf="0.9909">
+        <Unicode>ATENCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1267,1221 2169,1221 2169,2799 1267,2799" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Se suplica a las peosonas a quienes se les ha en¬ viado este periódico y lo han aceptado reteniéndolo remitan el importe de la suscripción, para poder aten¬ der a los gastos de imprenta que, por las circunstan¬ cias actuales son muy crecidos. ¿Quiere anunciarse en HERALDO DE LA MUJER? Este periódico visita los hogares de las mujeres más cultas de Puerto Rico y Antillas. tón de Don Guillermo echó una cana al aire, danzando con la viuda. Leopoldo no bailaba; de pié junto al piano, con¬ templaba a belleza de Viola, que tal parecía la hermana de Atenaida, la célebre duquesa de Montespán. Luego que terminaron, Leila propuso visitar el jar¬ din, y aquella bandada de mariposas alegres, corriendo, de un lado a otro. En tanto Don Guilermo, como un enorme maripo¬ són coloradote, se esforzaba en parecerle amable a la viu¬ dita, que contrariada y mohina, iba de su brazo disimu¬ lando, por educación, la desazón que experimentaba. Persiguiendo una mariposa, se encontraron Irma y su acompañante, en una revuelta del jardin co. Wi¬ lliam y la americana. —Miss Stored, Miss Stored—dijo Don Guillermo alegremente, apoderándose de su brazo. Permita que por un momento sea yo su perseguidor y usted la mariposa. —Con mucho gusto—contestó ella en perfecto español. Y William, desligado un tanto del hada mágica que lo hechizaba acercóse a Irma con galantería.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="1267,2799 2169,2799 2169,2922 1267,2922" />
+      <TextEquiv conf="0.9862">
+        <Unicode>(Continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1026,3101 1438,3101 1438,3154 1026,3154" />
+    </ImageRegion>
+  </Page>
+</PcGts>

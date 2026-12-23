@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:08</Created>
+    <LastChange>2026-12-23T20:20:08</LastChange>
+  </Metadata>
+  <Page imageFilename="0056_1909_sep_15_page8.jpg" imageWidth="3915" imageHeight="6186">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="505,396 650,396 650,483 505,483" />
+      <TextEquiv conf="0.9981">
+        <Unicode>172</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1746,384 2259,384 2259,476 1746,476" />
+      <TextEquiv conf="0.9459">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="517,693 1809,693 1809,823 517,823" />
+      <TextEquiv conf="0.9814">
+        <Unicode>UNA CIUDAD DE SUEÑOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="955,984 1386,984 1386,1064 955,1064" />
+      <TextEquiv conf="0.9968">
+        <Unicode>(Continuación)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="348,1076 1946,1076 1946,4571 348,4571" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Nuestro hotel hacía frente á lo que parecía ser un callejón, pero que era en realidad una de las calles más anchas. Prometió tener en la esquina de la manzana unos diez y ocho pies de ancho, pero se estrechó á nueve, volvió á ensancharse á cerca de diez y seis pasó á lo menos por tres distintos ensanches y estre¬ churas antes de terminar haciendo quiebras á cien pies de distancia del hotel. El hotel tiene en sí muchas maravillas arquitectónicas, y en donde las habitaciónes están situadas y en la manera de encontrar el camino para llegar á ellas, hay problemas que cada huésped debe re¬ solver por sí mismo. Fué en estos corredores interiores y en el patio de este buen albergue de descanso, en donde descubrimos los primeros signos del despertar de Guanajuato. Había un continuo rumor de voces que hablaban el (inglés, y desde el principio hasta el fin toda la conversación se reducía á asuntos de minas. La misma atmósfera estaba saturada de oro y plata; y ya fuese en la ofi¬ cina, ya en el patio ó ya en el comedor, no se escuchaba hablar de otra cosa que de divi¬ dendos, informes, análisis, procesos de reduc¬ ción) percientajes y lo demás por el estilo. Gentes de origen inglés entraban y salían á la carrera; caballos enjaezados se agrupaban bajo el viejo portón arqueado, golpeando con los cascos, llevando en sus hombros gentes de las minas, é inmediatamente se volvía á oir el mismo golpear cuando salían á gulope. De tiempo en tiempo el minúsculo tranvía traía más pasajeros de Marfil, se desmontaban abajo, en la estrecha callejuela; el rumor de las con¬ versaciones en inglés aumentaba y más concu¬ rrencia penetraba y se movía de un lado á otro con apariencia de personas ocupadas. Era claro que allí no había lugar para ningún ocioso, y me salí á pasear para mezclarme con los apacibles nativos y recordar memorias. En una visita anterior, apareció el prólogo de una novela en uno de los viejos balcones que hacen frente el zócalo, y me fuí en puntillasá aquel lugar para ver si el romance estaba representán¬ dose todavía. No había romance alguno allí, ni pude informarme con nadie qué desenlace ha¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="799,4590 1527,4590 1527,4664 799,4664" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Continua en la página 173</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="732,4695 1566,4695 1566,4769 732,4769" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Continuación de la página 171</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="345,4769 1930,4769 1930,5481 345,5481" />
+      <TextEquiv conf="0.9822">
+        <Unicode>La mujer de espírito moderno, heraldo del pro¬ greso, aurora de nueva vida, porteastendarte de inno¬ vaciones, es verbo del Evangelio reivindicador. Ella ha roto preocupaciones atavicas, rutinas tradicienales, adenas de esclavitud secular, a ella se debe la fé Con las victorias de la luz, los privilegios que ha de¬ eozar la mujer futura: Ella envuelve nuestra época En una onda de feminidad triuofadora; por ella lle¬ eará uronto en España el advenimiento la edad de Pro de la mujer. O He dicho. (Grandes aplavaos.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="2333,693 3343,693 3343,823 2333,823" />
+      <TextEquiv conf="0.9793">
+        <Unicode>SECCION LITERARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="2494,971 3144,971 3144,1064 2494,1064" />
+      <TextEquiv conf="0.8737">
+        <Unicode>LLORA......!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="2862,1070 3617,1070 3617,1157 2862,1157" />
+      <TextEquiv conf="0.9596">
+        <Unicode>(PARA UNA HUERFANA)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2001,1157 3617,1157 3617,4862 2001,4862" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Era una noche como esta. La luna, esa viajera nocturna, testigo y cóm¬ plice muda de los enamorados, orgullosamente brillaba entonces cual una antorcha en la in¬ mensidad del infinito espacio. Estaba el cielo clarísimo, ninguna mancha de nube se veía en él y ni una estrella usaba exponer su claridad, tal vez por el temor de ofender con su pálida luz la hermosura de la noche. Era una ver¬ dadera noche de enamorados ó de poetas que parecía se hizo solo para consuelo de almas entristecidas ó tal vez para recoger en su mis¬ terioso mutismo las lágrimas de séres que gimen ó los mudos lamentos de algún herido corazon. Qué noche tan bella era aquella! Tenías tu rostro en tus manos y tus codos sobre la ventana donde resibías el dulce beso de la luna y el ál.to suve de la brisa noc¬ turnal. Yo estaba á tu lado, amiga mia; te con¬ templaba en tu ensimismamiento, sabía tu dolor, oía los quejidos de tu corazon arrancados por el amargor de tus sufrimientos y en tu rostro, sobretodo en tu inmácula frente la nube fatal de los más crueles tormentos. Ah! y en tus ojos veía en ellos brotar las lágrimas.....! Si, tú llorabas amiga mía---y porque no!— las lágrimas son el único consuelo que dulci¬ fica el amargor de los más dolorosos sufri¬ mientos, refrescan el corazon del hombre como las lluvias de Mayo refrescan los días más calurosos para abrir al beso de la noche los pétalos de las flores. Llorar! es la única felicidad, el único con¬ suelo en medio del dolor..... en medio de tantas decepciones: es la manifestación sincera del tormento que siente el corazon humano por la crueldad de la diosa suerte. Si pudiese consolarte amiga mía!...... Pero mi amor y el carifio fraternal que siento por tí amiga mía, te eran insuficientes..... te eran muy pocos..... casi nada para robar tus desdichas y arrancar de tu pecho la tempestad causa de tus amargos padecimientos. Sabía que tu dolor era tan justo y noble como cruel es el indiferentismo y la enigma¬ tica conducta del sér que tanto has amado, ¡Cuán doloroso y triste es amar y ser corres¬ pondido con la más negra de las iagratitudes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="marginalia" custom="readingOrder {index:12;} structure {type:marginalia;}">
+      <Coords points="2423,4868 3187,4868 3187,4949 2423,4949" />
+      <TextEquiv conf="0.9874">
+        <Unicode>Continua en la página 173</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="2001,4961 3602,4961 3602,5499 2001,5499" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Jovenes, ¿quién de vosotros no es capás de mayor sacrificio por conservar su juventud y vigor? Ninguno. Pues bien; sin ningún sacrificio y sólo to¬ mando bizcochos de LA FORTUNA podeis conservaros siempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

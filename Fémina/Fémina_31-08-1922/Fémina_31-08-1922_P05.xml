@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,32 1240,32 1240,137 154,137" />
+      <TextEquiv conf="0.9499">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,32 2472,32 2472,137 1240,137" />
+      <TextEquiv conf="0.9419">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="620,172 1487,172 1487,277 620,277" />
+      <TextEquiv conf="0.9416">
+        <Unicode>Poces del Camino.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="620,277 1487,277 1487,2178 620,2178" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Iba cansada y sola y siempre soñadora; Leno de laxitud el débil cuerpo por la fatiga del camino, y llenos los ojos de misterio. A veces, parecía la senda indefinida.... Lenta.. oscura.. lejana.. muy lejana.. ¡Una serpiente inmóvil y enroscada a veces semejaba! Pródiga primavera me dió sus galas bellas.... ¡Y fué un triunfo de rosas y de soles el que puso en mi vida con sus dones y la gama triunfal de sus colores! Iba cansada y sola y siempre soñadora.... Mis ojos escrutaban lo infinito, cuando vieron, de pronto, mi camino y otro camino en un paraje unidos! ¡Inolvidable encuentro! ¡Milagroso momento en que diste reposo a mi cansancio, y en que en mis labios jóvenes y francos calmaste los ardores de tus labios! Fué entonces el idilio portentoso y magnífico. La clave del misterio, descifrada, y, bajo el palio de la noche hermana, la comunión perfecta de las almas! Hoy.... Mas cansada y sola y menos soñadora... Hoy, un temblor de llanto en las pupilas, el alma rota para siempre herida, y una mueca en los labios: ila sonrisa!..</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="620,2178 1487,2178 1487,2238 620,2238" />
+      <TextEquiv conf="0.9727">
+        <Unicode>MARIBLANCA SABÓS ALOMÉ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="620,2238 1487,2238 1487,2343 620,2343" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Santiago de Cuba.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="154,2449 1202,2449 1202,3157 154,3157" />
+      <TextEquiv conf="0.9941">
+        <Unicode>berana del pueblo dominicano." Y, este pueblo macorisano, que ha teni¬ do la dicha de contemplar en V. E. la au¬ gusta figura del Pont. reinante, al Papa Pío XI que viene a coronar a Su Virgen, Madre y Señora de la Altagracia, cae de rodillas ante el Delegado Pontificio y se desborda el entusiasmo, y crece la alegría, y se inunda de júbilo ante tan fausto acon¬ tecimiento. Y mientras este día llega, Exmo Sr. mien¬ tras el pueblo dominicano se apresta a cele¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1240,2449 2271,2449 2271,3150 1240,3150" />
+      <TextEquiv conf="0.9962">
+        <Unicode>brarlo con esplendor e inefable alegría, con amor ferviente y fé viva en nombre de Mon señor Nouel, nuestro dignísimo Arzobispo, del Iltmo. Gobernador Eclesiástico del Ole¬ ro Secular y Regular; en nombre del nume¬ rosísimo pueblo macorisano, mi grey ama¬ da, que rodea a V. E.; en nombre del pue¬ blo dominicano que cree en su Virgen, Madre y Señora y la am acomo Reina; en nombre de los Misioneros Capuchinos que apacientan con amor y celo apostólico la grey dominicana reciba V. E. el homenaje de la mas sincera y cordial bienvenida.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="154,137 2472,137 2472,2343 154,2343" />
+    </ImageRegion>
+  </Page>
+</PcGts>

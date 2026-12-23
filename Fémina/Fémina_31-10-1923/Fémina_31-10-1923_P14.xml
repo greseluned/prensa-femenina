@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:21</Created>
+    <LastChange>2026-12-23T20:55:21</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="305,91 545,91 545,144 305,144" />
+      <TextEquiv conf="0.9962">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="704,354 1877,354 1877,453 704,453" />
+      <TextEquiv conf="0.9648">
+        <Unicode>Farmacia "Legalidad"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1106,474 1468,474 1468,519 1106,519" />
+      <TextEquiv conf="0.9763">
+        <Unicode>Fundada en 1893</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="892,565 1681,565 1681,610 892,610" />
+      <TextEquiv conf="0.9936">
+        <Unicode>DE GARCIA Y GUERRERO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="451,628 1059,628 1059,681 451,681" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Separación 76. Apartado 230.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1656,631 2127,631 2127,684 1656,684" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="359,730 2219,730 2219,902 359,902" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Distribuidores de: Eastman Kodack Co., constante surtido de material foto¬ gráfico de esta conocida marca. Estamos en condiciones de atender cualquier órden por artículos farmacénticos o fotográficos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="389,1259 2194,1259 2194,1368 389,1368" />
+      <TextEquiv conf="0.9924">
+        <Unicode>7 mil automóviles diarios</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="431,1694 659,1694 659,1814 431,1814" />
+      <TextEquiv conf="0.9924">
+        <Unicode>CARRO $525.00</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1921,1701 2127,1701 2127,1824 1921,1824" />
+      <TextEquiv conf="0.9883">
+        <Unicode>CAMION $550.00</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="392,2196 2194,2196 2194,2761 392,2761" />
+      <TextEquiv conf="0.9990">
+        <Unicode>La demanda del automóvil FORD ha aumentado tan grandemente en el mundo entero que en la actualidad se están fabricando mas de 7,000 carros FORD diariamente. El carro FORD ha sido probado por varios años y sus servicios han sido y son tan eficientes que la demanda aumenta constantemente. Ultimamente este automóvil cuenta con muchas mejoras, pero su precio no ha sufrido cambios. No haga experimentos con su dinero: compre lo conocido y esté seguro de que hace una buena inversión. El carro FORD ha sido probado por muchos años. Sus méritos son reconocidos universalmente. Si desea estar seguro de una buena inversión, compre an FORD.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="397,2827 992,2827 992,2912 397,2912" />
+      <TextEquiv conf="0.9800">
+        <Unicode>E. C. Leschhorn.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1433,2838 2191,2838 2191,2915 1433,2915" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Atlas Commercial Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="394,2961 1061,2961 1061,3013 394,3013" />
+      <TextEquiv conf="0.9838">
+        <Unicode>San Pedro de Macoris, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1564,2971 2082,2971 2082,3024 1564,3024" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

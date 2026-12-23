@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,151 466,151 466,232 218,232" />
+      <TextEquiv conf="0.9870">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1953,151 2241,151 2241,232 1953,232" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="714,267 1730,267 1730,438 714,438" />
+      <TextEquiv conf="0.9913">
+        <Unicode>FUNERARIA. EN LA MUERTE DE LA SRTA. JOSEFA PEREZ ANDUJAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="342,519 2065,519 2065,2933 342,2933" />
+      <TextEquiv conf="0.9963">
+        <Unicode>El llano de Peravia ha perdido un gran árbol, cuyo tronco pletórico de savia, derribó el hado impío, llevándolo al reposo, bajo el mármol tranquilo de la tumba, mármol trío! I cuentan de su vida, que nunca estuvo solo; que a su sombra creció lozana hierba; que en veces adoraba al dios Apolo, i que ofició en el templo de Minerva. I ya no canta alegre la torcaz. En esa soledad solo se escucha el quejido profundo de una alondra, que mientras de un ciprés busca la sombra, en la oscura mansión halla la paz. Al apagarse aquella luz fulgente, es tan cierta mi pena, que siento que el pesar nubla mi frente i siento de tristor el alma llena. Yo no la conocí; empero siento que de esa tumba el mismo soplo frio embarga de tristeza el pecho mío, al pensar que aquel árbol, sin aliento cae para siempre!, i en fatal momento deja en el valle un singular vacío..... Mas no....., que nunca mueren los que dejan el rastro de su luz sobre la tierra. Ellos viven el cielo de la Gloria; son páginas gigantes de una historia que les dá brillo eterno en sus anales, aves raras, de vuelos inmortales, soles eternos, que el arcano encierra!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1458,2964 2095,2964 2095,3059 1458,3059" />
+      <TextEquiv conf="0.9838">
+        <Unicode>Petronila Angélica Gómez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="date" custom="readingOrder {index:5;} structure {type:date;}">
+      <Coords points="962,3070 1673,3070 1673,3175 962,3175" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Septiembre, 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

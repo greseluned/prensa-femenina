@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:14</Created>
+    <LastChange>2026-12-23T20:37:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,133 1289,133 1289,203 228,203" />
+      <TextEquiv conf="0.9889">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1289,133 2281,133 2281,203 1289,203" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,203 2281,203 2281,456 228,456" />
+      <TextEquiv conf="0.9750">
+        <Unicode>Por el Mundo Social</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,456 1289,456 1289,3157 228,3157" />
+      <TextEquiv conf="0.9970">
+        <Unicode>La velada del 12 de Octubre—Fué un triunfo para la casa de España i para sus dignos organizadores, la velada del Concurso Científico—Literario His¬ pano Antillano, que en celebración del Dia de la Raza tuvo efecto en el teatro Colón, el dia 12 de Octubre, en Sto. Domingo. En el primer tema PATRIA, obtuvo el primer premio i medalla de oro el Sr Alejandro Fuenma yor, alto poeta i pedagogo venezolano, residente hace varios años entre nosotros. En los otros temas obtuvieron el primer pre¬ mio los Sres. poetas portorriqueños Licio Roma¬ no i Jesús Ma. Lago, i el Lcdo. Virgilio Diaz Or¬ dónez, dominicano, residente en esta ciudad. Obtuvieron además mención honorífica los lite¬ ratos Virgilio Diaz Ordónez, Pedro Ma. Rubirosa i Furey Pichardo, dominicanos, i José Limón de Arce, portorriqueño. Felicitamos a estas distinguidas mentalidades que en gallarda lid superior conquistar un laurel más para sus sienes. No queremos terminar esta crónica sin ántes hacer mención de los Sres. Vicente Ortiz, Presi¬ dente el Comité de Festejos del Dia de la Raza, quien pronuncié un hermoso discurso inaugural. El Dr. Fiallo Cabral, sabio vigoroso i múltiple. El ático Felix Ma. Nolasco, quien estuvo como siempre que ocupa la tribuna, brillante i concep¬ tuoso. J. Coll i Cuchi, elocuentísimo orador porto¬ rriqueño de alto relieve, quien arrancó al público atronadores aplausos, i Federico Llaverias, rui¬ dosamente aplaudido. Fémina felicita efusivamente a los distingui¬ dos literatos que de manera tan brillante ofren¬ daron al público frutos del cerebro i del corazón, para conmemorar el dia magno del descubri¬ miento de la América. EX VOTO.—La bella composición poética asi titulada es de la pluma del exquisito i renombrado poeta amigo nuestro, el Lcdo. Porfirio Herrera. Con gusto hacemos esta aclaración, ya que in voluntariamente aparece siu firma en nuestra e¬ dición anterior. Fiatlnx—Exorna las páginas de esta edición de Fémina el hermoso trabajo del Sr. Joaquin Ma. Bobea intitulado Fiatlux, escrito hace algunos años, apropósito del 12 de Octubre. Los excursionistas portorriqueños—Aunque tarde, cree¬ mos cumplir con un deber, no reseñando, pues ya la prensa diaria lo ha hecho con lujo de deta¬ lles, pero si significando la grata impresión que dejó en nuestro animo la visita que nos hicieron connotados señores portorriqueños, el dia 4 del mes en curso. El Gobernador Militar de la vecina antilla, a compañado del Presidente de la Cámara de De¬ legados Sr. Antonio R. Barceló i de distinguidos representantes de la prensa, en amable excur¬ sión, visitaron primero nuestra Capital en donde fueron recibidos con desbordantes muestras de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1289,456 2281,456 2281,2350 1289,2350" />
+      <TextEquiv conf="0.9956">
+        <Unicode>fraternidad i simpatia. Luego, pasaron a esta ciudad. La Redacción de la revista Fémina, a¬ acompanada de la Directora de la escuela Indus¬ trial de senoritas, con flores a manos llenas, se dirigió en comisión hacia la carretera “Mella” a alcanzar a los excursionistas. Ya, a algunos kilómetros de dicha carretera, nuestra comisión, uniéndose a una parte de ellos, (a los periodistas) regresó, tomándose el primer brindis de honor en el hogar de nuestra Redactora de Canino. El Club Unitario Portorriqueno se colocó a la altura de su deber. Allí se oyeron bellos dis¬ cursos de cordialidad, simpatía i fraternidad, pronunciados por algunos de los distinguidos visitantes i por el Ledo. Q. Berroa, en nombre del Colegio de Abogados i el Sr. Antonio Herre¬ ro. portorriqueno residente en la Romana. Cuando nos dejaba oir su sonoro i atrayente verbo el Sr. Antonio Barceló, Representante genuino de Puerto Rico, fué interrumpido por la florida oferta que a nombre de la revista Fémina i de la Escuela Industral de Senoritas le hiciera la dulce i simpática Sta. Dulce Ma. Morales. El orador, así interrumpido, con emocionantes frases llenas de sonoridad i recíproco afecto, de¬ mostró su simpatía i admiración hacia la mujer dominicana i hacia la Antilla que estrechaba fra¬ ternalmente a los hijos de Hostos i Betances. Nota—El Presidente del Club Unitario Puerto¬ rriqueno, Sr. Jaime Mendez, da las gracias a las personas que contribuyeron a la simpática recep ción, mientras nosotras despedimos a los dis¬ tinguidos visitantes con expresión de alta cordia¬ lidad y simpatía. Pedrito Duran i Pepen—Alegra las páginas de esta e¬ dición el grabado del simpático ninito Pedro Vic¬ toriano Duran i Pepen, vástago mimado de los esposos Ledo. Pedro Durán Martí i Sra. Orfeli¬ na Pepén, estimados amigos nuestros, residentes en el ingenio “Consuelo” Larga i dichosa vida le deseamos al tierno in¬ fante.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1289,2350 2281,2350 2281,2491 1289,2491" />
+      <TextEquiv conf="0.9856">
+        <Unicode>CHARADA No. 14.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1289,2491 2281,2491 2281,3157 1289,3157" />
+      <TextEquiv conf="0.9891">
+        <Unicode>A la Srta. Luz Richiez con mi respetuoso afecto. Señor Juez de este distrito: TERCIA CUARTA, mi vecina tiene una TODO ladina; iQué diablo de animalito! Si usted PRIMA DOS no le pone al animal, seguido voy a gritar hasta que me escuche Dios. iHabríase visto insolente! ¿Por qué tiene una parlera, mi vecina que es soltera y se jucta de inocente? Sin J. ni U.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

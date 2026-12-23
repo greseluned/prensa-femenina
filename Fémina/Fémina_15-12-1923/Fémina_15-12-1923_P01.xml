@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:30</Created>
+    <LastChange>2026-12-23T20:40:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="248,228 2144,228 2144,386 248,386" />
+      <TextEquiv conf="0.9883">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="248,386 2144,386 2144,579 248,579" />
+      <TextEquiv conf="0.9934">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="248,579 2144,579 2144,789 248,789" />
+      <TextEquiv conf="0.9839">
+        <Unicode>DIRECTORA ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="248,789 2144,789 2144,1000 248,1000" />
+      <TextEquiv conf="0.9953">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="248,1000 2144,1000 2144,1105 248,1105" />
+      <TextEquiv conf="0.9277">
+        <Unicode>Año 2 San Pedro de Macorís, Diciembre 15 de 1923 Mro. 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="248,1105 2144,1105 2144,1316 248,1316" />
+      <TextEquiv conf="0.9975">
+        <Unicode>FEMINISMO Y MUJERES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="248,1316 1202,1316 1202,3175 248,3175" />
+      <TextEquiv conf="0.9886">
+        <Unicode>N O hay duda de que el feminismo latino difiere mucho del de otras razas; la mujer latina es esencial¬ mente mujer, madre y esposa; su reino soberano es el hogar, y fue¬ ra de él no encuentra nada que raiga su voluntad. Chile, es de los países Sud-Americanos, uel en que mas rápidamente se ha efec¬ ado la evolución de la mujer y donde el minismo se ha extendido en todas las ©eras sociales. La mujer chilena se ha distinguido siem¬ e por su refinada cultura, su energía varo¬ y su gran corazón; en el pasado, brilla¬ n los nombres de Doña María Cotapos y viera Carreras, esposa una y hermana la ra de Juan José Carreras, prócer de la dependencia; Rosario Rosales, que niña n burló a las autoridades españolas para compañar al destierro a su anciano padre. Paula Jara Quemada que ofreció ella mis¬ a el fuego para incendiar su casa, y el cho a las balas realistas antes que descu¬ r a los enemigos el patriota que se esco¬ en la bodega de su casa. Manuela Ro¬ ¡, que al ser sorprendida leyendo una rta comprometedora para la causa de la ertad, no vaciló en tragársela antes que tregarla, después de lo cual dijo burlona¬ ente a su perseguidor: “Ahora si quereis ber lo que decía, hacedme la autosia”, y uchas otras que contribuyeron con su he¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1202,1316 2231,1316 2231,3175 1202,3175" />
+      <TextEquiv conf="0.9982">
+        <Unicode>roismo al triunfo de la independencia. Sinembargo, una red de prejuicios envol¬ vía a las mujeres impidiéndoles extender en toda su amplitud las alas de su inteligencia y de su espíritu; las conveniencias sociales la rodeaban con un círculo difícil de fran¬ quear. Hace medio siglo una dama de la alta sociedad rompió el primer anillo de ese cerco publicando un libro y que fué como los acordes de una diana que despertara a la mujer de su somnolencia. La escritora era entonces una niña; se llamaba Martina Banos y su esposo que entonces era novio, el Dr. Onego Luco, hombre de gran talento y vasta ilustración, la ayudó y alentó con su cooperación en aquella audaz publicación. Aquel libro fué la primera voz femenina que se alzaba, no para hacer literatura, sino para llamar a las mujeres a un nuevo día y desde entonces, ecos aislados y tímidos repitieron aquella voz; parecian esas voces perdidas en la selva de prejuicios, pero no era así; mentalidades femeninas desperta¬ ban y viendo clarear en el horizonte el res¬ plandor de una aurora, no se enarbolaban un estandarte de combate sino de Paz, a cuya sombra los hombres se sentaron, en¬ cantados de hallar en la mujer nueva que surgía al calor del Club, no a la mujer nece¬ saria al hogar doméstico, sino a la compa¬ ñera, colaboradora y amiga, que no se dele¬ ga al destino de ama de llaves y máquina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="186,1386 384,1386 384,1719 186,1719" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="0,0 2479,0 2479,3508 0,3508" />
+    </ImageRegion>
+  </Page>
+</PcGts>

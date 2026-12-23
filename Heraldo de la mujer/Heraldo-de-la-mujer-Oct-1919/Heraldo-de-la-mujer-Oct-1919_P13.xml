@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:26:39</Created>
+    <LastChange>2026-12-23T21:26:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="987,530 1393,530 1393,575 987,575" />
+      <TextEquiv conf="0.9775">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2013,544 2058,544 2058,575 2013,575" />
+      <TextEquiv conf="0.9712">
+        <Unicode>II</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="466,603 1896,603 1896,758 466,758" />
+      <TextEquiv conf="0.9877">
+        <Unicode>MUNDIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="278,852 1170,852 1170,916 278,916" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Las mujeres italianas pueden votar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="278,916 1170,916 1170,1515 278,1515" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Leemos en nuestro interesante colega Voce Nuova, de Milán, que las mujeres de Italia, satisfechas porque esa nación progresista les haya concedido el derecho del sufragio, se proponen propender a su engrandecimiento y han tomado a su cargo trabajar por estirpar el analfa¬ betismo, y proteger la niñez desvalida. Lo mismo se proponen hacer las señoras españolas, las cuales han aceptado el reconocimiento de sus dere¬ chos con la mayor alegría, desde la mss encumbrada du¬ quesa, y la dama más encopetada de la clase media, hasta las progresistas obreras de las fábricas. El mundo marcha...... ¿Qué dicen a esta las puertorriqueñas?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="278,1515 1170,1515 1170,1589 278,1589" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Wilson</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="278,1589 1170,1589 1170,2101 278,2101" />
+      <TextEquiv conf="0.9944">
+        <Unicode>El gran Wilson, el héroe del siglo XX, el hombre más humano y de ideas más elevadas conocido, está enfermo. Su gran corazón y su privilegiado cerebro no han podido resistir los zarpazos de los Sanchos de todas las categorías a quienes molesta su grandeza. ¡Ah, humanidad! Sólo recibes los avances de progreso con la punta de la espada y crucificando a tus redentores......! Todas las mujeres del mundo dirán con nosotras: “Dios salve a Wilson, todavía lo necesitamos”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="278,2101 1170,2101 1170,2178 278,2178" />
+      <TextEquiv conf="0.9886">
+        <Unicode>Conferencia de la Alianza Internacional</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="278,2178 1170,2178 1170,2957 278,2957" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Promovida por La Unión francesa para el sufragio de la Mujer, tuvo lugar una gran conferencia en París, según leemos en nuestro distinguido colega feminista La Ferancaise, para estudiar la participación de la mu¬ jer en la vida política en sus respectivos países, y espe¬ cialmente en la vida política internacional. Hubo delegadas de Francia, Inglaterra, Estados Unidos, Italia, Bélgica, Nueva Zelandia y Africa del Sud. En Francia, las mujeres trabajan con gran empeño porque se les reconozcan sus derechos, y es la única na¬ ción europea que aún no ha hecho justicia a la mujer. ¡Parece imposible dada su cultura! España también acaba de darle una lección de hu¬ manismo. Escrito lo anterior, leemos en “Woman's Century”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1205,863 2097,863 2097,1242 1205,1242" />
+      <TextEquiv conf="0.9909">
+        <Unicode>importante magazin del Canadá, que nos visita, lo si¬ guiente: “El día 20 de mayo de 1919 debe ser considerado uno de los días más grandes de la historia del Sufragio Femenino. “Pues en este día Francia dió a sus mujers y a las de Alger, los derechos electorales de que gozan los fran¬ ceses”. ¿Será verdad? Si es así ¡Bien por Francia!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="credit" custom="readingOrder {index:10;} structure {type:credit;}">
+      <Coords points="1205,1242 2097,1242 2097,1319 1205,1319" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Miss Rosa Rotherberg</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1205,1319 2097,1319 2097,2284 1205,2284" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Por la primera vez ha sido nombrada en Nueva York Attorney de Distrito una mujer. Miss Rosa Rotherberg es una joven de veintiseis años y nacida en Rumanía. Tiene a su cargo en la Corte todos los casos de mu¬ jeres, que vienen ante ella, ya por mala conducta o por otras circunstancias. En el Canadá han nombrado mujeres en las Cor¬ tes juveniles. Nada más sabio que estas medidas. Es la mujer la que debe juzgar a la mujer y al niño. Concesión a las mujeres en Dinamarca El gobierno dinamarqués acaba de decretar: (1) “Una mujer danesa casada con un extranjero conserva su ciudadanía mientras viva en Dinamarca”. (2) “Una mujer danesa casada con un extranje¬ ro, fuera de su patria; si al volver a ella, pide se le reco¬ nozca su derecho de ciudadanía, se le concede, y con él el voto que le es anexo.” (3) “Los hijos que estén bajo la potestad de la madre, tienen la ciudadanía de ésta.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1205,2284 2097,2284 2097,2392 1205,2392" />
+      <TextEquiv conf="0.9976">
+        <Unicode>El trabajo de las mujeres en Oriente</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1205,2392 2097,2392 2097,2957 1205,2957" />
+      <TextEquiv conf="0.9988">
+        <Unicode>Son muy severas las condiciones en que trabajan las mujeres en el lejano Oriente. Las 22,000 trabajadoras de Bombay tienen 11 ho¬ ras de trabajo en habitaciones sin aire, pues cierran las ventanas, para que no se dañe el algodón. En China las mujeres y los niños trabajan 12 horas, y en Japón 13, en habitaciones antihigiénicas. Las muchachas duer¬ men en las factorías, todas acumuladas en habitaciones de pésimas condiciones. Por esto pueden ver nuestras obreras que en Puerto Rico están mucho mejor que en aquellos países inhuma¬ nitarios.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:Seal;}">
+      <Coords points="1021,3119 1463,3119 1463,3178 1021,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

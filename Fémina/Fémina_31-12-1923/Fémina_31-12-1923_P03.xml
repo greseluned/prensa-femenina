@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1408,32 2169,32 2169,193 1408,193" />
+      <TextEquiv conf="0.9668">
+        <Unicode>Archivo General de la Nación HEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="771,277 1601,277 1601,407 771,407" />
+      <TextEquiv conf="0.9700">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="496,477 1884,477 1884,596 496,596" />
+      <TextEquiv conf="0.9902">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="734,642 1666,642 1666,803 734,803" />
+      <TextEquiv conf="0.9899">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="302,859 2097,859 2097,1042 302,1042" />
+      <TextEquiv conf="0.9951">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="218,1084 419,1084 419,1147 218,1147" />
+      <TextEquiv conf="0.7544">
+        <Unicode>Cú. 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="803,1084 1653,1084 1653,1144 803,1144" />
+      <TextEquiv conf="0.9483">
+        <Unicode>San Tedero de Macorís, Diciembre 31 de 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1983,1073 2211,1073 2211,1137 1983,1137" />
+      <TextEquiv conf="0.7232">
+        <Unicode>4 Setos. 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="771,1196 1641,1196 1641,1319 771,1319" />
+      <TextEquiv conf="0.9501">
+        <Unicode>Año 1924!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="997,1410 2231,1410 2231,1466 997,1466" />
+      <TextEquiv conf="0.9899">
+        <Unicode>PAGINA DE NUESTRA DIRECTORA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="193,1533 823,1533 823,1614 193,1614" />
+      <TextEquiv conf="0.9702">
+        <Unicode>FELIZ AÑO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="186,1621 2246,1621 2246,3199 186,3199" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Es la frase que se repite de boca en boca cada vez que se inicia un nuevo año. Frase, qne como un retoño primaveral, brota de cada pecho, como impulsada por el deseo vehemente y bueno de que se realicen a satisfacción nuestras mas elevadas aspiraciones. Año pasado: Año fatal, y cuán largo! para los que han visto discurrir 365 días de su existencia en un lapso de amargura y de pesares. Para los que pasando por el crisol de una pena hoy y otra mañana, ven, por fin, que termina, llevándose con un girón del alma, aquellos ideales acariciados, y dejando como único recuerdo una amarga experiencia en la memoria y una hebra mas, plateada, en la cabeza. Año pasado: Año feliz, y cuán breve! para aquellos a quienes la fortuna ha sorpren¬ dido de manera halagadora; para los que han visto alejarse los dolores y vislumbran ante sí el oasis de la esperanza son¬ reída, que les promete crista¬ lizar aquellos sueños en la fe¬ liz aurora de mejores días. Pero, ya acongojados por el dolor o sonreídos por la felicidad, indiscutiblemente el hombre recibe con entusiasmo y júbilo un nuevo año. Lo toma como pretexto para rea¬ lizar nuevos propósitos de mejoramiento de vida, y acaricia en su mente la esperanza de llegar a sentir el verdadero bienestar a que aspira. Feliz sea el año 1924! Bienvenido sea, si alejadas las tinieblas de la ignorancia, se enciende la antorcha divina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

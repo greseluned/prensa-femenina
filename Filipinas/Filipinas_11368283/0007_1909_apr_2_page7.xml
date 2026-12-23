@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:24</Created>
+    <LastChange>2026-12-23T20:14:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0007_1909_apr_2_page7.jpg" imageWidth="1780" imageHeight="2729">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="96,180 1593,180 1593,379 96,379" />
+      <TextEquiv conf="0.9928">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="96,379 1593,379 1593,682 96,682" />
+      <TextEquiv conf="0.9857">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS ÓTILES EN LA VIDA PRÓCTICA. —Dedicado exclusivamente a la mujer La mujer sabia edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. (Prov. XVIII.) SALE á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="96,682 1593,682 1593,778 96,778" />
+      <TextEquiv conf="0.9825">
+        <Unicode>Año I. Manila, I. F., Viérnes, 22 de Abril de 1909. Núm. 3.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="96,778 828,778 828,2178 96,2178" />
+      <TextEquiv conf="0.9926">
+        <Unicode>"FILIPINAS" REDACCION Y ADMINISTRACION: Calle de Misericor lia Núr. 123, Santa Cruz, Directora: Const. ncia Poblete Administr. dora: Francisca Gesmundo. TELEFONO NO. 934. Andrés Bonifacio Y LA MUJER FILIPINA El día 25 de este més nuestros compatrio¬ tas celebrarán una gran fiesta en honor de uno de nuestros más grandes y preclaros hé¬ roes: Andrés Bonifacio. El pueblo filipino demostrará en ese día in¬ decible regocijo por el amor intenso que siente hácia aquél que ha tenido un corazón que ha sabido dispertar las energías latentes, las virtu¬ des adormecidas de una raza antes envilecida, hoy fuerte y vigorosa. Y ante este hecho, la mujer filipina que siem¬ pre se ha distinguido por su amor al bien, por su idolatría á la Pátria, no puede perma¬ necer indiferente cuando se trata de honrar al más preclaro hijo de Filipinas. al héroe que con su valor cívico ha sabido arrancar á su pueblo de la esclavitud en que ha estado sumido. El culto á los héroes dignifica á un pueblo. Filipinas: asociémonos al regocijo que nuestros compatriotas sienten al honrar la memoria de aquél que dió nueva y más potente vida á nues¬ tro pueblo. Sin él, estaríamos todos aún su¬ midos en las lobregueces de una noche eterna. No podemos llevarle ofrendas, regalos externos, que sean dignos de él, pere podemos y debemos regalarle una joya de más estima que el oro y el incienso de Arabia: Es NUESTRO CORAZóN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="96,2178 828,2178 828,2442 96,2442" />
+      <TextEquiv conf="0.9777">
+        <Unicode>"LA PERLA" FABRICA DE BISCOCHOS Y DULCES Plaza de Santa Cruz Núms. 96 y 98.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="846,778 1593,778 1593,2442 846,2442" />
+      <TextEquiv conf="0.9878">
+        <Unicode>¡DESPRECIADLOS! Articulo dedicado á las alumnas estudiosas de las escuelas: públicas, á las dignisimas pupilas del Dormitory School, á las sufrilas maestras de instrucción pública, á las mujeres filipinas todas. Bajo la impresión del más acerbo disgusto escribo la presente. ¡Cómol ámis compatriota, los jóvenes que se dedican al sublime sacerdocio del periodismo, en quieres teníamos las mujeres puesta la confianza, como esforzados adalides de nuestro bu u nombre y pres¬ tigios ante el mundo, los que precisamente nos vile¬ pendian, sin fundado motivo, ante los ojos de la pú¬ blica opinión? Me enorgullecía de que los jóvenes de mi país sot dechados de cultura y de caballerosidad, más he aquí que cuando menos pensaba salta un .... Silvano de¬ trumbando inopinadumente tan halaguefias ilusiones. ¡Cuán cierto es que entre frondosas y útiles plantas que producen odoriferas flores y frutos deliciosos po¬ dían esconderse serpientes venenosas que causan muerte dolorosa, ó al menos gusano samutsang, cuyo menor contacto ocasiona un picor molestísimo. Motiva estas lineas un hecho triste. Un caballero respetable acaba de leerme un artículo con el epigrafe de Modernismo Girls Filipinas, publicado por un tal Silvano en el número de la revista ¡Banógonl. corres¬ pondiente al 31 de Marzo útimo, en el que se ridi¬ culiza sin piedad, se burla sangrientamente, se calumnia por maner incalific ble á las jóvenes del Dormitory School, de las tenchers y de las pupils de las Public Schools, pintando con colores tan risibles, tan antipì ticos y tan feos las costumbres y manera de ser de las mismas, que, de creer al articulista, las tales jó¬ venes son la deshonra, el s mbenito odioso de la raza filipina. En mi cualidad de mujer y de teacher protesto energicamente contra tan vil calumnia, contra ese libelo infamatorio á las mujeres de este desventurado país y apelo al buen juicio, al recto cricerio de todos cuantos conocen verdaderamente á las alumnas de las escuelas sostenidas por el Gobierno y á las maestras filipinas. Y no se diga que el objeto que llevaba Silvano al escribir el artículo en cuestió y á la revista ¡Banógonl... al publicarlo en sus columnas, era la sana intención de correjir defectos nocivos, no; puesto que la forma y el fondo del mencionado artículo, léjos de ser una saludable enseñanza, constituyen una ofensa grave á las estudiósas alumnas filipinas de las escuelas publicas, á las muy honradas pupilas del Dormitory:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:30</Created>
+    <LastChange>2026-12-23T21:19:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="342,372 412,372 412,424 342,424" />
+      <TextEquiv conf="0.9982">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="449,372 1539,372 1539,442 449,442" />
+      <TextEquiv conf="0.9793">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="449,442 1539,442 1539,561 449,561" />
+      <TextEquiv conf="0.9217">
+        <Unicode>Sociedad Astronómica de 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="325,617 1230,617 1230,1954 325,1954" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Acabamos de recibir la siguiente carta de la es¬ posa de M. Camille Flammarión, el ilustre astrónomo francés. SOCIéTé ASTRONOMIQUE DE FRANCE. París, le 10 Fevrier 1920. 16, Rue Cassini (Observatoire.) Madame Ana Roqué de Duprey. Chére Madame, L'astronome Flammarion a été tres sensible á votre aimable et intéressante letre, et il serait heureu¬ se d'y répondre lui-méme si des travaux accumulés ne lui enlevaient toute liberté de satisfaire ce plaisir. Il charge sa collaboratrice (compagne de ses travaux et de son foyer) d'étre son interpréte, et de vous addres¬ ser, sous forme de réponse á votre questión, les deux feuillets ci—joints, extraits de son Annuaire Astrono¬ mique. Etj'ajoute que puisqne vous aimez tant et com¬ prenez si bien la belle science du ciel, il vous serait certainement agréable de fair partie de la Société As¬ tronomique de France, fundée par Flammarion en 1887, et dont je suis moi-méme Secrétaire par intérin depuis la guerre, pour remplacer les hommes partis défendre notre pays contre les barbares, et empécher cette oeuvre intellectuelle de sombrer dans ce cataclysme humain. A titre documentaire, je vous fais envoyer un no specimen de notre Bulletin mensuel, qui tien au cou¬ rant de tous les progrés, de toutes les découvertes en Astronomie, metéorologie et physique du globe. J'y joins (avec cette lettre) un extrait des Statuts de la Sociéte.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1247,635 2152,635 2152,1919 1247,1919" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Combien nous serions charmés, mon mari et moi, de vous y présenter! (J'y collabore sous mon non de jeune fille: Mclle. Renaudot.) Avec nos meilleurs voeux veiullez agreé, chére Madame, les sentiments le plus sympathiques d'une soeur latine, et les hommages de mon mari. Gabrielle Camille Flammarion. A la honrosísima invitación que se han servido hacernos los esposos Flammarion, nosotros correspon¬ demos gustosas, pues es un honor que estimamos en mucho el pertenecer a esa hermosa Sociedad fundada por el ilustre Flammarion, para reunir en una familia ºunie et accueillante de plus de 3,000 members les savants les plus ilustres, les représentants les plus autorisés de toutes les branches de l'activité humain dans tous les pays”—según leemos en sus estatutos. Vamos a esa Sociedad con el propósito de honrar a Pto Rico, aportando nuestro grano de arena a la Ciencia y al Progreso: observando desde esta tierra tro¬ pical, nuestro esplendoroao cielo, tan rico en astros, y ayudando en la medida de nuestras fuerzas al pro¬ greso de la Reina de las Ciencias, LA ASTRONO¬ MIA, que hace cuarenta años ocupa nuestra atención y que tanta utilidad presta al esclarecimiento de los espíritus. Al ilustre Flammarión a quien hemos admirado toda la vida, y a su colaboratrice Madame Gabrielle, su ilustrada esposa, nuestra simpatía y agradecimien¬ to eterno, por la distinción de que nos hacen objeto, sirviéndonos de parrains para ser admitidas a la SOCIEDAD ASTRONÓMICA DE FRANCIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1247,1919 2152,1919 2152,1971 1247,1971" />
+      <TextEquiv conf="0.9612">
+        <Unicode>ANA ROQUé DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="300,2028 1116,2028 1116,2235 300,2235" />
+      <TextEquiv conf="0.9597">
+        <Unicode>Contestación dada por Camille H marion a la consulta hecha aobre las constelaciones del zodiaro.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="300,2235 1116,2235 1116,2287 300,2287" />
+      <TextEquiv conf="0.9868">
+        <Unicode>ANUARIO ASTRONÓMICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="300,2287 1116,2287 1116,3017 300,3017" />
+      <TextEquiv conf="0.9914">
+        <Unicode>En virtd de la predicción de los equinoccios los signos del zodiaco no corresponden más tiem poráa las constelaciones de las cuales llevan sis nombres. Se parte la circunferencia del cielo uni¬ formemente en 12 partes iguales, de 30 cada una, en la cual la numeración empieza en el equinoccio de primavera. Así, el dia del equi¬ noccio el Sol entraba en el primer grado del signo de Aries. Pero a causa del retroceso resulta que el Sol que estaba hace 2000 años en esa cons¬ telación, ahora está en Piseis en el equínoccio de primavera, como puede comprenderse trazan¬ do una linea desde la posición de la tierra el 21 de marzo en lo alto de esta diagrama, y prolon¬ gándola, se ve que se dirige hacia la constela¬ ción de Piseis marcada con el O.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="1135,2063 2085,2063 2085,3017 1135,3017" />
+    </ImageRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="1036,3143 1453,3143 1453,3192 1036,3192" />
+      <TextEquiv conf="0.9873">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

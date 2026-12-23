@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="129,77 1240,77 1240,168 129,168" />
+      <TextEquiv conf="0.9785">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,77 2355,77 2355,168 1240,168" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="129,168 1240,168 1240,438 129,438" />
+      <TextEquiv conf="0.8557">
+        <Unicode>Por el Mun</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="129,438 1240,438 1240,3157 129,3157" />
+      <TextEquiv conf="0.9937">
+        <Unicode>BIENVENIDA.— Después de haber pasado unos días en Puerto Rico, en viaje de negocios, ha retor¬ nado a esta ciudad el señor J. Barnett, elemento de relieve de la Compañía de Mieles Dominicana. Le saludamos. Sin rival Tabacalera la que gasta un capital en solícita obsequiar a sus favorecedores. Cigarrillos exquisitos que curais todos dolores y que sois tan suavesitos Cremas vamos a fumar, La Fama, Habanera, Sport que el humo hará olvidar las penas del amor. RODRIGUEZ MASTURZI.— Después de haber pasado una corta temporada en la Capital, han regresa¬ do y están al frente de su labor, los estimados amigos nuestros, esposos Rodríguez-Masturzi, directores de nuestro colega “La Prensa”. Nos regocijamos de verles nuevamente entre nosotros. ¡Muchachos, al Gran Bazar de Teófilo Ceara! que tiene cosas muy raras: a precio bajo, sin par surtido; un sin rival corte de moda; i no caras, finas telas! a comprar! DISTINGUIDA HUESPED,— Desde hace algunos días, se encuentra en esta ciudad, huésped de los distinguidos esposos Herrera-Baez, la delicada y sugestiva flor del pensil capitaleño, Srta. Ge¬ noveva Baez, hermana política del Lcdo. Porfirio Herrera. Deseámosle larga y grata permanencia en ésta y que no se despida sin dejar adornadas y hon¬ radas las páginas de FéMINA con algunas de sus perlas literarias que sabemos guarda inéditas. Señores, me han dicho hoi (no sé si ponerle comas) que el amigo Landestoi cual el cacique Enriquillo se ha encaramado en las lomas de Avenida Capotillo que allí tiene una botica que considera el bolsillo, i que todo el que a él se acerca si se siente quebrantado tan buenas cosas le indica, que sale de allí curado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,544 2355,544 2355,2421 1240,2421" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Dr. ELMUDESI.—El inteligente Dr. Antonio Elmu¬ lesi ha sido nombrado Catedrático de la Facul¬ ad de Medicina de nuestra Universidad.. Dados los triunfos que hace tiempo viene al¬ anzando tan competente doctor, creemos que se ste atinado nombramiento ha sido un triunfo para la Universidad de Santo Domingo. Café Apolo, Ariza López loco están, que hasta las mesas por la ventana echarán en estas próximas pascuas Helados, vinos, manzanas, lechón i sabrosas pastas. Estimada Enferma.—Nuestra Redactora, Sra. de Danino, ha sido llamada urgentemente a la Capi¬ al, por encentrarse enferma de algún cuidado su señora madre. Rogamos a Dios por el pronto restablecimien¬ o de la estimable señora, y que pronto regrese eliz nuestra querida Redactora. RESTABLECIDO.—Se encuentra ya completamente restablecido del repentino quebranto que en lías pasados le obligó a guardar cama, nuestro estimado amigo señor Ricardo Alvarez. Lo que celebramos vivamente. Donde Fernández Hermanos están bailando un sainete pues dicen le faltan manos para depender ufanos cerveza marca MACHETE. BIENVENIDA.—Después de pasar larga tempora¬ la en la Capital ha regresado al seno de los su¬ yos, con su peculiar dulzura y simpatía, la muy preciada señorita Amparo Herrera. Presentámosle nuestra afectuosa bienvenida,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1240,2421 2355,2421 2355,2526 1240,2526" />
+      <TextEquiv conf="0.9893">
+        <Unicode>UN REGALO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,2526 2355,2526 2355,3157 1240,3157" />
+      <TextEquiv conf="0.9749">
+        <Unicode>EL PASAJE con motivo que se aproxima Pascuas y Año Nuevo ha propuesto hacer un regalo a la da persona que compre sus zapatos en el Pasaje de Sucs. JORGE CUESTA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:20</Created>
+    <LastChange>2026-12-23T20:49:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,196 1222,196 1222,288 228,288" />
+      <TextEquiv conf="0.9828">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="228,288 1222,288 1222,488 228,488" />
+      <TextEquiv conf="0.9882">
+        <Unicode>Sinceridad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,488 1222,488 1222,561 228,561" />
+      <TextEquiv conf="0.9708">
+        <Unicode>I</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,561 1222,561 1222,1645 228,1645" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Mi alma derramé a tus plantas como fuente inmaterial y alada, II Algo excelso y algo puro hubo en mi voz que llevara tu nombre como un triunfo entre ritmos de amor. III Esclavo? Amante? Page? ¿Qué fuí yó, y aún, qué sigo siendo en mi loca pasión? IV Esclavo....., tu lo sabes; amante....., lo sé yó, y hace mucho, que un paje de tus gracias lo és mi corazón! 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="228,1645 1222,1645 1222,1842 228,1842" />
+      <TextEquiv conf="0.8920">
+        <Unicode>An Ankela.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="228,1842 1222,1842 1222,3192 228,3192" />
+      <TextEquiv conf="0.9975">
+        <Unicode>¿Sabes esta leyenda? Era un dichoso varón, el monje Alfeo que, hastiado del reposo del añejo ritual de la abadía, salió a buscar un día de luz el devaneo confortador de la montaña umbría. Y allí duró cien años invisible al Destino, bajo la fresca paz de los castaños, embebido, escuchando el argentino canto de un pájaro admirable. Escucha. bien amada: quisiera renunciar a la lucha inútil en la artera comunidad del mundo, y en un bosque profundo, como el monje alemán, durar cien años invisible al Destino, bajo la fresca paz de los castaños, coronada la frente de la pródiga planta que da el vino, de rosas blancas y claveles rojos, absorto únicamente en mirarme en la fuente charladora y divina de tus ojos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1222,288 2288,288 2288,488 1222,488" />
+      <TextEquiv conf="0.9471">
+        <Unicode>Oración Ingenia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1222,488 2288,488 2288,1645 1222,1645" />
+      <TextEquiv conf="0.9975">
+        <Unicode>A la Virgen pido que la dé su gracia por el gran misterio de su anunciación, por la estrella mística y por la desgracia de los siete aceros de su corazón. Por su inmenso gozo del séptimo día, por la epifanía de luz y alegría que a Jesús nimbara cuando a Dios subía. No permitas nunca, dulce madre mía, que sea lodo intáctil antes de yacer su cuerpo en la zona de la Paz Sombría, por los siglos todos, que han de florecer. ML. E. SUNCAR. Santo Domingo 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1222,1645 2288,1645 2288,1842 1222,1842" />
+      <TextEquiv conf="0.9709">
+        <Unicode>Madre Melancolía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1222,1842 2288,1842 2288,3192 1222,3192" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Madre Melancolía, pon tu sello sagrado sobre las cosas tristes que oscurecen la vida. Pon tu aliento de nardo sobre la roja herida que en los hombres abrieron el dolor y el pecado. Enséale al poeta tu alcázar encantado donde el canto resuena de la ilusión perdida, y la torre en que mora la quimera florida, viajera del remoto crepúsculo dorado. Madre Melancolía, leve como la espuma, honda como el abismo del piélago salobre, el soplo de tus alas al ensueño perfuma. Llega bajo los pliegues del vagabundo viento a dejar el misterio de tu caricia sobre las almas dolorosas de hastío y de tormento. FROILAN TURCIOS. (Hondureño)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

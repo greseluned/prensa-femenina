@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:07</Created>
+    <LastChange>2026-12-23T20:48:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="300,133 1351,133 1351,217 300,217" />
+      <TextEquiv conf="0.9773">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1351,133 2343,133 2343,217 1351,217" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="300,217 1351,217 1351,526 300,526" />
+      <TextEquiv conf="0.8384">
+        <Unicode>Por el Mu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="300,526 1351,526 1351,3210 300,3210" />
+      <TextEquiv conf="0.9953">
+        <Unicode>"Los Derechos de la Mujer"—Este es el título de un importante libro que por correo certificado he¬ mos recibido, escrito por el Sr. Baltazar Brum, Presidente de la Republica del Uruguay. Adjunto a este libro hemos recibido "La Paz de America”, nuevo folleto del mismo autor. Hojeando "Los derechos de la Mujer”, hemos visto que su autor hace en él, en defensa de la Mujer, una gran reforma a la Legislación Políti¬ ca i Civil de su pais. A reserva de escribir luego un serio i detenido juicio sobre libro tan interesante, nos complace¬ mos por ahora, en acusar recibo de él, i enviar las gracias al eminente escritor, feminista, i alto político uruguayo. Subsanando—En las notas que se refieren a Don Juan Felix Peguero, en nuestra edición anterior, se deslizó una gran falta de concordancia, que la prontitud conque se corrigieron las pruebas nos impidió ver:Donde dice sellaron siempre sus actos, léase selló siempre sus actos. En el epígrafe de la composición poética Oh Tú, del poeta Ldo. Quiterio Berroa, en vez de �Montelle au diesge� debe leerse mortelle au deesse. Apesar de que se sobrentiende, por estar a¬ compañado del clisé del autor, el artículo "El I¬ deal Social” de nuestra edición anterior, es del Ldo. Luis C. del Castillo, cuya firma debió haber llevado al pié, por continuar en otra página dicho artículo. Valgan estas aclaraciones. Sentida muerte.—El dia 25 de este mes, se durmió en la paz del Señor, en Sto. Domingo, el respeta¬ do anciano Pedro Pablo Hernandez, de vida ejem¬ plar i de alma blanca. Deja una numerosa i apreciada familia, empa¬ rentada con nuestra Directora. Mientras rogamos a Dios por el descanso del alma del anciano fenecido, enviamos nuestro pé¬ same a sus afligidos deudos. Bienvenida—Se la damos a la distinguida señora Do¬ ña Sara Simounet de Marin, esposa de nuestro amigo el Sr. L. D. Marin, i quien acaba de llegar de Pto. Rico acompañada de sus niños. Nos alegramos que haya regresado en perfecto estado de salud. Nemesio R. Canales.—La Prensa de Pto. Rico nos trae la noticia del fallecimiento del eminente abo¬ gado i poeta borincano Sr. Nemesio R. Canales. Gran orador, i ateneista, su vida fué de conti¬ nua labor potriótica. Fué miembro por mucho tiempo de la Cámara de Delegados, Redactor de "El Dia” diario ponceño. Formó parte de la com¬ pañía Editora de la Revista de Las Antillas. Mu¬ rió abordo del vapor San Lorenzo, cuando acom¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1351,526 2392,526 2392,3210 1351,3210" />
+      <TextEquiv conf="0.9968">
+        <Unicode>pañando al Gobernador de Puerto Rico, iba en comisión, para recabar de los altos Poderes de Washington la ampliación i modificación de la Carta Orgánica, de su pais. Duerma en paz el ilustre pensador, patriota hasta su muerte, y nos unimos al duelo de la an¬ tilla hermana. Nuevos colegas— Dirigido i redactado por nuestro estimado amigo el fecundo escritor i alto poeta E¬ milio A. Morel, ha comenzado a circular en la Capital “La Evolución” importante periódico que ha venido a honrar nuestra mesa de redacción. Tambien hemos recibido “Hispano America” otro periódico de Tegucigalpa (Honduras) que la¬ bora por la autonomía i unión de Centro Améri¬ ca. Está dirijido por el vibrante escritor Froilán Turcios. La interesante revista literaria “Orto” de Manzanillo, Cuba, ha comenzado a visitarnos con el número 16, año XII. El Paladin, periódico independiente, de San Francisco de Macorís. Nos ha visitado el núme¬ ro. 31. Tendremos muchísimo gusto en corresponder a estos citados canges. Señorita Ramirez.—Tenemos el gusto de saludar a la simpática señorita Josefina Ramirez, profesora Normal, recienllegada de Pto. Rico, i quien se hospeda en casa de su tía la Sra. Doña Carmen de Cordero, estimada amiga nuestra. Dámosle la bienvenida. Elenita Curiel—Esta jovencita capitaleña amiga nuestra de 16 años de edad, demuestra poseer una gran vocación literaria. Al publicar en esta edición un pequeño poema de su pluma, tenemos el gusto de felicitarla, exor tándola a que siga cultivando el campo de las be¬ llas letras. Redactora Montalvo de Frias—Ya restablecida de los quebrantos de salud que la aquejaban, se encuen¬ tra entre nosotros, de regreso de la Capital, nuestra estimada redactora Doña Consuelo Mon¬ talvo de Frias. Con inmenso placer damos esta noticia. Nuevo ciudadano—La esposa del Señor Teófilo Cea¬ ra ha obsequiado a este con un hermoso varon, se¬ gundo en el sexo i en la prole. Nuestra enho¬ ra buena a los felices padres, i que tenga larga i dichosa vida el nuevo ciudadano. Vapor Catherine—La compañía Bull Insular Line tiene el gusto de ofrecer al público el vapor Ca¬ therine, para el tráfico entre Pto. Rico i esta re pública. Dicho vapor ha sido debidamente reformado para el transporte de pasajeros i está dotado de excelentes comodidades. Felicitamos a dicha compañía por haber pues¬ to al servicio un vapor q. se hacía tan necesario.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

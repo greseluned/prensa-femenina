@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="121,88 362,88 362,168 121,168" />
+      <TextEquiv conf="0.9656">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="362,88 2231,88 2231,168 362,168" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,3013 2087,3013 2087,3136 278,3136" />
+      <TextEquiv conf="0.9886">
+        <Unicode>OTRAS DOS VISTAS DE LA LLEGADA A STO. DOMINGO DEL DELEGADO DE SU SANTIDAD PIO XI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="278,249 2087,249 2087,2996 278,2996" />
+    </ImageRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="117,147 178,147 178,3185 117,3185" />
+    </ImageRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="2169,147 2261,147 2261,3185 2169,3185" />
+    </ImageRegion>
+  </Page>
+</PcGts>

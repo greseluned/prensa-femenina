@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,182 1215,182 1215,253 154,253" />
+      <TextEquiv conf="0.9568">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1215,182 2293,182 2293,253 1215,253" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="154,253 1215,253 1215,965 154,965" />
+      <TextEquiv conf="0.9970">
+        <Unicode>cilmente un refugio a tantos desmanes. Se crean ligas y tribunales internacionales; pero el egoísmo y ambición de unos y la complicidad desmedida de otros hacen de estos cuerpos organismos inertes. Mientras se suprimen acorazados se organizan floti¬ llas aéreas; se reduce el ejército, mientras se organiza en doble número, con los mis¬ mos principios y hacia la misma finalidad, las Guardias Nacionales, es decir ejército civil; se desmantelan baterías de las forta¬ lezas, pero aumentan los esfuerzos en los</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1215,253 2293,253 2293,965 1215,965" />
+      <TextEquiv conf="0.9876">
+        <Unicode>laboratorios, tendentes a buscar nuevos medios destructivos. Y así resultan letra muerta los tratados, inmorales las alianzas, incomprensible la razón. No obstante nos llamamos cristianos. Mas valiera ser sal¬ vajes; seríamos mas humanos...... [Continuará] El Marqués de ALEMTYT. Macorís, Octubre de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="caption" custom="readingOrder {index:4;} structure {type:caption;}">
+      <Coords points="773,2764 1740,2764 1740,2848 773,2848" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Cuevas de "Santa Ana". Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="310,1544 2194,1544 2194,2712 310,2712" />
+    </ImageRegion>
+  </Page>
+</PcGts>

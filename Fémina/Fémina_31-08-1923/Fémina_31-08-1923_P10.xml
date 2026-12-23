@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:30</Created>
+    <LastChange>2026-12-23T20:54:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,133 1289,133 1289,203 255,203" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1289,133 2293,133 2293,203 1289,203" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,203 1289,203 1289,456 255,456" />
+      <TextEquiv conf="0.8349">
+        <Unicode>Por el Mu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,456 1289,456 1289,3157 255,3157" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Primer aniversario.—Nuestro estimado colega “El Esfuerzo” celebró el primer aniversario de su fundacion el dia 15 del mes que finaliza, i viene a nosotros con doble formato como prueba de sus nobles aspiraciones de crecer. Es El Esfuerzo, uno como esfuerzo exponen¬ te del progreso de aquella ubérrima region, i Fémina que siempre ha visto con júbilo, q. siem¬ pre ha respondido con eco simpático a todo lo que sea ándice de progreso, no deslogra la oca¬ sión de holgar con el colega apreciado. Que viva muchos años esforzándose en la lucha, mil veces bendita del progreso, Compañero en prision.—Lamentamos sinceramen¬ te la prisión de nuestro compañero Sr. Miguñ Rodriguez, Director del diario local ”La Pren¬ sa”, i aunque ignoramos el verdadero motivo de dicha prisión, va nuestra súplica a las autorida¬ des competentes, para que se ponga pronto en libertad al laborioso i honrado compañero. Nuevos cristianos.—El dia 26 de este mes estuvo de piácemes el hogar de los esposos Don Julian Elsevif i Doña Graciela P. de Elsevif, con motivo de haber recibido sus seis niños las regenerado¬ ras aguas del bautismo. La ceremonia fué celebrada en su propia ca¬ sa, nuevo hogar q. tambien fué cristianizado esa misma tarde. La ceremonia, en la cuál ofició Fray Venan¬ cio de Ecija, quedó mui lucida. Apadrinaron el acto los señores Juan Morel, Juan Cambero, Rafael Sanchez Gonzalez, Ledo. Rafael Aug. Sánchez, Juan A. Elsevi, José Joa¬ quin Puello, Pablo Elsevi, Gabriel Llodrá i To¬ más Llodrá. I las señoras Mercedes S. Vda. Puello, Mercedes P. de Hernandez, Chichita S. de Sánchez, Rosa de Cambero, Ana de Llodrá, Graciela F. de Pellerano, Altagracia i Ozema Puello i Asunción de Morey. Los simpáticos infantiles fueron bauizados con los nombres: Juana Matilde, José Joaquin, Mercedes Teotiste, Graciela Aminta, Julián i Gloria Maria, a quienes deseamos larga i feliz vi¬ da. I a los esposos Elsevif, que en su nuevo ho¬ gar derrame Dios sus celestiales bendiciones. Sensible fallecimiemto.—El dia 24 de este mes se rindió en el sueño eterno en esta ciudad, la esti¬ mada amiga nuestra Doña Pura de Broth, vir¬ tuosa dama muy estimada por las bellas pren¬ das morales que poseía. Dejatres vástagos privados del dulce cariño maternal. Llegue hasta el seno del hogar en duelo la expresion de nuestra sincera condolencia. Don Eduardo Correa.—El día 25 del mes que fina dejó de existir después de breve dolencia Don Eduardo Correa, tronco de una familia mui im¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1289,456 2330,456 2330,3157 1289,3157" />
+      <TextEquiv conf="0.9923">
+        <Unicode>portante de esta ciudad. El finado era Director de banquete de la M.: R.: L.: Independencia No. 17 l esta le tributó los honores masónicos. “Fémina” ruega al G.: A.: D.: U.: por el e¬ terno descanso del recien fenecido i envía esta nota de condolencia a sus deudos. Compañera enferma.— A consecuencia de molestos quebrantos de salud, guarda cama desde hace varios dias nuestra querida rodactora Doña Con¬ suelo M. de Frias. Lamentamos profundamente la novedad de la compañera, i rogamos a Dios porque pronto se restablezca cabalmente. Amable obsequio.— De manos de nuestro buen amigo el Sr. Pepe C. Viñas, hemos recibido el obsequio de dos ejemplares de las bellas revistas capitaleñas ”a Opinión” i ”Cuna de América”, de la edición dedicada a Banf. Este último es un tesoro literario, digno de conservarse por lo jugosa i bien presentada. Elelicitamos a sus directores i damos las gracias al amable Sr. Viñas por su valioso obse¬ quio que sabremos estimar. Nueva colaboradora.— La Señora Doña Mercedes Bobea de Legreaux, Institutriz Normal, exorna nuestras columnas con una espontánea i bien inspirada ecomposición intitulada ”No me sigas al mar”. Apesar de que se nota en ella un sello de a¬ margura, es tan espontáneo su decir, que Fémi¬ na no ha vacilado en publicarla, insinuándole a que siga bebiendo en la consoladora fuente de las bellas letras. Correccion,— En nuestro Editotial de la edicion pasada, debe leerse sabemos en vez de sabremos, como por error de imprenta aparece en la 4a. li¬ nea antes del párrafo final. Canges.— Fémina, siempre ansiosa de ver su mesa de Redacoión exornada por todos los rotativos nacionales i extrangeros, i en su afán de sentir las pulsaciones que de modo indirecto en veces le dan color i variedad, se complace en acusar recibo de estos canges que agradece: “Nuevo Diario”, ”Dios i Patria”, ”Cuna de América” i ”Panfilia”, de la Capital. ”El Es¬ fuerzo” i ”La Conquista” de Barahona. La Demo¬ cracia, de Puerto Plata. ”Sangre Nueva” de La Vega; ”La Hora” de Azua, Ecos de Valle de Ba¬ ní, ”El Cable, de San Juan de la Maguana” i el Boletín de esta ciudad, desde el dia 9 de este mes. No sabemos a que atribuir la ausencia de los demás voceros, sabiendo como saben, el pla¬ cer con q. son recibidos en esta su casa, i cum¬ pliendo nosotras con este deber de compañeris¬ mo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

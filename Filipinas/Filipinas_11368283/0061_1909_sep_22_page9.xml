@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:51</Created>
+    <LastChange>2026-12-23T20:20:51</LastChange>
+  </Metadata>
+  <Page imageFilename="0061_1909_sep_22_page9.jpg" imageWidth="4011" imageHeight="6146">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1657,326 2150,326 2150,406 1657,406" />
+      <TextEquiv conf="0.9365">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3309,326 3425,326 3425,393 3309,393" />
+      <TextEquiv conf="0.8643">
+        <Unicode>781</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="289,541 1933,541 1933,897 289,897" />
+      <TextEquiv conf="0.9938">
+        <Unicode>SECCION LITERARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="289,897 1933,897 1933,1020 289,1020" />
+      <TextEquiv conf="0.9464">
+        <Unicode>LA POESÍA DEL HOGAR DOMÓSTICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="289,1020 1933,1020 1933,4708 289,4708" />
+      <TextEquiv conf="0.9945">
+        <Unicode>No es tan solo la poesía aquel rayo de luz que ilumina la mede del que hace versos. Bajo diversas formas la encontrariamos en el mundo, y varías veces no uos apercibimos de élla aunque siempre vive entre uosotras. La poesía es la compañera inseparable de la mujer y la que embellece el hogar domés¬ tico. Toda mujer que cuida de embellecer su casa y hacer dichosa á su f milia tiene un alma poética sin que por ésto dejen sus ocu¬ paciones fuera del hogar, como asistirse en ofi cinas, en clases, ú otras por el estilo. ora para ganar honradamente un modesto salario, ora para llenar el va-to campo del pensamiento en estudios avanzados, etc. La mujer que la posee es hermana del pen¬ samiento y la poesía en ella es la blanca y perfumada flor que brota en el corazón: cuando este y las demás flores del alma hayan sido agotados por el huracan del dolor, la poesía desplega su corola más hermosa que núnca, forma parte del lenitivo en la hiel de los pe¬ sares y alienta al pensamiento y al corazón sobrellevar las viscisitudes de la vida. La esfera de la mujer es á muy desarrollada hoy día, varías ocupan diferentes puestos en la vida social. Estas mujeres que dan realce á su sexo, naturalmente, no faltan contrarieda¬ des y disgustes con sus discípulas, co egas con¬ discipulas, etc., no obstante, todo se disipa al llegar en su hogar; es como el caminente en el desierto que encuentra un oásis después del largo trayecto y bajo su sombra mitiga sus fatigas, así también la mujer social, al llegar en sus hogar, todas aquellas contrariedades se disipa, viendo en él á los séres queridos que saben apreciar y mitigar lo que ha sufrido. La ocupación continua es la que conserva la tranquilidad en el espiritu de la mujer, la que trae una grata calma, y esa alegría igual y dulce que nace de la quietud del ánimo; más el ocio es su cruel enemigo, porque envicia su corazón, embota su entendimiento, hiela su alma y adormece sus buenos instintos. Todo lo bueno es poético y hello, y la mujer ha recibido de la naturaleza la misión de sem¬ brar con flores los eriales de la vida; para que esta se cumpla es preciso que desde muy tierna y temprana edad se procure elevar su enten¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="289,4708 1933,4708 1933,4831 289,4831" />
+      <TextEquiv conf="0.9757">
+        <Unicode>Termina en la página 182</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="289,4831 1933,4831 1933,4948 289,4948" />
+      <TextEquiv conf="0.8249">
+        <Unicode>Lovenos lonín de vosotros no es canás de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="289,4948 1933,4948 1933,5439 289,5439" />
+      <TextEquiv conf="0.9680">
+        <Unicode>Jóvenes, quien de vosotros no es capas de mayor sacrificio por conservar su juventud y vigor¬ Ninguno. Pues bien; sin ningún sacrificio y sólo to¬ mando bizcochos de LA FORTUNA podeis conservaros niempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1973,541 3590,541 3590,897 1973,897" />
+      <TextEquiv conf="0.9944">
+        <Unicode>UNA CIUDAD DE SUEÑOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1973,897 3590,897 3590,1143 1973,1143" />
+      <TextEquiv conf="0.9772">
+        <Unicode>LOS NUEVOS PROGRESOS DE GUANAJUA¬ TO, UNO DE LOS DISTRITOS MINE¬ ROS MÁS RICOS DEL MUNDO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="credit" custom="readingOrder {index:10;} structure {type:credit;}">
+      <Coords points="1973,1143 3590,1143 3590,1389 1973,1389" />
+      <TextEquiv conf="0.9865">
+        <Unicode>POR LA SRA. PETER M. MYERS. (Continuación)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1973,1389 3590,1389 3590,5009 1973,5009" />
+      <TextEquiv conf="0.9954">
+        <Unicode>El abastecimiento de agua de la ciudad se hace por medio de dos grandes estanques. Uno, más allá de la Iglesia de Valenciana sobre la montaña, abastece las casas y las fuentes pú¬ blicas. La represa construida á través de este estanque en una obra de calicanto, maciza, ar¬ tístíca, que forma á la vez un puente esplén¬ dido para ir á las colinas y á las campiñas que se extienden más allá. Era aquí en donde se usaba celebrar la fiesta del día de San Juan. En este día, Junio 24, se supone que cada uno en México debe bañarse. Las casas de baños en México están decoradas, muchas de ellas tienen Orquesta. Se abren á las cuatro de la mañana, y es un largo día de aseo y de rego¬ cijo: á lo menos está designado para serlo. Guanajuato lo celebraba abriendo las compuer¬ tas de este dique y dejando entrar á él las aguas del lago. En esa época, dichas compuer¬ tas eran de madera, y los prisioneros condenados á muerte eran elegidos para abrirlas. Natu¬ ralmente fué esta una de las operaciones más peligrosas y pocos escapaban con vida, pero los que lo lograban, recobraban su libertad. Y fué de este modo como el lugar se llamó "La Presa de Esperanza”. Era simplemente una vaga esperanza que se ofrecía á los condenados, pero la vida les era cara, aun á ellos mis¬ mos, y batallaban furiosamente con las aguas por la libertad y por la vida. Los nativos ve¬ nía de grandes distancias para asistir á esta fiesta, y las multitudes se agrupaban en con¬ torno para presenciar el “sport”, el que hacía competencia con las corridas de toros y otras diversiones análogus, por las cuales la sangre de sus antepasados aztecas y españoles les había imbuido un instinto de predilección. Raro “sport” ha debido ser éste, y un modo demasiado tosco y realistico de celebrar el nacimiento de San Juan Bautista. El otro estanque queda en el extremo opuesto de la ciudad. La llaman “La Presta”, y es una gruciosa combinación de curvas, arcos, laguitos, ultas murallas, terrazas, flores, fuentes y calle¬ joncillos sombreados. Es un eitio delicioso para pasar las horas desocupadas, y con el sol pene¬ trando al través de las hojas y los pájaros can¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="marginalia" custom="readingOrder {index:12;} structure {type:marginalia;}">
+      <Coords points="1973,5009 3590,5009 3590,5439 1973,5439" />
+      <TextEquiv conf="0.9871">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y robustos para que en el dia de mañana sean dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de LA FOTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

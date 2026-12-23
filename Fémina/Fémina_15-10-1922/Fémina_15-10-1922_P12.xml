@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:49</Created>
+    <LastChange>2026-12-23T20:36:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,49 488,49 488,126 228,126" />
+      <TextEquiv conf="0.9943">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="523,295 1963,295 1963,438 523,438" />
+      <TextEquiv conf="0.9824">
+        <Unicode>Rosendo Forteza</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="764,488 1708,488 1708,593 764,593" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Importador Almacenista.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="679,723 1800,723 1800,817 679,817" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Ventas al por mayor y al detaile.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="426,849 2048,849 2048,923 426,923" />
+      <TextEquiv conf="0.9720">
+        <Unicode>Calle "27 de Febrero" No. 6. — San Pedro de Macorís, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="444,1014 2013,1014 2013,1305 444,1305" />
+      <TextEquiv conf="0.9715">
+        <Unicode>GOMAS FISK ROJA. La Reina de las Gomas para "Ford" Neumáticos y Cámaras Fisk</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="560,1316 1926,1316 1926,1438 560,1438" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Constante existencia de útiles para autos. Agente General para el Sur y Este de la República:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="897,1452 1564,1452 1564,1540 897,1540" />
+      <TextEquiv conf="0.9939">
+        <Unicode>J. T. DINA &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="325,1561 2157,1561 2157,1684 325,1684" />
+      <TextEquiv conf="0.9917">
+        <Unicode>PARQUE INDEPENDENCIA. Sucursal en San Pedro de Macorís: Independencia 69.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="389,1782 2075,1782 2075,1912 389,1912" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Gran Establecimiento de Fantasía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="516,1947 1963,1947 1963,2042 516,2042" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Elegantes Sombreros de Ultima Moda.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="915,2077 1601,2077 1601,2150 915,2150" />
+      <TextEquiv conf="0.9521">
+        <Unicode>EN SEDERIAS, LA MAR!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="543,2221 1944,2221 1944,2287 543,2287" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Visitad a Doña América de Faxas y quedareis satisfechos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="431,2326 803,2326 803,2389 431,2389" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Duarte No. 27</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1616,2329 2050,2329 2050,2392 1616,2392" />
+      <TextEquiv conf="0.9941">
+        <Unicode>S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="590,2533 1901,2533 1901,2638 590,2638" />
+      <TextEquiv conf="0.9628">
+        <Unicode>Específico "ZENDEJAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="394,2705 2105,2705 2105,3070 394,3070" />
+      <TextEquiv conf="0.9849">
+        <Unicode>La única medicina de reconocido bnen éxito contra todas las enfermedades — de la sangre. —</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

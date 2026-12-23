@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="206,42 441,42 441,102 206,102" />
+      <TextEquiv conf="0.9966">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="337,232 2072,232 2072,386 337,386" />
+      <TextEquiv conf="0.9588">
+        <Unicode>"Los Nuevos Muchachos"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="342,428 2055,428 2055,758 342,758" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Si quiere Ud. adquirir un buen artículo a precio sin competencia: visite “Los Nuevos Muchachos” de Modesto Cedano. Separación Núm. 20 y quedará satisfecho. No cobramos lujo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1510,800 2060,800 2060,852 1510,852" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="558,961 1832,961 1832,1112 558,1112" />
+      <TextEquiv conf="0.9469">
+        <Unicode>Casa "Villamarzo"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="796,1119 1592,1119 1592,1182 796,1182" />
+      <TextEquiv conf="0.9686">
+        <Unicode>Colmado y Confitería.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="330,1207 2065,1207 2065,1375 330,1375" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Constante y gran surtido de Provisiones, Licores, Conservas y Dulces de todas clases y procedencias. Especial atención a ventas al por mayor para casas de familia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="486,1393 1904,1393 1904,1480 486,1480" />
+      <TextEquiv conf="0.9937">
+        <Unicode>La Casa que Mejor y mas Barato Vende.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="419,1498 1971,1498 1971,1600 419,1600" />
+      <TextEquiv conf="0.9813">
+        <Unicode>Calle "Isabel la Católica” esq. a "Luperón” Apartado de Correos No. 175. Teléfono No. 144. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="283,1719 2100,1719 2100,1947 283,1947" />
+      <TextEquiv conf="0.9826">
+        <Unicode>Cigarrillos "La Fama", "Habanera", "Sport", "Cremas" Los mejores de todo el país.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="597,2042 1792,2042 1792,2147 597,2147" />
+      <TextEquiv conf="0.9689">
+        <Unicode>COMPAÑA ANONIMA TABACALERA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1363,2263 2018,2263 2018,2343 1363,2343" />
+      <TextEquiv conf="0.9939">
+        <Unicode>S. P. de Macoris.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="283,2452 1165,2452 1165,2550 283,2550" />
+      <TextEquiv conf="0.9377">
+        <Unicode>Farmacia "Esperanza"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="488,2564 932,2564 932,2613 488,2613" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Del Lic. José María Caminero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="280,2663 1145,2663 1145,2936 280,2936" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Completo surtido de Drogas y pa¬ tentizados americanos y europeos. Nitidez y exactitud en el despacho de fórmulas. Ofrece sus servicios a todas horas de la noche.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="280,2957 1143,2957 1143,3084 280,3084" />
+      <TextEquiv conf="0.9754">
+        <Unicode>Calle "Arzobispo Portes" y "19 de Marzo Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="1321,2463 2018,2463 2018,2585 1321,2585" />
+      <TextEquiv conf="0.9551">
+        <Unicode>Farmacia "Mallén"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1636,2627 1720,2627 1720,2670 1636,2670" />
+      <TextEquiv conf="0.9946">
+        <Unicode>de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="1453,2698 1889,2698 1889,2771 1453,2771" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Manuel E. Mallén.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="1264,2831 2080,2831 2080,2884 1264,2884" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Independencia No. 93 Esq. a Cementerio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="paragraph" custom="readingOrder {index:20;} structure {type:paragraph;}">
+      <Coords points="1289,2926 2058,2926 2058,3084 1289,3084" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Especialidad en recetas bajo la atención personal del dueño.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

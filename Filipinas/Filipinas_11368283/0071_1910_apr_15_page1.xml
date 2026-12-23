@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:33</Created>
+    <LastChange>2026-12-23T20:21:33</LastChange>
+  </Metadata>
+  <Page imageFilename="0071_1910_apr_15_page1.jpg" imageWidth="4048" imageHeight="6059">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="405,364 3967,364 3967,1303 405,1303" />
+      <TextEquiv conf="0.8987">
+        <Unicode>FILIPINAS REVISTA SEMANAL LUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="405,1303 3967,1303 3967,1727 405,1727" />
+      <TextEquiv conf="0.9794">
+        <Unicode>Teléfono 108 SEGUNDA EPOCA Apartado de Correos N.� 775 Directora: CONSTANCIA POBLETE AÑO II. MANILA. L. F. Viérnes 15 de Abril de 1910. NUM. 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="405,1727 2105,1727 2105,2090 405,2090" />
+      <TextEquiv conf="0.9924">
+        <Unicode>La ignorancia en la mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="405,2090 2105,2090 2105,2393 405,2393" />
+      <TextEquiv conf="0.9974">
+        <Unicode>La educacion racional</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="405,2393 2105,2393 2105,5514 405,5514" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Más de tres siglos han pasado en que la mujer filipina ha estado sumida en la más crasa igno¬ rancia, sin que los principales responsables de su educación, los que estaban llamados á instruirla á fin de ser útil á la sociedad, hayan procurado sacarla de su letargo, subyugados por la fuerza moral de esos parásitos sociales que han procu¬ rado y procurañ conturbar el altua y esclavizar la conciencia femenina, para que así permanezcan inalterables su reinado y su poderio. Pero han cambiado los tiempos. Hoy, que es¬ tamos en pleno siglo de la luz y del progreso la mujer filipina ha querido dar nuestras también de movimiento y energía, traspasando los umbrales del saber, los diferentes conocimientos humanos que antes le estaban vedados. Mas, los enemigos irreconciliables de la evo¬ lución de nuestros pueblo, comprendiendo que está cercano el derrumbamiento de su poder omni¬ modo y sabiéndo lo que vale la influencia de la mujer, hacen esfuerzos desesperados por atraer á las mujeres y á los niños, que se alejan más y más de ellos gracias á la instrucción general: y es urgente, por lo tanto, que nosotras, nuestras com¬ pañeras nos hagamos inmediatamente mísioneras de ideas razonables, y no ser, como hasta ahora, espectadoras llorosas y resignadas del desorden social. Nuestro sitio está en medio de los que luchan por la liberación intelectual y moral de todos los humanos; los hombres solos serian im¬ potentes para cumplir esta inmensa obligación. La ignorancia es la fuente y la base de casi todos los males. Todas las mujeres deben saber que el pecado original que traemos al nacer es la ignorancia. Los niños de los sabios, como los de los analfábetos, nacen ignorantes, y lo que destruye su ignorancia, es la escuela, el estudio. Es preciso tener el valor de decir a esas mu¬ jeres, á esas hermanas nuestras que se dejan atraer por esos parásitos sociales, que por su ignorancia y su resignación, son las cómplices de todos los</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="405,5514 2105,5514 2105,5635 405,5635" />
+      <TextEquiv conf="0.9881">
+        <Unicode>Continua en la página 7.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2105,1727 3724,1727 3724,2090 2105,2090" />
+      <TextEquiv conf="0.9974">
+        <Unicode>La mujer en la familia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="2105,2090 3724,2090 3724,2212 2105,2212" />
+      <TextEquiv conf="0.9786">
+        <Unicode>La Hija</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2105,2212 3724,2212 3724,5514 2105,5514" />
+      <TextEquiv conf="0.9885">
+        <Unicode>El ser útil es el fin de toda vida human pero, especialmente, de vuestra vida, joh, jóvenes que estás destinadas á ser un sostén, un apoyo una fuerza para el hombre. Una lijáa de familia debe ser bondadosa y con placiente con todos; pero esto no quita para que su bondad, su alegría y su complacencia, const tuyan el verdadero encanto del hogar. En él, ser como flor purísima que embalsama el ambiente, y no ramo deshojado y roto por la primera contrariedad En las horas de angustia, vuestra mirada ser como brisa refrescante y acariciadora en la frente de vuestro padre y en los días más negros bus cará la unadre en vuestra sonrisa un rayo de lui que dirije las sombras del infortunio. No hay mayor satisfacción para una joven come haber contribuído, no solo al bienestar de los suyos, sino á aumentarlo en la medida de sus fuerzas. Y esto, como está dentro de vuestras facultades, muy bien podeís hacerlo sin ningun trabajo, obedeciendo tan solamente á los instin tos generosos de vuestro corazón, á vuestra ter nura innata, á vuestro sentimientos maternales apenas esbozados en vuestra alma ¡Cuán grato es ser en el hogar deméstico, el punto luminoso há cía el cual convergen todas las miradas en las negras tormentas de la vida! ¿Qué dicha más grande convertirse en fresco oasis para los seres queridos extraviados en los áridos y abrusadores desiertos de nuestra existencia! Mas no solamente á la familia debeis concre tar vuestros esfuerzos, sino tambien para con las personas extrañas. Ser útil, en general, es prestarse simplemente y en la medida que permitan el deber y las con veniencias á todo lo bueno, á todo lo que puede ser para los demás un alivio, un apoyo, una fuerza, un consejo ó una alegría; es no ver en torno nuestro ninguna fatiga sin procurar con partirla ó aligerarla, ningun trabajo sin prestar nuestro concurso, ninguna empresa sin ofrecer cooperación ségún nuestra fuerza y capacidad. Una mujer podrá ser hermosa, podrá háber recibido una instrucción brillante; si no sabe ser útil, no tardará en perder su encanto y acabará por ser un adorno vano, si no acaba por ser un estorbo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="2105,5514 3724,5514 3724,5635 2105,5635" />
+      <TextEquiv conf="0.9858">
+        <Unicode>ELENA MATINTIMAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:55</Created>
+    <LastChange>2026-12-23T21:22:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="967,428 1453,428 1453,474 967,474" />
+      <TextEquiv conf="0.9783">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2010,428 2065,428 2065,474 2010,474" />
+      <TextEquiv conf="0.9996">
+        <Unicode>13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="312,530 1210,530 1210,3031 312,3031" />
+      <TextEquiv conf="0.9958">
+        <Unicode>—Y vivan las hermosas de toda esta comarca—con¬ testó Don Pedro. Tocóle el turno a William: —Me gustan las rubias, admiro las morenas, y di¬ choso me encuentro entre todas ellas. — Y ¿qué nos dice Jorge?—Preguntó Don Pedro. —Pues Jorge les dice—contestó el aludido levan¬ tando su copa: Que busco una maga, que me haga feliz. ¿Por qué no encontrarla? ¿Acaso está aquí? Entonces Iris con un mohín encantador le contestó: —¡Qué bobo es mi primo y qué sin servir! ¿Pues no quiere el buen mozo mi amor conseguir? Un aplauso resonó en torno de ella, y Violeta, la francesita espiritual, como le decían, brindó a su vez en esta forma: —Yo brindo por todos tirios y troyanos y pido a Don Pedro que me dé su mano..... —Levantóse éste como una tromba, y tomando la ma¬ no de Violeta, dijo con desenfado: —Gracias, señorita, ¿cuándo tan honrado se ha visto un buen jíbaro con tal agasajo? Pero en su carita de niña bonita estoy yo mirando que del pobre jíbaro se está usted burlando. —No es burla—dijo Violeta con cortesía— pero Vd. caballero no me ha dejado continuar. Que me dé su mano—dije—para unirla a la de una viudita, más bella, más rica, más maja y bonita, que está sola y triste, buscando al Adonis que sepa animarla can¬ tando canciones de su tierrecita con cuatro o guitarra. —Si no es más que eso—dijo Don Pedro apoderán¬ dore del cuatro que Lepoldo tenía en sus rodillas, y rasgándolo con maestría cantó unas décimas jíbaras, fijos los ojos en Irma, las cuales siempre terminaban con algún dicho ingenioso que hacía desternillar de risa a la concurrencia. La tarde caía lentamente, y después de volver, cual bandadas de pájaros a los uveros e icacales, y las parejas de novios a contemplar el mar y hundir sus piés en la movible arena, gozando del espectáculo sublime de una brillante puesta de sol que se iniciaba, volvieron presuro¬ sos a tomar sus cabalgaduras y autos, dando un ruidoso adiós y con cantos y gritos de júbilo se despidieron de aquellos lugares inolvidables donde por un momento les había sonreido la felicidad. Despidiéronse de Don Pedro, al que invitaron a hacerles compañía algunas veces cu sus respectivas casas, y se dirigieron a sus hogares. Al llegar a la residencia de Irma, William se bajó presuroso para dar la mano a la hermosa viuda al bajar del auto, y díjole al oido: —Tengo que hablarle, Irma ¿a qué hora podré verle mañana?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1222,530 2110,530 2110,1014 1222,1014" />
+      <TextEquiv conf="0.9948">
+        <Unicode>—A las cuatro estaré en el jardín. —Convenido, adiós—y furtivamente depositó un ardiente beso en la aristocrática mano de la viuda. Esta los vió desaparecer en los recodos del camino, y una ola de felicidad coloreó su rostro. —Que nadie me moleste, quiero descansar—dijo a Marcola, al penetrar en sus habitaciones. Despojóse del rústico sombrerillo, y hundiendo su cabeza en la almohada, lloró sin consuelo mucho rato, hasta que se quedó dormida pensando: ¿qué tendrá que decirme?....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1222,1014 2110,1014 2110,1116 1222,1116" />
+      <TextEquiv conf="0.9958">
+        <Unicode>ADIOS ETERNO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1222,1116 2110,1116 2110,2926 1222,2926" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Desapacible amaneció la mañana que siguió a tan hermoso día. El invierno tropical con su lloviznar majadero, aso¬ mó su cara al salir el sol, y las plantas del jardín brillaban cual si una lluvia de diamantes las hubiese cubierto. Las retozonas reinitas revoleteaban inquietas en el balconcito de la habitación de Irma, esperando las mi¬ guitas de pan que cariñosa la joven les arrojaba todas las mañanas. —¡Qué alegritas están mis flores!—pensó Irma al abrir la ventana que daba al jardín, vestida con un aéreo peinador de muselina rosa, guarnecido de encajes. ¡Qué hermosa estaba en aquella negligé encan¬ tadora! —¡Qué lástima de lluvia!—decía. Mas la niebla que subía de las montañas que se dis¬ tinguían al norte, se iba disipando, y al cabo de algunos horas un brillante sol hacía desaparecer las gotas dia¬ mantinas que cubrían las plantas. A pesar del frío puertorriqueño que se dejaba sen¬ tir, Irma se dirigió al baño, y luego de hacerse la toilette de la mañana, pasó al comedor donde le esperaba su her¬ mano para el desayuno. —Parece que estás muy fatigada, Irma, ¿te habrá hecho daño el paseo? —No, este rico café con leche con sorullos de maiz y queso fresco, me confortará. —¿Qué te pareció don Pedro? —Un excelente caballero, a pesar de ser jíbaro de la altura. —¿Sabes lo que me dijo? Que si tú lo aceptaras, pediría tu mano. Es hombre acomodado y no desmerece en ninguna sociedad. Piénsalo bien. Irma sonrió con tristeza como si todas las conve¬ niencias de la vida le fueran ya indiferentes. Ella tenía la convicción de que William era el pro¬ metido esposo de la interesante americana. ¿Qué podía esperar ya en el mundo?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1222,2926 2110,2926 2110,3031 1222,3031" />
+      <TextEquiv conf="0.9659">
+        <Unicode>Continuación.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1039,3140 1453,3140 1453,3196 1039,3196" />
+    </ImageRegion>
+  </Page>
+</PcGts>

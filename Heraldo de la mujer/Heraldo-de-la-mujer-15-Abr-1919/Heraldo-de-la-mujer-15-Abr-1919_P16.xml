@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="330,453 394,453 394,505 330,505" />
+      <TextEquiv conf="0.9994">
+        <Unicode>14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="987,453 1487,453 1487,505 987,505" />
+      <TextEquiv conf="0.9841">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="473,519 1914,519 1914,698 473,698" />
+      <TextEquiv conf="0.9940">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="story" custom="readingOrder {index:3;} structure {type:story;}">
+      <Coords points="265,726 1165,726 1165,2950 265,2950" />
+      <TextEquiv conf="0.9963">
+        <Unicode>A -normal Situación. Nuestros partidos políticos se hallan perplejos ante la situación actual. El partido Unionista, se encuentra acéfalo, y descorazonado, al ver el poco interés que muestran los Senadores y Representantes que nombró para las Cámaras en las pasadas elecciones. No concurren a las sesiones legislativas, y es tán con su conducta incomprensible, socavándo los prestigios y la vida de su partido, ahora cuando más se necesita el concurso y la previsión de todos. El partido Republicano, estacionado, aspiran¬ do eternamente a un imposible; petrificado, son¬ deando el espacio vacío de una esperanza muerta al nacer, y nada práctico resuelve por el bien de la comunilad El partido Socialista, siempre increpando, siempre amenazando, trata de que salte el oro de las piedras como el Moisés de la historia hizo bro¬ tar el agua de las rocas, para satisfacer a su pue¬ blo sediento. Pero nuestra situación económica, debida a la creada en el mundo entero por la guerra, no puede dar de sí, por más que se increpe, y se amenace a personas y corporaciones, q. no tienen en su mano los medios de mejorarla. Veremos lo que resulta de la venida de los Re¬ presentantes. A-ngel Sanz Padilla. Este apreciable joven, hijo de nuestra genial Trina, ha sido nombrado Director del Banco Colo¬ nial de Mayagñez. Lo Felicitamos. B-arceló. El Presidente del Senado, Dn. Antonio Barce¬ ló, se retira de este puesto de confianza, en los instantes más críticos de nuestra vida política, cansado de recibir insultos, e imputaciones injus¬ tas, se retira a la vida tranquila de su hogar. ¿Quién le sustituirá en el lecho de Procusto? Vemos a Puerto Rico imitando a la antigua Grecia. Esta llena de envidias y de odios colecti¬ vos, fué inutilizando las frondosas ramas del árbol de su valimiento, encarcelando o desterrando, o reduciendo a la impotencia a sus hombres de va¬ ler, hasta que el extranjero desparpajó a las me¬ dianías endiosadas y privó a esa nación de toda libertad anulándola por siglos. Civismo. Lo están mostrando nuestras mujeres, ocupán¬ dose de asuntos colectivos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="story" custom="readingOrder {index:4;} structure {type:story;}">
+      <Coords points="1210,726 2117,726 2117,2950 1210,2950" />
+      <TextEquiv conf="0.9967">
+        <Unicode>D-on Marcelino Solá. Celebramos esté bien de su ataque grippal. D-on Quintí Negrón Sangurjo. Este distinguido amigo nuestro, también se halla restablecido. D-on Pedro Giusti. Ha tenido feliz éxito la operación a que ha tenido que someterse, lo que nos place mucho. Se dice que pronto se marchará para Europa con su familia. D oña Genara Millán de Cerecedo. Ha fallecido en Asturias esta digna señora. Nuestro pésame a la familia Cerecedo de San Juan. E-l Señor Carminely. Este Señor, tan estimado en Patillas, ha falle¬ cido. Nuestra condolencia. E-l Sr. O'Neill. Ha sido nombrado Director de la Biblioteca Carnegie, este digno aguadillano, único cándida¬ to que reunía las condiciones prácticas exigidas por la ley. Le felicitamos. E-l Buscapié. Este semanario siempre interesante, publica un buen artículo de nuestra compatriota, y colabo¬ ra nuestra, Srta. Carmela Eulate. E-uropa y sus guerras. No se han terminado las guerras europeas, desgraciadamente. Rusia, Alemania y Austria si¬ guen destrozándose; y-continuarán en su horrible y sangrienta tarea, aunque se firme la paz. Creemos que Wilson debe desengañarse de que el entuerto europeo, nadie puede arreglarlo, sólo Dios, y venirse a la tranquila América, donde po¬ dremos vivir en paz, hasta que los nipones quieran. E-l día del Maestro. A iniciativas de Dn. Antonio Otero, las Cá¬ maras acaban de aprobar El Día del Muestro. F-elicitación. Cordialmente la damos a nuestro distinguido amigo Dr. Coll y Toste, y a su señora hija Luisa, por la satisfacción que han tenido al volver a ver al valiente militar Luis Felipe Cuchí y Coll, que tanto se distinguió en la pasada guerra. M-ejorando. La niña del Dr. Janer, notable cirujano de esta ciudad, que ha estado gravísima con la influenza, sigue mejorando paulatinamente. Puede decirse que es una vítma arrancada a la muerte por la ciencia humana, con la ayuda de Dios.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1054,3105 1438,3105 1438,3157 1054,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

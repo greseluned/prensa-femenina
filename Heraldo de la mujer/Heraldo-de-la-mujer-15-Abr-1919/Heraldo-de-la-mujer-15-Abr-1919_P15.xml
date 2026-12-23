@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="347,509 2169,509 2169,579 347,579" />
+      <TextEquiv conf="0.9340">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="335,603 1249,603 1249,3038 335,3038" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Mr. Hoover tiene 80,000 toneladas en Flume y Trieste, desde que la frontera Servia Italiana fué cerrada en Laiback. Pero será vuelta abrir, y cir¬ cularán los trenes. Mr. Hoover cree poder empezar inmediatamen¬ te a alimentar a los pueblos que se mueren de hambre, y cree que dentro de poco tiempo la situa¬ ción habrá mejorado. Aunque el Comité todavía no ha recibido pago ninguno, todos los países recibi¬ rán alimentos, hasta los enemigos, que están ansio¬ sos por pagar lo que se les pida. Aplacando el hambre se destruirá el “bolshe¬ vikismo. PRIMERAS FEMINISTAS ESPAÑOLAS. En la hermosa ciudad de Cádiz, patria de tan¬ tas y tantas celebridades españolas—— Castelar, Mendizábal, Benot, Moret, etc.—, veía la luz pú¬ blica, por el año 1857, el periódico titulado El Pen¬ sil Gaditano, cuya inteligente directora, Marga¬ rita Pérez de Celis, llevó a cabo una concienzuda y meritísima labor en pro del feminismo. Para ello hizo un llamamiento a algunas dis¬ tinguidas escritoras y a todas las mujeres de rela¬ tivo talento, a fin de que colaborasen en su obra, y fruto de aquél fué la publicación de un folleto, La mujer y la sociedad, debido a la pluma de la Srta. Dú Rosa Marina, prologado por la mencionada di¬ rectora Margarita Pérez de Celis. Vamos a transcribir algunos párrafos de los indicados prólogo y folleto, para que nuestras lec¬ toras se capaciten de cómo ya, en el año 57 del pasado siglo, existían en España mujeres que an¬ siab un la reivindicación de los derechos femeninos. "La sociedad—dice Dú Margarita Pérez de Celis—puede escoger uno de estos dos caminos: o aceptar la civilización con todas sus consecuencias o rechazarla, prefiriendo la barbarie. En el prime¬ ro se encuentran las ideas vertidas en este escrito: Educación de la mujer, facilidad para consagrarse a toda clase de profesiones y derechos para parti¬ cipar de las ventajas civiles y politicas de que el hombre goza. En el segundo se encuentra la diso¬ lución social: La condenación y el abandono de los progresos verificados hasta hoy, el embrutecimin¬ to, la servidumbre, la negación del cristianismo. Vése cómo después de medio siglo vuelven las mismas ideas a dominar las inteligencias de las feministas españolas. He aquí cómo las feministas de hoy y las de ayer persiguer fines idénticos. [De “Redención.] EN LA INDIA. Una diputación de mujeres de la India se ha presentado al secretario británico en Madrás para reclamar la igualdad politica de las mujeres. Ad¬ vertimos que por dichos países aun no son libres los hombres. La demanda está en estudio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1259,603 2177,603 2177,3038 1259,3038" />
+      <TextEquiv conf="0.9966">
+        <Unicode>EL CABO. En �El Cabo� ha sido votada una ley de eman¬ cipación femenina. QUIEN ES BEN B. LINDSAY. El juez Lindsay, un eminente reformador so¬ cial que ha hecho su nombre famoso por ser el iniciador de las Cortes de Niños, es un entusiasta feminista, y al regresar de Europa, fuéa Washing¬ ton, por invitación de las mujeres que le manifes¬ taron el deseo de que hablase acerca de la enmien¬ da del sufragio, que estaba pendiente en el Senado Americano. Lindsay quiso hablar desde el pedestal de una estatua, la estatua de algún patriota, que sin duda, había luchado por la democracia y la libertad. Lindsay que acababa de llegar de la liberal Inglaterra, donde se celebran en los parques los grandes meetings, se sintió consternado, alver que se arrestaba a aquel grupo de mujeres porque pro¬ testaban de que el Senado de los Estados Unidos no le diese la democracia que merecían los que ostentaban sobre su pecho las estrellas deservicio, que acreditaban que sus hijos o que sus esposos estaban peleando por esa democracia, en Francia. La Democracia, que, bajo el Gobierno no es nece¬ sariamente medida por un nombre o una forma. Como Lindsay es en la política ¡mericana un progresista y un admirador y sostenedor de la po¬ lítica de Roosevelt, en el Partido Progresista y de Wilson. en el Partido Demócrata, habrá seguido siempre con interés la campaña de Lloyd George a favor de las pensiones para las personas de edad, y toda su iniciativa y esfuerzo a favor de los débi¬ les, empezando por los niños, menos fuertes que nosotros. Es Lindsay un entusiasta admirador de Lloyd George. FRANCIA. Los trabajos para alcanzar la concesión del derecho de sufragio para la mujer francesa, parece que se han de ver coronados del más completo éxi¬ to en el próximo invierno, pues los 150 diputados pertenecientes al Grupo de los derechos de la mu¬ jer han decidido tomar con empeño este asunto. ATEME. NUESTROSFAVORECEDORES Todas las mujeres cultas y progresistas, y los hombres más ilustrados van suscribién¬ dose al �Heraldo de la Mujer�. ¿Por qué no leeerán mucho las puerto¬ rriqueñas? Si leyeran, serían las mujeres más ilustradas de la tierra.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1059,3112 1430,3112 1430,3154 1059,3154" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

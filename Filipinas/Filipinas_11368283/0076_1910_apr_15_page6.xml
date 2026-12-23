@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:13</Created>
+    <LastChange>2026-12-23T20:22:13</LastChange>
+  </Metadata>
+  <Page imageFilename="0076_1910_apr_15_page6.jpg" imageWidth="3969" imageHeight="6032">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="484,374 579,374 579,483 484,483" />
+      <TextEquiv conf="0.8036">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1913,344 2437,344 2437,446 1913,446" />
+      <TextEquiv conf="0.9856">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="524,531 2008,531 2008,802 524,802" />
+      <TextEquiv conf="0.9348">
+        <Unicode>La "asimilación" de María</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="504,875 2147,875 2147,4614 504,4614" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Era la perla del pueblo esta María. De ella todos los binatas estaban prendados. En las no¬ ches de luna, cuando el aire se satura de aromas de sampaguita y de ilangilang, una rondalla de bandurrias y guitarras hacía enfrentada en la casa de su padre, el viejo capitan pasado, Florencio, el opulento propietario del lugar. El mas ardierte admirador de la niña era Guillermo, aventajado estudiante en Manila. Realmente, á los dieciocho años, en plena florescencia de juventud, María podía sentirse or¬ gullosa. Tenía un cuerpo de opulentas lineas, con ojos ardientes que languidecían al mirar, de cabe¬ llos negrísimos, que formaban marco de ébano para su cara hermosa de tagala. De muy niña, estuvo en el colegio de Sta. Rosa. Llegó la horda de conquistadores. Ansias de renovación y de progreso encendian todas las al¬ mas. Y María, con aquel carácter de voluntariosa por tanto mimo de su viejo padre, se sintió fuerte. Era por la sugestión del primer maestro americano del pueblo, que se ofreció á darla lec¬ ciones, privadamente, todas las noches. El muy maestro, después de la lección oblizada, entraba en charlas sobre la libertad y el individualismo de la mujer americana y para esto le traía magazinas, en corroboración. Una tarde, se permitió invitarla á paseo. El buen papá no pudo contrariarla. ¬¿Qué mal hay en ello, papá? Ya vos con qué correccion se porta commigo. Efectivamente, ni una sola palabra de inten¬ ción, de amor, decia Mr. John Despues, solitos los dos, los paseos se hacian más frecuentes. Ya era al claror de la luna, en sitios solitarios. Se murmuraba mucho. D. Florencio le llamó á consejo. Ella, preciosa, se deshizo en protestas y en invectivas. ¬Si, todo eso es calumnia de Guillermo, que me asedia con sus pretensiones. Además, mís amigas, que me odian porque me creen más bo¬ nita y más rica que ellas, aumentau esos chis¬ mes. Yo les desprecio. D. Florencio tuvo que callarse. ¿Qué mal, habia, realmente, en ello? Esos americanos no son gente maliciosa y salvaje como los bagontaos del pueblo. Son capaces de estar todo el día con una mujer, sin tocarla,¬pensaba el inocente. To dos los dias le observaba: y nada. Eres impenetrable, Mr. John. Ya habias cal¬ culado todas las posibilidades de la niña. Sabrás</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="524,4717 2147,4717 2147,4958 524,4958" />
+      <TextEquiv conf="0.9912">
+        <Unicode>No alimenteis más que con la HARINA LAC TEADA NESTLE á vuestros hijitos si quereis verlos robustos y hermosos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2171,495 3818,495 3818,4614 2171,4614" />
+      <TextEquiv conf="0.9906">
+        <Unicode>que era la más rica del pueblo. Matemáticamente, sabes el valor de sus propiedades, que pasa de do¬ cientos mil pesos. Además, aunque no entraba en tus cálculos, María era buena y hermosa. ¿Qué más? Se casaría con ella. Una noche, el aire espeso y cálido invitaba al paseo. Y los dos se perdieron en la espesura de las afueras. Fué comprometo de olvido. Todo se conjuraba, la soledad y el bochorno de la es¬ tación. ¿Qué pasó? Como un caballo exaltado, Mr. John le cogió por la cintura. Y con brazo de hierro, la sujetó y le dió un largo beso en la boca. —I love you, dear Mary. Ella no pudo contestar. Esa laxitud de mu¬ jer le invadió, y se inclinó sobre el hombro del amigo. El también le gustaba. El contacto diario y la comunión de ideas influyeron para vencerla. Ade¬ más, con Mr John, sentiase mujer verdadera, con derecho igual que el hombre. Iría sola á cual quiera parte, recibirla á los amigos, tendría con¬ sideraciones. La vanidad poseyóla. ¿No iría acaso, con el maestro, á América, para ver cosas grandes y raras y vestir trajes suntuosos y rutilantes joyas? En cambio, en este hnmildo pueblo, casandose con Guillermo, languidecería como su muerta madre. Esta la desterrada en el hogar con el niño en brazos. Y asi siempre, moviéndose al arbitrío del marido. ¡Pero con Mr. John, qué felicidad! Pues este hombre le traía la novedad y la libertad. A veces, sentía miedo de la frialdad de John. Su mirada le parecía que no tenía aquel en¬ entusiasmo y ardor del cariño. Son asi los ame¬ ricanos, acababa por decir. Y con rañmos y caricias, ella fué insintan¬ dose en la voluntad de su padre. —Tá me quieres, ¿verdad, papa? Y á fuerza de besos, le arrancó el con¬ sentimiento de las relaciones. ¿Como había de negarse el vicjo, si Mr. John era como el re¬ presentante del poder en el pueblo, el hombre de influencia única? La noticia cayó como una bomba en la localidad. Se hacian grandes preparativos de la boda. Las comadres y los jóvenes alzaron la voz Guillermo, de desesperación, volvió á Manila. Terminaría la carrera de Derecho. Estaban casados Mr. John y María. Ha sido una luna de miel muy hermosa. ¡Pero qué breve fué! Empezó John por pedirla las llaves de su aparador y de su arcas. Y después, á vender propiedades. Estaba, dice, enzarzado en un ne¬ gocio muy grande, en Manila, que les haria do¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2211,4711 3826,4711 3826,4946 2211,4946" />
+      <TextEquiv conf="0.9840">
+        <Unicode>GASTRONOMOS, quereis comer cosas riquí¬ simas? Probad los renombrados bizcochos de LA FORTUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="949,5043 3457,5043 3457,5302 949,5302" />
+      <TextEquiv conf="0.9761">
+        <Unicode>Imperial Livery Stable</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="957,5308 3366,5308 3366,5543 957,5543" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Los mejores vehiculos que hay en el Extremo Oriente. Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

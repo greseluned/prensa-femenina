@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:12</Created>
+    <LastChange>2026-12-23T20:24:12</LastChange>
+  </Metadata>
+  <Page imageFilename="0088_1910_jan_22_page4.jpg" imageWidth="3903" imageHeight="6059">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="543,460 675,460 675,539 543,539" />
+      <TextEquiv conf="0.9979">
+        <Unicode>310</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1764,424 2260,424 2260,509 1764,509" />
+      <TextEquiv conf="0.9583">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="398,606 2022,606 2022,806 398,806" />
+      <TextEquiv conf="0.9842">
+        <Unicode>La mujer casada Continuación de la página 309</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="398,806 2022,806 2022,5090 398,5090" />
+      <TextEquiv conf="0.9938">
+        <Unicode>celos infundados que le ocasione hastio y mal humor ni tampoco es conveniente que por cosas fútiles se riñan echándole en cara defec os de familia ó sus vicios pasados. Si por des¬ gracia noteís que vuestros esposos se alejan más de lo regular del seno de la familia, de¬ bereis de llamarles la atención con palabras carifiosas haciendoles presente el porvenir, lo inconveniente de su conducta y el trastorno del hogar Pues dice un celebre escritor "que más se cogen muchas moscas con una gota de miel que con una tinsja de vinagre” Algunos maridos se vuelven malos por sus esposas: la bondad del hombre ó la redención de éstos si son malos por naturaleza, depende en gran parte de la conducta y del carácter de la mujer que se une á ellos por compañera. No os desanimais en redimir á vuestros es¬ posos si sabeis que verdaderamente faltan á sus deberes y se desvian de su camino; ocul¬ tad en el fondo de vuestros corazones la pro¬ funda pena que os causan sus desvaríos, pues que la resignación unida á la constancia y her¬ manada con la esperanza, son las tres cosas que vencen si más pervertido de los esposos. Debeis de resigcar con la suerte que os de¬ pare á cada una, pues algunas, acostumbradas á las riquezas y al lujo, y que reveses de for¬ tuna vénse en la estrechéz, se aburren y de¬ sesperan; lo que antes eran para ellas paraiso de dichas, lo tendran como un infierno de maldi¬ ciones y quejas; de alli viene el enfriamiento del amor de ambos y por último la trajedia del matrimonio. Los deberes y derechos de la mujer en el hogar, son muy santos y sublimes; dichosas las que puedan cumplirlas exactamente! Y si por circunstancias imprevistas se vieran los padres de alguno de ambos en la impo¬ sibilidad de vivir solos, la mujer está llamada á darles asilo, alimentarles y sostenerles en sus achaques y demás necesidades. Con respecto á los hijos, la mujer que es buena, tiene que ser para con los suyos, ca¬ rifiosa y solícita madre, inculcarles desde la niñez tiernos y sanos ejemplos de religión, mora lidad y finos modales; correjirles con carifio sus faltas y castigarles si es conveniente con mo¬ deración, sin ira, niemplear para ello palabras fens é inconvenientes como algunas madres que para corregir cierros pecadillos de sus hijos, se irritan y desesperan y les golpean sin compasión. Los niños tienen un corazon sensible y se inclinan con más facilidad á lo malo que á lo bueno; así pues las madres están para vigi¬ larles hasta sus menores movimientos, saber leer en los caracteres de cada uno de sus hijos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2049,606 3669,606 3669,879 2049,879" />
+      <TextEquiv conf="0.9726">
+        <Unicode>"CLUB DE MADRES"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2049,879 3669,879 3669,4181 2049,4181" />
+      <TextEquiv conf="0.9935">
+        <Unicode>La Alianza de Higiene Social, de Buenos Aires, anuncia que se ha creado en dicha ciudad una Asociaciónde señoras, cuyos fines están expresados en los dos primeros articulos de las bases de su fundación: Articulo 1.o Con el fin esencial de preservar en todas las formas, moral y materialmente á á la infancia por acción social de la mujer, se constituye una Asociación, denominada "Club de Madres," que tendrá su asiento en la ciudad de Buenos Aires y se propondrá en particular: 1.o Propender á la mayor ilustración de las madres en el cuidado del niño en su primera edad, en la higiene del hogar, en el conoci¬ miento de los alimentos, etc., organizando re¬ uniones familiares. visitas á do nicilio, con¬ ferencias privadas ó públicas, etc. 2.o Promover la creación de salas-cunas. 3.o Promover la creación de plazas de juego y de Clubs de niños, análogos á los existen¬ tes en otros paises. 4.o Organizar colonias de vacaciones para niños débiles. 5.o Preservar al niño de los peligros del vicio en sus diversas formas, principalmente en la calle. 6.o Luchar en las formas á su alcance con¬ tro el analfabetismo. 7.o Propender á la ilustración general de los padres, con el fin de coadyuvar al mejor de¬ sempeño de su misión de tales, promoviendo lecturas y conferencias, fundando ó protegiendo bibliotecas populares, etc. Art. 2.o Para realizar sus propésitos, la Asociación constituirá un fondo social con el producto del derecho de entrada y de la cucta mensual de las socias, con las donaciones per¬ ticulares ó subsidios públicos, con el producto de fiestas, beneficios ó subscripciones que se realicen. Asociaciones como esta son las que se deten de imitar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2049,4181 3669,4181 3669,5090 2049,5090" />
+      <TextEquiv conf="0.9916">
+        <Unicode>defectos y virtudes, amoldarles á las buenas costumbres, pues que los niños son como la cera que es tan facil de amazarlos según la forma que queramos. Prohibirles las malas compañl s que hechan á perder las buenas costumbres y la educación que se les enseña, asi como tambien evitar el roce continuo de esos chiquillos que pululan por las calles. Desde pequeños enseñarles á regir el tiempo Termina en la página 311</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="437,5090 3696,5090 3696,5514 437,5514" />
+    </ImageRegion>
+  </Page>
+</PcGts>

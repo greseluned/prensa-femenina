@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:09:27</Created>
+    <LastChange>2026-12-23T21:09:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="987,442 1520,442 1520,491 987,491" />
+      <TextEquiv conf="0.9822">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2090,442 2132,442 2132,491 2090,491" />
+      <TextEquiv conf="0.9949">
+        <Unicode>7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="451,530 2035,530 2035,635 451,635" />
+      <TextEquiv conf="0.9878">
+        <Unicode>LOS POETAS ORIENTALES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="426,702 1140,702 1140,772 426,772" />
+      <TextEquiv conf="0.9887">
+        <Unicode>INSENSATO ANHELO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="426,772 1140,772 1140,1491 426,1491" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Hallarte sin cesar en mi camino, Sin poder poseerte, Tal ha sido el tormento, Que me impuso implacable mi destino. Y sufrir de esta suerte, Sin que exhalen mis labios un gemido. Desearte, y huir de tu regazo! Oh que estraña tortura! Ninguno acertaría Por qué al dolor, como a una fe, me abrazo Y oculto mi amargura Que es a la vez placer del alma mía Omar Kayan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="426,1491 1140,1491 1140,1614 426,1614" />
+      <TextEquiv conf="0.9770">
+        <Unicode>AL PARTIR....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="426,1614 1140,1614 1140,2894 426,2894" />
+      <TextEquiv conf="0.9987">
+        <Unicode>Al partir toda el alma me ha llevado. Tan grande y tan profundo es este amor! Tan hondo es el encanto que palpita En la dulce harmonía de su voz! Partió como las aves cuando vuelan Dejando el nido al despuntar la luz: Como una golondrina que sus alas, Va desplegando en el espacio azul Sus ojos entreabiertos escondían De su alma el purísimo rubor, Y en ellos asomaban ya las lágrimas Al recuerdo indeleble del amor, A veces sonreía: de sus dientes La blanca e impoluta nitidez, Los mostraba cual perlas orientales Sobre el tono moreno de su piel. De las perlas tenían la pureza, Y el tono de blancura sideral Y un instante pensé que era su boca Como el valle el fresco manantial Que lo embellece y en sus limpias aguas Puede calmar la devorante sed, Mientras copia su linfa como espejo El viajero que inclínase al beber. La noche ha terminado: la mañana Esplende ya con deslumbrante luz, Y el sol sobre el clarísimo horizonte</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1252,702 2169,702 2169,1228 1252,1228" />
+      <TextEquiv conf="0.9946">
+        <Unicode>Se eleva con su magnitud. Caab Ebnin Zoher Carmela Eulate Sanjurjo. Traducción directa del Arabe. La Revista literaria de Lima “El Mercurio Perua¬ no” en su número de septiembre del pasado año publicó una selección de los Poetas Orientales del próximo li¬ bro que editará la brillante escritora portorriqueña Carmela Eulate tan conocida ya en América por sus nu¬ merosas y bellísimas traducciones del inglés.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1252,1228 2169,1228 2169,1351 1252,1351" />
+      <TextEquiv conf="0.9895">
+        <Unicode>EL SAUZAL.—III</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1252,1351 2169,1351 2169,2070 1252,2070" />
+      <TextEquiv conf="0.9923">
+        <Unicode>. De Dante Rosetti — "Vosotros los que tristes recorréis esta selva, Con el pálido rostro fatigado, altanero, Sois almas que han perdido su amante compañero, Cuantas horas terribles! Cuando la noche vuelva Y a vuestros corazones la dicha no devuelva, La esperanza perdida en esfuerzo postrero, No dará a vuestros labios el licor verdadero, Antes que la mañana en su luz os envuelva! Sauzal incomprensible! tus tristes avenidas, Mojadas por las lágrimas en misterioso cauce De un sueño profundísimo nos brindan las torturas Y al contemplar el cuadro de vidas extinguidas Antes que errar opreso entre los altos sauces, Mas vale de la muerte la rígida negrura”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1252,2070 2169,2070 2169,2192 1252,2192" />
+      <TextEquiv conf="0.9868">
+        <Unicode>EL SAUZAL.—IV.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1252,2192 2169,2192 2169,2894 1252,2894" />
+      <TextEquiv conf="0.9966">
+        <Unicode>El Amor ya no canta: cual se tocan las rocas Al suave balance que imprímeles la brisa Sin que caigan sus pétalos y pronto los irisa, El purpúreo reflejo de luces ruborosas, Así el canto y su beso, como análogas cosas, Se extinguen en el acto y en la luz indecisa, Ya no vi de mi Amada la dulce faz “misa, Y el mismo Amor ignora mis ansias amorosas. No sabe nuestro encuentro. Me incliné y he bebido El agua en que su imagen brilló resplandeciente, Y bebí allí su alma en el agua profunda. El Amor me contempla y ha exhalado un gemido, En sus brazos me oprime con emoción creciente, Y nuestras dos cabezas nimbo de luz circunda Carmela Eulate Sanjurjo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:Seal;}">
+      <Coords points="1011,3150 1463,3150 1463,3220 1011,3220" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:06:49</Created>
+    <LastChange>2026-12-23T21:06:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P21.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="444,537 942,537 942,589 444,589" />
+      <TextEquiv conf="0.9742">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1944,544 2030,544 2030,603 1944,603" />
+      <TextEquiv conf="0.9963">
+        <Unicode>21</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1063,628 1398,628 1398,698 1063,698" />
+      <TextEquiv conf="0.9786">
+        <Unicode>PLUMAZOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="444,712 1230,712 1230,1950 444,1950" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Por fin, por fin derrotaron, en nuestra flaman¬ te Cámara el voto de la mujer. Las palomas para el nido; el león para el com¬ bate; y el Progreso, cual inútil chirimbolo, con¬ tra un estante. La parte del León, es claro, prevaleció en la Cámara, con lo que está claramente bien edmos¬ trado, cual dijo Henry, “Contribution without representation is tirany” por de contado. No hubiera hecho menos Turquía, y ¡cuán a tiempo! cuando Francia y Estados Unidos, acaba de reconocernos nuestros derechos. ¡Se lució Puerto Rico! Formamos parte de la nación más libre del mundo entero; donde es libre la americana, la santomeña, la filipina, la hawayana, la esquimal de Alaska, la india che¬ rokee, todas las razas. ¡Sólo la puertorriqueña, es la estantigua, cenizosa y esclava, la pobre¬ cita: borrón obscuro, entre tanto ser libre..... Entre Guerra y Bayonet, pusieron el inri a la mujer, y andando como el cangrejos, también Valdés. Pero eso sí, son nuestros feministas muy core¬ teros. Mucho de “angel bello, de hada primoro¬ sa y de sol divino; y de flor preciosa de los jar¬ dines del cielo, que, para consuelo de los morta¬ les, en nubes opalinas viniera luego.” Esa sífide, esa hurí de negro y blondo ca¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="444,2007 1230,2007 1230,2852 444,2852" />
+      <TextEquiv conf="0.9923">
+        <Unicode>zaro. Tanto tan distinguida señora, como las de¬ más que componen esta sociedad, son una ga¬ rantía de éxito. Nuestra felicitación. Los artículos científicos.—Leemos con verda¬ dera deletcación, los publicados en “El Mun¬ do”. Por el camino de la Ciencia, marchan los pueblos a la adultez. Obitos.—Ha dejado de existir en Humacao don José Lema, padre de la Sra. Orosia Lema de Fauza, presidenta del Comité Local de la Liga Femínea. En Isabela, don Nicandro García. Nuestro antiguo amigo el patriota don Pepe Nátér, de Vega Baja, ydon Casimiro Márquez, de Humacao. Enviamos a todos sus familiares nuestra con¬ dolencia. Periódicos.—Nos han visitado, de Puerto Rico, “Fraternidad”, revista espiritista dirigida por</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,723 2013,723 2013,1908 1240,1908" />
+      <TextEquiv conf="0.9930">
+        <Unicode>bello; Ojos de soles con resplandores, y pesta¬ ñas de terciopelo; boquita de piñón, dientes de perlas”, y otras y otras zarandajas bien maja¬ deras, conque a la mujer pretenden, esos seño¬ res, dejarlas tuertas; dicieno como la zorra de la conseja al Sr. Cuervo: ”Conténtate con li¬ sonjas, mientras yo, taimado, digiero el queso por eso naciste mujer y silfide, en la tierra clá¬ sica del buen cordero. En tanto, en tanto el trabajo del hombre va por los cielos, y el de la pobre obrera, hasta mí, a rasdelsuelo. Al fin, ahora, aprobado ha sido el bill del Salario mínimo, algo es algo; aunque debiera ser igual el salario de nuestra obrera, si el tiempo y la eficiencia iguales fueran. ¡Ah, pobre obrera! Tú, infeliz, no trabajas por la taberna, ni para intoxicarte con bebelatas Sólo te afanas para tus hijos, que tu esposo ha dejado sin pan ni abrigo. Felicitemos, pues, a la obrera, porque algo ha conseguido, del lobo un pelo. Al menos, estos le¬ gisladores han sido humanos, Dios los proteja, para que el próximo año todos aprendan a ser hombres progresistas a la moderna; e imiten a los pocos que ya son de este siglo, despojados completamente, de prejuicios caducos, de los tiempos idos, de las calendas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1240,1908 2013,1908 2013,1950 1240,1950" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Lotys.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1240,2007 2013,2007 2013,2806 1240,2806" />
+      <TextEquiv conf="0.9918">
+        <Unicode>el notable poeta Sr. Ramón Negrón Flores, y administrada por la Srta. Rosario Bellber. Lar¬ ga vida le deseamos. Del Perú, "La crítica” y "Mujer Pemuana”"; del Brazil, "Revista Femi¬ nina”"; de Méjico, "La Mujer Moderna”"; de Montevideo, "Acción Femenina”". El último nú¬ mero de "Pancho Ibero”", está bellamente pre¬ sentado. Cada día hace progresos la prensa puer torriqueña. Procedente de Juana Díaz.—Hemos tenido el gusto de saludar a doña Mercedes L. de Torres, presidenta de aquel Comité. Tipos y Caracteres.—Con una expresiva dedi¬ catoria hemos recibido este interesante libro del Maestro, del que nos ocuparemos en el número próximo. Nuestras más cordiales gracias por tan va¬ lioso obsequio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1240,2806 2013,2806 2013,2852 1240,2852" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Margarita del Prado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1039,3070 1445,3070 1445,3122 1039,3122" />
+    </ImageRegion>
+  </Page>
+</PcGts>

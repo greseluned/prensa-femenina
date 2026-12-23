@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="178,165 1240,165 1240,267 178,267" />
+      <TextEquiv conf="0.9834">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,165 2268,165 2268,267 1240,267" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="178,267 2268,267 2268,544 178,544" />
+      <TextEquiv conf="0.9967">
+        <Unicode>BOCETOS AL LAPIZ LA SANTURRONA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="178,544 1240,544 1240,1701 178,1701" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Para FÉMINA. La expresión evangélica de su sem¬ blante no siempre es señal de un alma bue¬ na; a veces es la máscara que encubre per¬ versos instintos. Tal la santurrona de mi boceto. So pretexto de obra de caridad o de prédica religiosa, penetra en todos los hoga¬ res: hurga en todas las conciencias, sondea todos los corazones. Conoce al dedillo el mecanismo domés¬ tico de las familias de su círculo; mecanis¬ mo cuyo resortes mas sensibles toca y pone en juego, cuando así conviene a los fines de su ministerio, aunque, al hacerlo, destroze un alma o anule una existencia. Su palabra, melosa y suave, es el aro¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="1240,544 2268,544 2268,1701 1240,1701" />
+      <TextEquiv conf="0.9959">
+        <Unicode>ma que emplea en su Cruzada contra el De¬ monio. Con ella separa a la esposa cristia¬ na del esposo hereje; arranca de los brazos maternales a la incauta doncella y la lleva, por senda de flores a la soledad del claus¬ tro: con ella desata nudos que se creyeron indisolubles; auna voluntades que se juzga¬ ron antagónicas; con ella edifica y derrum¬ ba; enloda y endiosea. Y todo.....jpor el amor de Dios! fanática, poseida de un odio irreconciliable contra la ciencia que ya todo lo explica, simplificando el misterio de la vi¬ da, y devolviendo a la Naturaleza, la gran generadora, el poder que le usurpara el fa¬ natismo del dogma. ISAREL A. VDA. PELLERANO. Octubre 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="178,1701 2268,1701 2268,1947 178,1947" />
+      <TextEquiv conf="0.9911">
+        <Unicode>ULTIMA RIMA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="178,1947 2268,1947 2268,3070 178,3070" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Yo he soñado en mis lúgubres noches, en mis noches tristes de penas y lágrimas, con un beso de amor imposible sin sed y sin fuego, sin fiebre y sin ansias. Yo no quiero el deleite que enerva, el deleite jadeante que abrasa, y me causan hastío infinito los labios sensuales que besan y manchan. Oh! mi amado! mi amado imposible! mi novio soñado de dulce mirada, cuando tú con tus labios me beses, bésame sin fuego, sin fiebre y sin ansias; Dame el beso soñado en mis noches, en mis noches tristes de penas y lágrimas, que me deje una estrella en los labios y un ténue perfume de nardo en el alma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="178,3070 2268,3070 2268,3140 178,3140" />
+      <TextEquiv conf="0.9467">
+        <Unicode>Cavo Hueso 1806 JUANA BORRERO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="178,3140 2268,3140 2268,3210 178,3210" />
+      <TextEquiv conf="0.9346">
+        <Unicode>Cayo Hueso, 1896.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

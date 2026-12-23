@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:36</Created>
+    <LastChange>2026-12-23T20:37:36</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,133 1240,133 1240,210 114,210" />
+      <TextEquiv conf="0.9567">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,133 2355,133 2355,210 1240,210" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="114,210 2355,210 2355,421 114,421" />
+      <TextEquiv conf="0.9794">
+        <Unicode>SEÑOR, LA PAZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="114,421 2355,421 2355,526 114,526" />
+      <TextEquiv conf="0.9912">
+        <Unicode>CONCLUSIÓN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="114,526 1240,526 1240,2350 114,2350" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Las naciones, en su fracaso de encontrar un acercamiento entre ellas, persisten en su afán de enturbiar el agua en esa paz fin¬ gida que nos trajo el Tratado de Versalles. Y mientras juegan a "pompas de jabón”, la aurora de la guerra despunta ya en oriente. Inglaterra no ha podido ni podrá extermi¬ nar los focos de revolución que la amena¬ zan en sus colonias. Las revoluciones, cuan¬ do engendran el verdadero sentir de los pueblos, pueden sí temporalmente domi¬ narse; pero jamás extinguirse. Son como las aguas del arrolluelo que al encontrar el di¬ que que interrumpe su curso, se hunden en la tierra para aparecer luego a plena su¬ perficie cuando el suelo le es propicio. Ru¬ sia nos dá el mejor de los ejemplos. En A¬ mérica, donde las instituciones de paz y de¬ mocracia suplantan a los rencores secula¬ res de la caduca Europa, las repúblicas la¬ tinas miran de reojo y con razón al Aguila del Norte que amenaza aprisionar y extran¬ gular en sus garras a aquellos pueblos que de rodillas no la adoren como a una divini¬ dad. Los rayos del Sol Naciente dejan sen¬ tir yasu calor en el mundo entero. Rusia, no obstante el hambre intenso y vicisitudes tancruentas q. poblan de desolación su sue¬ lo, sigue sangrando en lucha fraticida. Tur¬ quía, amenaza dar vida a las olvidadas pero terribles guerras moriscas. Mientras todos creíamos que Lepanto fué la fosa del poder M</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,526 2355,526 2355,2350 1240,2350" />
+      <TextEquiv conf="0.9873">
+        <Unicode>querrero de los Mahometanos, los naciona¬ stas turcos tienen hoy en tensión a los ervios de todo el orbe. Grecia, la nación tina con un gobieno Tudesco, prende la oguera que puede arrastrar a los pueblos una conflagración mundial. El Cristia¬ ismo, ese que fingimos pero no sentimos, e apresta a quebrar los brazos de su cruz edentora, convirtiendo ésta en lanza ven¬ adora. Y seguirá la guerra su curso de estrucción y muerte.... ¡Qué horror! Humanidad, ciega huma¬ idad, dejad paso al poeta. “Cuántos padres quedarán sin hijos! Cuántos hijos quedarán sin padre!.. Cuánto dolor, y pestilencia y luto! Cuánta mutilación, cuántos cadáveres! Cuánto hogar destruído..? Cuánta dicha tronchada, cuántos ayes! Cuántas madres tornaránse locas! Cuántos niños morirán de hambre..” Ante tal perspectiva, ante tal cuadro esgarrador, caigo de hinojos, miro al cielo exclamo “SEÑOR, LA PAZ”. El Marqués de ALEMTYT. Facorís, Octubre de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="114,2350 2355,2350 2355,2561 114,2561" />
+      <TextEquiv conf="0.9673">
+        <Unicode>Los Separados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="114,2561 1240,2561 1240,3157 114,3157" />
+      <TextEquiv conf="0.9740">
+        <Unicode>¡No escribas! Estoy triste i quisiera extinguirme; ¡N Los estíos sin tí son como amor sin fuego. H Ya he cerrado los brazos que no te han de abrazar; Es Llamarás a una tumba si llamas a mi pecho. A ¡No escribas!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1240,2561 2355,2561 2355,3157 1240,3157" />
+      <TextEquiv conf="0.9674">
+        <Unicode>No escribas!Tengo miedo. Measusta mi memoria: la guardado tu voz, que dulce, me llamaba. La letra querida como un retrato vivo; quien no ha de beberla áporqué mostrarle agra? ¡No escribas!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

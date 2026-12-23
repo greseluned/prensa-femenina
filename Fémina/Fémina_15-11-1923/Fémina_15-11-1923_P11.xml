@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,168 1227,168 1227,253 154,253" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1227,168 2268,168 2268,253 1227,253" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,253 1227,253 1227,526 154,526" />
+      <TextEquiv conf="0.8444">
+        <Unicode>Por el Mu</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="154,526 1227,526 1227,3262 154,3262" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Interesante cange——Nos ha visitado en calidad de cange la interesante revista titulada ALMA FE¬ MENINA, que se publica en Lisboa (Portugal), bajo la dirección de la Doctora Adelaida Cabete. Dicha revista se publica en el idioma portu¬ gués. i es órgano del Consejo Nacional de Muje¬ res Portuguesas. El número que nos ha visitado trae en la por¬ tada el retrato de Ma. Eugéne Simón, notable feminista francesa. Fémina se complace en establecer con ALMA FEMENINA, relaciones de reciprocidad. Grato obsequio.—Hemos sido obsequiadas por el Iltmo. Monseñor Luis A. de Mena con un bien presentado folleto, contentivo de los actos religio sos que se celebraron con motivo de su consa¬ gración. Es un bonito e interesante recuerdo que sa¬ bremos conservar i estimar en lo que vale. Se lo agradecemos. Mejorado.—Hemos visto con placer, que el amigo i admirador de Fémina, Sr. Julio Marchena, va mejorando de los quebrantos de salud que le a¬ quejaban. Deseamos que su mejoría se acentúe, hasta conseguir un cabal restablecimiento. Nuestra portada.—Exorna nuestra portada, como rosa que ostenta su corola a la blanca luz de la luna en suave noche de plata, la bella Sta. Rosa Colombina Mansfield, flor de gracia del vergel capitaleno. Saludo i despedida.—Hemos tenido el gusto de salu¬ dar a los reciencasados amigos nuestros Sres. Plinio B Pina i Ercilia Seijas, distinguidos ele¬ mentos de la sociedad de San Cristóbal, i quie¬ nes estuvieron dos dias de paseo por esta ciu¬ dad. Les despedimos cordialmente. Nuevo folleto.—Acusamos recibo al Licenciado Máximo Cuiscou de su interesante folleto intitu¬ lado �Reflexiones acerca de la pena de muerte y de su aplicación en Santo Domingo�. Damos las gracias por el envío. José Guzman Benitez.—En San Juan de Puerto Rico acaba de bajar a la tumba el correcto caballero Ledo. José Guzman Benítez. Fué el Sr. José Guzmán Benítez un hombre bueno i un modelo de ciudadanos. En su biografía se cuentan interesantes ras¬ gos que lo ponen de relieve como uno de esos patriotas íntegros, de los pocos que se encuen¬ tran en la época actual.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,253 2268,253 2268,3262 1227,3262" />
+      <TextEquiv conf="0.9930">
+        <Unicode>nde Facial Hermoso gesto.—En Puerto Plata los Dres. de la Ca¬ bada i Mella, Don Juan Curiel Síndico, i Don Arcadio Pichardo, Oficial de Sanidad, están practicando una labor que merece el aplauso general. En comisión, estos elementos han visitado los ingenios i el comercio de Puerto Plata, con el noble propósito de habilitar el hospital "Ri¬ cardo Limardo" i ponerlo en condiciones de casa de salud, para poder ofrecer a los pobres nece¬ sitados, abrigo i tranquilidad. Sus actuaciones no han quedado en el vacío, pues el pueblo de Puerto Plata ha sabido corres¬ ponder i cooperar al noble esfuerzo. Repetimos con nuestro estimado celega "La Democracia”: "Así se hace patria, con el oído puesto sobre el corazón de los demás, escuchan¬ do los clamores del pueblo, anotando las necesi¬ dades de la comunidad, resolviendo problemas de interés general”. Fémina aplaude i felicita a los iniciadores de tan hermoso gesto. Labor Benéfica de la Mujer.—El día 4 de este mes tuvo efecto en el recinto del Asilo San José de la citu¬ dad de Puerto Plata, un hermoso acto de inves¬ tidura. La escuela "Higiene del Hogar y Cuido de los Enfermos” otorgó diplomas a un grupo de sus discípulos. Estos diplomas les capacitan para desempenar la noble tarea de cuidar la salud de los seres queridos y prodigarles sus consejos higiénicos, evitando así fatales consecuencias de crueles enfermedades. En este acto solemne, la Direc¬ tora de la escuela y la Srta. Isabel de la Cruz pronunciaron elocuentes discursos alusivos a esa labor altruista. Felicitamos a la digna Directora y a las entu¬ siastas discípulas de este plantel, deseándoles éxito en la noble misión que se han impuesto. Loción "Mosquito”—El que desee librarse del azote pertinaz de los mosquitos, debe usar la loción "Mosquito”. Aplicada a la cara y a las manos, da un resultado asombroso, pues los ahuyenta como por encanto. De venta en la Farmacia “Normal” del Lcdo. Pedro E. Pérez. Obsequio a nuestros anunciantes.—Tenemos el placer de poner a la disposición de nuestros estimados anunciantes las páginas de nuestra revista, para cualquier anuncio que en ocasión de Pascuas deseen publicar. Esperamos el texto por correo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

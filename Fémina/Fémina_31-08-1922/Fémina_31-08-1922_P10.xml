@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="196,91 496,91 496,165 196,165" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="196,165 1240,165 1240,316 196,316" />
+      <TextEquiv conf="0.9939">
+        <Unicode>ESTAFETA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="196,316 1240,316 1240,2322 196,2322" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Señorita Petronila Anjélica Gómez, Estimable Señorita: Violando los sagrados preceptos de la lustradísima publicación que usted tau dignamente dirije—porque su índole, como el movimiento de ideas en que ella se mue¬ ve con respecto a la mujer, merece mi si¬ lencioso aplauso que quizás no tarde, deje por públicamente su eco—me permito ad¬ juntarle unas mal hilvanadas frases que si merecen acojida,—no sin antes sus valiosos reparos—con gusto los veré publicados en la próxima edición. S. S. S. Augusto Emilio. Señor Augusto Emilio. Señor: Aunque encontramos su trabajo de verdadero mérito y agradecemos since¬ ramente las frases galantes que en él nos dirije, lamentamos siguificarle que las con¬ diciones establecidas en nuestra revista nos impiden publicarlo sin su firma autó¬ grafa. “Fémina” no tendrá inconveniente en hacerlo, después de llenado este requisito. Attmente., P. A. G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="196,2322 1240,2322 1240,3227 196,3227" />
+      <TextEquiv conf="0.9951">
+        <Unicode>a quienes estimamos muy de veras. Hacia el Cielo. En los Llanos, ha volado a la mansión de los querubes, la tierna María, hija a¬ mantisima y último vástago de los esposos Geogilio Mella, Juez Alcalde de esa Co¬ mún y Doña Linda Ch. de Mella, aprecia¬ dos amigos nuestros a quienes acompaña¬ mos en su justo dolor. Dignidades Eclesiásticas. Tenemos el gusto de detallar en orden de colocación los nombres de las Dignida¬ des Eclesiásticas que vinieron a Santo Do¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,91 2397,91 2397,2322 1240,2322" />
+      <TextEquiv conf="0.9296">
+        <Unicode>EL NUMERO 70.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,2322 2397,2322 2397,3227 1240,3227" />
+      <TextEquiv conf="0.9935">
+        <Unicode>mingo a darle realce a la magna fiesta de la Coronación de Nuestra Señora de Alta¬ gracia: En el centro, sentado, aparece el Exemo. y Revdmo. Dr. Sebastián Leites de Vasconcellos, primera figura de la Delega¬ ción Apostólica. A todos presentamos nuestros elogios y respetos. Honor merecido. Por su bella edición, dedicada especial¬ mente a la festividad de la Coronación, felicitamos a nuestro distinguido colega “Cuna de América”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

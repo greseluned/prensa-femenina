@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:13</Created>
+    <LastChange>2026-12-23T20:22:13</LastChange>
+  </Metadata>
+  <Page imageFilename="0074_1910_apr_15_page4.jpg" imageWidth="3969" imageHeight="5980">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="389,383 591,383 591,532 389,532" />
+      <TextEquiv conf="0.9974">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="591,383 3723,383 3723,532 591,532" />
+      <TextEquiv conf="0.9879">
+        <Unicode>FILIPINSA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="389,586 2016,586 2016,4485 389,4485" />
+      <TextEquiv conf="0.9921">
+        <Unicode>sobrino mío, que ya escribe hasta versos en inglés para su novia, y me ha dicho que eso significa que dondequiera se yerga una voluntad robusta, hay un camino hecho, abierto á las más largas jornadas y á las empresas más dificiles. La primera ley, pues, es querer. Querer que nuestras cabecitas no giren atontadas y locas como una grímpola, sin actitudes ciertas y defi¬ nidas; querer que lo necesorío y superficial no llegue á absorber nuestra atención y robar todo nuestro tiempo; querer, en una palabra, afirmar nuestro carácter y nuestra personalidad en ocupa¬ ciones serías y en trabajos provochosos para el individuo y para la sociedad. Esto vale tanto como decir, mi adorable chi¬ quilla, que tus pensamientos no deben tener la inconsistencia y la levedad del humo, la fuga¬ cidad del aire ni el vacio de las irisadas, pero deleznables pompas de jabón. Dules alguna raiz para que se agarren á la vida; proporciónales un tronco para que se eleven sobre la vulgari¬ dad ambiente, y adornales de hojas, flores y frutos para que tu prójimo pueda hallar en ellos un poco de sombra, un poco de delectación y un poco de alimento. Nada hay tan dulce y consolador como saber que nuestro yo se efunde y dilata en el corazón de los otros, en el alma de la humanidad, y no hay—tú lo sabrás después cuando como yo peines canas—titulo más alto y ennoblecedor que la conciencia del bien que se ha hecho, del arroz que se ha dado al infeliz que llama á nuestras puertas y del beso con que hemos disipado las trístezas de quien no encuen¬ tra una limosna de amor sobre la tierra. No te olvides de esto, mi bien amada Pepita, y si alguna amiga ó compañera intenta desviarte de la ruta que mís dedos caducos te senalan, re¬ cógete en tus soledades interiores y medita por breves instantes en la inutilidad de los seres que ignoran la ciencia del pensar alto y del sentir hondo, y ya verás cómo en la bondad mi¬ lagrosa de esta reflexión encontrarás la mejor arma para defenderte contra quien trata de alu¬ cinar tu cabeza y tus sentidos hablandote quizas de trapos y cintas, de moños y perfumes de moda, de chismografias y demás números del repertorio frivolo, ligero e insubstancial. Déjate de esas pequeñeces y ñoñerías, mi queridisima niña. La vida es tan cruel y tan dura, que no se debe perder el tiempo en amar y cul¬ tivar la bagatela. Busca la médula y cultiva la esencia de las cosas. Así desea que vivas quien como yo, te quiere con toda su alma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="389,4485 2016,4485 2016,4634 389,4634" />
+      <TextEquiv conf="0.9928">
+        <Unicode>FLORINDA LIGAYA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="389,4634 2016,4634 2016,5053 389,5053" />
+      <TextEquiv conf="0.9838">
+        <Unicode>Hiérvase "trece eucharadas" de agua y mezclad á ella una eucharada de HARINA LACTEADA NESTLE, sin necesidad de poner leche, es suficiente para una comida de un niño de 6 meses de edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2064,586 3723,586 3723,4634 2064,4634" />
+      <TextEquiv conf="0.9916">
+        <Unicode>La mujer en sociedad a flow of soul. El arte de recibir no florece con gran lozanía en nuestros tiempos. Sea por la rapidez con que vivímos, la fiebre inquieta de nuestro medio so¬ cial, la multitud de atenciones ó de diversiones que nos reclaman, el caso es que observaguos con trísteza la ausencia de esos salones elegantes pre sididos por una mujer llena de gracia y de ta¬ lento, cuya presencia magnética atraía hacia ella todas las voluntades, y alredor de la cual giraba la egente de calidad de toda una época. Lo primero que se necesita, despues de una cuantiosa fortuna, es una bondad grande y pro¬ funda para abrir su corazon, echar á un lado la envidia y la vanidad, buscar el talento de los demás y hacerlo valer, tener una palabra amable para todos, oír las cuitas y consolar las penas, interesarse en los trabajos ajenos, apoyar los pro¬ yectos, alentar las ambiciones. Conviene, además, tener talento; pero para una mujer vale poco si no sabe subordinarlo al de los otros y á fuerza de dulzura y de genero¬ sidad hacérselo perdonar El imán personal está fuertemente cargado con altruismo. Después de atraer la gente, hay que divertirla. Y he aqui la diferencia principal entre un salón intelectual y un mero salón de sociedad. Los huéspedes no se conforman con bailar lucir elegantes trajes y libar sorbetes: es preciso ofrecerles pasatiempos más altos, pasto para el es¬ piritu, ea feast of reason and a flow of soul No es dificil: ellos mismos suministran los elementos necesarios, si la dueña de la casa tiene el tacto necesario; si ha sabido escoger debidamente su grupo de amigos y lanzarlos en el buen camino. Una de las mujeres que, en nuestros tiem¬ pos ha sabido formar un núcleo distinguidisimo y reunir en torno suyo lo más granado del París contemporáneo, ha sido la Condesa Diane de Beausacq, señora cuya alcurnia no era inferior á su clarisimo talento ni á su gran corazón. Hasta su muerte, hace diez años, su casa fué un ren¬ dez vous d'élite. La lista de las personas que la frecuentaban era el catálogo de cuanto valía en el mundo de las letras, del arte, de la política y de la nobleza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="2064,4634 3723,4634 3723,5053 2064,5053" />
+      <TextEquiv conf="0.9771">
+        <Unicode>MADRE, quereés criar á vuestros hijos sanos y robustos para que en el dia de manana sean dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de La FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="389,5053 3723,5053 3723,5412 389,5412" />
+      <TextEquiv conf="0.9939">
+        <Unicode>Imperial Livery Stable</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="389,5412 3723,5412 3723,5651 389,5651" />
+      <TextEquiv conf="0.9859">
+        <Unicode>Los mejores vehiculos que hay en el Extremo Oriente. Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

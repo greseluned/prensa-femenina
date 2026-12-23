@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:13:35</Created>
+    <LastChange>2026-12-23T20:13:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0025_image00330.jpg" imageWidth="1850" imageHeight="2739">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="327,145 385,145 385,186 327,186" />
+      <TextEquiv conf="0.9897">
+        <Unicode>32</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="884,145 1117,145 1117,186 884,186" />
+      <TextEquiv conf="0.9668">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="253,225 988,225 988,279 253,279" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Ang Bayan at ang Babae</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="253,279 988,279 988,1887 253,1887" />
+      <TextEquiv conf="0.9890">
+        <Unicode>namiog: "samantala y nagbubuhay mayaman, na ang tunay na ibig naming sabihi y "nagbu- buhay-tamad at nag aaksaya ng walang hina- yang; marapat naming ipaunawang marami dili bihira ang babaeng mayayamang masipag pa sa pamamahay at sa paghahanap buhay kay sa mahihirap, at maimpok pa kay sa mahi- hirap. Mayaman ó dukha, marunong ó mangmang, mahal ó timawa ang tao, ang lalaki t babae bagá, ay dapat, kinakailangang mahigpit na lumayo sa katamaran, manatili sa paggawa at matutong mag impok. Batis ng kasamaan, ng mga kahalay-halay na asal, ng pagkalugso ng puri, ng pagkabulid sa kapahamakan ang pagka walang gawa; hantugan ang taong walang gawa ng mga kasamasamaang pag iisip, ng mga ka- rumaldumal na panimdim. Samantalang ang taong nagpapakawili sa pag-gawa ay kumikinang ang isip, nadadali- say ang puso, pumapayapa ang kalooban, nì lalayo sa mga ligalig at ang kalolwa y lumi- likmo sa trono ng galak at katiwasayan; pa- libhasa y ang pag-gawa ang siyang masangha- yang hamog na sumasariwa sa pusong nilalanta ng mainit na silakbo; lúnas na mahalagang bumabahaw ng maaantak na surat na bigay ng marayang mundo; kutang matibay na pinangu- ngublihan ng may b yaning dibdib sa pakiki- hamok sa naghabangis na kaaway ng ating kaguinhawahan, ng ating dangal at kapurihan. Ang pag-gawa ay mahalagang handog sa May kapal at panalanging kamahalmahalang napa- iilanlang bangang sa paanan ng trono ng Ma- kapangyarihan sa lahat. Mga batang babaeng aming irog, mga dala- gang pinakaguiguiliw, mga kababaeng pinagpipi- tagan, mahal ó timawa, dukha ó mayaman, pantás ó hangal, pakaibigui ninyo ang "tra- bajo, howag kayong manghihinawa sumandali man sa pag-gawa, sa pangangasiwa sa bahay, sa paggauap na masikap sa inyong mga ka- tungkulang pagkaanak, pagka ina, pagka asawa, pagka kapatid, pagka mamamayan, at sa ganito lamang masusunduan ninyo ang ligayang kailan may di ganap sa ibabaw ng lupa, ang ginhawa t karangalan, ang pagkaligtas sa mga sakunang sa lahat ng sandali ay nagbabala sa atin.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="253,1887 988,1887 988,2095 253,2095" />
+      <TextEquiv conf="0.9902">
+        <Unicode>CRISPULO LAYOG DENTISTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="253,2095 988,2095 988,2205 253,2205" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Plaza Miranda, No. 11 Qniapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="253,2205 988,2205 988,2432 253,2432" />
+      <TextEquiv conf="0.9798">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y obustos para que en el día de mafiana sean dignos poyos de la Pátria querida? Alimentadlos con los camados biscochos de LA FORTUNA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1006,225 1746,225 1746,279 1006,279" />
+      <TextEquiv conf="0.9935">
+        <Unicode>ANG KAHALAGAHAN NG PAHAYAGAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1006,279 1746,279 1746,2432 1006,2432" />
+      <TextEquiv conf="0.9897">
+        <Unicode>kabuluhan, nñ mña pagsuob nñ incienso sa mña diosdiosan... ¡Oh, kahapishapis, kasákitsakit! ¡Isang ha¬ nap-buhay!... ¡isang kalakal!... ¿May yuma¬ man na bagá sa paglalathala nñ páhayagan? ¡Wala sino man, walang wala! Bawa t naglat¬ hala nñ páhayaga y pawang pagkalugui at ligalig ang kinahihinatnan. Gayon ma y hindi rin nawa¬ walan nñ mangñisángisang gumugugol nñ pag¬ iisip, nñ pagod at nñ salapi sa bagay na ta¬ lastás nñ pawang kahirapan ang kásasadlacan. At masdan ninyo, hindi lamang ang namumu¬ hunan kundi ang nanñgagtitiyagang sumusulat sa páhayaga y pawang nananatili sa hirap, sa ka¬ rukhaan. Wala isá man lamang dito sa ating mánunulat sa pahayagang nakatighaw sa pa¬ mumuhay; bagay na hindi dapat ipagtaká, sa pagka t siyang dapat mangyari; hindi ang iniisip nñ mña mánunulat ay ang sariling iguiguinhawa at ikagagaling, kung di ang ikagagaling at iguiguinhawa nñ kalahatan. Ibang ibá ang nangyayari sa mña ibang na¬ ción. Sa Europa at sa America y ibinibigay nñ bayan ang ganap at tapat na pagmamahal sa mña páhayagan at sa mña sumusulat sa páhayagan; kaya t sa mña lupaing ya y nakapagtatayo nñ mña “ palacio at yumayaman ang may páhayagan at gumagaling ang pamumuhay nñ mña mánu¬ nulat; at gayon ang nangyayari, palibhasa y lubos nilang talastas na ang mña páhayaga y siyang lalong masipag at malakas na tagapag¬ saboz nñ malulusoz na binhi nñ magagandang aral, tagapaglaganap na di napapagal nñ sari¬ saring dunong at nñ mña kasaysayang nagpa¬ paunawa nñ bago t bagong natutuklasan nñ mña pantás na kaisipan; ang pahayaga y baya¬ ning tagapagtangol nñ katwiran at kalayaan nñ mña bayan, pakakak na matunog na nagsa¬ sabog sa sandaigdigan nñ mña adhika at dam¬ damin nñ mña bayan, taga kutya sa mña taksil at malulupit na budhi, tagapagpailanglang nñ katotohanan at tagapamahagui nñ karapatdapat na ganting pala sa may dalisay at wagas na kalooban. Sa mña panahong itoy isang lakas at isang kapangyarihang walang kahulilip ang páhayagan sa ikagagaling nñ bayan. Sa hikayat nñ mithing ang buatong na pa¬ hayagan nñ mña babaeng filipina y manatili at mabuhay nñ boong kasaganaan, bawa t kakilala kong kababae dito sa Malolos ay aking pioaki¬ kiusapan, binabasa ko sa kanila ang latha¬ lang náhayag sa “Muliñ Pagsilag tungkol sa pahayagang FILIPINAS; datapwa t iilan lamang ang aking naakit. ¿Anóng kahulugan nito? Hindi masasabing dahil sa kasalatan, abót nñ kaya nñ sino man ang halagang anim na peseta sa tatlong bwan. Ang nangyayari y ma¬ raming totoo, halos di mabilang ang mña taong ang boong akala y busóg lamang ang (Na sa kabila ang katapusán.) Ang HARINA LACTEADA NERTLE ay bi¬ nubuo nñ dalisay na gatas, trigo at asukal. Ná¬ bibili sa lahat nñ botica.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

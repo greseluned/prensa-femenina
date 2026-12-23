@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:50</Created>
+    <LastChange>2026-12-23T21:04:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="409,512 915,512 915,565 409,565" />
+      <TextEquiv conf="0.9916">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1963,519 2028,519 2028,575 1963,575" />
+      <TextEquiv conf="0.9991">
+        <Unicode>17</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="409,610 1207,610 1207,1017 409,1017" />
+      <TextEquiv conf="0.9945">
+        <Unicode>manages to cherish a quaint belief in a Socialist as something horned and hoofed, for both of them and for all between—Babushka stands for something in which they can believe. Every day of her stay in the United States has witnessed a demonstration akin to that one. (To be continued) (Courtesy of “Outlook” and Foreing Press Service.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="409,1017 1207,1017 1207,1123 409,1123" />
+      <TextEquiv conf="0.9901">
+        <Unicode>BRILLANTE TRABAJO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="409,1123 1207,1123 1207,1210 409,1210" />
+      <TextEquiv conf="0.9372">
+        <Unicode>De la alumna de la High School de Ponce, Srta. Carlota. Mánder.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="409,1210 1207,1210 1207,2926 409,2926" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Carlota Mendez. Premiado con medalla de oro en el Certamen Escolar. Ladies and gentlemen: We have been for such a long time defending the liberties of the nations, that we have had no time to see, that even in countries where liberty is the standard, a mute, silent denial of the rights of half of humanity is supported. From time inmemorial, centuries and centu¬ ries ago, woman was not recognized in the pu¬ blic world. She was man's to obey, to act as his, work for rim, rais this vegetables and build his house. Time passed, and changing his manner of living, man no longer needed his wife as a la¬ borer. He had now slaver who could work for him: sho she became a luxury. Life was one long, monotonous succession of slow years in her beatiful, but tedions prison. Far from the world, she knew nothing of life but the false, untrue light of fashionable society. Centuries succeeded each other. New nations came into life; liberty spread its light far and near and men everywhere protected their rights. Then, to the call of freedom, woman awoke, to claim her fair share of liberty and work. Man denud her the rights he coveted for himself But it was of no use; woman rad started to defend herself, and, determined and untiring, she went forward Society condemned her bold¬ ness; universities were closd to her. Yet she was decided “to find a way or make one.” It was them, in 1849, that Elizabeth Blackmell revolutionized the American colleges with the request to be admitted as a student of medi¬ cine. She was the type of woman needed, and rers was the power that broke open the bolts</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1230,610 2030,610 2030,2926 1230,2926" />
+      <TextEquiv conf="0.9985">
+        <Unicode>of the iron gates closed against women. Time and again, her request was answered with a refusal; moreoften it was even left unanswered. But she did not give up, and finally a small college in the state of New York acknowledged her appeal. She was graduated at the head of her class and thus the world received the first woman-doctor. In spite of public opinion, many followed her example; college after college, university after university opened their doors, and woman was now in education on the same levelel with man. Not only doctors, but lawyers, dentist, nurses, business women began to pour forth into the world to compete with men and help them pre¬ pare the future society. At the dawn of the twentieth century the feminist movement was in full progress. At the present time, woman has penetrated every field of action. All doors are open, and she suc¬ ceeds everywhere. Art has produced Sarah Bern hart; literature has furnshed novelists and poets and science has progressed considerably under the gentle, but firm impulse of the strong wo¬ man of the twentieth century. Public officers are open to her, and where she has been given the right to vote, to make those same laws she has to obey, the improve¬ ment has been so great, that it is impossible to overlook it. Public health is in a righ percent better; children stronger, schools more modern hospitals and prisions better cared for, all with less expense, because women know and are more interester in the needs of tre young, the poor and the infirm. Education has given its friut, and, while in the war just past men fought for liberty, wimen forgetting pleasure, forgetting all for loyalty and love, look their places offices and factories at home. They worked as they never had be¬ fore, doing what was thought beyond their phy¬ sical and mental powers, keeping up the work men had been forced to abandon, and yet snat¬ ching a bit of time to work for the Red Cross, plant a garden and save an extra cent for the men at the front. Not only did she work at home, but her serv¬ ices extended to the battle front she was the counterbalance of Germany. The Kaiser tried to make war blody and dreaful; women, on the other hand, wirked to lighten the struggle. go.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1036,3115 1458,3115 1458,3171 1036,3171" />
+    </ImageRegion>
+  </Page>
+</PcGts>

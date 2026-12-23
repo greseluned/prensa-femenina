@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:11</Created>
+    <LastChange>2026-12-23T20:24:11</LastChange>
+  </Metadata>
+  <Page imageFilename="0083_1910_feb_8_page6.jpg" imageWidth="4036" imageHeight="5965">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="581,376 714,376 714,453 581,453" />
+      <TextEquiv conf="0.9927">
+        <Unicode>332</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1800,340 2301,340 2301,424 1800,424" />
+      <TextEquiv conf="0.9434">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="412,525 2018,525 2018,925 412,925" />
+      <TextEquiv conf="0.9966">
+        <Unicode>NOTICIAS VARIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="412,925 2018,925 2018,5023 412,5023" />
+      <TextEquiv conf="0.9924">
+        <Unicode>—El conocido revolucionario Sr. Sixto López ha reiterado su petición hecha al ex gobernador Smith de que se le permitiera venir á las islas sin cumplir con los requisitos de costumbre para pasar un mes de vacacicnes en Los Baños, Mr. Forbes no tiene inconveniente en acceder a su petición toda vez que á la misma había acce¬ dido ya Mr. Smith, pero considera que se le debe exigir una fianza de F500 y el juramento de rubrica. —Una señora llamada Wenceslawa Damian de unos cincuenta años de edad residente del Barrio de Mangajan, se ha suicidado tomando una respetable dosis de permanganato potásico mientras su marido, que es presidente de Capiz, se hallaha ausente haciendo algunas visitas. Según el muchacho de la casa, la infeliz adoptó todas las precauciones necesarias para consumar su crimen. Primero, salió á la cocina con la bo¬ tella que contenía el veneno. Alli apuró este y una vez hecho esto entró en su cuarto ten¬ diéndose en su propia cama. Pocos minutos después comenzó á gritar pero todos los esfuer¬ zos que se hicieron para salvarla resultaron inútiles. Su marido llegó cuando ya agonizaha —Hace pocos días fué asesinado en el camino de Benguet el individuo Marcelino Agunia, de 42 años de edad, natural de Pangasinan. El asesino no ha sido preso y el móvil del cri¬ men créese que habrá sido el robo. —E! jefe de los agentes en Manila de la Ofi¬ cina de Rentas internas, Mr. C. J. Fyffe, ha presentado la dimisión de su cargo con efec¬ tividad el 1.o de Febrero próximo. —El Comisionado Sumulong ha obtenido del Secretario de Guerra una licencia de seis meses á fartir del 1.o de Marzo venidero con el fir de reponerse de su solud algún tanto quebran¬ tada. —El “Sheriff” de Manila vendió en pública subasta el tútulo y la imprenta de “El Re nacimiento” pera ejecutar la sentencia recaido por el comísiunado Mr. Dean C. Worcerte Secretario del Interior. El derecho al tútulo y publicación de “Renacimiento” y “Muling Pagsilañ se lo qued el comisionado Worcerter por mil pesos, contr seiscientos á que pujaron sus antiguos dueños. Los muebles y libros no hipotecados se ven dieron en cuetrocientos cuarenta y dos peso á vurias personas. La maquinaria y los tipos se vendieron e un peso á Schmidt y Zeigler que las tenía hipotecados en veintidos mil pesos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2058,477 3713,477 3713,626 2058,626" />
+      <TextEquiv conf="0.9940">
+        <Unicode>La Mujer y las Flores</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2058,626 3713,626 3713,3698 2058,3698" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Conclusión de la página 329 llamado "Paraiso Terrenal" que cuenta la His¬ toria Sagrada. — Ahora se me ocurre preguntar, ¿porqué los escritores siempre que hublan de las mujeres, las comparan con las flores? ¿es que ciertamente existe alguna semejanza entre ellas? ¿ó es por la innata afición que éstas tienen á las flores? Las flores según la frase de un moderno y elegante escritor, son las estrellas del suelo; y sin duda Dios creó éstas estrellas para que las mujeres hallen en ellas la alegría en sus horas de expansión. La mujer, cuando niña halla su dicha y su placer en corretear por una pradera ó por un jardin para cojer las flores; cuando jovencita, estudiosa, en las flores halla su descanso y recreo, porque ellas son el rocio que vivifica y refresca su cansado cerebro. La joven madre, despues de sus quehaceres domésticos, dedica algunas horas al cultivo de las plantas que más le agradan para solaz y entretenimiento de ella y de sus tiernos y amantes niños. El jardin es una pequeña escuela donde la mujer puede aprender con sus observaciones, algunas virtudes. Los rosales, lirios, azucenas simbo¬ lizan la pureza, la sencillez y la modestia de la mujer, su exquisita fragancia es el ambiente perfumado que se aspira al lado de una mujer virtuosa. Las alejandrias, condesas y otras rosas y su delicioso aroma simbolizan la risa, la juventud, la hermosura y el amor de la mujer; sus espinas, son los sinsabores con que tropieza la mujer algunas veces, durante su existencia. En fin, sería necesario escribir una larga serie de artículos para enumerar las flores y lo que cada una de ellas simboliza y la ense¬ ñanza que encierra. Narriman Parcos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="2058,3698 3713,3698 3713,3788 2058,3788" />
+      <TextEquiv conf="0.8276">
+        <Unicode>NATIVIDAD Y AREOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2058,3788 3713,3788 3713,5023 2058,5023" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Pototan, 5 Febrero, 1910. La subasta produjo, pues, mil cuatrocientos euarenta y tres pesos. Para cubrir el resto de la suma hasta los sesenta mil pesos de la sen¬ tenuia y las costas han sido embargados los bienes particulares de los Sres. Martin Ocampo, Teodoro M. Kalaw, Lope K. Santos, Rafael Palma, Arcadio Arellano, Angel José, Galo, Lichauco, Felipe Barretto y Gregorio M. Can¬ sipit, á quienes se ha declarado judicialmente responsables solidaria y mancomunadamente de dicho libelo. “El Renacimiento” ha pasado, pues, á sex propiedad de Mr. Dean C. Worcerter y no po¬ drá reaparecer sino con otro título.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="533,5023 3681,5023 3681,5440 533,5440" />
+      <TextEquiv conf="0.9896">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

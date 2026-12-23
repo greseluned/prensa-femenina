@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:13:35</Created>
+    <LastChange>2026-12-23T20:13:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0018_image00323.jpg" imageWidth="1795" imageHeight="2741">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="1427,178 1624,178 1624,260 1427,260" />
+      <TextEquiv conf="0.8720">
+        <Unicode>15 Centavos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="538,260 1230,260 1230,343 538,343" />
+      <TextEquiv conf="0.9858">
+        <Unicode>LA EMPERATRIZ DEL JAPÓN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="171,343 440,343 440,2234 171,2234" />
+      <TextEquiv conf="0.9911">
+        <Unicode>HARUKO, esposa de MUTSU-HI¬ TO, Empera¬ dor constitu¬ cional del Ja¬ pón desde 13 de Febrero de 1687. HARUKO es una de las mujeres más a dmirables de los presen¬ tes tiempos. Está dotada de las virtudes más eminen¬ tes. Es ilus¬ bienestar y del bien, y por eso fundado y orga¬ néficas que, en ridos, tanto jap ambos sexos de lucha epopéyica La poblac Budhismo.— Comercio: Imp de pesos oro.— —Ejército en t tos: Ingresos, madamente me</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1319,343 1607,343 1607,1576 1319,1576" />
+      <TextEquiv conf="0.9942">
+        <Unicode>tradísima, ha¬ bla varias len¬ guas europeas, además de la suya propia; patriota insig¬ ne, de criterio elevado y de inteligencia perspicaz. Como esposa es cariñosísi¬ ma. Todo su afán es coope¬ rar á suesposo en la ímproba labor de ele¬ vará su pátria al pináculo del</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="171,1576 1607,1576 1607,2234 171,2234" />
+      <TextEquiv conf="0.9965">
+        <Unicode>bienestar y del engrandecimiento. Es muy caritativa; se desvive por hacer el bien, y por eso los japoneses tienen por ella una verdadera idolatría. Ella ha fundado y organizado en el Japón la Cruz Roja y otras muchas instituciones be¬ néficas que, en la pasada guerra con Rusia, ha servido de gran lenitivo para los he¬ ridos, tanto japoneses como rusos, y para las desgraciadas viudas y huérfanos, de ambos sexos de los numerosos compatriotas suyos que han sucumbido en aquella lucha epopéyica. La población del Japón es de 50 millones.—Religión Shintoista y Budhismo.—Lengua japonés.—Superficie, 417,412 kilómetros cuadrados.— Comercio: Importación, 195 millones de pesos oro. Exportación, 167 millones de pesos oro.—Ferrocarriles, 10,812 kilómetros.—Telégrafos, 31,146 kilómetros.—Ejército en tiempo de paz, 327.000.—Flota de guerra, 157 naves.—Presupues¬ tos: Ingresos, 305.667,190 yens; Gastos, 271.500,000 yens. (Un yen aproxi¬ madamente medio peso oro).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="440,343 1319,343 1319,1576 440,1576" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:50</Created>
+    <LastChange>2026-12-23T20:20:50</LastChange>
+  </Metadata>
+  <Page imageFilename="0059_1909_sep_22_page7.jpg" imageWidth="4011" imageHeight="6173">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="947,296 2996,296 2996,673 947,673" />
+      <TextEquiv conf="0.9801">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="317,654 3618,654 3618,1500 317,1500" />
+      <TextEquiv conf="0.9848">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabla edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22.Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 984—DIRECCIÓN TELEGRÁFICA: FILIPINAS—Admira., FRANCISCA GESMUNDO Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Extran¬ gero P5.00 semestre. Paga adelantado. Números Sueltos 0 20 céntimos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="465,1525 3578,1525 3578,1704 465,1704" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Año I. Manila, I. F., Miércoles, 22 de Septiembre de 1909. Núm. 23.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="730,1864 3245,1864 3245,2000 730,2000" />
+      <TextEquiv conf="0.9755">
+        <Unicode>DEDICAMOS ESTE NÚMERO AL ESTABLECIMIENTO ALTAMENTE BENéFICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="766,2019 3205,2019 3205,2370 766,2370" />
+      <TextEquiv conf="0.9893">
+        <Unicode>THE MARY J. JOHNSTON MEMORIAL HOSPITAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="357,2494 1965,2494 1965,5093 357,5093" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Era el 4 de Septiembre de 1909, entre 10 y 11 de la mañana, cuando con vratísisima sor¬ presa vímos llegar á est± nuestra modestísima redacción las distinguidas señora esposa y se¬ ñorita hija del notabilísimo abogado y juriscon¬ sulto Mr. W. A. Kinkaid, que nos favorece con su leal y desinteresada amistad. Despues de los acostumbrados saludos, les preguntamos: —A qué debemos la inmarcesible honra de ser visitadas por Vds? ¿En qué podemos serles útiles? —Estamos agradecidas por su fino y amable recibimiento. Venimos con una misión especial que creemos agradará á Vdes. Hemos leido con fruición y nos ha conmovido el artículo ¿Porqué HABRA NIÑOS DESGRACIADOS? publicado en el número 26 del semanario ilustrado FILIPINAS —nos dice la señora de Kinkaid. —Nada tienen que agradecernos; es nuestro de¬ ber. Efectivamente publicamos ese artículo, ese llamamiento á los buenos corazones en favor de la niñez desgraciad—, á la que ansiamos contribuir con nuestras actividades todas para su completa re¬ dención, y nuestra alegría es inmensa al ver que en tan influyentes Damas haya encontrado eco nuestra humilde voz, nacida de las profun¬ didades del alma. —Pueden estar seguras: todas las almas ge¬ nerosas estád con Vdes., y en favor de su idea hace algun tiempo se ha fundado en Ma¬ nila un establecimierto de caridad, ¿conocen Vdes. ‿The Mary J. Johnston memorial Hos¬ pital?”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2022,2494 3634,2494 3634,3241 2022,3241" />
+      <TextEquiv conf="0.9870">
+        <Unicode>—No, señora. —Pues, he ahí nuestra misión: invitar á Vdes. para que lo visitea ¡en él encontrarán Vds. algo sino mucho de lo que sus bellos senti¬ mientos anhelan para la niñez desvalida. Prometimos hacerlo en la tarde del siguiente día, domingo, 5 del actual, ya que ocupacio¬ nes múltiples y perentorias no nos nermite ve¬ rificarlo inmediatamente como quisiéramos. Y hemos cumplido nuestro ofrecimiento.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2022,3241 3634,3241 3634,5093 2022,5093" />
+      <TextEquiv conf="0.9929">
+        <Unicode>** Hemos sido recibidas y agasajadas cordial¬ mente por la doctora Rebecca Parish y demás personal femenino á sus órdenes, enseñándonos detallada y minuciosamente todos los depar¬ tamentos del Hospital Conmemorativo de Mary J. Johnston. Este establecimiento benéfico se halla situado al final de la calle Quesada, del arrabal de Tondo, casi en las mismas playas de la bahía de Manila, excelente posición que permite á sus asilados respirar con abundancia las salu¬ tiferas brisas salitrosas del mar. Además, es sabido que Tondo es el arrabal más pobre de Manila, si bieñ es el más populoso y la cuna del tagalismo, y por lo tanto, la situación del hospital á que nos referimos es la más adecuada para socorrer con prontitud y eficácia á los des¬ heredados de la loca fortuna. Aunque dicho Hospital no es de los más gran¬ des como es de desear, pero están tan bien dis¬ tribuidos y utilizados los espacios que en él Continua en la página 180</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="357,5111 1965,5111 1965,5445 357,5445" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Nueve cucharitas de agua hervida mezclada con dos cucharitas de Harina Lacteada Nestle es suficiente para una comida de un niño de tres á cuatro meses de edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2022,5093 3634,5093 3634,5445 2022,5445" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Una cucharada y media de Harina Lac¬ teada Nestlo mezclada con cuatro cucha¬ radas de agua hervida, es bastante para una comida de un niño de siete hasta doce meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

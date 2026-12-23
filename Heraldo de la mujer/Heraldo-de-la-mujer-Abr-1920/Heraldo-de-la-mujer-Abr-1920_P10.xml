@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:57</Created>
+    <LastChange>2026-12-23T21:11:57</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="426,407 486,407 486,467 426,467" />
+      <TextEquiv conf="0.9995">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="486,407 1584,407 1584,467 486,467" />
+      <TextEquiv conf="0.9917">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="436,495 1968,495 1968,656 436,656" />
+      <TextEquiv conf="0.9959">
+        <Unicode>La Escuela Correccional de Mayaguez</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="337,1519 1292,1519 1292,1614 337,1614" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Una de las compañías militares organizadas en la escuela Reformatoria de Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="312,1628 1240,1628 1240,3094 312,3094" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Es hermosa la descripción que nos han hecho de tan necesario y útil establecimiento que hace honor a Puerto Rico. Situado en una colina en Guanajibo, goza del más encantador paisaje. Hay asilados 300 niños delincuentes los que entran allí hoscos, llenos de ira, por su castigo merecido, y al poco tiempo, gracias a la magnífica dirección que tiene este plantel, se les encuentra transformados, dóciles, amantes del estudio y del trabajo; en camino ya de ser en el mañana hombres honrados y útiles a la sociedad. En vista de este resultado, nuestra Legislatura, de¬ bía procurar establecer otras Escuelas Correccionales, para regar la semilla del bien, entre nuestras clases pro¬ letarias, y arrebatar seres al Presidio. Hay allí niños de todas las edades, hasta de cinco años; ¡qué terrible es eso! ¡Qué responsabilidad para los padres, si los tiene, y si es huérfano, para la sociedad! Con lo asignado para cada niño, (20) centavos dia¬ rios), se les proporciona una alimentación abundante y nutritiva. Garbanzos o habichuelas; tortas de maiz; guineos u otra fruta cosechada por ellos mismos, en el terrenito que tienen, que aunque no es muy fértil, está bien culti¬ vado, y es una ayuda para su mantención. Los mismos niños cocinan, lavan y planchan sus ropas, y tienen el establecimiento limpio y ordenado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1376,800 2298,800 2298,1852 1376,1852" />
+      <TextEquiv conf="0.9980">
+        <Unicode>Viven contentos y felices, jugando a sus horas, cuando se han portado bien; y los de mejor conducta, asisten al cinematógrafo instalado en el mismo establecimiento como medio de estímulo y premio, a fin de evitar el cas¬ tigo: medida sabia y prudentísima que aplaudimos. Allí hay instalados varios talleres donde los niños aprenden a trabajar. Nos dicen que los trabajos de za¬ patería son muy notables y así las demás. Tienen una magnífica banda de música. Los tra¬ bajos escolares son limpios y correctos. Hay algunos niños que escriben prosa y versos muy aceptables; lo que demuestra la inteligencia del puertorriqueño que se manifiesta, aun hasta en los nacidos y criados en el léga¬ mo social. A los que sobresalen por su excelente conducta, se les deja bastante libres para ir a la ciudad y pasar días con sus familiares. Todos, parece, aman a su director y profesores, pues acuden, cuando los llaman, sonrientes y satisfechos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1331,2663 2251,2663 2251,3101 1331,3101" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Banda infantil de la Escuela Reformatoria, que dirige el profesor señor Mesorana. Lástima que sea palúdico el lugar donde está insta¬ lada. Un aplauso expresivo para la Escuela Reformato¬ ria de Mayagiiez y para sus excelentes profesores. Una Puertorriqueña.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1039,3168 1453,3168 1453,3217 1039,3217" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="337,800 1319,800 1319,1480 337,1480" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="1319,1922 2266,1922 2266,2624 1319,2624" />
+    </ImageRegion>
+  </Page>
+</PcGts>

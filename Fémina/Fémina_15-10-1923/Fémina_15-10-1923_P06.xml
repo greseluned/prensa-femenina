@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:50</Created>
+    <LastChange>2026-12-23T20:36:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,168 471,168 471,267 218,267" />
+      <TextEquiv conf="0.9839">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="471,168 2231,168 2231,267 471,267" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="838,835 1691,835 1691,965 838,965" />
+      <TextEquiv conf="0.9766">
+        <Unicode>SALMO DE AMOR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="838,965 1691,965 1691,1070 838,1070" />
+      <TextEquiv conf="0.9791">
+        <Unicode>Para Ketty la Divina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="838,1070 1691,1070 1691,2719 838,2719" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Bella i pálida Virgen agarena: por tus suaves encantos amorosos, eres como una mística azucena dormida en aúreos lampos luminosos; o en un nimbo de luz en que parece que una celeste claridad te alumbra i en que toda tu vida languidece como en una monástica penumbra. Eres, bajo tus sueños, como un lirio de los páramos tristes de Judea de los que perfumaren el martirio del pálido Jesús de Galilea! O casta imágen que en los humos leves de mis enamoradas fantasías, en una dulce idealidad te mueves como una hermana de las Tres Marías. I así mi vida espiritual te llama; i así el ensueño de mi amor te evoca, con un ánima triste que te ama ajena al fresco beso de tu boca. I pues te infiltras en mi vida oscura bajo el deleite de un divino anhelo, pienso que tu romántica dulzura fué un soplo de los Angeles del Cielo!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="838,2719 1691,2719 1691,2824 838,2824" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Baldemaro Rijo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="838,2824 1691,2824 1691,2947 838,2947" />
+      <TextEquiv conf="0.9800">
+        <Unicode>Octubre 8, 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="218,316 2231,316 2231,3087 218,3087" />
+    </ImageRegion>
+  </Page>
+</PcGts>

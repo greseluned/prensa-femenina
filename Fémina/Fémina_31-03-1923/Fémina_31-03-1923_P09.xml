@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:10</Created>
+    <LastChange>2026-12-23T20:52:10</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,158 1277,158 1277,239 228,239" />
+      <TextEquiv conf="0.9894">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1277,158 2343,158 2343,239 1277,239" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="228,239 1277,239 1277,1333 228,1333" />
+      <TextEquiv conf="0.9898">
+        <Unicode>las cinco de la tarde, cuando despedía el gran astro sus últimos luminosos rayos, pen¬ saba el desdichado jóven en la mujer queri¬ da...... No podía resistir, la vida le molesta¬ ba...... “No puedo ser felíz, no puedo vivir sin el puro amor de Berta, me suicido”, de¬ cía...... La desalmada octogenaria oyó que pro¬ nunciaba esas trascendentales palabras, y corrió de la sala al aposento a regañar al pobre e infelíz Fausto...El, mientras ella le profería palabras hirientes, lloraba...lloraba sin piedad!!...Empero, llegó un instante en que no pudo soportar el volcán de su gran amor, y se indignó de tal manera que díjole a su madre que era una miserable, que no la conceptuaba como la autora de sus días..... Sí, le dijo: “no puedo existir sin Berta, me suicido, y Ud. será responsable, madre in¬ fernal!!......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1277,239 2343,239 2343,1333 1277,1333" />
+      <TextEquiv conf="0.9962">
+        <Unicode>De pronto paróse de su asiento; hizo uso de su pistola llevándola a su frente plena de grandes pensamientos, y doña Braulia, es- tremecida y llena de pavor, viendo la triste realidad, corrió, trató de agarrarle el arma homicida, y le gritó suplicatoria: “mi hijo, no te mates! Nada valió, todo era inútil.... insistía en ponerle fin a los gloriosos días que le esperaban......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="228,1333 2343,1333 2343,1508 228,1508" />
+      <TextEquiv conf="0.9574">
+        <Unicode>LAGRIMAS POR "IMADRE!!"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="228,1508 2343,1508 2343,1544 228,1544" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Para FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="228,1544 1277,1544 1277,2192 228,2192" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Me he sentido altamente entristecida al leer y releer el trocito intitulado “Madre!” Mi pensamiento ha ido lejos, muy lejos, donde todo es puro y he visto a mi madre. Este viaje imajinario fué emprendido en los momentos de correr mi vista por las líneas de este escrito, cuyas letras no encierran más que la pura ver¬ dad. Y áquién lo puede interpretar mejor que yo, que no soy agraciada con esa felicidad que muchos no saben apreciar y no aprovechan una dicha quizás no duradera? “Madre!!” Sí, me has hecho derramar lágrimas de dolor. iCnán dichosa eres, autora de “Madre!!” que dices a tus anchas “Los que tenemos madre debemos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="228,2192 1277,2192 1277,2298 228,2298" />
+      <TextEquiv conf="0.9080">
+        <Unicode>A......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="228,2298 1277,2298 1277,3017 228,3017" />
+      <TextEquiv conf="0.9929">
+        <Unicode>A la vera sentado del camino me puse a meditar en el pasado y pude comprobar que fué el destino el motivo de habernos separado.... Aquel girón de cielo azul divino que soñara mi amor inmactilado a la luz del crepúsculo ambarino me recuerda las tardes a tu lado... Y vuelven otra vez a la memoria los instantes felices de la historia que mas tarde borrara el infortunio. Y donde florecieron tus amores hoy florece el rosal de los dolores al pálido fulgor del novilunio....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="228,3017 1277,3017 1277,3087 228,3087" />
+      <TextEquiv conf="0.9961">
+        <Unicode>MARIO CAMINERO SANCHEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="228,3087 1277,3087 1277,3192 228,3192" />
+      <TextEquiv conf="0.9578">
+        <Unicode>(Del libro inédito "Jardines de Ensueño”")</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1277,2210 2343,2210 2343,2298 1277,2298" />
+      <TextEquiv conf="0.9746">
+        <Unicode>Charada No. 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1277,2298 2343,2298 2343,3017 1277,3017" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Para poblar de aromas el ambiente, vi asomar de total tímidamente la modesta silueta encantadora, cuya carmínea boca decidora tiene el rumor de la Castalia fuente. I dos ví levantar la hermosa frente hacia el jardin de la gentil tres tres, que mui amante de la todo es Al asomar su faz tímida y bella, por su esplendor, dijérase una estrella, que las praderas del ensueño dora, y al sol con sus efluvios enamora. No primera jamás mortal alguno flor más sencilla, ni encontró ninguno poetisa más modesta y delicada que la que soluciona mi charada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1277,3017 2343,3017 2343,3087 1277,3087" />
+      <TextEquiv conf="0.9478">
+        <Unicode>MAGNOLIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="marginalia" custom="readingOrder {index:14;} structure {type:marginalia;}">
+      <Coords points="1277,3087 2343,3087 2343,3192 1277,3192" />
+      <TextEquiv conf="0.9773">
+        <Unicode>Solución a la Charada del número anterior: Polo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

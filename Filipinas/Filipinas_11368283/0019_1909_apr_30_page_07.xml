@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:54</Created>
+    <LastChange>2026-12-23T20:15:54</LastChange>
+  </Metadata>
+  <Page imageFilename="0019_1909_apr_30_page_07.jpg" imageWidth="1768" imageHeight="2720">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="134,166 1616,166 1616,362 134,362" />
+      <TextEquiv conf="0.9899">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="134,362 1616,362 1616,669 134,669" />
+      <TextEquiv conf="0.9900">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS ÓTILES EN LA VIDA PRÍCTICA. Dedicado exclusivamente a la mujer La mujer sabia edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. (Prov. XVIII.) SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="134,669 1616,669 1616,762 134,762" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Año I. Manila, I. F., Viérnes, 30 de Abril de 1909. Núm. 4.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="134,762 856,762 856,993 134,993" />
+      <TextEquiv conf="0.9940">
+        <Unicode>LA EDUCACION DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="99,993 856,993 856,2448 99,2448" />
+      <TextEquiv conf="0.9971">
+        <Unicode>En la empresa nobilisima de educar al pue¬ blo, se destaca en primer término la educación de la mujer, modificando esencialmente su modo de ser en la esfera de lo moral. Las leyes—dice un sabio escritor—que siempre se ocupan en las cosas y casi nunca en las personas, porque su objeto es la paz, no la virtud, no otor¬ gan la suficiente autoridad a las madres, aunque sea su estado mas cierto que el de los padres, mas peno¬ sas sus obligaciones, mas importan¬ tes sus afanes para el buen orden de las familias, y en general mayor el carino que a sus hijos tienen. La mujer redimida por el cristianismo, arran¬ cada por la caridad y la civilización de la abyección en que la tenía sumida el bárbaro pa¬ ganismo de las viejas sociedades, no ha llegado todavía, sin embargo, á ocupar el puesto que de derecho le corresponde en el concierto hu¬ mano, dada la capital influencia que ejerce en la familia, eje sobre el cual giran todos los or¬ ganismos sociales y base de lo moral y de las costumbres en todos los tiempos y muy particu¬ larmente en los actuales. Siendo la mujer la que debe educar á sus hi¬ jos, urge la necesidad de educar antes á la mu¬ jer de manera distinta á como hoy se le educa, para ponerle en condiciones ventajosas de llenar con provecho tan augusta y santa misión. La educación superficial y en ocasiones hasta peligrosa que, por punto general, recibe la mu¬ jer en estos tiempos, ne solo no la permite educar á sus hijos del modo y forma que de¬ ben ser educados, para que sean en lo futuro ciudadanos dignos de un pueblo libre y hon¬ rado, sino que ni siquiera las deja estas para llenar medianamente los respetables deberes de la esposa. Si ese delicado sér que todo en él es senti¬ miento, ha logrado llamar la atención de los hombres más eminentes de todas las naciones, Continía en la página 28.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="873,762 1616,762 1616,993 873,993" />
+      <TextEquiv conf="0.9912">
+        <Unicode>LA POESIA DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="873,993 1616,993 1616,2448 873,2448" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Mi convicción rechaza la idea, generalmente admitida, de que las mujeres que se distinguen ó elevan de lo vulgar son románticas. Hay demasiada predisposición para confundir los sentimientos poéticos con los románticos, lo cual no se explica: los primeros son en el hogar, lo que la música y el incienso en el templo; imprimen á los actos de la vida atrac¬ tivo dulce y espiritual; son el encanto de la existencia feliz; mientras los segundos producen casi siempre perturbación de ideas, capaz de conducir á funestos extravíos. Hay excepciones seguramente, pero raras, en que la pasión exaltada, inspirada en la fé, eleva al corazón á lo infinito, mostrándole el deber, los grandes sacrificios, el olvido completo de sí mismo; haciéndole sentir el bien y rechazar el mal; creando ese estado que las acciones subli¬ man, y de que nacen las únicas alegrías que po¬ demos gozar en la tierra. Sainte Foix ha dicho que, "el corazón de la mujer es un abismo de amor”... i Oh, síl él acoge¬ lo grande para perpetuarlo y lo pequeño para ennoblecerlo. Fácilmente se inclina á lo que es digno de ser amado. La mujer tiene siempre una sonrisa para las alegrías, una lágrima para el dolor, un consuelo¬ en las adversidades, una excusa para las faltas; templa el infortnnio y abre espacios ilimitados á la esperanza. Tal opinan de la compañera del hombre los grandes pensadores, los que con fino escalpelo saben penetrar en el corazón humano, los que descifran los misterios que encierra el corazón de la mujer. Según Chateaubriand, "la mujer esparce en derredor del hombre las flores de la vida, como¬ esas plantas de los bosques que se enlazan al tronco de las encinas, embelleciéndolas con sus guirnaldas perfumadas” Por la misma razón de que la mujer es tan necesaria á la vida del hombre, á su bienestar, á su condición moral, la menor de sus accio¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

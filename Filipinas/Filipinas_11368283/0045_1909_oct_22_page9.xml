@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:19:24</Created>
+    <LastChange>2026-12-23T20:19:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0045_1909_oct_22_page9.jpg" imageWidth="3861" imageHeight="6207">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1571,366 2069,366 2069,447 1571,447" />
+      <TextEquiv conf="0.9333">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3236,366 3359,366 3359,434 3236,434" />
+      <TextEquiv conf="0.8713">
+        <Unicode>213</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="201,546 1834,546 1834,962 201,962" />
+      <TextEquiv conf="0.9938">
+        <Unicode>SECCION LITERARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="201,962 1834,962 1834,1086 201,1086" />
+      <TextEquiv conf="0.9745">
+        <Unicode>DESDE LEJOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="201,1086 1834,1086 1834,1161 201,1161" />
+      <TextEquiv conf="0.9597">
+        <Unicode>A MI AMIGA ANGELA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="201,1161 1834,1161 1834,1614 201,1614" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Espiraban las últimas horas de la vispera de San Damián. No podía conciliar el sueño; la¬ luna me inquietaba con su pálida luz, que, atra¬ vesando sus rayos los vidrios multicolores, lle¬ gaban al borde de mi cama invitándome á con¬ templar la hermosura de la noche.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="201,1614 1834,1614 1834,2452 201,2452" />
+      <TextEquiv conf="0.9815">
+        <Unicode>— — iQué silencio tan profundo!... No obstante, quedaba éste de vez en cuando interrumpido por un lejano rumor, que, llevado por la ténue brisa, iba á morirse bajo mis pies. El rumor se repetía cada vez con mayor intensidad; y percibía confuso clamorío mezclado con sonidos musicales, cuando una voz de timbre finisimo, emitida con explosion de verdadero entusiasmo hirió mis oidos con esta única palabra; “FELI¬ CIDADES”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="201,2452 1834,2452 1834,4376 201,4376" />
+      <TextEquiv conf="0.9899">
+        <Unicode>Creía que el hecho era real, y buscaba por los lugares que me rodeaban el origen de aque¬ lla algazara, cundo, como por una especie de visión, se dibujó ante mis ojos un salón cua¬ jado de luces, en que bullian alegres mis com¬ pañeras en la esplendidez de sus joyas y la elegancia de sus trajes. Se abrazaban con efu¬ sión, y de sus labios de corales se esc paban frases y deseos á la festejada de aquella noche. En un lado del salon babía un pinno cuyas notas dormidas fueron arrancadas por los ági¬ les dedos de una hurí.—Es ella,—decían,—á quien Bathala hiciera surgir de aquellas laderas del Banajaw para arrobarnos con eu música á la re¬ gión de los Puccini, Verdi, Donizetti y Mozart; es ella quien, en las tristezas de la noche rompe el silencio con notas que desgarran las fibras del corazon, comunicáadonos sus sentimientos por ese arte divino, que llamamos música; es ella, quien con su verbo, hizo que infinidad de dalagas del barrio de Mate (Tayabas) se cobi¬ jara bajo la bandera del Club E-colar Tayabense guiadas por el mismo sentimiento, que tuviera en otro tiempo la doncella de Orleans......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="201,4376 1834,4376 1834,4935 201,4935" />
+      <TextEquiv conf="0.9856">
+        <Unicode>Enmudecieron las notas del piano, á las que sucedieron las acordas de la banda de Lucoan, á cuyo son iban desplegándose los festejantes delante de aquella horí, á quien por su nata¬ licio, saludaban con efluvios de alegría, mani¬ festados en continua risa, que pendían de los labios con singular gracia Los mísicos vestidos de gala seguían diluvendo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="201,4935 1834,4935 1834,5121 201,5121" />
+      <TextEquiv conf="0.9343">
+        <Unicode>Los musicos vestidos de gala segurñ unity ende las notas, y, los concurrentes, mientras que unos abandonaban el salón repleto de beldades</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="201,5121 1834,5121 1834,5462 201,5462" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Nueve cucharas de agua hervida mezclada con dos cucharitas de Harina Lacteada Nestle es suficiente para una comida de un inño de tres á cuatro meses de edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1873,546 3494,546 3494,962 1873,962" />
+      <TextEquiv conf="0.9701">
+        <Unicode>CONOCIMIENTOS UTILES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1873,962 3494,962 3494,3445 1873,3445" />
+      <TextEquiv conf="0.9862">
+        <Unicode>AFTAS.—Asi se llaman unas pequeñas ulcera¬ ciones, muy dolorosas, que se presentan en la parte interna de las mejillas, en la leogua y en las amígdalas. Los argarismos de agua salada logran ordi¬ nariamente, buenos resultados. También se pue¬ den emplear lechugas cocidas en leche A los nifios, hacerles aplicaciónes de vinagre ó de zumo de limón. Si fueren muy rebeldea las aftas, recurrir al éter. Las aftas, á menudo, resultan de la mala ca¬ lidad de la leche de las nodrizas. A los recien¬ nacidos darles á beber un cocimiento de cebada. DULCE DE CASCARAS DE NARANJA.—El proce¬ dimiento mejor para poner en dulce las cáscaras de la naranja. es el siguiente: Se ponen en agua durante 24 horas las cáscaras de 6 naranjas, se sacan de ella, se las hace hervir débilmente, y se vuelven á poner en agua fría, después de lo cual se escarren. Entonces se pone al fuego de 250 á 375 gramos de azúcar en muy poca agua, se quita la espuma. se echan allí las cáscaras se las tiene de 3 á 5 minutos, al cabo de las cuales puedea ya echarse en los frascos. TOMILLO.—Amargo astringente, tónico y esti¬ mulante difusible, empleado en la atonía del tubo digestivo, los flatos, los catarros crónicos, la leucorrea y la amenorrea. Los bafios de to¬ millo se aconsejan en el tratamiento del linía¬ tismo, en los reumatismos crónicos y en la gota¬ tónica. Lafusión: De 10 á 15 gramos de tomi¬ llo en 1.000 gramos de agua hirviente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1873,3445 3494,3445 3494,5276 1873,5276" />
+      <TextEquiv conf="0.9895">
+        <Unicode>humanas, otros se deslizaban ágiles por el res¬ baladizo suelo al compás de un vals ó two stepa. Sooó de la alta terre de la iglesia de San Agustin la hora de las dos, y aquel sonido del bronce sacóme de la éxtasis, cayéndome en cuenta. que todo aquello no era más que puras diva¬ gaciones de la mente hácia el suelo, dó se des¬ lizáran mis horas de verdadero goce infantil y en el cual, sin duda alguna, celebr. mi buena¬ amiga sus cumpleaños, rodeada de sus compa¬ ñeras las del Comité de Señoritas del Club Es¬ colar Tayabense Ella, embriagada de placer y dicha, tal vez ignore que una alma amiga, desde estas lejanas tierras, ambiciona, para volar á su lado las alas de u, ave, y ansía destruir la despótica. cadena del deber escolar que la priva cruelmente de la dicha de pasar á su lado en un aconteci¬ miento que rememora el día de su natalicio. Mas, ÿqué importa? si mi alma que, atra¬ da por el eco de tu voz de sirena tambien le rindiera mi homenage y contigo gozara sque¬ llas horas de verdadera felicidad!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="credit" custom="readingOrder {index:14;} structure {type:credit;}">
+      <Coords points="1873,5276 3494,5276 3494,5400 1873,5400" />
+      <TextEquiv conf="0.8994">
+        <Unicode>Manila Oct 2009 DOLOROSA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="date" custom="readingOrder {index:15;} structure {type:date;}">
+      <Coords points="1873,5400 3494,5400 3494,5462 1873,5462" />
+      <TextEquiv conf="0.8941">
+        <Unicode>Mania Oct. 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

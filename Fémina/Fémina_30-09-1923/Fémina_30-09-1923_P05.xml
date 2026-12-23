@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="213,151 1240,151 1240,239 213,239" />
+      <TextEquiv conf="0.9793">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1240,151 2231,151 2231,239 1240,239" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="508,474 1227,474 1227,895 508,895" />
+      <TextEquiv conf="0.9895">
+        <Unicode>A MACORIS En Memoria de DON JUAN AMECHAZURRA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="508,1245 1227,1245 1227,1666 508,1666" />
+      <TextEquiv conf="0.9577">
+        <Unicode>(“los verdes cuñaverales” "que él fué dejando a su paso”") [ALMA NATIVA, BALDEMARO RIJO.]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="508,2368 1227,2368 1227,2841 508,2841" />
+      <TextEquiv conf="0.9881">
+        <Unicode>i Gloria al nombre del cubano que en hora bendita plugo, uneir tu cerviz al yugo del trabajo soberano. Viste surjir en el llano, como una visión extrana, el primer campo de cana que, en oleajes de esmeralda, estendióse hasta la falda de la empinada montana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="508,2841 1227,2841 1227,2982 508,2982" />
+      <TextEquiv conf="0.9741">
+        <Unicode>De aquel cubano, tu historia aprendí, siendo muy niña;</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1267,495 1884,495 1884,859 1267,859" />
+      <TextEquiv conf="0.9922">
+        <Unicode>icómo el alma se encarina con el perfume de gloria que derrama en mi memoria! Un pueblo de pescadores te dió vida en sus amores; y así, olvidado del mundo, en un letargo profundo vegetabas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1267,859 1884,859 1884,1333 1267,1333" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Los albores del progreso hasta tu seno llegaron, cuando escoltado de tu suelo enamorado llegóse a tí un hombre bueno. Con ojo experto y sereno vió en tus campos la riqueza que guarda Naturaleza, y sin temor al trabajo entró en tu monte a destajo desbrozando la maleza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1267,1333 1884,1333 1884,1824 1267,1824" />
+      <TextEquiv conf="0.9930">
+        <Unicode>¿Quién igualó su constancia, su fé incansable, su brío? Tuvo un rústico bohío por morada: y sin jactancia humillando en su arrogancia el orgulloso escozor igualábase en amor jovial, sencillo, paciente a la campesina jente que ayudaba su labor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1267,1824 1884,1824 1884,2315 1267,2315" />
+      <TextEquiv conf="0.9937">
+        <Unicode>En la lucha terca y varia con hombres, ccsas y casos, lograron alzar sus brazos siembras, casas, maquinaria. Y al final de la sumaria, vencidas fuerzas extrañas por sus artes y sus mañas dió a Macorís un tesoro, ique fueron granos de oro los canutos de sus cañas!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1267,2315 1884,2315 1884,2806 1267,2806" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Macorís! cuanto tu vales lo debes al hombre aquel, que te dió a probar la miel de ricos canaverales. Con otra ninguna iguales la obra por él realizada; de tu historia en la jornada siempre vivo su tesón él puso el primer jalón de vida civilizada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="1267,2806 1884,2806 1884,2894 1267,2894" />
+      <TextEquiv conf="0.9676">
+        <Unicode>ISABEL A. VDA. PELLERANO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="date" custom="readingOrder {index:12;} structure {type:date;}">
+      <Coords points="1267,2894 1884,2894 1884,2982 1267,2982" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Agosto 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="198,281 372,281 372,456 198,456" />
+    </ImageRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:image;}">
+      <Coords points="2082,281 2256,281 2256,456 2082,456" />
+    </ImageRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:image;}">
+      <Coords points="198,2982 372,2982 372,3157 198,3157" />
+    </ImageRegion>
+    <ImageRegion id="r16" custom="readingOrder {index:16;} structure {type:image;}">
+      <Coords points="2082,2982 2256,2982 2256,3157 2082,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

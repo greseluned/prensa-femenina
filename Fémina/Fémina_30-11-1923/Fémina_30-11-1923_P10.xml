@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="174,175 1264,175 1264,281 174,281" />
+      <TextEquiv conf="0.9863">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1264,175 2355,175 2355,281 1264,281" />
+      <TextEquiv conf="0.9794">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="174,281 1264,281 1264,438 174,438" />
+      <TextEquiv conf="0.9914">
+        <Unicode>ESTAFETA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="174,438 1264,438 1264,2263 174,2263" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Santo Domingo, Noviembre 8 de 1923. Señora Consuelo M. de Frías Distinguida señora: Con sincero entusiasmo he leido en el último número de “Fémina” su pagina titulada: "Prac¬ tiquemos la Caridad”", que ha despertado en mi alma viva simpatía hacia Ud. Era tiempo de que un espíritu emprendedor y decidido, iniciara esa obra altruista, que ha de llevar consuelo á los infelices necesitados. Le aseguro que ahora y en toda oportunidad, estoy dispuesta á prestar mi ayuda en cuanto fuere necesario, para ver hecha realidad tangible una obra tan digna de economío. No vacile en dirigirse á mí, en cualquier ca¬ so que tenga necesidad de mis servicios aqui en la Capital, donde estoy completa é incondicional¬ mente á sus gratísimas órdenes. De ud. atta. ss. NATALIA A. GARCIA. San P. de Macorís, Noviembre 20 de 1923. Srta. Natalia Angélica García. Capital. Amable Sta: He leido su enaltecedora carta y profundanmente agradecida de los inmereci¬ dos elogios que hace en ella de mi humilde per¬ sona, doy a usted mis más expresivas gracias por la bondad con que me ha juzgado, así como por su sincera adhesión al proyecto de bien que me anima a favor de los necesitados. Oportunamente le avisaremos, y tendremos especial gusto en aceptar su valioso contingente. Sin otro particular, queda a sus gratas órde nes su servidora y amiga.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="174,2263 1264,2263 1264,2368 174,2368" />
+      <TextEquiv conf="0.9863">
+        <Unicode>CONSUELO M. DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="174,2368 1264,2368 1264,3315 174,3315" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Solución a la charada No. 14: PI-LA-TO. Charada No. 15 Para FÉMINA. La primera de mi Total la lleva al triunfo cabal. En tono de dos, en coro cantemos a ese tesoro de incostrastable primera; preferible a todo el oro de una rica dos tercera. UN SUSCRITOR. La Romana Noviembre 15 de 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1264,281 2355,281 2355,579 1264,579" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Asociación Pan Americana de Mujeres de Puerto Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1264,579 2355,579 2355,3315 1264,3315" />
+      <TextEquiv conf="0.9966">
+        <Unicode>La Asociación Pan Americana de Mu¬ jeres de Puerto Rico ha sido organizada des¬ de hace varios meses por la distinguida se¬ ñora Milagros Benet de Newton quien fué electa el año pasado en Baltimore para fun¬ darla y representarla en Puerto Rico. El si¬ guiente comité ha sido electo en una de las reuniones de la Asociación en San Juan. Pdta Honoraria Madame Louise Luchetti. Presidenta Milagros Benet de Newon. Vice Presidenta Dra. J. Villafañe de Martinez Sec. de Inglés Mr. G. López Díaz. Sec.de Español Providencia Morillo. Terorera Elena Oppenheimer. Sub-Tesorera Carmen B. de Córdova. Vocales Sra. María de M. Morales. Sra. de Juan B. Soto. Sra. Sterrif. Srta. Amelia Agostini. Sra. G. de Lugo Viña. SraDolores C de Echavarría Sra. R. Alonso. Sra. Conchita Pla de Alfaro. Srta. Josefina Iglesias. Srta. Julia Reyes Ruiz. Amparo Fernández. Srta. Grace Hepbrun. Comité de Publicidad Presidenta Srta. Providencia Morillo. Miembros Srta. Amelia Agostini. Srta. Josefina Iglesias. Comité de Propaganda Presidenta Sra. Dolores de Echavarría Miembros Srta. Julia Reyes Ruiz. Srta. Caridad González. Comité de Educación Presidenta Srta. Conchita Pla de Alfaro Miembros Sra. O. de Bartolomey Comité de Bienestar Social Presidenta María Fraile Miembros Paula R. de Nieto.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

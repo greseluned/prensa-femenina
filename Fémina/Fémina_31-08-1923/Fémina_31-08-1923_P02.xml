@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="300,151 1351,151 1351,217 300,217" />
+      <TextEquiv conf="0.9821">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1351,151 2343,151 2343,217 1351,217" />
+      <TextEquiv conf="0.9838">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="300,217 1351,217 1351,3164 300,3164" />
+      <TextEquiv conf="0.9975">
+        <Unicode>raño Rivera, i a más Elvira Garcia Garcia; En Uruguai con la Doctora Paulina Luisi y en Buenos Aires con las Doctoras Julieta Lanteri, Alicia Moreau, Elvira Rawson De¬ llepiani, Sara Justo, Urbana Arigos Brito, Josefina Durbec Routin, Petrona Eyle, Julia Fournier, Ernestina Molina, Maria Abella Ramirez, Isabel i Esther Karriusky, Juana Mestier, Sara Satanawsky, Rosa Pavlovky, Antonia Freuler i mil i mil otras que ocupan lugar preferente en el movimiento intelectual femenino i por ende en pro de la emanci¬ pación intelectual de la mujer; anhelo justo que el hombre ecuánime debe ver i atender ayuno de perjuicios absurdos. Ha pasado, se pierde en las lejanías de los tiempos pretéritos la absurda creencia de que la mujer carecía de alma; la época a¬ quella en la cual no enseñaban a escribir a las jóvenes por temor de que se cartearan con los novios o con los que aspiraban a ta¬ les se ha enmohecido de puro bárbara i de puro vieja. La mujer permaneció durante muchos siglos sojuzgada, esclavizada, anuiada en su personalidad i según la ley bárbara de los burgondos el hombre pagaba al padre de la joven casadera un impuesto nupcial (nuptia¬ le pretium) quedando libre para casarse con esta o con otra cualquiera, volviendo a pagar a los padres de la novia nueva. En el siglo IX dice Carlomagno, i esto confirma lo anterior: “Que en nuestros gine¬ ceos se halle todo para trabajar, es decir, lino, lana, cochinilla, peines, jabón, aceite, vasos i todas las cosas que son necesarias para el trabajo de la mujer: (feminae nostrae qua¬ ad opus nostrum servientes sunt) que sa¬ quen nuestras mujeres lana i cáñamo con que fabricarán capas y camisas”. Aún ayer, Napoleón I en sus memorias de Santa Elena escribía: “La mujer se le da al hombre para que críe los hijos. La mujer nos per¬ tenece exclusivamente i nosotros no a ella. Ella es la propiedad del hombre, así como el árbol lo es del jardinero”. Afortunadamente la civilización, los progresos intelectuales i morales de la mujer si aun no la han colocado en el puesto que le corresponde, han contribuido i contribu¬ yen a que el hombre mire a la más bella mitad del género humano con algún respeto i vaya cediendo aunque a regañadientes, el terreno que es de ella. La mujer que no es igual al hombre no</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1376,253 2392,253 2392,1754 1376,1754" />
+      <TextEquiv conf="0.9968">
+        <Unicode>es digna de ser su compañera; el varón debe sentir asco, desprecio hacia una esposa que no es sino carne de placer. No consentiré jamás que la mujer sea superior al hombre i que este la mire como los idólatras miran sus fetiches: quiero la mujer igual al hombre, su compañera en el hogar para compartir la ponderosa carga de la educación de los hijas. I ya que hai filó¬ sofos que créen que el amor es un engaño de la Naturaleza con el fin de revestír de en¬ canto la reproducción, debemos pensar que si la compañera no es igual al varón decla¬ rariámos una vez por todas, que si entra en el hogar solamente en su condición de hem¬ bra, cualquiera podría desempeñar ese pa¬ pel, aún en el caso bestial de la diferencia de especie...... Edúquese a la mujer a fin de que sien¬ de nuestra igual, teniendo los mismos dere¬ chos, ya que cumple los deberes más graves, sea digna del respeto que merece. Entonces, sólo entonces “Eva Futura” luchará valiente en la tribuna, en la calle, en el periódico para los derechos que son Verbo de Verdad i de Justicia. La emanci¬ pación de la mujer debe ser obra de la mu¬ jer misma ayudada por el hombre,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1376,1754 2392,1754 2392,1877 1376,1877" />
+      <TextEquiv conf="0.9772">
+        <Unicode>L. J. BOBEA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1376,1877 2392,1877 2392,2087 1376,2087" />
+      <TextEquiv conf="0.9770">
+        <Unicode>NO ME SIGASALMAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1376,2087 2392,2087 2392,2192 1376,2192" />
+      <TextEquiv conf="0.9716">
+        <Unicode>PARA FEMINA. A MI HERMANA ANA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1376,2192 2392,2192 2392,2964 1376,2964" />
+      <TextEquiv conf="0.9949">
+        <Unicode>A MI BERMANA ANA. No me sigas al mar, que yo no quiero mis horas de nostalgias disipar. No me sigas al mar, es que prefiero con mis tristezas íntimas llorar. Solo las olas plañideras saben de mi acerbo dolor y mi tristura. Que ya dentro del pecho no me caben mis penas y mi tétrica amargura. No me sigas al mar que ya la brisa al contar yo a las olas mis dolores con suaves giros y amorosa risa fué a decirles mis penas a las flores. Mercedes Bobea de Legreaux.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1376,2964 2392,2964 2392,2999 1376,2999" />
+      <TextEquiv conf="0.7487">
+        <Unicode>{</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="date" custom="readingOrder {index:9;} structure {type:date;}">
+      <Coords points="1376,2999 2392,2999 2392,3070 1376,3070" />
+      <TextEquiv conf="0.9763">
+        <Unicode>Boca Chica, Agosto 10 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="1376,3070 2392,3070 2392,3164 1376,3164" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,133 419,133 419,207 196,207" />
+      <TextEquiv conf="0.9696">
+        <Unicode>Página 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1931,133 2199,133 2199,189 1931,189" />
+      <TextEquiv conf="0.9892">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="692,214 1753,214 1753,337 692,337" />
+      <TextEquiv conf="0.9778">
+        <Unicode>SEÑOR, LA PAZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="174,428 1232,428 1232,3189 174,3189" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Tal parece que vamos perdiendo paso a paso el buen uso de la razón. Somos tercos e incomprensibles para usar con rectitud nuestra conciencia; prestos y eruditos para abrigar el sentimiento del mal. Los desas¬ tres del pasado en nada influyen para me¬ jorar el presente, mucho menos para orien¬ tarnos en el porvenir. Acudimos a la Histo¬ ria en miras de conocer a nuestros enemi¬ gos; raras veces para estudiar en los erro¬ res el modo de corregir nuestras culpas. Mientras el árbol de la civilización extien¬ de con orgullo sus ramas en todas direc¬ ciones, gérmenes de destrucción y muerte roen sus raices amenazando su caída......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1232,421 2273,421 2273,3168 1232,3168" />
+      <TextEquiv conf="0.9954">
+        <Unicode>el estruendo del cañón y ahogaba el silen¬ cio los gritos de la soldadezca, empezaba la actividad en las Cancillerías en busca de asuntos por litigar. Los compañeros de ayer se convirtieron en enemigos de hoy. La guerra de las armas cesó con el armis¬ ticio del 11 de Noviembre de 1918; la gue¬ rra de la victoria empezó entonces diplo¬ máticamente y por vías diplomáticas aún continúa. Los victoriosos riñen entre sí por el reparto de sus trofeos, parodiaudo a bandidos de camino. ¿l'or qué? Porque las naciones son impotentes para dominar sus propios egoismos, porque el hombre es impotente para dominar sus pasiones. Mas preocupa al mundo los resultados de una victoria que los desastres de una guerra. III Las enseñanzas del Cristo, las usamos de parapeto en nuestras reclamaciones de venganzas contra aquellos que, en nuestra ciega pasión de locos, suponemos que nos ofenden. Desde el siglo cuarto hasta el siglo quince D. C., se suprimió en el nom¬ bre de Cristo, la libre expresión del pen¬ samiento, el golpe mas absurdo, despótico y humillante que al mundo se ha asestado. En el nombre de cristo se incendiaron las teas de la Inquisición, la acción mas bo¬ chornosa en la historia de la Religión; en el nombre de Cristo cubrió Francia su suelo con guerras fraticidas. En el nombre de Cristo nos llamamos civilizados. ¡Ah, ironía mefistofélica del hombre! Si Cristo volviera, jcómo nos echaría como a los mer¬ caderes del templo! IV Si estndiamos con investigador interés los hechos que la Historia narra sobre el origen, desarrollo y decadencia de los pueblos, jeuánta indignación inunda nues¬ tras almas al conocer los horrendos críme¬ nes, la ignominia e impiedad con que se conducían nuestros predecesores. Y sin embargo nuestros procedimientos de des¬ trucción y muerte jamás han podido ser mas crueles e impíos. El hombre, cansado ya de tanto destruir, por miedo a destruir¬ se a sí mismo, busca despavorida e imbé</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

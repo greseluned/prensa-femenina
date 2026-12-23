@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:09:26</Created>
+    <LastChange>2026-12-23T21:09:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,424 464,424 464,488 369,488" />
+      <TextEquiv conf="0.9984">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="464,424 2211,424 2211,488 464,488" />
+      <TextEquiv conf="0.9919">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="369,509 2211,509 2211,649 369,649" />
+      <TextEquiv conf="0.9829">
+        <Unicode>Ella Wheeler Wilcon</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="369,649 1289,649 1289,3070 369,3070" />
+      <TextEquiv conf="0.9964">
+        <Unicode>La Guerra Civil había puesto una barrera de sangre entre los Estados antes unidos.... El alma avangélica de Lincoln contemplaba la lucha de lo alto, atormentada por el dolor de todos, sufriendo “por el Sur y con el Sur.” Celebrábase en la ciudad de Milwaukee una reunión del “Gran Ejército”. La aparición del General She¬ ridan dió una nota de resonante entusiasmo a la asam¬ blea. El aire se llenó de músicas marciales mientras las manos se juntaban para aplaudir al jefe victorioso.... Luego, una muchachita pálida se adelantó a darle la bienvenida con unos versos improvisados. El bravo general, conmovido por el homenaje de aquella musa de catorce años, le dió las gracias pública¬ mente, acariciando la noble cabeza juvenil con su fuerte mano de héroe.... Ella Wilcox sonreía ante su primer triunfo... En esta época era conocida por muchos veteranos de la guerra, a quienes dedicó versos ensalzando sus proe¬ zas. Vivía en una casa de campo cerca de Milwaukee, donde su padre trabajaba en las ocupaciones contradicto¬ rias de agricultor, violinista y maestro de baile. Ella ama de cría. Debemos educarla para ser MADRE en toda la extensión de la palabra, en una época de acción y movimiento, de positivismo práctico, en la cual se ora trabajando, y se le da culto a Dios ayudando a la Hu¬ manidad a proseguir su carrera interminable de Progre¬ so, Humanismo y Perfeccionamiento indefinido, incul¬ cando en cada ser que viene a la vida, este hermoso códi¬ go de Moral Cristiana enseñado por Jesús: “No hagas a los demás lo que no quieras para tí.” Al cual ha añadido la Civilización Moderna, este otro: “Si buscas tu bien, sin procurar el de tu prójimo, no conoces la Ley de Dios”. “Si crías a tus hijos en la ignorancia y la molicia eres una malvada, porque sacrificas seres inocentes que Dios te confió para que procuraras hacerlos honrados y felices”. “Si pasas tu vida ocupada en futilezas, y no tratas de acercarte a Dios por el Bien y la Ciencia, estudiando las maravillas de su Grandeza que tiene constantemente ante tí para que lo conozcas y lo admires, no sabes lo que es Religión, ni puedes inculcarla a tu familia: PIEN¬ SA EN TODO ESTO, MUJER..... Y.... TRABAJA, LEE, ESTUDIA, PIENSA...... que la hora ha lle¬ gado de abandonar las costumbres frívolas de las épocas de ignorancia, y tomar tu parte en la labor bendita de Progreso y Redención que va impulsando a la Humani¬ dad hacia el desideratum de una vida más en armonía con la Caridad, el Amor y la Justicia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="369,3070 1289,3070 1289,3122 369,3122" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Ana Roque de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1311,660 2226,660 2226,3034 1311,3034" />
+      <TextEquiv conf="0.9965">
+        <Unicode>estudió en una pequeña escuela rural; pero su afición por las letras y una lectura insaciable, la pusieron en contacto con los mejores poetas y prosistas ingleses y americanos. Su primer libro, a causa de la falsa interpretación de un editor de Chicago, dió a su joven autora una pre¬ matura aunque triste celebridad. Se titula "Poemas de Pasión” y fué rechazado sin ser leído con el calificativo de inmoral. Algunos de sus amigos se enteraron del asunto y poco después un diario de Milwoukee publicaba un suelto diciendo cómo una niña de Wisconsin había asombrado a "La Ciudad Escarlata” con versos más realistas que los de Swinburne y Whitman.... Así fué conocida en su país la poetisa que iba a can¬ tar durante su vida la más alta aspiración de moralidad. Desde entonces fué muy popular en Inglaterra y Estados Unidos. Su poema "Maurine" tuvo tanto éxito que cientos de mujeres llevan ese nombre como homena¬ je a la creadora de la heroína. Más tarde en Nueva York fué el centro de un cír¬ culo literario; y al morir la Reina Victoria el "New York American" la envió a Londres para que escribiera sus impresiones acerca de los funerales. Así nació su bello poema "The Queen Rides To-Day", que mereció tantas alabanzas. La muerte de su hijo despertó su interés por la filo¬ sofía espiritualista, dedicándose al estudio de la Teosofía, que abrió nuevos horizontes a su inspiración. Murió en New Haven en octubre de 1919, poco des¬ pués de su regreso de Francia en donde trabajó durante la guerra entre las tropas americanas. El ideal predilecto de su alma era la fraternidad universal. Suspiraba por el momento en que los hom¬ bres conocerán su común origen e idéntico destino en el plan de la evolución divina. En la composición "Sympathy" expone la necesi¬ dad de la lucha, del error y del llanto como medios en el perfeccionamiento de los hombres. "¿Es tu camino arduo, hermano? ¿Ruge la tem¬ pestad y te azotan vientos hostiles? ¿Te sorprende la noche fatigado y sin embargo, cada amanecer te levan¬ tas y sigues adelante? ¡Yo te comprendo, hermano, porque he viajado como tí! ¿Está tu corazón loco de anhelos, hermana? ¿Encien¬ den tu pecho todas las grandes pasiones? ¿Te ciega la maravilla de tu espíritu vibrante de entusiasmo o de do¬ lor? ¡Hermana, te comprendo! ¡Yo también he sufri¬ do así! ¿Está tu paso lleno de insidias, peregrino? ¿En¬ cuentras abismos donde creíste ver rosas? ¿Has vecila¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1311,3034 2226,3034 2226,3122 1311,3122" />
+      <TextEquiv conf="0.9972">
+        <Unicode>(Continúa en la página 9)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1039,3154 1463,3154 1463,3220 1039,3220" />
+    </ImageRegion>
+  </Page>
+</PcGts>

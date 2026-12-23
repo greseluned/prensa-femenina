@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:58:06</Created>
+    <LastChange>2026-12-23T20:58:06</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="887,396 1423,396 1423,442 887,442" />
+      <TextEquiv conf="0.9526">
+        <Unicode>(HERALDO DE LA MUJER)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="506,621 1011,621 1011,1196 506,1196" />
+      <TextEquiv conf="0.9916">
+        <Unicode>LEVADURA EN POLVO ROYAL La famosa Royal Baking Powder americana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1480,642 1976,642 1976,1073 1480,1073" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Una preparación perfecta para mejorar todos los alimentos hechos con harina. De venta en todas las bodegas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="620,1287 1827,1287 1827,1379 620,1379" />
+      <TextEquiv conf="0.9858">
+        <Unicode>Hace el Hornear en Casa Fácil</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="570,1389 1896,1389 1896,1554 570,1554" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Con el auxilio de la ROYAL BAKING POWDER se pueden hacer en casa pronto y fácilmente tortas, bizcochos, panecillos, pasteles, etc., apetitosos y sanos, mejores que los que pueden comprarse en las pastelerías. Convénzanse probando la receta siguiente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="669,1572 1815,1572 1815,1884 669,1884" />
+      <TextEquiv conf="0.9918">
+        <Unicode>BIZCOCHOS "ROYAL BAKING POWDER" 2 tazas de harina 4 cucharaditas de ROYAL BAKING POWDER 1 taza de leche 3/2 cucharadita de sal Ciérnanse juntos los ingredientes secos; agréguesele la manteca u otra grasa y échesele la leche gradualmente hasta hacer una masa floja; amásese con suavidad sobre una tabla polvoreada de harina. Córtese con un molde de bizcocho y póngase en un horno bien caliente de 15 a 20 minutos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="630,1933 1827,1933 1827,2084 630,2084" />
+      <TextEquiv conf="0.9972">
+        <Unicode>El Manual Royal del Panadero y Pastelero, conte¬ niendo muchas otras recetas se enviará por correo gratis a toda persona que nos mande su nombre y dirección.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="565,2126 1896,2126 1896,2210 565,2210" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Si la bodega donde Ud. compra no vende la levadura en polvo Royal, escribanos y le diremos dónde puede conseguirla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="736,2231 1730,2231 1730,2280 736,2280" />
+      <TextEquiv conf="0.9850">
+        <Unicode>ROYAL BAKING POWDER CO., New York, U. S.A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="503,2554 1958,2554 1958,2785 503,2785" />
+      <TextEquiv conf="0.9264">
+        <Unicode>Disponible</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1059,3133 1430,3133 1430,3171 1059,3171" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

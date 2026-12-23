@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:54</Created>
+    <LastChange>2026-12-23T21:22:54</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,467 1445,467 1445,516 937,516" />
+      <TextEquiv conf="0.9784">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2003,467 2055,467 2055,516 2003,516" />
+      <TextEquiv conf="0.9996">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,582 2055,582 2055,772 278,772" />
+      <TextEquiv conf="0.9902">
+        <Unicode>MUNDIAL POR ATEME.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="278,772 1170,772 1170,3055 278,3055" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Parece que la Presidencia de los Estados Unidos es una bien atrayente posición, cuando tantos la pretenden. Además del formidable Johnson de quien decía un periódico que sus espaldas parecían un trozo de las Mon¬ tañas Roquizas, tenemos como candidatos independien¬ tes el Gobernador Farnk O. Lowden, de Illinois; James W. Gerard, de New York; y el Senador Miles W. Poin¬ dexter. Hay diez candidatos demócratas, entre ellos James O. Monroe, que es de Maywood, Ill. En South Dakota se han presentado cuatro candi¬ datos. Mr. Mullen, de Nebraska, piensa que a última hora puede hacerse una combinación en la que entre Bryan. Los Demócratas intentan resucitar la “Liga Bryan” que fué importante factor en la campaña de 1908. Mr. H. H. Walker, el viejo amigo del Coronel Bryan, es el leader de la Liga. El Senador Roberto L. Owen, de Oklahoma, es otro de los candidatos demócratas. Este cree en el gobierno popular, es sufragista y prohibicionista. Dr. Nicolás Murray Butler ha sido propuesto por la nominación Republicana, el cual es el actual Presidente de la Universidad de Columbia. Cinco generales han sido candidatos a la Presiden¬ cia de los Estados Unidos. Taylor, Grant, Scott, Mc Clellan y Hancock. De modo que Wood y Pershing también pueden as¬ pirar a la Presidencia. Veremos quien vence en esta contienda, y si el ven¬ cedor es un sufragista como Wilson que es lo que nos con¬ viene. La Biblia más grande del mundo. Se encuentra en el Reino Unido—Inglaterra— y está escrita por manos de hombres y mujeres prominen¬ tes, empezando por el Rey Jorge, la Reina María, el Príncipe de Gales y todos los ministros. Hay espácio para que escriban en ella 12,000 per¬ sonas. Tiene de alto, 5 pies y 2 pulgadas. De ancho, 3 pies. Esta Biblia se exhibirá en la cruzada que se hará a favor de la Biblia en 1921. Se llevará en nu carro de motor en el que habrá una plataforma y un púlpito. La muerte a través de Turquía. Ya sea Musulmán o Infiel, todo el que simpatice con el reparto del Imperio Turco, es condenado a muerte en Turquía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1195,828 2077,828 2077,1014 1195,1014" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Los armenios son asesinados por los nacionalistas cuyo jefe es Mustapha Kemal. Sólo en Constantinopla y en Ehmirna se puede dor¬ mir tranquilo. Los negocios están paralizados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1195,1014 2077,1014 2077,1123 1195,1123" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Literatos Ingleses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1195,1123 2077,1123 2077,2192 1195,2192" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Forman una brillante constelación Bulwer Lytton, Dickens y Thackeray. Bulwer Lytton, era voluble, de genio subjetivo, senti¬ mental, pero no sensacional; reflexivo, aunque no siem¬ pre seguro de su moral. Conocía la literatura general; pero en conocimientos eicentíficos era un charlatán. Profano en su espíritu, sin llegar a ser un pagano; un estudiante averiguador tratando de penetrar los mis¬ terios de la Naturaleza, para pintar caracteres y sucesos de otros tiempos, y dejando la impresión moral más alta cuando era viejo, del mismo modo que cuando era jo¬ ven. NOTA DE LA REDACCIóN.—De lo que hemos leído so¬ bre Bulwer, se desprende que era muy observador y co¬ nocedor del corazón humano, lo que da a sus obras un aire de reflexión tranquila y serena. Entre sus novelas de la vida moderna, es la mejor PELHAM, y entre las históricas, LOS ULTIMOS DIAS DE POMPEYA y RIENZI. Se le echaba en cara hacer demasiado gala de sus vastos estudios; pero copiaba fielmente su época, y su es¬ tilo es magistral, por lo que su fama es inmensa, y se tradujeron sus obras a todos los idiomas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1195,2192 2077,2192 2077,2287 1195,2287" />
+      <TextEquiv conf="0.9783">
+        <Unicode>Dickens</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1195,2287 2077,2287 2077,3055 1195,3055" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Fué extremadamente popular este autor. Hizo grotescas descripciones de la vida, con exageraciones, ca¬ racteres imposibles e incidentes improbables. Pero se le ama por ser tan genial en sus simpatías, tan rico de imaginación, tan humano, pues todos los erro¬ res lo indignan. Por esto es que se lee tanto a Dickens, aunque enseña poco, y es su contextura superficial. NOTA DE LA REDACCIóN.—Fué Carlos Dickens, un corazón compasivo y noble, observador penetrante y exac¬ tísimo, en nuestro concepto; poeta encantador y escritor humorístico incomparable...Luchó mucho en la vida pa¬ ra salir de la misería, lo que formó su voluntad de hierro y su carácter serio. Está considerado como el rey de los novelistas ingleses. Sus obras más profundas y conmovedoras son DA¬ VID COPPERFIELD, TIEMPOS DUROS, DORIS PEQUEÑA y la más popular, OLIVERIO TWIST, en</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1021,3136 1463,3136 1463,3199 1021,3199" />
+    </ImageRegion>
+  </Page>
+</PcGts>

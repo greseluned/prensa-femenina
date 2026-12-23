@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:57</Created>
+    <LastChange>2026-12-23T21:11:57</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="345,393 1264,393 1264,453 345,453" />
+      <TextEquiv conf="0.9609">
+        <Unicode>10 HERALDO T</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="345,453 1264,453 1264,660 345,660" />
+      <TextEquiv conf="0.9198">
+        <Unicode>MUN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="345,660 1264,660 1264,789 345,789" />
+      <TextEquiv conf="0.9766">
+        <Unicode>El General Wood</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="345,789 1264,789 1264,1070 345,1070" />
+      <TextEquiv conf="0.9936">
+        <Unicode>El amigo del coronel Roosevelt tiene muchos parti¬ darios para llevarlo a la Presidencia de la República. Los hombres que forman el Comité del Partido Re¬ publicano Nacional, se agitan en su favor. Los progre¬ sistas creen que Wood será el victorioso. Hing, de Con¬ neticut, está al frente de la campaña.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="345,1070 1264,1070 1264,1182 345,1182" />
+      <TextEquiv conf="0.9751">
+        <Unicode>Harding, Lowden y Mies</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="345,1182 1264,1182 1264,1754 345,1754" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Los miembros republicanos del Congreso de Ohio, presentan la candidatura del Senador Harding de Ohio, para Presidente de los Estados Unidos y la candidatura del gobernador Lowden, es dirigida por el Secretario de Estado de Illinois, L. L. Emerson, y D. E. Hannon, Presidente de la Cámara de Delegados de Illinois. Después de Wood, Lowden es el que tiene más sim¬ patizadores, y en tercer lugar, Harding. También, el senador Miles E. Pomdeister es uno de los aspirantes a la Presidencia por el Partido Republica¬ no. Al frente de la campaña estará William A. Orr, que fué secretario del gobernador Whitman.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="345,1754 1264,1754 1264,1859 345,1859" />
+      <TextEquiv conf="0.8997">
+        <Unicode>Desde Paris —</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="345,1859 1264,1859 1264,2245 345,2245" />
+      <TextEquiv conf="0.9955">
+        <Unicode>El Vicario de Nuestra Señora de Avenieres que está al frente de una iglesia cerca de Caral, al recibir la Carta pastoral del Cardenal Amette, Arzobispo de París, en que protesta de la manera de vestir las mujeres, ha colocado un Aviso en la Iglesia que atrae las peregrina¬ ciones, diciendo así: “Se prohibe entrar en esta Iglesia a las mujeres que usen trajes descotados y faldas muy cortas”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="345,2245 1264,2245 1264,2350 345,2350" />
+      <TextEquiv conf="0.9815">
+        <Unicode>Después de 48 años</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="345,2350 1264,2350 1264,3070 345,3070" />
+      <TextEquiv conf="0.9943">
+        <Unicode>En la Asamblea Nacional de Burdeos, el 27 de fe¬ brero de 1871, los Diputados de Alsacia hicieron una famosa declaración en que proclamaban: "para siempre inviolables los derechos de alsacianos y loreneses a con¬ tinuar siendo miembros de la Nación francesa”. Y juraron por ellos mismos y sus descendientes "reclamar ese derecho eternamente por todos los medios contra cada uno y todos los usurpadores”. En marzo 1o. de 1871, los Diputados de Alsacia y Lorena, al ser convertidos en alemanes contra su volun¬ tad, hicieron como franceses la famosa protesta de Bur¬ deos, declarando: "que era nulo cuanto se hiciera per a disponer de ellos sin su consentimiento”. En febrero 18 de 1874, en el Reichstag alemán, el diputado Eduardo Tentsch declaró: "que ciudadanos que</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1289,730 2231,730 2231,1105 1289,1105" />
+      <TextEquiv conf="0.9972">
+        <Unicode>poseían alma e inteligencia no eran mercancía, y no podía hacerse de ellos el objeto de un contrato. En diciembre 8 de 1919 se leyó en la Cámara francesa una declaración de 24 Diputados de la restituída Al¬ sacia y Lorena, de los legítimos herederos de los protes¬ tantes de Burdeos. Después de cerca de 50 años, una gran injusticia fué reparada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="1289,1105 2231,1105 2231,1228 1289,1228" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Las inmortales palabras de Lincoln</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1289,1228 2231,1228 2231,2245 1289,2245" />
+      <TextEquiv conf="0.9965">
+        <Unicode>"That Government by the People, of the People and for the People may not perish from the Earth! Estas fueron las palabras que dijo Lincoln en el campamento de Gettysburg, cuando la guerra civil. Socialistas, Bolshevikistas, Comunistas, I. W. W., y otras cien influencias siniestras, están sembrando la discordia y el descontento en su esfuerzo de echar abajo los gobiernos; agitadores se ocupan abiertamente de cen¬ surar a toda autoridad constituída. El espíritu revolucionario tiende a pervertir al mun do entero. Y es en tales tiempos como éstos que deben escucharse las sanas palabras y los sabios consejos de hombres de Estado tan sobresalientes, de patriotas tan intrépidos como Roosevelt, Lincoln y Washington, hom¬ bres que hicieron un real trabajo. Los hombres pensadores, en tiempos como éstos, de¬ ben refrescar sus memorias con las palabras y los con¬ sejos de esos grandes jefes. Los Averoe, Wilson y Lincoln, nada hay que pueda compararse a las inmortales palabras de este último en su proclama de la Emancipación. "By the People. Of the People, For the People".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="1289,2245 2231,2245 2231,2368 1289,2368" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Doctor George Brandes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1289,2368 2231,2368 2231,3070 1289,3070" />
+      <TextEquiv conf="0.9973">
+        <Unicode>El celebrado autor Danés tiene más de 70 años. Pero es tan activo, como un hombre joven. Podría llegar a centenario. Un cerebro incansable alojado en un cuerpo ágil. Es un pensador cosmopolita: escribe en inglés, francés, alemán, y danés con la misma fa¬ cilidad. Brandes es un iconoclasta, un radical que no se conforma con lo existente, y que dice con más frecuen¬ cia Nó, que Sí. El monstruo de muchas cabezas no tiene mensajes para él. Fué el primer crítico europeo que hizo un juicio exacto de Ibsen y Nietzche. La opinión de Brandes sobre Max Hirmer es la siguiente: "Wagner será olvidado cuando el nombre de Hirmer estará en la boca de todo el mundo. El real nombre de Hirmer era Johann Kasfar Schmidt,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r15" custom="readingOrder {index:15;} structure {type:Seal;}">
+      <Coords points="1041,3157 1438,3157 1438,3227 1041,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

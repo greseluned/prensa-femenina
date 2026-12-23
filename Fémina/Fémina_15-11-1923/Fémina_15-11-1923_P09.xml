@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="278,165 1306,165 1306,242 278,242" />
+      <TextEquiv conf="0.9775">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="278,242 1306,242 1306,337 278,337" />
+      <TextEquiv conf="0.9862">
+        <Unicode>Obstáculos que salen al paso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="278,337 1306,337 1306,3206 278,3206" />
+      <TextEquiv conf="0.9993">
+        <Unicode>Hemos visto casos en que el presidente o presidenta de una sociedad cualquiera, se opone, trabaja y se vale de mil estratage¬ mas para que no se funde otra sociedad. Nadie puede creer que esta clase de perso¬ nas laboran sinceramente en beneficio del público, lo que hacen es laborar por su pro¬ pio beneficio, para satisfacer las exigencias de su espíritu mezquino y ambicioso. Por buena que sea la legislación de una sociedad establecida, por más ventajas que ofrezca ella al público, esta no es una razón para extorcionar y hacer que se pierdan las iniciativas de otras personas. No se debe permitir que los espíritus pe¬ queños dañen una buena intención. Su mala influencia se debe evitar por todos los medios posibles. Y a modo de estímulo hay que buscar otros modelos: Estos no son difíciles de encontrar. Pueden servir de ejemplo muchas señoras verdaderamente caritativas que forman las congregaciones religiosas. En los Estados Unidos de América por lo general las instituciones están encabeza¬ das por los mejores talentos cultivados, que constantemente se ocupan de estimular las buenas inclinaciones de las gentes. Con este objeto en las escuelas se enseña la manera de organizar fuerzas colectivas con personas aptas. Con este sistema se ha logrado que mul¬ titud de espíritus y caracteres superiores formen un ejérciro de personas voluntarias que se dedican a ser útiles a su patria. El gobierno les presta apoyo y ellas dan ayuda eficaz con sus trabajos prácticos ins¬ pirados en programas de ciencias sociales. El cultivo del espíritu de cooperación, ha despojado a muchos seres de una rígida tradición para adoptar formas civilizadoras, así se han realizado conquistas rápidas y asombrosos progresos. Al mismo tiempo se ha engendrado el sentimiento de amor, de paz, de concordia, y al fomentar la bue¬ na voluntad entre los hombres se han deste¬ rrado los sentimientos belicosos. Pero para llevar a cabo una empresa se necesita ser sincero y conservar el ideal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="page-number" custom="readingOrder {index:3;} structure {type:page-number;}">
+      <Coords points="1306,165 2372,165 2372,242 1306,242" />
+      <TextEquiv conf="0.9831">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1306,242 2372,242 2372,582 1306,582" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Este es la perspectiva de todo progreso, su efecto es el único que puede purificar nues¬ tros sentimientos y estrechar los vínculos de solidaridad. Programas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1306,582 2372,582 2372,3101 1306,3101" />
+      <TextEquiv conf="0.9984">
+        <Unicode>Los comités que tengan a su cargo los programas deben estudiar cuidadosamente las inclinaciones individuales y las necesida¬ des sociales. Del interés y de la utilidad de los progra¬ mas depende la vida de una organización. No olvidemos que aunque nuestras antepa¬ sadas hayan tenido conocimientos muy li¬ mitados, esta no es una razón como muchas veces se cree, para que nosotras dejemos de ampliar nuestros conocimientos. Nuestros abuelos viajaron en diligencia ¿pero vamos por esta circunstancia a desdeñar hacer uso del ferrocarril cuando tengamos que ir de un lugar a otro? Nuestras madres aprendie¬ ron a limpiar la casa con escoba, mas ¿es esta razón suficiente para que nos privemos nosotras del limpiador eléctrico? Las mujeres en la actualidad deben ser conscientes de lo que hay que aprender. Las sociedades femeninas tienen en sus am¬ plísimos programas de enseñanza, una lista muy completa de ocupaciones femeninas. Entre los muchos conocimientos que se le imparten a las mujeres están los siguientes: Satisfacer las necesidades domiciliarias por medio de máquinas, aparatos y toda clase de utensilios que abrevien y perfeccio¬ nen las labores domésticas. Conservar la salud, la belleza y sus atractivos por medio de la higiene. Higiene física y mental.— El valor nutritivo de los alimentos.—El arte de la cocina.—El régimen administrativo de una casa.—Contabilidad, reglamentos para sus propias ocupaciones y las de las perso¬ nas que dependen de ellas.—Conocer de ele¬ gancia pero también de sencillez y comodi¬ dad. Corte y confección.—Ornato de la casa.— Canto, baile, pintura, música, idiomas.— Medicina doméstica.—Principios de moral y de caridad y los modos de ejercer esta última.—Deberes y derechos.—A compren¬ der a educar y a guiar a sus hijos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1306,3101 2372,3101 2372,3206 1306,3206" />
+      <TextEquiv conf="0.9807">
+        <Unicode>Continuará.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

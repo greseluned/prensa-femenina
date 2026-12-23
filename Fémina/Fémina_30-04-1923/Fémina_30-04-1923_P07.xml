@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:45:43</Created>
+    <LastChange>2026-12-23T20:45:43</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,239 1277,239 1277,309 218,309" />
+      <TextEquiv conf="0.9630">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1277,239 2343,239 2343,309 1277,309" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="218,309 1277,309 1277,3298 218,3298" />
+      <TextEquiv conf="0.9955">
+        <Unicode>muy rico, tiene una mina en explotación, es viejo ya, y se ha enamorado de tí y tú te has de casar con él tan pronto él legalize ciertos documentos necesarios y serás felíz y harás felíz a tu padre.... El anciano pronunció estas palabras en un tono extraño, automáticamente; no mira¬ ba a la muchacha, tenía la mirada fija en el suelo; parece que tenía una idea aunque va¬ ga de lo que significa vender un corazón in¬ génuo, puro y libre. Pero el oro dominó su conciencia y pensaba que ya le había pro¬ metido a Celarán, el rico minero, la mano de su hija. Caindé quedó anonadada; parecía co¬ mo si una corriente eléctrica hubiera sacudi¬ do su cuerpo delicado, no se movió, ni con¬ testó nada a su padre a quién obedecía siempre. .... Pasaron algunos meses. La caba¬ ña rústica del viejo Larey, lucia otra vez su mejor lujo. Las paredes adornadas; todo el salón iluminado con farolillos de colores.. Los mismos músicos y las mismas gentes del día cumpleaños de Caiudé...... Pero en este día sus manos finas no habían arre¬ glado el salón Fueron las demas mozas de Polebo. Caindé estaba en una casa cercana en casa de la madrina de su boda. Allí la estaban ataviando. Había adel¬ gazado mucho, sus ojos misteriosos habían perdido su brillo raro, estaban hundidos, grandes ojeras circundaban el borde supe¬ rior, su mirada era extraviada, indefinida,.. Había cuatro o cinco muchachas col¬ gándole cintajos, peinándole sus cabellos abundantes y sedosos. Ella tranquila se dejaba hacer todo, como si nada de aquello le molestara. .... En tanto en la cabaña el bullicio crecía, los músicos entonaban ya, un són algo tristón, un tanto melancólico. Era un toque que siempre ejecutaban cuanda había boda. Esto era para recibir a la esposa que había de venir de casa de la madrina acompañada de su corte de damas. .... Pero la esperada esposa no llegó; lo que llegó fué la terrible noticia de que Caindé había desaparecido misteriosamente, sin saberse de ella. El viejo Larey dió un salto salvaje y empuñando un puñal enorme salió arrebata¬ do de la sála sin rumbo fijo, gritando; jsí¬ ganme!...... Celarán el primero, y todos los hom¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1277,309 2343,309 2343,3105 1277,3105" />
+      <TextEquiv conf="0.9938">
+        <Unicode>bres y mujeres detrás de aquél hombre que más semejaba un león herido. Se dirijie¬ ron a la cabaña de la madrina. Allí todo era llanto, desesperación. Nadie sabía como había sido. Pidió permiso para ir al patio.. ..Al tardar mucho, salieron todas, no en¬ contrándola......Pero nadie oyó un grito..nada......Favorecidos por la luna de plata que ya asomaba, todos los hombres juraron con el viejo Larey, errar toda la noche en busca de la preciosa india desaparecida; “la reina”, como la llamaban......Y silenciosos, partieron en distin¬ tos grupos......Después de vagar un gran rato, cuando ya la luna iluminaba de lleno todos los rincones del inmenso campo, llegaron a la orilla del río. Larey se detuvo lanzando un terrible grito; sus ojillos cansados divisa¬ ron flotando en la otra orilla un cuerpo blanco. Los que le acompañaban se lanzaron al río a persuadirse y vieron azorados que en la corriente tranquila de las aguas, trabada por una rama de la orilla, flotaba un cuerpo; era Caínde, vestida con el traje de boda, pa¬ recía una virgen, tendida en aquellas telas blancas. La luna permitía distinguir que sus ojos estaban cerrados para siempre, pe¬ ro en sus obscuros y finos se veía vagando una sonrisa trágica. El corazón joven y libre no quiso doble¬ garse aceptando de un amor que no sentía; y entre su adversión al sacrificio y el deso¬ bedecer a su padre, prefirió la muerte tran¬ quila y fué a buscarla allí, en las claras aguas del río que tantas veces mojaron su cuerpo divino......Quiso hundirse, pero una poderosa rama la detuvo al lanzarse y quedó flotan¬ do alli como esperando que la Luna hermo¬ sa autorizara a bajar a la tumba líquidá......Larey murió de pesar......Cuentan las gentes del lugar que en las noches de Luna se vé vagar por aqué¬ lla orilla de río un hombre harapiento. apo¬ yado en un palo y dicen es Celarán, que abandonó sus minas y su oro y loco, su mente hueca no tiene más que una idea fija: CAINDE......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1277,3105 2343,3105 2343,3298 1277,3298" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Edmundo Saint Denís. San Cristobal. 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:49</Created>
+    <LastChange>2026-12-23T21:04:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="354,498 863,498 863,554 354,554" />
+      <TextEquiv conf="0.9831">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1909,474 1993,474 1993,540 1909,540" />
+      <TextEquiv conf="0.9912">
+        <Unicode>15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="359,593 1207,593 1207,2933 359,2933" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Mme. Siegfried is the president of the Natio¬ nal Council of women of France, and one of the most promeinent women in that country Mme. Ste. Croix is the general secretary of the National Council of Women. Not long ago, she visited the United States and lectured in New York on the status of women, working conditions, and the social evil, telling also of re¬ forms instituted in France. The Limited Suffrage Bill giving the women of France over 30 years of age the right to vote for members of municipal and general councils was passed in the Chamber of Deputies in Paris. At the closing sessions of the Women's In¬ ternational Congress held in Zurich, Switzer¬ land, the following women were named to pre¬ sent to the Peace Conference at Paris, decisions rendered at the Woman's Congress. Mrs. Des¬ pard and Mrs. MacMillian, of England, Mme. Duchene of France, Signora Lenoni of Italy, Mme. Ragaz of Switzerland, and Miss Jane Addams of the United States. In preparation for the Woman's Auxiliary of the Pan-American Scientific Conference—the women of Uruguay, under the leadership of Dra. Paulina Luisi of Montevideo, have orga¬ nized a local auxiliary committee to work in co-operation with the International. The latter is composed of representatives of twenty-one countries in the three Americas. The curiant issue of Acción Femenina, the official organ of the National Council of Women of Uruguay is devoted to the work of the Pan-American Committee. The Union Feminista Nacional in Argentina is planning a pan-American conference of wo¬ men, to be held in Buenos Aires in July 1921, at which woman from North, South and Central America will be represented. During the present year, the women of Me¬ xico will hold a Woman's Conference, under the auspicies of the National Council of Women of Mexico. Women from nearly oll parts of Europe, as well as the countries of Central and South America and the United States have been invited to attend, or be represented by</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1185,575 2033,575 2033,2915 1185,2915" />
+      <TextEquiv conf="0.9972">
+        <Unicode>proxy. Señorita Hermilia Galindo, editor of La Mujer Moderna is chairman of the Confe¬ rence. Señorita Galindo is an ardent enthusiast of the Alianza Femenina Latino-Americana (Latin American Woman's Suffrage Alliance.) Señoritas Luisa Amelia and María Angelina de Hostos of Santo Domingo, are among the most recent to accept the membership of the Executive Council for the Latin Aerican Wo¬ man Suffrage Alliance. In Porto Rico, Mrs. Cambucah Sanchidrian of Caguas, Mrs. Merce¬ des G. de Hernández Usera, of Guayama, and Miss Amparo Fernández in San Juan, Mrs. Laborde de Torres in Juana Díaz, etc. The recent death of Sra. Doña Alvina van Praest of Buenos Aires, president of the Natio¬ nal Council of Women of Argentina is deeply regretted by all women interested in the wo¬ man's cause. Mme. Komaka Kimara, one of the pioneer suffragists of Japan who is makin a tour of the United States studying the conditions of wo¬ men, with a view of bringing forward some of the modern American reforms in her country, is to visit Señorita Hermila Galindo in Mexico, before returning to her home n Tokio, Japan. Among recent woman's periodicals received by the Editors of Heraldo de la Mujer in the past month are La Revista Femenina of Brazil, Acción Femenina of Uruguay, La Mujer Perua¬ na and La Critica of Perú, Mujer Moderna of Mexico, La Redención and La Voz de la Mujer of Spain. La Francais and Vie Femenina of France. The Suffragist and The Women Citizen of the United States, The International Woman Suffrage News, Maandblad-van de Vercenig¬ ing voor Vrouwenkiesrecht of Hollan and Wo¬ man's Century of Canada. BOLTED DOORS.—By Greta Winslow, a se¬ rial story of modern life in Porto Rico will be¬ gin in September—watch for it. AMONG OTHER FEATURES:— A com¬ prehensive review of the latest literary work of Spanish and Latin American writers will be given in the next number of Heraldo de la</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="1036,3119 1453,3119 1453,3171 1036,3171" />
+    </ImageRegion>
+  </Page>
+</PcGts>

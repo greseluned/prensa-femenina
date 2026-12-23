@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="483,484 2065,484 2065,674 483,674" />
+      <TextEquiv conf="0.9663">
+        <Unicode>Heraldo de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="483,674 2065,674 2065,789 483,789" />
+      <TextEquiv conf="0.9960">
+        <Unicode>REVISTA MENSUAL DEFENSORA DE LOS DERECHOS DE LA MUJER Representante en Puerto Rico de la Alianza Internacional de Mujeres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="483,789 2065,789 2065,859 483,859" />
+      <TextEquiv conf="0.9808">
+        <Unicode>DIRECTORA ADMINISTRADORA: ANA ROQUÓ DE DUPREY</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="384,859 2169,859 2169,965 384,965" />
+      <TextEquiv conf="0.9850">
+        <Unicode>LEMA:—LAS AUTOCRACIAS Y DEMOCRACIAS—A MEDIAS—ESTAN CONDENADAS A DESAPARECER, BARRIDAS POR EL HUMANO PROGRESO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="483,965 2169,965 2169,1035 483,1035" />
+      <TextEquiv conf="0.9890">
+        <Unicode>COLABORADORAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="483,1035 2169,1035 2169,1386 483,1386" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Trina Padilla de Sanz (La Hija del Caribe) A. T. de M. (Ateme) Teresita Mangual de Cestero (Migdalia) Sisilia Arce de Astol Carmela Eulate Sanjurjo Carmen García de Quintero (Esmeralda) Amparo Fernández Náter Conchita Meléndez Luisa Amelia de Hostos (Asiul Ailema) María Angelina de Hostos Dr. Don Manuel Fernández Juncos Dr. Don Cayetano Coll y Toste Dr. Don Francisco del Valle Atiles Ferdinand R. Cestero María Luisa de Angelis</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="483,1386 2169,1386 2169,1456 483,1456" />
+      <TextEquiv conf="0.9886">
+        <Unicode>SUSCRIPCION ANUNCIOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="384,1456 2169,1456 2169,1607 384,1607" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Un trimestre (pago adelantado)......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="384,1607 2169,1607 2169,1677 384,1677" />
+      <TextEquiv conf="0.9671">
+        <Unicode>AÑO III. SAN JUAN, P. R., JULIO DE 1920 NÚM. 30.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="384,1677 2169,1677 2169,1747 384,1747" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Entered as secon class matter June 13, 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1054,1866 1520,1866 1520,1940 1054,1940" />
+      <TextEquiv conf="0.9635">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="558,2035 1921,2035 1921,2789 558,2789" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Mi Tierra Puertorriqueña Ana Roqué de Duprey Más cerca de ti, Señor. Luisa Amelia de Hostos Bibliografía Ana Roqué de Duprey Nocturno, Poesía Armando D. García. Sección Científica Laura de Bensac. Mundial La Redacción. Una Hoja del Pasado. Ana Roqué de Duprey Social Margarita del Prado Good bye forever, Novela Ana Roqué de Duprey</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1178,2824 1450,2824 1450,2894 1178,2894" />
+      <TextEquiv conf="0.9241">
+        <Unicode>MODA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1046,3129 1445,3129 1445,3178 1046,3178" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="0,975 52,975 52,2712 0,2712" />
+      <TextEquiv conf="0.9949">
+        <Unicode>de Robles. Competente profesora que ahora ha trasladado su residencia a San Juan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

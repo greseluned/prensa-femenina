@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:13</Created>
+    <LastChange>2026-12-23T20:22:13</LastChange>
+  </Metadata>
+  <Page imageFilename="0075_1910_apr_15_page5.jpg" imageWidth="4155" imageHeight="5953">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="166,327 3656,327 3656,476 166,476" />
+      <TextEquiv conf="0.9848">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="291,536 1974,536 1974,4971 291,4971" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Solía distraer á sus amigos, poníendo á prueba su agudeza y su ingenio con un sencillo pasatiem¬ po que hizo famosas esas reuniones del sábado. Se jugaban el juego de los papelitos. Ya se sabe en qué consiste; ocho ó diez personas se reu¬ nen al rededor de una mesa, cada cual provista de un lápiz y de unas hojitas de papel en blanco. Se hace una pregunta general, todos contestan, á su modo, por escrito, doblan el papelito con la respuesta y lo ecban en un cestito. Se revuelven los papeles y uno del grupo lee en alta voz el re¬ sultado de la cosecba. A veces, escriben preguntas que se escogen al azar y se contestan en el mismo papel, ple¬ gado de nuevo y sometido al lector general. La calidad del juego varía, naturalmente, con el talento de las personas que toman parte en él. En casa de la Condesa Diana, donde se reunían los benux esprits de la tercera república los miem¬ bros de la Academia, los autores de moda, los hombres de estado y hasta algunos soberanos, (la reina de la Rumanía, la célebre Carmen Sylva, fué una de las asiduas tertulianas) hicieron gala de chispa y de sentimiento en estos brillan¬ tes torneos intelectuales. Cuando una respuesta hacía sensación por su originalidad ó su gracia, la asamblea pedía que se inscribiese en el libro de oro, que era el ar¬ chivo de esa sociedad de ingenios, salvando de una suerte efimera nuchas de las felices ocu¬ rrencias. Algunos de estos pensamientos han llegado hasta nosotros, mas pocos salen de una pálidá medianía. No era así con la eflorescencia robusta de los mits que se reunían en el selecto grupo de la Condesa Diana: los papelitos escritos rápida¬ mente en esas aristocráticas reuniones, contenian muchas frases geniales, muchos bons mots que han dado la vuelta al mundo y contribuido á la fama de los autores. Tal fué el deseo del público de conocer las flores que crecían en el jardin espiritual de la noble dama, que ella consistió en dar á la estampa una colección de los más escogidos productos de esas brillantes veladas donde centelleaban los más claros talentos en un fuego graneado de chispas de ingenio. El libro tuvo una aceptación grandisima ago¬ tándose pronto varías ediciones. Aunque era pasto para los delicados, resultó que los paladares ex¬ quisitos se encontraron en número crecido y se saboreó extensamente el fino manjar presentado en sus páginas. El tomo es un ramillete de cartas, sentencias, preguntas y respuestas que la Condesa Diana llamó �Máximas de la vida�. Algunas están repletas de sabiduria profunda y encierran filosóficas enseñan¬ zas; otras son simplemente ingeniosas, nuevas y originales. Vayan algunas muestras: —Qué es el honor?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2015,536 3698,536 3698,3066 2015,3066" />
+      <TextEquiv conf="0.9903">
+        <Unicode>—En el hombre, nada temer, an la mujer, nada afrontar —¿Con quién es dificil guardar un secreto? —Con su conciencia. —¿Qué es la igualdad? —La concesión de los fuertes, la pretensión de los débiles. —¿Qué es el recuerdo? —Un retrato idealizado. —¿Qué es el sacrificio? —Preferir no preferirse. —¿Qué hacer para conservar siempre los amigos? —Nunca pedirles nada. —¿Cuándo acaba la juventud? —Se cree siempre que durará hasta el año que viene. —¿Qué piensa usted del amor? —Que es la forma más atrayente del martirio. —¿Qué es un perfume? —Un beso del aire. —¿En qué pié se para el amor? —Prefiere arrodillarse. —¿Cómo apagar el fuego que uno enciende? —Dejándolo arder sólo. —¿Dónde se encuentran los felices? —Juntos. Es dificil escoger; uno se siente inclinado á transcribir el Libro de Oro entero; no tiene des¬ perdicio y ¿cómo no, si los colaboradores de la amable Condesa se llamaban Pierre Loti, Eugene Mouton, Jean Aicard, Eduarde Hervé, Alphonse Pénaud, Sully Prudhomme, Laurent Tailhade, José María de Heredia......?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="2015,3066 3698,3066 3698,3185 2015,3185" />
+      <TextEquiv conf="0.9833">
+        <Unicode>B. Z. de B.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2015,3185 3698,3185 3698,3721 2015,3721" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Esta es una ocasión que deben aprovechar todas las madres de familia, Es una verda¬ dera ganga el JAMON PIÑA que vende VI¬ CENTE E. GENATO en su almacen. Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2015,3721 3698,3721 3698,3899 2015,3899" />
+      <TextEquiv conf="0.9959">
+        <Unicode>La ignorancia en la mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2015,3899 3698,3899 3698,4018 2015,4018" />
+      <TextEquiv conf="0.9866">
+        <Unicode>Continuación de la página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2015,4018 3698,4018 3698,4971 2015,4971" />
+      <TextEquiv conf="0.9953">
+        <Unicode>crimenes y desaciertos de la sociedad; el estudio y el saber les proporcionarán la energía, la dignidad que debe tener toda criatura humana, sobre todo cuando esta criatura tiene la misión de educar al niño. Los hombres de ideas generosas deben adhe¬ rirse á esta necesidad en su propio interés, pues si la fuente está envenenada, resultará envenenado todo. La mujer ilustrada es el porvenir brillante, la libertad, la bondad, el bienestar, todo lo que nece¬ sitamos para la conquista del magnifico ideal de amor y justicia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="582,5060 3366,5060 3366,5596 582,5596" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Imperial Livery Stable Los mejores vehiculos que hay en el Extremo Oriente. Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

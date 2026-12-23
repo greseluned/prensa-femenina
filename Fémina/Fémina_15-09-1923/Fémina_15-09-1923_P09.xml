@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="186,158 905,158 905,239 186,239" />
+      <TextEquiv conf="0.9859">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="905,158 2268,158 2268,239 905,239" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="186,239 2268,239 2268,344 186,344" />
+      <TextEquiv conf="0.9925">
+        <Unicode>DIALOGANDO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="186,344 855,344 855,1316 186,1316" />
+      <TextEquiv conf="0.9915">
+        <Unicode>UNA mañana muy tem¬ prano, cuando apenas el rey de los astros, comien za a inundar de luz a la tierra, y el ruiseñor a ento¬ nar el himno de salutación al gran Hacedor, senta¬ do en un banco en el jar¬ dín, estudiaba mis leccio¬ nes; cerca de mí y por fina galantería me hacía amable compañía, una de mis niñas quien a su vez, distraia su ocio en cortarle trajes a sus muñecas. Papá, me dice la peque¬ ñuela (enseñándome algu¬ nosretazos que tenia a su al</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="855,344 1549,344 1549,1316 855,1316" />
+      <TextEquiv conf="0.9933">
+        <Unicode>rededor) éste, es de seda del Japón, este otro, es Chifón, aquel Crespón. Qué boni¬ tos? Verdad, papá? Cómpre¬ me algunos, mira que me encantan mucho. Sí muy bonitos, repli¬ qué; pero no deseo qué en una edad tan temprana, ni a ninguna, te gusten mu¬ cho esas telas ricas. Por qué papá?. Si yo he visto a varias niñas de mi edad, con ves¬ tidos de Chifón.— Hija mía, le contesté; el deseo de llevar trajes confeccio¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1549,344 2243,344 2243,1316 1549,1316" />
+      <TextEquiv conf="0.9907">
+        <Unicode>nades con ellas, ha sido la causa de q. muchos hogares honrados y ricos, hayan ido a la ruina, al deshonor que, es más ...... y Co¬ mo?. Me haces una pre¬ gunta que te contestaré, cuando seas mas grande. Sigue por ahora juiciosa y aplicada en tus lecciones. I mi niña como es obedien¬ te, dejó de interrogarme, para continuar cortando sus trajes de muñecas. M. Baez G. Villa Colón.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="186,1316 2243,1316 2243,1438 186,1438" />
+      <TextEquiv conf="0.9963">
+        <Unicode>UNA NOCHE DE LUNA A ORILLAS DEL MANSO RIO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="186,1438 855,1438 855,2333 186,2333" />
+      <TextEquiv conf="0.9917">
+        <Unicode>LAS noches iluminadas por la lúna, tienen un no sé qué de misteriosa melancolia, que es dulce i a la vez triste contemplar las maravillas de la Natu¬ raleza en esas horas en que no se oye el bullicio de la gente i en que yace sumi¬ da en un profundo letargo la creación entera. I así, bajo esa tranquili¬ dad de la noche lunar; de¬ siertas calles i plazas de la ciudad; tranquilo, agrada¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="855,1438 1549,1438 1549,2333 855,2333" />
+      <TextEquiv conf="0.9939">
+        <Unicode>ble i balsámico el ambien¬ te es de ver cómo los pálidos i apacibles rayos de la lu¬ na se reflejan en la super¬ ficie del manso i anchuroso rio! Entonces, nos parece más hermoso el cielo, que se torna diáfano i brillan¬ te por donde vaga la luna silenciosa, eclipsando el brillo de las estrellas i casi todos los astros del univer¬ so parece le rinden su me¬ recido homenaje.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1549,1438 2243,1438 2243,2333 1549,2333" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Para Petronila A. Gómez. ¡ I que melancolia inde¬ finible inspira al alma! En esas noches, busca la soledad, para de ese modo, evocar recuerdos alegres y tristes, ilusiones idas, que nacieron bajo la luz bri¬ llante de la bella luna, en esas inolvidables noches del mes de Abril! ALTAGRACIA DOMINGUEZ. S. P. de Macoris, Junio 20 de 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="186,2333 1153,2333 1153,2438 186,2438" />
+      <TextEquiv conf="0.9919">
+        <Unicode>MI SONETO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="186,2438 1153,2438 1153,3175 186,3175" />
+      <TextEquiv conf="0.9935">
+        <Unicode>A NADIE Como nadie me pide este soneto, no le dedico este soneto a nadie i he de acabar antes que Febo irradie un soneto acabado, lo prometo. Para salir airoso del aprieto pido permiso para usar irradie por ser vocablo que termina en adie i acabar con el último cuarteto. Si nadie me pidió ninguna cosa i esto de hacer, señores, un soneto es cosa por dificil enojosa para qué me he metido en tal aprieto...! si fuera como el cuento del candado que todo está en decir ya está acabado. RAMON A. ABAD MÚNDEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1153,2333 2243,2333 2243,2438 1153,2438" />
+      <TextEquiv conf="0.9772">
+        <Unicode>SOLUCION A LA CHARADA NO. 12.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1153,2438 2243,2438 2243,3175 1153,3175" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Dominó. CHARADA No. 13. Prima dos el tercia cuarta cuarta puede medrar así lo afirma Don primera dos final. El Señor tres cuarta dice: poco a poco, que el dos cuarta, cuarta se da tampoco: áCual es el todo? He prima dos el jaque Pues rejistra el almanaque. Luz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

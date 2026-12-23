@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:26:38</Created>
+    <LastChange>2026-12-23T21:26:38</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="496,526 2058,526 2058,596 496,596" />
+      <TextEquiv conf="0.9826">
+        <Unicode>HERALDO DE LA MUJER. 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="496,596 2058,596 2058,772 496,772" />
+      <TextEquiv conf="0.9963">
+        <Unicode>FULGURACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="496,772 1190,772 1190,1052 496,1052" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Cuando ha llegado la hora en que una evolución del progreso se impon¬ ga en las sociedades, nada ni nadie puede detenerla. Victor Hugo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1190,772 2107,772 2107,1052 1190,1052" />
+      <TextEquiv conf="0.9788">
+        <Unicode>ñese, doña Ana, la mujer de nuestra infortunada tierra será el obstáculo mayor para el reconocimiento de sus de¬ rechos. Está imbuída en prejuicios ancestrales Ó acos¬ tumbrada al deprimente estado de inferioridad en que ha vivido sin protesta tantos siglos......”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1190,1052 2107,1052 2107,2964 1190,2964" />
+      <TextEquiv conf="0.9975">
+        <Unicode>Y anadimos: y no lee, por eso no se da cuenta de que el mundo todo fulgura en humanismo, y la mujer va recobrando su personalidad cívica en todos los pue¬ blos de la tierra. Siendo su actuación en las sociedades como la auro¬ ra brillante de un hermoso día, donde las negruras del analfabetismo, de la orfandad desvalida, del hampo¬ nismo criminal, de la trata de blancas, de la injusta explotación de la mujer y el niño, del alcoholismo, del juego, y de los vicios todos, llagas de la humanidad, van siendo atendidos con el corazón magnánimo de la mujer, que no va a las Cámaras a actuar en provecho propio solamente, sino ansiosa de preparar un mundo mejor, una sociedad más depurada en la que han de vivir los hijos de su corazón. Por que la mujer es madre en todos los momentos de su vida. Y cuando va a las Cámaras a legislar, va cumpliendo su deber divino de madre, del modo más ex¬ celso, del modo más eficaz aún, que cuando alimenta, cuida y educa a su hijo en el hogar. Pues entonces su actuación es más amplia; trabaja por todos los hijos de la sociedad, cuyas madres le dieron su voto y la nom¬ braron su representante en la magna asamblea del go¬ bierno del pueblo, por el pueblo y para el pueblo. Las antifeministas, están“faltando a su deber y a la ley de Dios, que manda al hombre propender a su bie¬ nestar y a su felicidad por todos los medios lícitos y honrados que resulten eficaces para conseguirlo. Y pensar que todos los pueblos de la tierra en don¬ de el Sembrador ha regado la semilla fecunda de un progreso positivo, más humano, más ecuánime y altruis¬ ta, van despertando llenos de entusiasmo; llenos de ese espíritu divino que cual lenguas de fuego recibieron los primeros cristianos en los comienzos de nuestra era. Y comprendiendo que esa aurora refulgente anun¬ cia el esplendor de un nuevo día, que nos acerca más y más a nuestro perfeccionamiento moral, se levantan decididos a cumplir el deber sagrado que les impone o señala la mano del Eterno, pues ha llegado la hora de todas las reivindicaciones. Y Puerto Rico, esta isla que siempre demostró ser progresista; que siempre ha per¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="273,1052 1190,1052 1190,2964 273,2964" />
+      <TextEquiv conf="0.9957">
+        <Unicode>El feminismo se impone. Ayer Italia, y Estados Unidos hacen justicia a la mujer. Hoy España. España, la que se tachaba de retró¬ grada, la que parecía dormir el sueño de los siglos..... ! Y resuelta la legendaria España, a marchar por una vía de progreso positivo, concede el derecho del su¬ fragio a sus mujeres, sin lucha casi por parte de éstas; por un rasgo noble y humano de un gobierno previsor y prudente, el cual considerando que actuar contra las corrientes de la época era atraer el descrédito más estu¬ pendo sobre su nación, tomó la vía ancha del progreso, prefiriendo marchar con él, que sucidarse en la tene¬ brosa noche del obscurantismo y la anulación. ¡Bien por nuestra Madre Histórica!! ¿Quién hubiera creído que en los Estados Unidos habría tenido que luchar la mujer como heroína para obtener el reconocimiento de su derecho, durante cin¬ cuenta años y en España lo consiguiera en un minuto? Lección hermosa que ha dado la patria genial de Isabel la Católica, a la poderosa nación que se enorgu¬ llse en llamarse cuna de la Libertad y estandarte de la Democracia del mundo! ¿Y qué pensará de todo esto Puerto Rico? Hija de España, esta isla gentil, cuando esperábamos que fuese el portaestandarte de toda la América Latina, (1) nos ha resultado un retrógrado Cangrejo, que se escon¬ de entre los macisos de cañas de sus campos, huyéndole al resplandor que se destaca de sus dos metrópolis, la antigua España y la moderna patria de Washington, la esplendente, ante la cual y ante sus colonias progresistas, aparece nuestra isla infortunada, como la Cenizosa del cuento, envuelta en la negrura de sus prejuicios, y po¬ blada por una generación masculina y femenina, en su mayoría digna hija, en este respecto, del sigo XV de la Era Cristiana; con todas sus aberraciones, prejuicios y preocupaciones que ha ya tiempo se hundieron en la vo¬ rágine sombría de las cosas idas.... de las cuales, ni el recuerdo querrán conservar los hombres humanos y pro¬ gresistas del mañana..... ! Bien nos dijo con profundo, dolor de su alma Muñoz Rivera en la última carta que nos escribió: “Desengú</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1041,3087 1438,3087 1438,3140 1041,3140" />
+      <TextEquiv conf="0.9888">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:11</Created>
+    <LastChange>2026-12-23T20:52:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="176,105 431,105 431,161 176,161" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="2033,88 2224,88 2224,140 2033,140" />
+      <TextEquiv conf="0.9878">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,186 2149,186 2149,337 255,337" />
+      <TextEquiv conf="0.9937">
+        <Unicode>EL CANTAR DE LAS FLORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="134,435 1190,435 1190,3248 134,3248" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Tú has amado alguna vez a las flores; es mas: las amas, las amarás siempre. Que la vida de la mujer está, de un modo tan íntimo, ligada a la de la flor, que es imposible hablar de la una sin mentar a la otra. Se compenetran, se complementan; esta es la frase, jse complementan! A mi no me cargan los poetas cuando recurren a la eterna comparación de flores y mujeres. Si es la única posible, la única que debe hacerse! Verás. La mujer que me acarició mas en mi vida tormentosa de ehiquillo errante, decíame siempre que su pasión mas fuerte las sentía siempre por las flores, los pensa¬ mientos, sobre todo, esa flor de colores tris¬ tes y hojas de terciopelo, que es la imagen del hombre, como el lirio lo es de la mujer... a mi también, me gustaban las flores, y por eso nos quisimos mucho.... hasta que ella se murió una noche que hacía mucho fróo. Escucha; no sé si la tristeza es atávica en mí; lo cierto, lo que yo sé, es que las cosas tristes me están muy simpáticas, atráenme como enamoramientos estáticos, pienso en ellas con una emoción casi gozosa. Las cosas tristes me parecen mías, las quie¬ ro y las comprendo, las necesito y las miro con fijeza de alucinado. Un árbol seco, una rui¬ na cubierta de jarama¬ go, una roca en mitad del mar, una mujer vestida de negro, todas estas cosas, aisladas, solas, apartadas unas de otras, me seducen. Y si pudiera colocar en la peña negruzca que el mar abofetea, la rui¬ na que sirve de nido a los buhos, el árbol seco y la mujer enlutada, ese conjunto de lo ado¬ rable, de lo horrible, de lo sombrío, de lo muer¬ to, jah!, ese conjunto sería mi mayor encan¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1230,417 2291,417 2291,3238 1230,3238" />
+      <TextEquiv conf="0.9976">
+        <Unicode>to, mi sorbo de dicha en el eterno y loco festín de la vida. ¿Que eso es ser extravagante? No lo creas, es una manera de apreciar las cosas. Tú crees que el suicida aborrece la vida? No, es que ama la muerte, y como la ama, la busca y la persigue, le estorba la vida y la suprime. Y si pudiera llegar a la muerte sin suprimir la vida, .... seguiría viviendo, viviendo siempre, por todas las eternidades de los siglos. Locura tampoco. Es.... ya te lo he dicho, una manera de apreciar las cosas. Oye. Un día, uno de esos días tan nublados, de mi vida de chiquillo errante, llegué a la orilla cenagosa de la laguna. Yo me creía entonces que era un lago. No pre¬ cisamente en el centro, pero bastante lejos de la orilla, crecía una flor acuatil, sola, triste, larguirucha, como los chiquillos de la calle, como esas niñas que piden limosnas, delgadas y amarillas. Allí, en medio de las aguas, parecía que asomaba, pidiendo socorro, como si la hubiesen arrancado de la orilla para tirarla en la laguna. El azul claroscuro de las aguas inaltera¬ bles, copiaba el del cie¬ lo con una precisión perfecta. Solos, yo en la o¬ rilla y la flor en el agua, como si nos mi¬ ráramos frente a fren¬ te, la estuve contem¬ plando mucho rato, tan triste, tan abandonada, tan sola como yo. Y me aparté de aquel si¬ tio pensando en los jardines de mi tierra, llenos de flores, que se entrelazan, y se enre¬ dán y se besan, for¬ mando ramos desorde¬ nados y bellos, casi en contacto con las legio¬ nes de niños alegres, como los pájaros. Aquella flor sola y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="caption" custom="readingOrder {index:5;} structure {type:caption;}">
+      <Coords points="979,3150 1485,3150 1485,3217 979,3217" />
+      <TextEquiv conf="0.9688">
+        <Unicode>J PEREZ LOZADA. Notable periodista puertorrique�o.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="781,1898 1651,1898 1651,3084 781,3084" />
+    </ImageRegion>
+  </Page>
+</PcGts>

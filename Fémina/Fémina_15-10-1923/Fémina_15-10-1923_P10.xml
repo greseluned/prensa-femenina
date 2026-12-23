@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:14</Created>
+    <LastChange>2026-12-23T20:37:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="178,133 1202,133 1202,217 178,217" />
+      <TextEquiv conf="0.9896">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1202,133 2243,133 2243,217 1202,217" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="178,217 2243,217 2243,368 178,368" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Frases Cordiales y Alentadoras.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="178,368 1202,368 1202,3140 178,3140" />
+      <TextEquiv conf="0.9973">
+        <Unicode>San Pedro de Macorís, Octubre 9 de 1923. Señorita Petronila Angélica Gómez. Ciudad. Dilecta amiga. Usted acaba de sorprenderme dulcemente: su composición poética Funeraria, publicada en Fémina, es una joya. Siga usted, suave e ilustrada amiga mía, cul¬ tivando el divino arte y la gaya ciencia de la Poe¬ sía, no ya con las esperanzas, sino con la certeza, de que si el buen Dios le conserva la vida, como yo le ruego, será Usted muy pronto laurcada. No sería yo del todo sincero si no le advirtiera, sinembargo, de los descuidos que se revelan en la última estrofa. Los asonantes “dejan” y “tierra”, así arrimados, después de haber Usted distribuido tan bellamente los otros consonan¬ tes de sus versos, la hacen a Usted responsable de una contravención a las reglas de la Armo¬ nía; y también debo darle con un guante de seda algunos golpecitos en sus dedos por haber es¬ crito Usted “páginas gigantes”, puesto que Usted no ignora que páginas gigantescas es como se debe decir, y que la fuerza del ritmo no excu¬ saba el flageio a la Gramática y a la Lógica. Pero no llore usted por esta filípica mía: con excepción de Enrique Henríquez, príncipe de la Lírica Dominicana, todos los poetas nacionales incurren en el defecto de incrustar asonantes al final de los hemistiquios próximos; y muchos poetas de ultramar, famosos, suelen cometer ese pecado. También he leído en alguno que otro escrito en prosa o en verso, de literatos célebres, el vocablo “gigante” usado adjetivadamente. Ambos lapsos son censurables, no obstante. Pero la belleza de todo lo demás que contiene su Funeraria es tan definitiva, que sólo yo, porque me he honrado en ser, a veces, merced a la bene volencia de Usted, su maestro, (lo que me da cierto perfil autoritario, aunque sea abusivo) y porque la quiero con cariño fraternal, seré quien se atreva a ponerle esa gota de acíbar en la do¬ rada copa de miel que Usted merece. B. s. p., QUITERIO BERROA. San Pedro de Macoris, Octubre 15 de 1923. Ledo. Don Quiterio Berroa Ciudad. Distinguido Maestro y amigo: Su confidencial y amable carta relativa a mi humilde composición en verso intitulada Funera¬ ria, inserta en la anterior edición de Fémina, es un estímulo para mí que me impulsa a nuevos esfuerzos, empujes que yo sé agradecerle en su empeño por el triunfo de mi labor literaria fren¬ te a la dirección de esta revista, obra a que con¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,368 2243,368 2243,930 1227,930" />
+      <TextEquiv conf="0.9971">
+        <Unicode>sagro todo mi amor y energías. Yo siempre lo he considerado a Ud. de los de primera fila por su cultura y caballerosidad, y al acatar sus palabras alentadoras, hago aprecio muy sincero de sus consejos y sabias adverten¬ cias como saludables lecciones a mi mejoramien¬ to intelectivo. De una cosa y otra le quedo muy agradecida, en tanto, pongo en mis manos guantes, como los suyos, de seda, para estrechar muy respetuosa¬ mente las del caballero y amigo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1227,930 2243,930 2243,1000 1227,1000" />
+      <TextEquiv conf="0.9718">
+        <Unicode>PETRONILA ANGÚLICA GÓMEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1227,1000 2243,1000 2243,1140 1227,1140" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Comité de Festejos del Día de la Raza.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1227,1140 2243,1140 2243,3140 1227,3140" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Santo Domingo, Abril 3 de 1923. Srta. Petronila A. Gómez, S. P. de Macoris. Senorita: El Comité de Festejos del Día de la Raza suele incluir en el programa de los festivales conme¬ morativos del aniversario del descubrimiento de América, la celebración de un concurso científi¬ co-literario. El verificado en Octubre de 1922, llamado Juegos Florales Hispano-Dominicanos, revistió inusitado esplendor, a pesar de estar circunscrito a los hombres de latras y de cien¬ cia, de habla castellano, residentes en este país. Del éxito alcanzado entonces se ha tomado pié para dar cabida en el que ha de celebrarse en el presente ano, con el nombre de Concurso Cientí¬ fico-Literario Hispano Antillano, a los intelectua¬ les de las tres Grandes Antillas de origen espa¬ nol, esto es, a cubanos, puertorriquenos y domi¬ canos. El fin inmediato que se persigue es que el Concurso de este ano alcance más alta significa¬ ción y más provechosos frutos merced a la va¬ liosa contribución que aporte la cultura de Cuba y Puerto Rico; pero a la clara inteligencia de Ud. no permanecerá oculta la consecuencia efec¬ tiva que tendrá este Concurso interantillano en deseable acercamiento espiritual de los tres pueblos en él representados. Para el logro de su propósito, este Comité in¬ vita a Ud., y por sudigna mediación, a todos los intelectuales de habla castellano de este país, con quienes no ha podido comunicarse directa¬ mente, a enviar uno o más trapajos ajustados a las bases y condiciones del Concurso. En la espera de ser honrado con el valioso con¬ tingente de Ud., se complacen en testimoniarle sincera y devota consideración, VICENTE ORTIZ Presidente O. BAEZ SOLER Sec. de Cerrespondencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

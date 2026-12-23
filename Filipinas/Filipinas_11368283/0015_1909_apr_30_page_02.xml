@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:03</Created>
+    <LastChange>2026-12-23T20:15:03</LastChange>
+  </Metadata>
+  <Page imageFilename="0015_1909_apr_30_page_02.jpg" imageWidth="1866" imageHeight="2747">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="280,151 1679,151 1679,206 280,206" />
+      <TextEquiv conf="0.9729">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="280,206 1679,206 1679,1209 280,1209" />
+      <TextEquiv conf="0.9882">
+        <Unicode>LA IMPRENTA "TAGUMPAY" DE LA UNION DE TIPOGRAFOS FILIPINOS Se establecio en 1906 por medio del esfuerzo genuinamente obrero Administran y dirigen obreros manuales. SE VEREFICA TODA CLASE DE TRABAJOS CONCERNIEN- TES A CANDIDATURAS EN LAS PROXIMAS ELECCIONES Plaza Sta. Cruz 15. Tel. 1404 MANILA. I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="280,1209 1679,1209 1679,1895 280,1895" />
+      <TextEquiv conf="0.9781">
+        <Unicode>"LA CONCHA" Fabrica de Botones Escolta 82 RECIBE TODA CLASE DE OBRAS DE NACAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="280,1895 1679,1895 1679,2404 280,2404" />
+      <TextEquiv conf="0.9832">
+        <Unicode>NENENG RIZAL ALTOS DE LA CASA N.o 182, CALLE LACOSTE, STA. CRUZ.--MANILA Albajas de brillante, perla, puro oro y plata, garanti¬ zadas de buena calidad y á precios sin competencia. Sinamayes de Legaspi terno, Kalibo, lloilo y otres más, todos muy bonitos y baratos. Recibe: Obras de Plate¬ ría.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

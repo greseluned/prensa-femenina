@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:40</Created>
+    <LastChange>2026-12-23T20:46:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,165 399,165 399,235 114,235" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1971,133 2229,133 2229,239 1971,239" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="607,239 1706,239 1706,428 607,428" />
+      <TextEquiv conf="0.9664">
+        <Unicode>ALMA NATIVA. (Canto Elegiaco a la Caña)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1153,449 1872,449 1872,568 1153,568" />
+      <TextEquiv conf="0.9508">
+        <Unicode>EMA:—Yo soi un alma vencida con la vileza del paria!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="855,593 1463,593 1463,674 855,674" />
+      <TextEquiv conf="0.9876">
+        <Unicode>CLAMA UNA VOZ CAMPESINA...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="992,684 1344,684 1344,744 992,744" />
+      <TextEquiv conf="0.9791">
+        <Unicode>PRIMERA PARTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="357,779 1083,779 1083,3298 357,3298" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Ya cubre el siniestro olvido la dulce vida pasada que en alas del tiempo ido huyó de mi tierra amada; i al ver el deshecho nido donde mecí mis amores sin lágrimas ni dolores que humedecieran mis ojos, siento que sólo hai abrojos i espinas donde hubo flores. Perdí la dulce alegria de mi alma sencilla y buena que en blandas horas vivía su vida blanca i serena; perdí la fe que encendía mis religiosos anhelos cuando en sus místicos vuelos las ansias de mi oración volaban del corazón hacia el azul de los cielos. Ayer, en el suelo mío, sin trájicos horizontes, era la paz del bohío bajo el azul de los montes; i el dulce canto del río con el fru frú de las frondas, sólo llevaba en sus ondas el himno sacro i divino que ya en mi lar campesino no arrulla mis penas hondas. Vírgenes montes oscuros eran mis campos natales donde eran sueños futuros las siembras de los maizales. Ni era en afanes impuros que hiriendo el monte en la tala, el campesino hacía gala de su conuco mejor, sino por darlo en amor al reino de su zagala! Indicio de paz i vida era. en vaporosos tules, la blanca choza dormida entre las lomas azules. I mansamente escondida entre la espesa maraña que urdía la selva huraña con amoroso primor, dábanle blando rumor las brisas de la montaña.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1235,779 1901,779 1901,3298 1235,3298" />
+      <TextEquiv conf="0.9948">
+        <Unicode>I aquel refugio sereno que a mi deleite rendido, fue el paraíso terreno de mi solaz preterido, dióme en su cálido seno puro, inocente albedrío.... i en mi feliz señorío, símbolo de mi bien snuro, la blanca espira de humo santificaba el bohío! I era con amor prolijo que en su inocente pureza la madre enseñaba al hijo la fe con que el alma reza postrada ante el crucitijo; i era la suave sonrisa de la doncella sumisa la que en su boca rosada, siempre se vió iluminada con la ilusión de la misa. Ninguna mano extrangera violaba el campo nativo que en su codicia rompiera aquel solaz primitivo, i en la ignorancia primera con que en mis campos vivía, jamás presentí que un día trajeran de tierra coxtraña la codiciosa guadaña que hiriera la suerte mía. Mas iah! que fugaz volando la suerte de mi destino, trájome a vivir penando como quíen va desandando su doloroso camino; i en donde estuvo el alero que en mi solar risotero fuera mi templo y mi nido, ya sólo posa el olvido y algún ruiseñor parlero! ¿En dónde está mi bohío con la heredad cultivada que en esta orilla del río siempre halagó mi mirada? ¿Quién hubo el conuco mío que en mis afanes prolijos me daba el pan de mis hijos cuando, sin mengua ni tacha, era el trabajo del hacha la vida de mis cortijos.....?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

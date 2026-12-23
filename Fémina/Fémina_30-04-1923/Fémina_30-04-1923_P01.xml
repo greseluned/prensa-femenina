@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:43:00</Created>
+    <LastChange>2026-12-23T20:43:00</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="887,309 1735,309 1735,456 887,456" />
+      <TextEquiv conf="0.9449">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="610,544 2013,544 2013,681 610,681" />
+      <TextEquiv conf="0.9902">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="843,719 1790,719 1790,891 843,891" />
+      <TextEquiv conf="0.9917">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="407,944 2206,944 2206,1123 407,1123" />
+      <TextEquiv conf="0.9952">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="317,1189 506,1189 506,1242 317,1242" />
+      <TextEquiv conf="0.6181">
+        <Unicode>Eno 1</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="910,1200 1676,1200 1676,1256 910,1256" />
+      <TextEquiv conf="0.9535">
+        <Unicode>San Tedro de Macorís, Abril 30 de 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1976,1214 2291,1214 2291,1266 1976,1266" />
+      <TextEquiv conf="0.7981">
+        <Unicode>4 October, 17 y 18</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="426,1340 2177,1340 2177,1480 426,1480" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Necesidad de Ilustración en la Mujer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1031,1480 1584,1480 1584,1533 1031,1533" />
+      <TextEquiv conf="0.9965">
+        <Unicode>PAGINA DE LA DIRECTORA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1482,1610 2246,1610 2246,1656 1482,1656" />
+      <TextEquiv conf="0.9810">
+        <Unicode>La Sociedad depende de las mujeres.—VOLTA IRE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="253,1666 1279,1666 1279,3269 253,3269" />
+      <TextEquiv conf="0.9950">
+        <Unicode>De todos los errores que existían en épocas anteriores a ésta, y que la luz de la civilización ha ido extinguiendo en su avanzado proceso, hay uno cuya desapari¬ ción ha proporcionado a la sociedad gran¬ des beneficios morales e intelectuales. Nos referimos a la creencia que exis¬ tía y que era mas bien una conveniencia para el hombre, de que la mujer no estaba físicamente organizada para recibir idénti¬ ca ilustración a aquel. Apoyándose en un falso concepto ana¬ tómico de que el cerebro de la mujer dife¬ ría en organización al del hombre, ésto po¬ nía vallas a la ilustració e de aquella, ar¬ guyendo además que su delicado organis¬ mo corría peligro de debilitarse, al mismo tiempo que su criterio se oscurecía. En oposición a estas falsas apreciacio¬ nes, vienen las célebres afirmaciones de Mdme. Oocy: "La anatomía más perfecta no ha podido observar todavía ninguna di¬ ferencia entre la cabeza del hombre y la de la mujer. Sus cerebros enteramente semejantes, reciben y reunen las impre¬ siones de la misma manera y por órganos enteramente idénticos; luego, no hay nin¬ guna diferencia moral e intelectual entre la mujer y el hombre". Además, compro¬ bado está, que la misma paciencia, sensibi¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1311,1677 2330,1677 2330,3217 1311,3217" />
+      <TextEquiv conf="0.9960">
+        <Unicode>lidad y perseverancia peculiar de su sexo, la hacen más apta que el hombre para aprender las ciencias experimentales y de observación. Para confirmar evidentemente que la mujer está perfectamente organizada para ilustrarse en la esenela de la razón y del sentimiento, basta considerar, que en todos los tiempos y en todas las edades han exi¬ tido mujeres que han brotado como flores de luz, descollando en las ciencias y en las artes. Como ejemplo podemos citar a Lola de Cizne, que floreció en Roma cerca de ochen ta años antes de Oristo, muy hábil para hacer el retrato de sus amigas y ejecutó el suyo frente a un espejo. Abella, napoli¬ tana nacida en Salermo floreció en el siglo XIII. Fué célebre por sus conocimientos en medicina, y dejó un tratado sobre la bi¬ lis negra. Agnodice, ateniense. En aten¬ ción a sus altos conocimientos en medicina, los atenienses revocaron para ella la ley que prohibía a las mujeres el ejercicio de curar. Y otras, que como estrellas fulgu¬ raron en las tinieblas de su siglo. La mujer de este siglo, convencida de que el hecho de ilustrarse no es para ser¬ vir de mueble de adorno en el seno del ho¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1832,3227 2281,3227 2281,3273 1832,3273" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Continúa en la página 14.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:Seal;}">
+      <Coords points="2325,2449 2452,2449 2452,3185 2325,3185" />
+    </ImageRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:Seal;}">
+      <Coords points="2417,2659 2464,2659 2464,2996 2417,2996" />
+    </ImageRegion>
+  </Page>
+</PcGts>

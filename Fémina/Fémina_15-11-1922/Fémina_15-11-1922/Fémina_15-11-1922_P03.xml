@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:15</Created>
+    <LastChange>2026-12-23T20:37:15</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="203,151 451,151 451,239 203,239" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="451,151 2291,151 2291,239 451,239" />
+      <TextEquiv conf="0.9875">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="451,239 2291,239 2291,754 451,754" />
+      <TextEquiv conf="0.9774">
+        <Unicode>Benévolos Lectores:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="451,754 2291,754 2291,1649 451,1649" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Por primera vez se lanza mi tímida pluma con el propósito de hacer públicas mis ideas. Así pues, antes de comenzar les pido indulgencia para las primeras flores que dará el árbol de mi pensamiento. Quizás las encontreis pálidas o faltas de aroma; pero conside¬ rad que aún se encuentra débíl; tiene que robustecer¬ se con la sabia de la experiencia y con la práctica que vaya obteniendo a medida que vaya avanzando mas y mas en ésta noble y enaltecedora tarea...... Ya veis, por lo mismo que considero pobres las primicias de mi alma, me amparo bajo el pseudónimo de VIO. LELA, ya que esta humilde florecilla apenas ostenta su corola a ojos de persona alguna. Y para concluir por hoy, va mi felicitación a la culta revista, honor de las letras femeninas, y que se intitula:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="451,1649 2291,1649 2291,1842 451,1842" />
+      <TextEquiv conf="0.9414">
+        <Unicode>Para Femina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="451,1842 2291,1842 2291,2894 451,2894" />
+      <TextEquiv conf="0.9966">
+        <Unicode>I Buscando una distracción para un rato de descanso vino (cual ansiado canto que embriagara el corazón) un número de la Fémina, a darle a mi vida encanto y a la vez inspiración. II iOh! Que grandioso ideal persiguen sus redactoras: rasgar hoy nuevas auroras y nuestro nombre elevar!.. III Pues que la mujer un día se encontraba relegada de las cosas del país, y tan solo consagraba de su pecho la poesía a su hogar, que dulcemente paz y dichas le daría. IV Me place felicitar a todas las que actualmente integran el personal de Fémina, felizmente!.... V Felizmente digo yo, porque debe ser dichosa, la que en su patria gloriosa de ayuda y honor sirvió!... ENRIQUETA M. DE CRUZADO. VIOLETA. San Cristóbal, Octubre 19 de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

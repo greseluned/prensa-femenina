@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:30</Created>
+    <LastChange>2026-12-23T21:14:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="419,467 516,467 516,523 419,523" />
+      <TextEquiv conf="0.9992">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="516,467 2251,467 2251,523 516,523" />
+      <TextEquiv conf="0.9849">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="516,523 2251,523 2251,702 516,702" />
+      <TextEquiv conf="0.9844">
+        <Unicode>Doctora Anna Howard Shaw</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="416,737 2251,737 2251,1196 416,1196" />
+      <TextEquiv conf="0.9972">
+        <Unicode>El día dos de julio acaba de fallecer esta notable americana, después de una vida consagrada a la defensa de nuestros derechos. Mujer de extraordinaria energía, gran talento y arrebatadora elocuencia, era la Presidenta Honoraria de la “National American Women Suffrage Asociation de E. U. Ocurre su sentida muerte, cuando acaba de ser aprobada la enmienda a la Cons¬ titución. Es una gran pérdida para todas las mujeres de America. HERALDO DE LA MUJER envía su sentida condolencia, a la “National Ame¬ rican Woman Suffrage Assotiation, de nuestra metrópoli.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="516,1196 2251,1196 2251,1501 516,1501" />
+      <TextEquiv conf="0.9927">
+        <Unicode>A nuestros suscriptores y anunciantes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="416,1501 2251,1501 2251,2280 416,2280" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Bien dice el antiguo proverbio castellano: �que el hombre propone y Dios dispone.� Cuando más animados estábamos a darle gran impulso a este periódico, que lucha por hermosos ideales, una afección cruel nos ha retenido en cama varios días, poniendo en peligro nuestra vida. Algo mejorada, pero no fuera de cuidado, lo seguiremos publicando por ahora men¬ sualmente, y sólo en español. En cuanto recobremos por completo la salud, volverá a publicarse quincenal. Por ahora nuestro estado bastante delicado no nos permite hacer más. Nuestros suscriptores, que han venido ayudándonos con su concurso material, y que tanto nos alientan en sus cariñosas cartas, comprenderán la situación anormal que atravesamos, y nos seguirán prestando su cooperación, para llevar a feliz término el ideal patriótico al cual hemos dedicado todos los esfuerzos de nuestra vida.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="912,2378 1787,2378 1787,2449 912,2449" />
+      <TextEquiv conf="0.9852">
+        <Unicode>DE ADMINISTRACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="416,2449 2251,2449 2251,2996 416,2996" />
+      <TextEquiv conf="0.9989">
+        <Unicode>Nuestros suscriptores y anunciantes no pagarán el mes de mayo ni el de julio que ha estado suspendido el periódico, por nuestro traslado a San Juan, y por nuestra enfermedad. La correspondencia se dirigirá a Río Piedras a la Sra. Ana Roqué de Duprey. Suplicamos a todas las personas de San Juan, Santurce, Yauco, Manatí y otras poblaciones a quienes se les ha enviado recibos, procuren arreglar sus cuentas con esta empresa que necesita sus entradas, para poder atender a los gastos del periódico. Las personas que reciban este periódico y no lo devuelvan, se les considerará subs¬ criptores, y pueden enviar el importe del trimestre que son 75 cts. El precio de los anuncios será más bajo, mientras sea mensual. Esta revista cada día aumenta su circulación, lo que podemos comprobar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1011,3136 1473,3136 1473,3199 1011,3199" />
+    </ImageRegion>
+  </Page>
+</PcGts>

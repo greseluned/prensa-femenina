@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="203,88 1240,88 1240,175 203,175" />
+      <TextEquiv conf="0.9617">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,88 2293,88 2293,175 1240,175" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="203,175 2293,175 2293,386 203,386" />
+      <TextEquiv conf="0.9326">
+        <Unicode>Crónica Salante.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="203,386 1240,386 1240,1754 203,1754" />
+      <TextEquiv conf="0.9971">
+        <Unicode>Quince Primaveras. Liliana Alburquerque, bello consorcio de lirio y rosa, la graciosa chiquilla que guarda el misterio de sus divinos encantos en la castidad de su virginal sourisa y en el fuego adorable de sus pupilas brillan¬ tes como luceros.... ha cumplido quince primaveras en el curso bellísimo de su pre¬ ciosa existencia el día 26 del mes que ha finalizado. Liliana, cuyo nombre pudiera ser muy bien el de un poema de Becquer, fué feste¬ jada por un lindo grupo de flores de nues¬ tros cármenes, amiguitas de ella y cual ella, encantadoras; varios jóvenes entre los que no podían faltar algunos poetas, hicie¬ ron vibrar en la lira la música de la pala¬ bra, el verso. Que las flores de nuestros jardines espi¬ rituales formen una alfombra de luz y co¬ lor a los pies de Liliana. Culta damita. Se encuentra entre nosotros procedente</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,386 2293,386 2293,1649 1240,1649" />
+      <TextEquiv conf="0.9933">
+        <Unicode>de la hermana isla de Borinquen, la bella y delicada damita Srta. María Lnisa Oliver ¿ quien cabe el honor de haber sido gra¬ duada en el octavo grado en sus estudios. Sabemos que la simpática María Lnisa ha presentado en sus exámenes preciosos trabajos que ponen muy en alto el nom¬ bre de la mujer dominicana, y el de la Es¬ cuela en que hizo su aprendizaje. Sea bienvenida, y que siga conquistando lauros en su carrera por el campo de la cultura. En viaje de recreo. Se ausentó en viaje de recreo a la cindad que acaricia placentero el Ozama, la esbel¬ ta, la divina niña de los ojos rivales del sol, delicada como el perfume de los nar¬ dos, Amparito Herrera. Que sea breve la temporada que habrá de pasar en la ciudad Romántica, para que torne con ella nuestra alegría....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1240,1649 2293,1649 2293,1754 1240,1754" />
+      <TextEquiv conf="0.9957">
+        <Unicode>J. M. C.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="203,1754 2293,1754 2293,2105 203,2105" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Clyde Santo Domingo Line.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="203,2105 2293,2105 2293,3227 203,3227" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Vapores de pasajeros y carga en servicio regular entre los puertos de la República y el de New York, E. U. Vapores de carga para fletamentos ocasionales a tipos convencionales. Para informes de toda clase dirijase a la Oficina Central, 25 Broadway, NEW YORK. O a la Agencia General, 15—Colón—(altos), STO. DOMINGO. Direcciones Telegráficas: DYCEL, New York. CLYSANTO, Sto. Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="203,1754 2293,1754 2293,3227 203,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

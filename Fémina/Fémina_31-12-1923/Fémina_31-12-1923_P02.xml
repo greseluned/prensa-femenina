@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="483,947 2087,947 2087,1109 483,1109" />
+      <TextEquiv conf="0.9747">
+        <Unicode>Ford Motor Company</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="483,1214 2082,1214 2082,2512 483,2512" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Detroit, Mich, E. U. A., de Octubre.—El tremendo aumento ha¬ bido en las ventas de la Ford Motor Company durante los tres pri¬ meros trimestres del año actual es una prueba de la rapidez con que el favor del público está cambiando hacia los automóviles ligeros que permiten hacer frente de una manera más satisfactoria a las dificultades del tráfico. Un analisis detenido de estas ventas demuestra que esta tenden¬ cia no se limita a los compradores de coches atomóviles sino que se extiende también a los compradores de autocamiones, los cuales han descubierto que el uso de autocamiones pequeños permite prestar un servicio de reparto más económico, rápido y eficaz. Se acaba de anunciar que las ventas de automóviles y autocamio¬ nes Ford en los Estados Unidos durante los primeros nueve meses del año en curso, ascendieron a 1.354.020, lo cual constituye un au¬ mento de 466,433 sobre el mismo período de 1922. En el mes de septiembre solamente, se vendieron al público 141. 467 automóviles y autocamiones Ford, o sea 35.029 vehículos más que los que se vendieron en septiembre del año pasado. Las ven¬ tas de autocamiones durante el mes mencionado fueron de i5,947 o sea 4,589 más que las ventas del mismo mes el año pasado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

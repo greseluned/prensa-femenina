@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:57</Created>
+    <LastChange>2026-12-23T21:11:57</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="987,442 1497,442 1497,495 987,495" />
+      <TextEquiv conf="0.9827">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2077,453 2117,453 2117,502 2077,502" />
+      <TextEquiv conf="0.9996">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="476,537 1049,537 1049,610 476,610" />
+      <TextEquiv conf="0.9954">
+        <Unicode>ELLA WHEELER WILCON</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="302,663 1212,663 1212,2596 302,2596" />
+      <TextEquiv conf="0.9956">
+        <Unicode>(Continuación de la página 6) do en las tinieblas y ostentas cicatrices de heridas en la sombra? ¡Te comprendo, peregrino! ¡También yo he vacilado! ¿Preguntas rebelde y lloroso mientras las horas rientes pasan en silencio? ¿Nadie contesta tu "por qué" cuando las estrellas empalidecen se borran mirándote velar? Todos esos interrogantes los contesta la poetisa con una ráfaga de iluminación en la estrofa final. "I, too, have questioned so, But now I know, I know! To toil, to strive, to err, to cry, to grow, To love through all—that is the way to know" Alcanzaremos la sabiduría, conoceremos el porqué de tantos enigmas, después de tantas luchas, de grandes errores lavados con lágrimas, si el amor nos guía a través de todo. En las estrofas "The Queen's Last Ride” el hábito espiritual se insinúa de una manera solemne: la Reina Victoria va a alejarse de las cortes de la tierra. La acom¬ pañarán por última vez reyes, príncipes, caballeros, y multitud de sus vasallos. Pasará silenciosa dejando atrás la inquietud del mundo en secreta busca de un místico ideal... ¿Hacia qué finalidad va la reina silenciosa? ¡Ya la ha prendido en el alma de su pueblo que se une por el gran dolor de su partida! Y esa emoción inspirada en su amor será el génesis de transformaciones benéfi¬ cas. Los que deseen reconocer la alta belleza de los ver¬ sos de esta poetisa, deben leer su libro "Poemas Selec¬ tos”. En él encontrarán serenos ríos de luz donde re¬ frescarán sus almas como yo vivifiqué la mía en la sala de una vieja casa de Nueva York, cuado los versos de Ella Wheeler me acompañaron una tarde volviéndome a la esperanza.... Concha Meléndez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="295,2701 1192,2701 1192,2831 295,2831" />
+      <TextEquiv conf="0.9916">
+        <Unicode>EL SALARIO DE LOS MARINOS DESCUBRIDORES DE AMERICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="290,2905 1192,2905 1192,3091 290,3091" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Un economista que ha tenido ocasión de compulsar las planillas de gastos de la flotilla de Cristóbal Colón, ha encontrado las siguientes cifras que son, sin duda al¬ guna, muy curiosas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1363,547 2043,547 2043,607 1363,607" />
+      <TextEquiv conf="0.9817">
+        <Unicode>LA SINFONIA DE LAS FLORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1235,656 2149,656 2149,2596 1235,2596" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Rimbaud, el poeta nervioso y espiritual, en un so¬ neto célebre, nos hace notar que, no sabemos por qué milagro de estética, cada vegetal tiene un corazón. Cone, el interesante romancista de “Lausacha” en su arlequín”, drama lleno de sentimiento, colocó en es¬ cena un dios que daba a cada flor un nombre de un ins¬ trumento. La rosa roja, era una trompa épica; el clavel, un fagote; la violeta, una flauta; el lirio blanco, un harpa armoniosa y eólica..... Ejecutaron una fantasía, y podemos afirmar que las flores son sonoras; pues al vernos en un jardín florido, tenemos la sugestión olímpica de escuchar una extraña sinfonía de corolas. D'Annunzio, el fúlgido genio de Italia, oía en nues¬ tros campos, un rumor fecundo de savias ascendentes y el brotar sonoroso de los renuevos. Las flores emiten las notas alegres de la Creación y comprenden en su po¬ licromia espléndida, la protophonia panteista de natura¬ leza engalanada. Hay rosas y camelias blancas que hacen dormir so¬ ñando con hadas albas cubiertas de nieve... Hay madreselvas bizarras esteladas que entonan cánti¬ cos de himeneo. Hay violetas tristes como los nocturnos de Chopin, y las guzlas árabes. Hay nenúfares flotantes que musican en su lángui¬ da blancura los suspiros tristes de su desolación... Y nuestras rientes primaveras, cuando la Tierra pa¬ rece una bacanal de corolas rosáceas o rojas como labios que besan, nacaradas como carne, nevadas como sueños de virgen, que esplenden ricos de savia, de vigor y de vi¬ da, semejando el estridor polífono de un canto donisiaco, o de una marcha triunfal y física... Y hormigueando en un vaso de cristal alongado co¬ mo un plumón de cisne en el silencio de una alcoba aban¬ donada, están los claveles rojos desprendiendo sus péta¬ los perfumados, en una agonía lenta que recuerda el aria triste de una doliente balada que rememora un ser au¬ sente, que se halla lejos, y el que tal vez no vuelva más.....! (Del Portugués).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1235,2708 2134,2708 2134,3091 1235,3091" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Los marineros, según su categoría, recibían de 10 a 12 francos 50 por mes además de la manutención. Los capitanes de carabela, 80 francos, y Colón, con su grado de Almirante, disfrutaba de un sueldo anual de 1,600. En verdad que todos ellos no son muy subidos que digamos, en relación con el descubrimiento, pero hay que tener en cuenta el valor de la plata en el siglo XV con respecto a nuestros días:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1011,3150 1468,3150 1468,3213 1011,3213" />
+    </ImageRegion>
+  </Page>
+</PcGts>

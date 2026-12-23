@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:14</Created>
+    <LastChange>2026-12-23T20:22:14</LastChange>
+  </Metadata>
+  <Page imageFilename="0079_1910_feb_8_page2.jpg" imageWidth="4036" imageHeight="5953">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1816,256 2405,256 2405,369 1816,369" />
+      <TextEquiv conf="0.9628">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="650,458 3568,458 3568,744 650,744" />
+      <TextEquiv conf="0.9910">
+        <Unicode>MAIINAM NA PAPEL FANTASIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="944,756 3293,756 3293,2554 944,2554" />
+      <TextEquiv conf="0.9825">
+        <Unicode>Ang lalong magagaling na papel de curtu [pang¬ liham na papel] sa kasilangana y ang sumusunod na pawang pinagbabaan ng halagá. Bawa t kaha. Correct Stationery ------P- 1.50 Flemish Finish ------ , 1.25 Lily White ------ , 1.25 Colonial Lawn ------ , 1.25 Colonial Lawn ------ , 1.15 Imperial ------ , 0.70 Erench Fabric ------ , 0.65 Colonial Velluin ------ , 1.00 Chiffon de Leime ------ , 0.80 Old Mill Bond ------ , 0.95 Old Mission Linen ------ , 0.55 Old London Plate ------ , 0.55 Dutch Kids ------ , 0.65 Ang mga papel na ito y siyang mga dapat gamitin sa pag liham nino man.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="739,2613 3519,2613 3519,2917 739,2917" />
+      <TextEquiv conf="0.9864">
+        <Unicode>Paroon kayo sa aklatan ni JOHN R. EDGAR &amp; Co. Escolta, blg. 143. Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="839,3060 3390,3060 3390,3417 839,3417" />
+      <TextEquiv conf="0.9136">
+        <Unicode>"TAGUMPAY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="601,3477 3628,3477 3628,4000 601,4000" />
+      <TextEquiv conf="0.9886">
+        <Unicode>Imprenta=Encuadernacion Se ha trasladado en la espaciosa casa que ocupaba antes el Restaurant Manila 97 Plaza Sta. Cruz, Tel. 3104.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="634,4125 3628,4125 3628,4328 634,4328" />
+      <TextEquiv conf="0.9786">
+        <Unicode>Relojes americanas Waltham y Elgin</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="819,4346 3471,4346 3471,4995 819,4995" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Relojes Suizos y Franceses de las mejores fabricaciones EL RELOJ ORION Brillantes y piedras preciosas, perlas, rubies y objetos de plata. Felix Ullmann JOYERIA Y RELOJERIA 71, Escolta, 75, Manil</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="585,5078 3685,5078 3685,5417 585,5417" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Fotografia de Joaquin Reyes San Roque 42 Santa Cruz, Manila. La más excelente y la más renombrada. Peinadora gratis todos los días.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

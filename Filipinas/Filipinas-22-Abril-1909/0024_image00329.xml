@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:13:35</Created>
+    <LastChange>2026-12-23T20:13:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0024_image00329.jpg" imageWidth="1773" imageHeight="2730">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="115,150 1587,150 1587,341 115,341" />
+      <TextEquiv conf="0.9927">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="115,341 1587,341 1587,478 115,478" />
+      <TextEquiv conf="0.9887">
+        <Unicode>LINGUHANG PAHAYAGANG PINAGLALATHALAAN NG MGA DUNONG, KATHA, TULA, PANGAGAMOT, PAG-ILAG SA SAKIT AT IBA PANG KAALAMANG PINAKIKINABANGAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="115,478 1587,478 1587,532 115,532" />
+      <TextEquiv conf="0.9800">
+        <Unicode>Talagang iniuukol lamang sa mga babae.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="115,532 1587,532 1587,682 115,682" />
+      <TextEquiv conf="0.9838">
+        <Unicode>Nagtátayo nñ bahay ang mña babaeng marunong kahií walang sukat pagkunan: nñgunií ang babaeng halíng, bukod sa hindi nakapagtatayo nñ bahay na dating wala, sinisira pa nñ kanyang mña kamay ang dating nakatayo na. (Prov. XVIII.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="115,682 1587,682 1587,778 115,778" />
+      <TextEquiv conf="0.9870">
+        <Unicode>Namamatnugot: CONSTANCIA POBLETE. Nangangasiwa: FRANCISCA GESMUNDO. TELEFONO blg. 934.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="115,778 1587,778 1587,833 115,833" />
+      <TextEquiv conf="0.9752">
+        <Unicode>ILALATHALA SA TOWING IKA 8, 15, 22 AT KATAPUSANG ARAW NANG BAWA T BUAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="115,833 1587,833 1587,942 115,942" />
+      <TextEquiv conf="0.9846">
+        <Unicode>AÑO I. Maynila, Viernes, ika 30 ng Abril ng 1909. NúM. 4.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="115,942 842,942 842,1215 115,1215" />
+      <TextEquiv conf="0.9920">
+        <Unicode>Ang Bayan at ang Babae</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="115,1215 842,1215 842,1379 115,1379" />
+      <TextEquiv conf="0.9836">
+        <Unicode>II. Dapat bagang magsikap sa pag-gawa ang mga babae?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="115,1379 842,1379 842,2416 115,2416" />
+      <TextEquiv conf="0.9840">
+        <Unicode>Samantala'y nagbubuhay maya¬ man ang bunying "colegialang" araw¬ araw ay nagbibihis..., ang sabi namin sa unang kasulatang ANG BAYAN AT ANG BA¬ BAE ang tinutukoy; at sa gayong pagsasalita y nakisunod kami, hindi sa ganáp at tunay na kahulugán ng sinasalita, kung di sa karaniwang sawikaín ng madla. Pagka pinagwiwikaan ng kapantay na kasambahay ó ng makapangya¬ yari sa sangbahayan ang isang babaeng nag¬ tatamad ó gumugugol sa walang kabuluhan, ang karaniwang sabihi y:—” "Nagbubuhay ma¬ yaman;" ó kung dili kaya y: "Pára kang ma¬ yaman;" "pára kang señora." At kung lalaki ang pinagwiwikaan, ang sinasalita y:—” "Pára kang kastila;" ó kung dili kaya y; "pára kang mayaman." Ganitó ang pinagkaratihang salitain dito sa atin ng mga mamamayan, sapagka t ng una y nakikitang ang mayayaman at ang mga castila, ang siya manding mga walang gawa at naka¬ gugugol sa pagbili ng kahit di kinakailangan sa pamumuhay. Karaniwang tinatawag na "señora" ang ba¬ baeng castila; datapus di pinagkaratihan ta¬ waging "señora" ang babaeng tagalog, kahit may asawa, ó asawa ng mayaman ó may ka¬ tungkulang mataas. Ngayong nasaysay na namin ang dahil at sinabi —(Sa kabila ang katapusán.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="860,942 1587,942 1587,1215 860,1215" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Ang Kahalagahan ng Pahayagan</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="860,1215 1587,1215 1587,2143 860,2143" />
+      <TextEquiv conf="0.9913">
+        <Unicode>Guinoong namamatnugot nang pahayagang "FILIPINAS." Mutya kong kababae: Walang pagkasyahan ako sa galak sa pagkabalita. kong kayó po y naglalathala ng isang páhayagang talagang ukol sa babae at doo y inilalaman po ninyo, sa karaniwang pananalita, ang mga ka¬ runungan, ang mga kathang aliwan, ang mga dunong na ukol sa pangagamot, sa pag-ilag sa sakit. sa pagluluto at sa mga iba t ibang bagay na álam na pinakikinabangan sa pamumuhay. Bahagya ang aking káya, nguni t kusa kong itinutulong po sa inyo ang bahagyang iyan. Nag-atang po kayo ng pasaning malabis ng bigat, at pinakananais kong maisadsad nawa ninyo sa dalampasigan ng kaganapan. Masaklap sabihin, nguni t marapatilathala ang katotohanan kahi t anong kapaitan, at ng kung mangyayari y mabigyang kagamutan ang sakit na pangpatáy sa mga adhikang makabayan. Karaniwang hindi binibigyang kahulugan ng mga filipino, lalong-lalo na ng mga babae, ang kadakilaan ng páhayagan. Akala nila y ang páhayaga y wala kung di isang kalakal, isang hanap-buhay ng naglalathala ng páhayagan, at ang páhayaga y sisidlan lamang ng mga bali tang kasinungalingan, ng mga kathang walang (Na sa kabila ang karugtong.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="860,2143 1587,2143 1587,2416 860,2416" />
+      <TextEquiv conf="0.9592">
+        <Unicode>"LA PERLA" FABRICA DE BISCOCHOS Y DULCES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:graphic;}">
+      <Coords points="115,942 842,942 842,1215 115,1215" />
+    </ImageRegion>
+  </Page>
+</PcGts>

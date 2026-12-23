@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="174,203 449,203 449,267 174,267" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2010,151 2253,151 2253,242 2010,242" />
+      <TextEquiv conf="0.9922">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="734,242 1733,242 1733,456 734,456" />
+      <TextEquiv conf="0.9789">
+        <Unicode>MARIA CUENTO DE REYES. Para Doña Isabel Amechazurra Vda. Pellerano. Ilustre Poetisa.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="734,456 1733,456 1733,3273 734,3273" />
+      <TextEquiv conf="0.9954">
+        <Unicode>María sollozando, suspiraba..... Su padre con amor la contemplaba y entre blandas caricias le decía: —Dí, áqué tienes, María? ¿Por qué suspiras? ¿Qué supremo anhelo motiva tu desvelo que así tu pecho oprime, vida mía?.... Conmovida la niña, tiernamente inclina su alba frente; y bajo el sol que en su pupila brilla, una fulgente lágrima, ardorosa, surca, fugaz, por su febril mejilla en loco desvarío, cual rueda sobre el cáliz de una rosa la transparente perla luminosa de una radiante gota de rocío! Y prorrumpiendo casi en un lamento al fin exclama con amargo acento: —Si lloro, papasito, si me aflijo, si paso horas en vela, es porque ayer me dijo una mala amiguita de la escuela que al ser su padre rico, la pondrían los Reyes esta noche lo que ella les pidió: un lindo coche; y a su hermano también le dejarían un tambor, un caballo y una espada, pero que a mí, por ser tan pobre, nada los Santos Reyes Magos me traerían. Si son buenos los Reyes, no me explico por qué prefieren para el niño rico los juguetes mejores, y a mí, que soy tan buena, que nunca te ocasiono ni una pena, ni siguiera me ponen los peores.... ¿Me pondrán esta noche, a mí, también, un coche los cariñosos Reyes del Oriente?.... Y acariciando al padre con ternura la niña aguarda, férvida, impaciente, la respuesta que colme su ventura.... —Oh! sí, dulce hija mía; anda, reposa en celestial sosiego, que a Dios acudiré con santo ruego porque se cumpla tu ansiedad, María! Y salió el infeliz, desesperado, detuvo a cada paso un viejo amigo; imploró caridad como un mendigo y no halló ni un centavo, el desdichado! iCómo tornar en calma a la humilde mansión en que habitaba, sin llevar para el fruto de su alma el ideal conque tal vez soñaba! No pudo más; sin miedo, enloquecido llegó a una tienda, aprovechó un descuido... tomó un juguete que a su alcance había, y por primera vez en su existencia sintió el remordimiento en la conciencia de ser ladrón, ien nombre de María!....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="734,3273 1733,3273 1733,3343 734,3343" />
+      <TextEquiv conf="0.9915">
+        <Unicode>ENRIQUE MONTAÑO, HIJO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="0,0 2479,0 2479,3508 0,3508" />
+    </ImageRegion>
+  </Page>
+</PcGts>

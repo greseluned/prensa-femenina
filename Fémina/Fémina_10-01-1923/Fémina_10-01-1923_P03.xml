@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-01-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="178,225 1215,225 1215,309 178,309" />
+      <TextEquiv conf="0.9793">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="178,309 1215,309 1215,414 178,414" />
+      <TextEquiv conf="0.9269">
+        <Unicode>Abriste todas tuas sendas...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="178,414 1215,414 1215,2799 178,2799" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Abriste todas tus sendas y la luz me cegó..... Yo iba sola por un camino vacío; cansa¬ da, me eché a dormir. La hierba húmeda abría sus brazos y estrechándome olvidé todo pensamiento..... Y he aquí que al despertar mi cuerpo estaba cubierto de regalos preciosos, como si un naranjo hubiera sacudido sus ramas florecidas..... Llena de alegría aspiré, len¬ tamente, cada nuevo encuentro, detenien¬ do en mi corazón la hermosura de tus do¬ nes..... El horizonte, abriendo sus alas cubría el sol y, poco a poco, tejían los árboles sus sueños, como los ojos sabios de las estrellas los senderos del cielo.... En aquella malla,de sombra y luz posé la tranquila dulzura de mis deseos, y le¬ vanté mis brazos a tí, y en un solo canto el corazón se me fué.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1215,225 2293,225 2293,309 1215,309" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1215,309 2293,309 2293,414 1215,414" />
+      <TextEquiv conf="0.8902">
+        <Unicode>Esclava: tompe tus cadenas...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1215,414 2293,414 2293,1431 1215,1431" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Esclava: rompe tus cadenas y húndelas en el polvo para siempre, que más dulce es la libertad del cielo.... Deshizo la Naturaleza sus ligaduras pa¬ ra que nacieras tú, y ahora te atas, volun¬ tariamevte, como para la eternidad.... Ha sido extraviada tu razón en tu misma ternura? Dí, hermosa, qué has estado pen¬ sado tanto tiempo? Caen las hojas de los árboles, extinta la savia, para perderse... Se apaga el sol en el ocaso, y caen sombras en el corazón del mundo.... Deja esa quietud, levántate, toma la flor más exquisita, que te rodea la visión de Dios.... Suelta las cintas de tu traje y riega ro¬ sas al paso del caminante....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1215,1431 2293,1431 2293,1537 1215,1537" />
+      <TextEquiv conf="0.6828">
+        <Unicode>O</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1215,1537 2293,1537 2293,2799 1215,2799" />
+      <TextEquiv conf="0.9892">
+        <Unicode>Oigo tus pasos en mi corazón... Oigo tus pasos en mi corazón y la flor de mi vida se abre toda..... Qué dicha es ésta, amor, que he bebido en tu secreto? Como una ráfaga de luz que ilumina la senda del jardín oculto he visto tus ojos nacer en toda la dulzura mía.... Irás conmigo tras las nubes veloces a oir el canto de los pájaros y el temor de la paz en la sombra?..... Te ha dicho él que de¬ bes acompañarme eternamente? ..... Siento desvanecerse el mundo en lo vago q. no se alcanza jy todo es alegría!... Vén, coje los caracoles y dejemos la pla¬ ya, que empieza el sol, y el mar y el cielo están de júbilo en la felicidad despierta!.. Mis flores de ayer han caído en tus ma¬ nos, y ligero el pensamiento se cuelga y se teje a tus flores de mañana.... DELIA M. WEBER. Sto Domineo 1921</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="178,2799 2293,2799 2293,3185 178,3185" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:22:14</Created>
+    <LastChange>2026-12-23T20:22:14</LastChange>
+  </Metadata>
+  <Page imageFilename="0080_1910_feb_8_page3.jpg" imageWidth="4075" imageHeight="6007">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="958,282 3056,282 3056,655 958,655" />
+      <TextEquiv conf="0.9848">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="334,673 3663,673 3663,1634 334,1634" />
+      <TextEquiv conf="0.9861">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabia edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 1013—Dirección TELEGRÁFICA: �FILIPINAS�—Administradora, ROSARIO LAM Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Ex¬ terior P5.00 semestre. Pago adelantado. Números Sueltos 0 10 céntimos. Redaccion y Administracion, Escolta 75, Cuarto n.o 5 Todos los cheques y giros postales se extenderán á la orden de FILIPINAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="477,1676 3610,1676 3610,1796 477,1796" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Año I. Manila, I. F., Martes, 8 de Febrero de 1910. Núm. 41.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="334,1874 1964,1874 1964,2253 334,2253" />
+      <TextEquiv conf="0.9921">
+        <Unicode>DELITO DE LESA-PATRIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="334,2253 1964,2253 1964,4956 334,4956" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Más que nadie, nosotras las mujeres filipinas, debemos interesarnos por el estado actual de nuestro país. Preciso es, peusar en la gravedad de su situación, es necesario que las delicadas fibras de nuestros corazones se hieran ante la lúgubre perspectiva de su estado agónico, para sentir de una manera real y evidente el cú¬ mulo de desastres, para divisar esa atmósfera de desgracias que á cada paso vemos ensan¬ char en el horizonte de nuestro porvenir. Debemos de comprender, que, nacidas en el mismo suelo que nuestras hermanos, tenemos el sagrado é ineludible deber de ayudarles, con¬ tribuir con nuestros esfuerzos por la pros¬ peridad de nuestra querida cuanto desgraciada tierra. Con gran pesar nuestro hemos observado que muchas de nuestras hermanas se muestran aún in¬ diferentes y apaticas en las cosas que conciernen á nuestro pueblo, no se interesan siquiera por su ilustración y cultura, convencidas de que los pocos conocimientos que poseen son ya bastantes para la vida práctica y que la salud de la Pá¬ tria no las ha de afectar en lo más mínimo. Grave error. Las desgracias que pesan sobre nuestro pue¬ blo así como también su triunfo en la lucha, no solamente afecta á los filipinos, sino tam¬ bién y mucho más á las filipinas, pues sa¬ bido es que, quien más siente el desastre ó la victoria de un país es la mujer. Debemos tener presente que la grandeza ó pequeñez de un pue¬ blo dependen del grado de ilustración y civi¬ lización de sus mujeres; y será débil y es¬ Termina en la página 330</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2005,1874 3651,1874 3651,2253 2005,2253" />
+      <TextEquiv conf="0.9966">
+        <Unicode>LA MUJER Y LAS FLORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2005,2253 3651,2253 3651,4956 2005,4956" />
+      <TextEquiv conf="0.9961">
+        <Unicode>(DE COLABORACIÓN) Ya el sol comenzaba á derramar sobre la tierra sus últimos y moribundos rayos, era la hora de la majestuosa caida de la tarde, en que los corazones continuamente agitados se tranquilizan y se entregan á la contemplación del letárgico aspecto que presentaba la Natu¬ raleza. En efecto, ¡qué espectáculo tan triste y sublime ofrece el sol cuando está próximo á terminar su carrera! ¡El, que trae la acti¬ vidad, la vida y la alegría! Poco á poco ocultábase el astro rey y la obs¬ curidad empezaba á reinar: un silencio sepul¬ cral se observaba por todas partes, interrum¬ pido sólo por el murmullo de los grillos y el ligero crujir de las ramas de los árboles. La luna no brillaba porque las nubes la cercaban y la eclipsaban, como los engaños y los em¬ bustes eclipsan á veces á la verdad. Hallábame yo asomada en una ventana que dá á mi pequeño jardin, gozando de la fresca brisa de la noche v aspirando de la rica fra¬ gancia de mis flores. Media hora después, la luna destacábase hermosa entre las nubes y bri¬ llaba con todo su esplendor, cual la verdad que se abre paso para alumbrar el mundo. Embelesada yo por los encantos de la Natu¬ raleza y por lo apacible de la hora, me bajé al jardin y ahi entre los rosales lirios, azu¬ cenas, nieves, escarlatas, rosas y otras diversas y hermosas plantas, pensé en la vida tran¬ quila y feliz que lleváran nuestros primeros padres Adan y Eva en aquel jardin de delicias Termina en la página 332</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="318,5004 3627,5004 3627,5430 318,5430" />
+      <TextEquiv conf="0.9865">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

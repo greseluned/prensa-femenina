@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:35</Created>
+    <LastChange>2026-12-23T20:37:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="218,203 483,203 483,267 218,267" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2020,168 2231,168 2231,239 2020,239" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1309,509 2152,509 2152,614 1309,614" />
+      <TextEquiv conf="0.9837">
+        <Unicode>Motivos de Noviembre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1458,695 2023,695 2023,779 1458,779" />
+      <TextEquiv conf="0.9316">
+        <Unicode>--EN EL CEMENTERIO--</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1309,859 2152,859 2152,1273 1309,1273" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Junto a una cruz, al expirar el día, una pobre mujer, de angustias llena, sus lágrimas vertía.... Dolió a mi corazón su amarga pena y ante el sepulcro de la madre ajena lloré la muerte de la madre mía.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1458,1273 2152,1273 2152,1501 1458,1501" />
+      <TextEquiv conf="0.9743">
+        <Unicode>A. B. PELLERANO CASTRO. (Byron)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="813,2056 1418,2056 1418,2164 813,2164" />
+      <TextEquiv conf="0.9656">
+        <Unicode>Sueños de Opio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="813,2164 1691,2164 1691,2957 813,2957" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Donde ayer florecieron tus amores y se rindió tu corazón al nióo, hoy florece el rosal de los dolores bajo la blanca luna del hastío.... Ya no miran mis ojos tus primores bajo el dombo infinito del vacío, y solo quedan pálidos fulgores del sol de nuustro amor que está ya frío! A pesar de tu olvido y la distancia llega a mí como mística fragancia el crepúsculo vago del recuerdo.... I en la góndola azul de mis delirios somando con los nardos y los lirios en las caricias de tu amor me pierdo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="813,2957 1691,2957 1691,3034 813,3034" />
+      <TextEquiv conf="0.9850">
+        <Unicode>M. Caminero Sánchez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="813,3034 1691,3034 1691,3105 813,3105" />
+      <TextEquiv conf="0.9484">
+        <Unicode>(De "Motivos Románticos")</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="310,365 1259,365 1259,1691 310,1691" />
+    </ImageRegion>
+  </Page>
+</PcGts>

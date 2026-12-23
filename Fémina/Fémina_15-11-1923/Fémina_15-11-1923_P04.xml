@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,151 451,151 451,242 196,242" />
+      <TextEquiv conf="0.9767">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="451,151 2261,151 2261,242 451,242" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="977,926 1978,926 1978,1270 977,1270" />
+      <TextEquiv conf="0.9447">
+        <Unicode>Tengo dos Patrias... A Dn. Fed. Alenúquez y Carvajal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="977,1270 1978,1270 1978,2926 977,2926" />
+      <TextEquiv conf="0.9975">
+        <Unicode>Tengo dos patrias, Cuba y Quisqueya; ambas me dieron vida y amor. Así en mi afecto junto a la Estrella la Cruz asoma, como una flor. Tengo dos patrias con su bandera; cuánta mi dicha y mi gloria es! en una, encarna mi edad primera; mi amor, en otra, tuvo su Edén. En sus anhelos el alma mía, por arte y magia de un dios titan, a esas dos patrias unir querría borrando sirtes, playas y mar. Que sus banderas en una sola diera, a los besos del rubio sol, como un pedazo de alma españcla, la Estrella, gloria; la Cruz, amor. Isabel A. Vda. PELLERANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="977,2926 1978,2926 1978,2996 977,2996" />
+      <TextEquiv conf="0.9802">
+        <Unicode>Octubre 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="186,277 2261,277 2261,3199 186,3199" />
+    </ImageRegion>
+  </Page>
+</PcGts>

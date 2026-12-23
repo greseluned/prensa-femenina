@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:16:35</Created>
+    <LastChange>2026-12-23T20:16:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0031_1909_nov_8_page7.jpg" imageWidth="3942" imageHeight="6192">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="907,328 2956,328 2956,675 907,675" />
+      <TextEquiv conf="0.9673">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="272,687 3571,687 3571,1492 272,1492" />
+      <TextEquiv conf="0.9832">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabla edifica de la uada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 934—DIRECCIóN TELEGRÁFICA: �FILIPINAS�—Admra., FRANCISCA GESMUNDO Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Extran¬ gero P5.00 semestre. Pago adelantado. Números Sueltos 0 20 céntimos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="402,1560 3524,1560 3524,1697 402,1697" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Año I. Manila, I. F., Lunes, 8 de Noviembre de 1909. Núm. 29.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="284,1808 1900,1808 1900,2167 284,2167" />
+      <TextEquiv conf="0.9916">
+        <Unicode>LA MEJOR RIQUEZA PARA LA MUJER ES UNA SOLIDA EDUCACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="284,2192 1900,2192 1900,5077 284,5077" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Bien quisiéramos que el desarrollo de nuestro pensamiento sobre esta materia de actual in¬ terés, correspondiera á la magnitud de nuestros deseos; y que para llevar ¬l árimo de nuestras lectoras la persuación que existe en el nuestro, se nos ocurrieran razones de tanto peso, y argumentos tan al alcance de todas que nin¬ guna, cualquiera que fuese la clase ó posición que en la sociedad ocupase, se creyese des¬ obligada de adquirir un caudal de conocimientos en mil ocasiones, más útil que en los inte¬ reses materiales con los que ilustrara su inteligen¬ cia para hacer frente á los azares de la exis¬ tencia, que el incierto porvenir en mayor ó menor escala á cada una reserva. No todas pueden oírcer á aquel á quien, entregando el corazón, árbitro de los destinos de su vida grandes ó pequeñas fortunas, ni aportar al matrimonio el oro que brilla ni la pedrería que deslumbra; porque esto no está al alcance sino de un reducido número. Pers sino todas pueden bríndar con bienes, que la fortuna da y quita á su voluntad y capricho, todas pueden y deben llevar un ca¬ pital que vale mucho más que el oro, pues hace siempre lo que este solo jamás consigue. En una revista de Europa hemos leido que recorriendo un día los salones del gran finan¬ ciero Rotschild un amigo suyo, y al ver tan¬ tas riquezas reunidas en aquella opulenta mo¬ rada, no pudo menos de decir al ofortunado banquero: Verduderamente debe Vd. ser bien feliz. A esta exclamación que es¬ pontaneamente brota de los labios cuando ve¬ nus de sobra en los demás, lo que á nosotros nos falta contestó el tantas veces millonario Termina en la página 228</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1939,1808 3564,1808 3564,2105 1939,2105" />
+      <TextEquiv conf="0.9967">
+        <Unicode>EL DONATIVO DE LOS MUERTOS EN EL DIA DE DIFUNTOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1939,2105 3564,2105 3564,2353 1939,2353" />
+      <TextEquiv conf="0.9771">
+        <Unicode>[Conclusión] VII</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1939,2353 3564,2353 3564,5077 1939,5077" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Escucha,—dijo entonces mi perdido amigo, Dios te ha puiado á nosotros porque tu espí¬ ritu ha estado continuamente en contacto con el nuestro Hoy, día de difuntos, en que algun recuerdo perdido intercede por nuestro defecanso, tu oración pura y amante ha llegado aquí como un himno lejano entoncado por los angeles: Tú invocaste nuestra memoria y te dijimos: ven, ven, puesto que nos recuerdas; ven, puesto que nos llamas.! Abora, vamos todos nosotros á hacérte un donativo: siguenos; y tendía su helada mano que tomé sin temor, á pesar de petrificarme su contacto. Me llevó á un extremo de la alameda, á donde nos siguieron todos los muertos, y desde allí descubrí un mar tumultuoso que arrojaba espumosas olas hasta nuestros pies. Era un mar immenso.. sin horizontes. De en medio de sus aguas ví surgir, como ían¬ tasma mágico, un bagel ligero en forma de cisne, que pintado de negro y filetes do oro, hacía resaltar su esbelta y aguda quilla. Dos remeros vestidos de negro, de rostro pálido y tranquila fisonomía, parecían aguardar alguna órden de los de la tierra, y sus remos levan¬ tados en alto goteaban líquidos diamantes, que se perdían en la estela del bagel. VIII. —Mira,—continuó el que me condujo á ori¬ llas del mar—Ese bagel es nuestro donativo. Cuando triste y acongojada por los humanos dolores viertan llanto tus ojos y gima tu seo¬ sible corazon, él, pronto siempre á tu mandato. Termina en la página 228</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="284,5108 1900,5108 1900,5437 284,5437" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Conservad los envoltorios de la Harina Lacteada Nestle alimento para los niños; por cada seis envoltorios os regalarán uo bonito album para tarjetas postales y para fotografias.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1939,5108 3564,5108 3564,5437 1939,5437" />
+      <TextEquiv conf="0.9913">
+        <Unicode>El día en que todas las madres alimentaran á sus niños con. la Harina Lacteada Nestle, será un hecho el pronto crecimiento de los habitantes del mundo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

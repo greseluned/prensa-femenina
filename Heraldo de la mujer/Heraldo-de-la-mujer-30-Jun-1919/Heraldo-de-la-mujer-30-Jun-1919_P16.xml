@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:49</Created>
+    <LastChange>2026-12-23T21:04:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="439,523 511,523 511,579 439,579" />
+      <TextEquiv conf="0.9994">
+        <Unicode>16</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1515,533 1993,533 1993,582 1515,582" />
+      <TextEquiv conf="0.9841">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="439,621 1207,621 1207,2820 439,2820" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Mujer. Trial subscription—3 months, 75 cents, in the United States, $1.00. Write Box 313, Manatí, Porto Rico. YOU CAN'T AFFORD to miss the sequence of events which will follow in the United Sta¬ tes, the West Indies, South and Central Ameri¬ ca, as a result of the recent passage of the Fe¬ deral Suffrage Amendment in the United Sta¬ tes Congress. FOR INFORMATION regarding the Alianza Femenina Latino-Americana (The Latin Ameri¬ can Woman Suffrage Alliance) write Secreta¬ ry of the Executive Council, Geraldine Maud Froscher, Bor 313, Manatí, Porto Rico, West Indies. HERALDO DE LA MUJER—will keep you informed—$1.50 in the United States, Canada, Mexico and West Indies. Fill in coupon bellow tear off and mail at once. HERALDO DE LA MUJER. Box 313, Manatí, Porto Rico, West Indies. Enclosed find my check or money order for $1.50 for 12 numbers. Name Street, or Box No. City Country $2.00 in South America and Europe. "BABUSHKA” A Personal Impression of Catherine Breshkovsky By Anne O'Hagan One blue, moonlit Sunday evening, bitterly cold, last February, a great crowd surged into the Church of the Ascension in New York. Long before its chimes and those of its neighbor chur¬ ches had stilled their sweet, clamorous call to evening service every pew was filled, the little yard outside was packed, the side-walk-over flowed into the road-ways. Across the street there were more people gathered, and around the corner and up the steps of</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1230,624 2003,624 2003,2856 1230,2856" />
+      <TextEquiv conf="0.9972">
+        <Unicode>beings were waiting in dense formation, hope¬ ful for a miracle, hopeful that the granite walls might become as crystal and that they might see the sight within, or that at last it would be demostrated how two-or ten—bodies might occupy the same space at the same time. Failing that, they waited for the satisfaction of their craving to behold the cause of their presence there when she came out again. Not since the last marriage of an American millonai¬ re's daughter to a foreign nobleman had such a scene been witnessed in the vicinity of a New York church. This time the curiosity was more creditable to our democracy. It was to see a woman that they were there— an old woman, a plain woman, a woman who 50 years ago gave up the husband and son whom she loved, the family, friends, and luxuries into which she had been born, because there had sounded in her heart the trumpet call to a great service. They were there, those crowding New Yorkers, to catch, if they might, a glimpse of Catherine Breshkovsky, “Babushka”, the Little Grandmother of the Russian Revolution. They were there to pay tribute, the tribute at least of ager curiosity, to an old woman who had spent nearly half her whole long life and more than half her adult life in penal servitude. They were there, the most conservative of them, to acclaim a radical a rebel against an establis¬ hed order of tyranny, injustice, and cruelty. They were there, stepping from their comfort¬ ably padded, warmed limousines, many of them to honor an old woman who in her youth had traveled uncounted miles on foot to incite revo¬ lution among peasants, who had been jolted between jailers in a springless wagon along that Via Dolorosa, the great Siberian road. They were there, those comfortable land owning people, to cheer an old woman who believed— and believes—that the land must be the guar¬ dian of the workers of the land and that the state must be the guardian of the workers ownership, the old woman who told the Senate of the United States quite as a matter of course that she had been for fifty years a Socialist. It was an amazing demostration, a demostra¬ tion of the unity that underlies all diversities. For all them—for the extremist who quarrels with what he regards as her old-fashioned pre¬ sent attitude and for the reactionary who still</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="1046,3070 1445,3070 1445,3119 1046,3119" />
+    </ImageRegion>
+  </Page>
+</PcGts>

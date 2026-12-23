@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:11</Created>
+    <LastChange>2026-12-23T20:47:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="124,123 367,123 367,179 124,179" />
+      <TextEquiv conf="0.9944">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="592,393 1696,393 1696,505 592,505" />
+      <TextEquiv conf="0.9525">
+        <Unicode>"LA MODELO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="488,582 1815,582 1815,684 488,684" />
+      <TextEquiv conf="0.9866">
+        <Unicode>Panadería y Fábrica de Galletas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="687,719 1609,719 1609,789 687,789" />
+      <TextEquiv conf="0.9667">
+        <Unicode>MOVIDA POR FUERZA MOTRIZ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="250,859 2050,859 2050,923 250,923" />
+      <TextEquiv conf="0.9957">
+        <Unicode>GRAN PREMIO Y MEDALLA DE ORO EN LA EXPOSICION DE MILAN, 1920.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="156,1021 2147,1021 2147,1256 156,1256" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Prestamos especial atención a la fabricación de galletas. Garantizamos que no se rompen ni el 2 por ciento por peso; son preferibles a todas las importadas del extranjero y a todas las del país. Escríbanos pidiendo muestras y precios.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1336,1319 2090,1319 2090,1386 1336,1386" />
+      <TextEquiv conf="0.9888">
+        <Unicode>FERNANDEZ y CO. S. en C.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="159,1494 1802,1494 1802,1558 159,1558" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Trinitaria, esquina a Duvergé, Villa Velazquez. S. P. de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="711,1933 1594,1933 1594,2192 711,2192" />
+      <TextEquiv conf="0.9855">
+        <Unicode>LEBRON &amp; CO. C. por A. Separación 24 - 26 y 129. Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="171,2284 692,2284 692,3122 171,3122" />
+      <TextEquiv conf="0.9946">
+        <Unicode>FERRETERIA Quincalla, Plomería, Material Eléctrico, Herramientas, Material de Construcción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1715,2284 2050,2284 2050,3129 1715,3129" />
+      <TextEquiv conf="0.9710">
+        <Unicode>BOMBAS Motores Plantas Eléctricas. Cajas de Seguridad, etc.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="605,3171 1686,3171 1686,3234 605,3234" />
+      <TextEquiv conf="0.9847">
+        <Unicode>AGENTES DE LAS FAMOSAS MAQUINAS "REMINGTON".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:graphic;}">
+      <Coords points="766,2266 1554,2266 1554,3129 766,3129" />
+    </ImageRegion>
+  </Page>
+</PcGts>

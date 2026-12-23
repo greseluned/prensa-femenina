@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:19:24</Created>
+    <LastChange>2026-12-23T20:19:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0048_1909_oct_31_page8.jpg" imageWidth="3848" imageHeight="6113">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="308,428 3559,428 3559,611 308,611" />
+      <TextEquiv conf="0.9410">
+        <Unicode>220 "FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="308,611 3559,611 3559,1192 308,1192" />
+      <TextEquiv conf="0.9645">
+        <Unicode>ABANICOS Porta abanicos Sombreros Costureros HilosyAlgodones BAZAR LA PUERTA DEL SOL 49 Escolta 49 GRAN SURTIDO EN Pelnetas con y sin piedras Crepes-Postizos yRizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="308,1192 1924,1192 1924,1406 308,1406" />
+      <TextEquiv conf="0.9933">
+        <Unicode>El donativo de los muertos en el dia de difuntos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="308,1406 1924,1406 1924,5593 308,5593" />
+      <TextEquiv conf="0.9903">
+        <Unicode>Terminación de la página 219 Yo sola, medrosa y temblando, era cual planta exótica en aquel jardin inodoro en que, flores y árboles parecían los bastidores de un teatro. Tal era su inmovilidad. IV. Allí no había brisas, ni voces, ni perfumes, ni vida.... ¡Sufría tanto! y sin embargo, me retraía de salir cierto bienestar parecido á la tranqui¬ lidad de la muerte. Entonces fijé mi atención en los paseantes, y un grito ahogado se escapó de mis labios fríos como la nieve. Eran aquellos tan blancos, tan pálidos, como el mármol donde tomaban asiento. Sus ojos bri¬ llantes pero sin expresión, hacían daño cuando miraban: sus movimientos pausados, mecánicos, hacían en mí una impresión dolorosa y me parecía estar viendo figuras de cera puestas en movimiento por algún oculto resorte: cuando mi vista se fué acostumbrando á la luz pálida de la luna y de los blancos personajes, reconocí entre ellos séres queridos perdidos tiempos hacía. Tú, estabas también: tú á quien un día lla¬ maba mi madre. ¡Madré, madre mía!.... deja que aún ahora te dé laste dulce nombre; deja que te rinda un tierno y melancólico tributo, una lágrima de cariñe filia!.... No consignaré aqui tu nombre. ¿Para qué? Ya se ha borrado de entre los vivos. Tú recuerdo solo vive en el corazon de tu esposo é hijos, que, apesar del poder destructo de la Muerte no lo ha podido extinguir ni lo conseguirá jamás. Tu memoría para nosotros e imperecederá. V. Al ver fisonomías queridas se reanimó mi espíritu. El pavor dejó su lugar á un bienesta parecido al sueño. Solo el frío helaba mis miembros intensamente y á pesar del aire penetrante que me impedí respirar, gozaba allí de tanta calma! Nada turbaba aquel silencio magestuoso: todo parecían ser felices, y lo eran en realidad. El mundanal ruido no llegaba á truslimita aquellos muros. VI. Sobreponiéndome al estupor que todo aquel me causaba, quise hacer notar mi presencia y me diriji á uno de los que paseaban, pr guntándole: ¬¿Quereis decirme donde estoy, pues no o nozco este sitio?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1924,1192 3559,1192 3559,1406 1924,1406" />
+      <TextEquiv conf="0.9856">
+        <Unicode>El trabajo dignifica a la mujer Terminación de la página 219</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1924,1406 3559,1406 3559,5593 1924,5593" />
+      <TextEquiv conf="0.9892">
+        <Unicode>Una joven del pueblo hourada y hacendosa que ha recibido una educacion moral y una ins¬ trucción solida contrae matrimonio con otro hijo del pueblo que ha sido simpático á su corazon. El amor une á aquellos dos séres, que no tienen otro matri nonio que el trabajo. La felicidad del pobre nido donde se cobijan depende exclusivamente de la mujer, que poco á poco, con la perseverancia, la dulzura de carácter, el cariño y la paciencia, llega á cor¬ quistar la voluntad de su marido y con el tra¬ bajo de ambos se consideran los mortales más felices del mundo. Procurad pues, ser hacendosas y trabajadoras. Con la perseverancia y amor al trabajo con¬ quistaron elevados puestos en la sociedad mu¬ chas hijas del pueblo. —No es extraño,—me contestó parando su paso y con una voz sin eco.—Estás en la man¬ sión de la muerte. —Dios mío! ¿con qué todos los que están á mi vista son....? —Muertos! i Muertos! —Yo, estoy muerta también? —Nó, estais viva aún; pero por un especia favor pasais entre nosotros la noche de difuntos —Estamos en la noche de difuntos? —Sí. ¿Porqué temblais? Aquí todo es calma bienestar. Nada turba nuestro reposo, teniende aquí término lo que altera la existencia, ne hay luchas, no hay lágrimas. —Pero estas plantas sin aroma!.... —Son eternas, porque no pierden perfum ni savia. —Y este aire helado!... —Es apacible brisa para nosotros. —Sin embargo yo quiero marcharme. Teng miedo, tengo frío. i Aquí sola.....! —Sola no, Tansiang, dijo una voz á mi es palda. Me volví con presteza, y una multitu de muertos me rodeaba. En on es quise correr y no pude; procur gritar y no hallé voz en mi garganta; y aba tida y trémula perma recí inmóvil, mientras m labios murmuraban una oración por el descan de aquellas almas. Cuando term né de rezar, tornó á desaparec el miedo que embargaba mis movimientos, la calma interior inundó mi corazón de su s siego sin límites. TANSIANG. (Se Concluirá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

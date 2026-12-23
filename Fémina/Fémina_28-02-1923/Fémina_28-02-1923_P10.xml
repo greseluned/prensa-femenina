@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:59</Created>
+    <LastChange>2026-12-23T20:42:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,140 1240,140 1240,246 149,246" />
+      <TextEquiv conf="0.9600">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,140 2355,140 2355,246 1240,246" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="149,246 2355,246 2355,491 149,491" />
+      <TextEquiv conf="0.9814">
+        <Unicode>Por el Mundo Social.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="149,491 1240,491 1240,3262 149,3262" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Nuestra portada.—Embellece la presente edición. el fotograbado de la distinguida señorita Genoveva Baez, vástago mimado de honorable familia capi¬ taleña, y de quien tuvimos el placer de publicar en edición pasada, una inspirada producción lite¬ raria. Al publicar su retrato en nuestra portada, de¬ positamos a sus pies un ramo de rosas. como o¬ frenda de simpatía a esta feliz cultivadora del ar¬ te de Rafael y de Murillo. Nueva colaboradora.—La inteligente escritora santia guense Maestra Normal Srita. Ercilia Pepin, co¬ rrespondiendo atentamente a nuestros deseos, nos envña para su publicación la patriótica pro¬ ducción que tenemos el gusto de ofrecer a nues¬ tros lectores. Damos las gracias por su amabilidad a esta culta hija de la heróica sultana del Yaque. Reproducción—En sitio galante, aprisionando un ritmo femenino, para que no se escape hecho suspiro; con la distinción que nos merece su au¬ tor, el correcto prosista Dn. Felix M. Pérez, direc tor de la prestigiosa revista “La Cuna de Ameri¬ ca”, aparece reproducido en esta edición el pre¬ cioso artículo intitulado “Patria”, que es una pá¬ gina inspirada en el mal sentido patriotismo, y cuya lectura recomendamos a nuestros lectores. Benjamin Portela Alvarez.—Prestigiamos las páginas del presente número de Fémina, con la Fotografia del ilustrado literato español Don Benjamin Portela Alvarez, asíduo colaborador de nuestra revista. Es el Sr. Portela Alvarez, alma, sangre y cere¬ bro de la “Casa de España” en Santo Domingo. Colaborador de dististos periódicos en el extran gero y en esta Repáblica. “Unico autor, según reza en la primera Memoria de tan benemémrita institución, que adquirió por la suma de 19,000 pesos oro, el primer edificio para su ins¬ talación, cedido por la misma suma a la “Casa de España”, y que por ser en aquel enton¬ ces intereses creados, ha consolidado el ideal de España en América”. Agraciada—En el sorteo de la Charada No. 7 de nuestra edición anterior, resultó agraciada la señorita Carmela Dominguez, de la Capital, a quien tuvimos el gusto de enviarle por correo el correspondiente premio. La felicitamos. En recuerdo al poeta.—El dia 3 del mes entrante cum¬ ple dos años de haber descendido a las oscuras regiones de la tumba el nunca bien sentido bar¬ do Federico R. Bermudez. Como homenaje a su memoria publicamos en</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,491 2355,491 2355,3262 1240,3262" />
+      <TextEquiv conf="0.9957">
+        <Unicode>esta edición algunas producciones de este inspi¬ radísimo príncipe de Oriente. Atenta invitación. — Agradecemos al ciudadano Gobernador de la Provincia su atenta invtación para el Te Deum que con motivo del 79o aniversa¬ rio de nuestra Independencia se celebró ayer en nuestra Yglesia Parroquial. Quebrantaditos.— Se encuentran quebrantados de salud los simpáticos niñitos Telma y Dimitas, hijos del Sr. Dimas Frías y la Sira. Consuelo de Frías, redactora de esta revista. Que recobren la salud cuanto antes, son nues¬ tros deseos. Poeta Enrique Cambier. — Despedimos al poeta Cambier estimado amigo nuestro quien pasa á residir á La Romana á hacerse cargo de la redac¬ ción del periódico “La Lucha” de aquella locali¬ dad. Un bello libro. — Hemos recibido el gallardo li¬ bro “Canto a la Raza” del vibrante poeta Colón Echavarria que con atenta dedicatoria ha tenido la amabilidad de dirijirnos. Dámosle las gra¬ cias. Enferma. — Molestos quebrantos de salud que sufre nuestra querida Directora, la han o¬ bligado a guardar cama desde hace algunos dias. Hacemos votos porque se restablezca pronto y completamente. Fiestas Patrias.— Con inmensa satisfacción hemos visto celebrarse este año el aniversario de nues¬ tra independencia, con un entusiasmo y esplen¬ dor que no se notaba hacía algunos años. Parece como que el alma de la Patria reverdece y surge a una vida feliz. Concurridísimo Te¬ Deum, bailes en los distintos centros sociales; nutridos juegos de Carnaval. Esparcidos por los ámbitos del aire, se escu¬ chaban mas sonoros y mas bellos los acordes del himno del inmortal José Reyes. Parecía un himno nuevo. Mas vívidos parecían los colores de nuestra bandera que flotaba alegre como diciendo: vida nueva, vida nueva! El infatigable luchador, el maestro Gabriel preparó sus discípulos, para rendir ese día ho¬ menaje patriótico a los padres de la Patria; y después de sabias explicaciones que desperta¬ bad en los pequeños educandos el amor patrio, era de ver, como aquellos bien disciplinados pimpollos, lanzaban al aire, de sus débiles pul¬ mones las notas del Himno Nacional. Quiera el cielo, que en los años venideros haya razones para celebrarlo con mucho mayor entu¬ siasmo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

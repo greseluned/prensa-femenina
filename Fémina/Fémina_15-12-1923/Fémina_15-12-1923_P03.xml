@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:01</Created>
+    <LastChange>2026-12-23T20:41:01</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,168 979,168 979,253 228,253" />
+      <TextEquiv conf="0.9690">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="979,168 2243,168 2243,253 979,253" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="228,253 979,253 979,1333 228,1333" />
+      <TextEquiv conf="0.9981">
+        <Unicode>tas, que van allí en busca de conocimientos. El Consejo Nacional de Mujeres que pre¬ side la distinguida educacio¬ nista Sra. Amada Labarca. Sería llenar muchas páginas mencionar tanto nombre de mujer notable y de las institu¬ ciones que a ellas deben su creación. Por ahora sólo quie¬ ro dejar constancia de la rá¬ pida evolución femenina de mi país, que es entre todos los de Sud-América el que mejor ha comprendido el feminismo femenino.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="228,1333 979,1333 979,1537 228,1537" />
+      <TextEquiv conf="0.9923">
+        <Unicode>ESMERALDA C. DE LEON. (VERA ZOUROFF)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1128,1852 2110,1852 2110,1968 1128,1968" />
+      <TextEquiv conf="0.9912">
+        <Unicode>GENOVEVA BAEZ, Distinguida señorita de la buena sociedad capitaleña.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="682,2143 1790,2143 1790,2221 682,2221" />
+      <TextEquiv conf="0.9804">
+        <Unicode>DELANTE DE DIOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="419,2266 1108,2266 1108,3048 419,3048" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Teje níveos encajés herviosa la mar solitaria; mientras plumbeos celajes donosa la comba celeste desgrana en el aire. En la playa que lame la onda que muere de hastío vagarosa se desliza una sombra. Es la dulce Julieta que aguarda la vuelta de frágil navío e inquieta va hollando en la arena. Allá tras la loma la luna serena</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1361,2273 2035,2273 2035,3052 1361,3052" />
+      <TextEquiv conf="0.9951">
+        <Unicode>radiante ya asoma, banando de plata el Oriente, el palacio, la playa y el mar. Allá en lontananza de nave que avanza la vela se ve; y luego en la fronda se siente un sedante rumor de moaré. Después de una hora, resuena en el eter sonoro rumor. Son Romeo y Julieta que ante Dios se besan trémulos de amor! CONSUELO M. DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="997,288 2206,288 2206,1845 997,1845" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="228,1680 930,1680 930,1828 228,1828" />
+    </ImageRegion>
+  </Page>
+</PcGts>

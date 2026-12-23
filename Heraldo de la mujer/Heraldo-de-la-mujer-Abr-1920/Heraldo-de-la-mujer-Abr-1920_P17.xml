@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:58</Created>
+    <LastChange>2026-12-23T21:11:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="967,407 1477,407 1477,453 967,453" />
+      <TextEquiv conf="0.9889">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2063,414 2115,414 2115,453 2063,453" />
+      <TextEquiv conf="0.9993">
+        <Unicode>15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,488 1215,488 1215,589 278,589" />
+      <TextEquiv conf="0.9952">
+        <Unicode>PLUMAZOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="278,589 1215,589 1215,2217 278,2217" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Parece que Blasco Ibañez, como buen latino, anda extrañado, allá en los Estados, del prestigio inmenso con que a la mujer rodea el americano. Y se equivoca al decir que el respetar y realzar a la mujer, los degenera. Esa es patraña. Más que alemanes, más que britanos, más que france¬ ses, más que italianos; en la reciente guerra han demos¬ trado ser los más fuertes, americanos. Lo que es aún más cierto, es que son, entre todos, los más humanos. Son ilustrados, son hombres recios cual los romanos, de tiempos de César y Vespasiano. ¿No es hdalguía ser con las mujeres caballerosos muy muy de veras, no de mentirijillas cual son los nues¬ tros? Eso es muy claro, que extrañe a los latinos caso tan raro. Ellos que después de los semitas han sido los gran des opresores de las mujeres. Mucho de floreteo y de niña bonita, de encantadora hurí del séptimo cielo, y de otras mil y una palabrería, necias zarandajas de tiempo viejo, mucho de cortesías, mucho de endechas, y.... ¿de justicia?.... y ¿de de¬ recho humano, como seres pensantes?... De eso, ni ha¬ blarlo, ¿“Acaso la odalisca es otra cosa que un animal bello, sin alma, sin sentimientos y sin cerebro? ¿No han sido creadas ellas, lindas esclavas, para recreo del hombre y ser su criada”?—“Así dicen ellos. Nada, que algo de turco lleva siempre en la sangre cada latino. Por eso se admira tanto el gran Ibañez, al visitar la noble tierra del hombre libre, de que tam¬ bién sean allá las mujeres seres pensantes, y lo sean todo al nivel del hombre en tierra de Lincoln. Mas, el mundo marcha, y los latinos, mal que les pese, han de entrar por el aro, de ser ante todo seres humanos,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,509 2154,509 2154,1252 1240,1252" />
+      <TextEquiv conf="0.9926">
+        <Unicode>si pretenden llamarse civilizados, y no autócratas turcos anticrístianos. Hubo en San Juan, el otro día, una algarabía feno¬ menal, una zarracina, entre mujeres de rompe y raja. Se dice que a un Adán que presto vino a separarlas por caridad, le propinaron sendos mojicones las de la gresca; a las que se unieron las que pasaban, por de¬ fender a las compañeras, y entre toditas, le zurraron de lo lindo al aeropajita. Disparado marchóse el Don Quijote, con fuertes moquetazos en el cogote, diciendo muy corrido para su sayo: “Dios nos libre, señores, de esas que pegan. ¿Pues no quisieron dejarme tuerto o sin barbas las mu¬ jerzuelas? ¡Dios las confunda! ¡Miren si es triste cosa recibir de mujeres tamaña tunda!....” LOTYS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1240,1252 2154,1252 2154,1368 1240,1368" />
+      <TextEquiv conf="0.9954">
+        <Unicode>USTED</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,1368 2154,1368 2154,2217 1240,2217" />
+      <TextEquiv conf="0.9966">
+        <Unicode>SUSCRIBASE O ANUNCIESE EN CUALQUIERA DE LAS SIGUIENTES REVISTAS: PRECIOS DE SUBSCRIPCION. "La Hacienda” $3.00 al año. "Everybody's” 2.00 ” ” "El Espejo de la Moda” en español.... 1.50 ” ” "The Delineator” en inglés ...... 2.00 ” ” "Pan American Union” en español.... 2.00 ” ” "Pan American Union” en inglés ..... 2.50 ” ” ” "América” 3.00 ” ” ” ” ” ” ” ” ” ”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="advertisement" custom="readingOrder {index:7;} structure {type:advertisement;}">
+      <Coords points="278,2217 2154,2217 2154,3140 278,3140" />
+      <TextEquiv conf="0.9866">
+        <Unicode>Lo más necesario para su Hogar Es un buen equipo de Cocina Nosotros le Ofrecemos lo más Moderno en este Ramo. VISITENOS FERRETERIA FINLAY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1021,3164 1477,3164 1477,3231 1021,3231" />
+    </ImageRegion>
+  </Page>
+</PcGts>

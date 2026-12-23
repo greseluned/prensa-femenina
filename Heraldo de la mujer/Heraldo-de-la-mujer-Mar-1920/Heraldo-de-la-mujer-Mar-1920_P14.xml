@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="255,438 347,438 347,519 255,519" />
+      <TextEquiv conf="0.9964">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="868,403 1438,403 1438,491 868,491" />
+      <TextEquiv conf="0.9792">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="620,491 1686,491 1686,649 620,649" />
+      <TextEquiv conf="0.9917">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,719 1227,719 1227,3070 255,3070" />
+      <TextEquiv conf="0.9967">
+        <Unicode>A¬TENEO. Han pasado dos meses en los cuales nuestro periódi¬ co no se publicaba, por las dificultades de la imprenta, y por eso comentamos esto tan tarde. Aunque no nos agrada hablar de nuestra persona¬ lidad, cuando escribimos, no podemos mehos de re¬ producir lo que en el “Desfile Social" de “El Impar¬ cial" dijo en su oportunidad la elegante cronista puer¬ torriqueña Migdalia, a quien damos las más expresi¬ vas gracias por los honrosos conceptos que nos dedica; los cuales no creemos merecer. Sólo accedimos a ha¬ blar en el Ateneo el 16 de diciembre, para desvanecer un tanto, el mal efecto que habían hecho en el público las predicciones de Mr. Porta, en cuya tarea nos ayu¬ daron concienzudamente, nuestros eminentes intelectua¬ les Sr. Ricardo Gandía Córdova, y el Sr. Fernández Vanga, a quien debimos la invitación. Hé aquí el suelto de Migdalia: DOÑA ANA ROQUE EN LA TRIBUNA DEL ATENEO La noche del martes, como estaba anunciado, ce¬ lebró la ilustre escritora señora Ana Roqué de Duprey, su oportuna conferencia en el Ateneo, sobre puntos interesantes de ciencia astronómica de palpitante ac¬ tualidad. El notable Ingeniero Civil y seismólogo puerto¬ rriqueño, señor Ramón Gandía Córdova, presentó a la talentosa conferencista, siendo la señora Roqué ruidosamente aplaudida al comparecer en la noble tri¬ buna de nuestro alto Centro intelectual. La conferencia de la señora Roqué tuvo por tema principal combatir la absurda profecía del Dr. Porta que vaticinó un cataclismo mundial con motivo de la conjunción de planetas, que por los días 17, 13 y 19 marcaban su derrotero en línea recta hacia el Sol. La señora Roqué disertó extensa y hábilmente, pintando de manera clara y precisa el fracaso evidente del Dr. Porta en sus predicciones que calificó sin fun¬ damento de carácter científico y, por consiguiente, hijas de una imaginación calenturienta y loca. En el curso de su coferencia la señora Roqué opi¬ nó que ciertos fenómenos astrales influyen poderosa¬ mente en los seísmicos lo que dió lugar a un debate con el señor Gandía Córdova que combatió tal tema con razonamientos y estudios ya hechos por él en oca¬ sión de los movimientos terráqueos que se han sentido en el país recientemente. El meritísimo hombre de ciencias señor Gandía Cordoba, habló con esa expresión que tanto le enalte¬ ce, haciendo entender a los más profanos de sus oyen¬ tes, cuanto el comenta, analiza y expone a la conside¬ ración del público que silenciosamente le admira.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1178,684 2095,684 2095,1316 1178,1316" />
+      <TextEquiv conf="0.9965">
+        <Unicode>La honorable figura de la señora Roqué de Duprey en la tribuna del Ateneo la noche del martes, fué no solamente un acto interesante por el valor cientí¬ fico de su conferencia, sino también, un acto emocio¬ nante, dado el ambiente noble y dulce de la ilustre conferencista, encanecida por la ruda labor del pensa¬ miento y de la pluma, en su larga y brillante ejecuto¬ ria de muchos lnstros dedicados al estudio perseveran¬ te en honor de su país puertorriqueño. Reiteramos a nuestra ilustre amiga señora Ana Roqué de Duprey muchas felicitaciones, por su bri¬ llante conferencia del martes en el Ateneo Puertorrí¬ queño. MIGDALIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="1178,1316 2095,1316 2095,1351 1178,1351" />
+      <TextEquiv conf="0.7741">
+        <Unicode>D. C. 1919</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1178,1351 2095,1351 2095,1386 1178,1386" />
+      <TextEquiv conf="0.9796">
+        <Unicode>Dbre. 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1178,1386 2095,1386 2095,1491 1178,1491" />
+      <TextEquiv conf="0.9705">
+        <Unicode>C—ONFERENCIAS DEL ATENEO. Cada día resultan más interesantes las conferen-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1178,1491 2095,1491 2095,2368 1178,2368" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Cada dia resolve a cias del Ateneo, este centro de cultura hace honor a Puerto Rico. En estos días el Sr. Francisco Vincentí habló sobre la enseñanza de la Moral en las escuelas, nece¬ sidad ésta tan sentida; pues aunque sabemos que el Departamento tiene buenos folletos de Moral y Edu¬ cación, estas ramas de enseñanza no tienen señalado tiempo especial, para su explicación, ni los niños tienen textos donde estudiarlas. Los resultados, en la generación que sube, son desastrozos. Los estamos palpando. ¿Qué será de nues¬ tro pais? No estamos conformes con nuestro distinguido amigo, que opina que aún la religión debía enseñarse en las escuelas. Eso nunca. Tenemos libertad de cultos. Nuestro pueblo no profesa hoy una misma religión, y es en las diferentes iglesias y en el hogar, donde nuestros niños deben de aprender religión. ERTAMEN DEL ATENEO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1178,2368 2095,2368 2095,2403 1178,2403" />
+      <TextEquiv conf="0.8485">
+        <Unicode>CERTAMENTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1178,2403 2095,2403 2095,3034 1178,3034" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Hemos recibido el programa del magistro men que prepara el Ateneo, y no podemos publicarlo por las cortas dimensiones de nuestro periódico. De¬ bemos los puertorriqueños, sentirnos orgullosos en poseer un Centro Artístico y Literario que tanto no enaltece. Lástima que no se hayan acordado de la ciencia, puesto que existe en él una Sección Científica Algún día será. La Ciencia engrandece los pueblos. D—ISCIPULAS DE ELISA TAVAREZ Y DEL PROFESOR ARTEAGA. Mostraron su competencia en el Ateneo las nu merosas alumnas de tan notables artistas que van d fundiendo la cultura musical entre nuestras comp triotas. Nuestra calurosa felicitación a ambos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1016,3105 1463,3105 1463,3175 1016,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

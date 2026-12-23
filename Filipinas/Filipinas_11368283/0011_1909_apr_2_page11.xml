@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:03</Created>
+    <LastChange>2026-12-23T20:15:03</LastChange>
+  </Metadata>
+  <Page imageFilename="0011_1909_apr_2_page11.jpg" imageWidth="1820" imageHeight="2740">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,274 1183,274 1183,342 255,342" />
+      <TextEquiv conf="0.9694">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="255,342 1183,342 1183,479 255,479" />
+      <TextEquiv conf="0.9763">
+        <Unicode>MANILA FILATELICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="255,479 1183,479 1183,754 255,754" />
+      <TextEquiv conf="0.9720">
+        <Unicode>Es el título de una librería genuinament quefiez, figura como la mejor de esta ca é ilustrada. En la misma se hallan en venta obras de dencia—Científicas—Filosóficas—Parlamen Históricas—Literarias—Poéticas— Médica Magias—Hipnotismo, Magnetismo—Suges</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,754 1729,754 1729,836 255,836" />
+      <TextEquiv conf="0.9757">
+        <Unicode>Calle Soler, 453 Apartado 70</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="237,1534 901,1534 901,1945 237,1945" />
+      <TextEquiv conf="0.9872">
+        <Unicode>La Campana CONFITERIA Y REPOSTERIA Gran surtido en Dúlces finos, Horchata de Almendras helada, Sorbetes, Merengues helados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="237,2055 901,2055 901,2521 237,2521" />
+      <TextEquiv conf="0.9375">
+        <Unicode>"EL SOL" Almacen de Comes¬ tibles.y bebidas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="965,1507 1674,1507 1674,1973 965,1973" />
+      <TextEquiv conf="0.9774">
+        <Unicode>Agua de Sibul Contra las dispepsias, infartos hepáticos y catarros gastro-intestinales crónicos Embotellada en el mismo manantial, ven¬ den las principales farmacias. DEPOSITO "EL GUADALETE" CRESPO, 78</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="965,2028 1674,2028 1674,2521 965,2521" />
+      <TextEquiv conf="0.9776">
+        <Unicode>Francisco Carreon Vende piedras de Maycawayan de varias dimensiones para construcciones de casas, mue¬ lle, mojones de terrenos; y puertas de pesque¬ ras, conducciones en bancas 6, wagones de la Manila Railroad Comp. en todas las Estacio¬ nes de sus llueas. DESPACHO Meycawayan, Bulacan; I. F. 6. Sacristia No. 50, Binondo. Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="482,932 1410,932 1410,1411 482,1411" />
+    </ImageRegion>
+  </Page>
+</PcGts>

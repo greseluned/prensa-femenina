@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:58</Created>
+    <LastChange>2026-12-23T21:11:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="345,424 436,424 436,498 345,498" />
+      <TextEquiv conf="0.9988">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="436,424 2172,424 2172,498 436,498" />
+      <TextEquiv conf="0.9908">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="320,519 2172,519 2172,691 320,691" />
+      <TextEquiv conf="0.9933">
+        <Unicode>SECCION CIENTIFICA. LA MATERIA VIBRA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="320,691 1254,691 1254,831 320,831" />
+      <TextEquiv conf="0.9782">
+        <Unicode>LO INFINITAMENTE GRANDE Y LO INFI¬ NITAMENTE PEQUEÑO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="320,831 1254,831 1254,3108 320,3108" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Sobre este tema tan admirable se ha escrito mucho, y todo maravillosamente interesante. Recientemente la magnífica revista inglesa Scientía ha publicado sobre la energía atómica un admirable es¬ tudio de Sir Oliver Lodge que publica L'Astronomie. “Al observar un pedazo de metal o algunos granos de sal, se crería ver la imagen de la calma. Sin embargo, la época presente ha revelado el se¬ creto insospechado por la humanidad, durante todos los siglos de su existencia, de que los átomos más ordina¬ rios de materia, encierran una prodigiosa energía, más poderosa que la que poseen los explosivos. Es la radio actividad la que ha puesto de manifiesto este admirable secreto, la radioactividad espontánea. Jamás habíamos podido soñar que el átomo, que creía¬ mos inerte, retuviera en si fuerzas latentes, susceptibles de desarrollarse con la más extrema violencia y de engen¬ drar velocidades prodigiosas; comparables tan solo, a las que nos dan los volcanes, las fuentes cálidas y los fuertes movimientos sísmicos. Casi todos los átomos de materia pueden emitir par¬ tículas animadas de esa velocidad sorprendente. Pero en la mayor parte de las substancias, esta emisión sólo tiene lugar cuando se le aplican ciertos estimulantes, co¬ mo el calor, la luz, o la electricidad. Pero existen otras substancias que contienen átomos de más compleja naturaleza, que reaccionan espontánea¬ mente, lanzando no solamente partículas eléctricas, sino porciones de ellas mismas conteniendo otros átomos de materia. Estos proyectiles atómicos son formados casi siem¬ pre de hélium, substancia totalmente desconocida hasta nuestros días; la cual ha sido descubierta en el Sol por Lockyer, y en las fuentes cálicas de Bath por Ransay. También el espectroscopo ha probado que el hélium está en el aire que respiramos, y algunos creen que pron¬ to podría aplicarse a la navegación aérea. El átomo de radium suele emitir de tiempo en tiem¬ po, espontáneamente, átomos de hélium, y esta substan¬ cia prodigiosa sería capaz de trasportar un motor de Londres a New York en un cuarto de segundo. Las explosiones del radium son muy raras, a veces se producen con el intervalo de un siglo; pero cuando tienen lugar, lanza sus más violentos golpes antes de calmarse. Pero el número de átomos contenidos en una partícula visible, es tan enorme, que un milígramo de radium puede emitir treinta millones de proyectiles por segundo. Y cada uno de estos proyectiles posee una energía</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1267,688 2196,688 2196,2428 1267,2428" />
+      <TextEquiv conf="0.9984">
+        <Unicode>comparada con la de una bala de fusil, aumentada un millón de veces. ¡Qué poderosos medios de trasporte y de experi¬ mentación poseerá el hombre cuando pueda disponer de esas substancias tan enérgicas en cantidad suficiente pa¬ ra su aplicación! Y no es el radium el único que posee estas pro¬ piedades. Se vienen descubriendo otras substancias aná¬ logas, que están en estudio. No hay energía compara¬ ble con la que desarrolla la materia al parecer inerte. Los sabios preguntan: ¿Cuál debe ser la causa de esta maravillosa provi¬ sión de energía? Los unos la consideran estática o potencial de su naturaleza, y la comparan a la del algodón pólvora. Otros la comparan a la de la revolución de los pla¬ netas. Esto es lo que parece más verosímil. Aunque se viene comprobando que la energía mole¬ cular o química, a veces se encuentra interceptada por partículas eléctricas que producen perturbaciones en la primera, imprimiéndole un movimiento tangencial come¬ tario, en vez de conservar su movimiento planetario. Todo este vibramiento prodigioso de la materia nos hace suponer que el hombre derivará de su estudio mu¬ chas nuevas invenciones que darán poderoso impulso al progreso de la humanidad. Las partículas y energía eléctrica son más dóciles al impulso que le da la inteligencia del hombre, y por su medio, ha sido posible la trasmisión del pensamiento humano por el telégrafo sin hilo; pero el estudio de la energía molecular, promete maravillas sorprendentes, cuyo desarrollo, sólo es cuestión de tiempo. La Ciencia marcha impertérrita a la conquista de lo desconocido. Los secretos de Natura tienen que ser revelados. El hombre necesita de las conquistas de la Ciencia para poder realizar su adelanto progresivo en el tiempo y en la eternidad de su existir psíquico a través del Infinito.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1267,2428 2196,2428 2196,2649 1267,2649" />
+      <TextEquiv conf="0.9962">
+        <Unicode>PROPIEDAD INTOXICANTE DE LOS HUEVOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1267,2649 2196,2649 2196,3108 1267,3108" />
+      <TextEquiv conf="0.9986">
+        <Unicode>Hace algún tiempo se hicieron en Francia algunos experimentos con las yemas de los huevos de gallina, y de tortuga, y se encontró que encierran substancias que in¬ yectadas hipodérmicamente en las venas, determinan prontamente la muerte por intoxicación aguda del sis¬ tema nervioso central. La yema del huevo de gallina no es tan tóxica como la de tortuga. En ésta aún la clara albaminosa es tóxica así mismo, introduciéndola en las venas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1019,3154 1463,3154 1463,3220 1019,3220" />
+    </ImageRegion>
+  </Page>
+</PcGts>

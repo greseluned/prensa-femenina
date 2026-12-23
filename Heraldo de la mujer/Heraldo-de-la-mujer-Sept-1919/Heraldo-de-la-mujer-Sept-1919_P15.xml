@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:58</Created>
+    <LastChange>2026-12-23T21:29:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="977,446 1383,446 1383,491 977,491" />
+      <TextEquiv conf="0.9792">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1993,463 2053,463 2053,505 1993,505" />
+      <TextEquiv conf="0.9959">
+        <Unicode>13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="236,526 1133,526 1133,1986 236,1986" />
+      <TextEquiv conf="0.9953">
+        <Unicode>de la noche. Son fragantes de noche e inodoras de día. Sus largas hojas son manchadas de blanco. Son plantas tropicales del antiguo continente, y hoy casi silvestres en Puerto Rico y demás Antillas. Este género produce la magnífica fibra conocida en América por Sanseviera, y en la India y Africa por bowstrig hemp. Hoy que se cultiva el Henequén en Puer¬ to Rico, no debe echarse en olvido esta fi¬ bra, mucho más importante que el sisal, y de tan fácil cultivo en esta tierra, pues prospera aún en el agua. Tenemos las siguientes variedades: Pluma de Santa Teresa---SANSEVIERA ALOÚNA—L. Originaria de Africa. Sus hojas son muy manchadas. Lengua de vaca, Hierba bruja, Lirio cimarrón, Hierba de Dios, Puerto Rico.-- SANSEVIERA GRANDIFLORA.--L. Sus hojas son muy largas, verde pálido, y no tan manchadas. La fibra de sus hojas es blanca, fina lustrosa como seda, muy consistente, y de reflejos plateados. Hasta ahora es la me¬ jor fibra conocida entre las plantas de este género, y es indudable que este valioso textil, es una riqueza inexplotada que posee Puerto Rico y está llamado a ser un impor¬ tante ramo de comercio, y fuente quizás de una floreciente industria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1190,544 2080,544 2080,1936 1190,1936" />
+      <TextEquiv conf="0.9958">
+        <Unicode>En Africa se encuentran otras varie¬ dades, también en Asia y Sur América. S. SESSILIFLORA de China, tiene las hojas y espigas rojas. S. CARNEA.—Sus flores son blanco ro¬ sadas. Con la sanseviera pueden hacerse, cá¬ ñamos, cuerdas, telas comunes, telas com¬ binadas con seda, boas para señoras, co¬ gines, plumas y flores. Los mejores mercados para este pro¬ ducto, son París, que hace algunos años pagaba 170 francos por un quintal de fibra; y Londres de L 40 a L 45 por tonelada. La sanseviera crece bien en todos los terrenos, pero se desarrolla mejor en les húmedos y pantanosos, a orillas de ríos y lagunas y cerca del mar. Es un vegetal vígoroso y difícil de estirpar cuando se arraiga. Puede vivir mucho tiempo sin riego, y da buenas cosechas durante doce o quince años. El producto mínimo de fibra es 2 1/4 a 2 3/4 por ciento de peso de las hojas. Una hectárea puede producir de 5 a 8 mil kilogramos de fibra. Por estos datos comprenderán los agricultores cuan beneficioso sería su culti¬ vo, aún vendiendo la fibra en crudo por ahora.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1190,1936 2080,1936 2080,2017 1190,2017" />
+      <TextEquiv conf="0.9850">
+        <Unicode>LAURA DE BENSAC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="508,2017 1787,2017 1787,2175 508,2175" />
+      <TextEquiv conf="0.9778">
+        <Unicode>"HERALDO DE LA MUJER"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="657,2192 1624,2192 1624,2280 657,2280" />
+      <TextEquiv conf="0.9778">
+        <Unicode>CERTAMEN DE BELLEZA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="221,2305 1101,2305 1101,2940 221,2940" />
+      <TextEquiv conf="0.9939">
+        <Unicode>Habiendo visto publicado en “La De¬ mocracia” el retrato de la DUQUESA DE CROY, como la mujer más bella de Ingla¬ terra, hemos pensado que en Puerto Rico quizás tenemos mujeres más bellas que ésa. Por lo tanto establecemos un CER¬ TAMEN DE BELLEZA que abarque la isla entera, y que durará hasta que una señora o señorita obtenga 4.000 votos, cuando menos. Publicaremos el retrato de la vencedora. NOTA: Los que deseen adquirir boletas, de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1175,2322 2050,2322 2050,2824 1175,2824" />
+      <TextEquiv conf="0.9947">
+        <Unicode>El producto líquido de este Certámen, se repartirá entre dos instituciones bené¬ ficas: EL REFUGIO DE NIÑOS DESAMPARA¬ DOS Y EL ZAPATO DE LOS NIÑOS POBRES. Las boletas para los votantes, se ven¬ derán en casa de la representante de este periódico en San Juan, Srta. Amparo Fer¬ nández, Alien 4; y en Rio Piedras, en casa de Doña América Astol de Fulladosa, donde reside nuestra directora.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1225,2824 1988,2824 1988,2891 1225,2891" />
+      <TextEquiv conf="0.9943">
+        <Unicode>TRES BOLETAS COSTARAN 5 CENTAVOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="marginalia" custom="readingOrder {index:10;} structure {type:marginalia;}">
+      <Coords points="332,2880 1926,2880 1926,2950 332,2950" />
+      <TextEquiv conf="0.9900">
+        <Unicode>NOTA: Los que deseen adquirir boletas, deben de enviar su importe y el sello de franqueo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:Seal;}">
+      <Coords points="1026,3126 1463,3126 1463,3178 1026,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

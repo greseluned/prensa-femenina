@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,182 1222,182 1222,267 154,267" />
+      <TextEquiv conf="0.9629">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1222,182 2239,182 2239,267 1222,267" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="154,267 2239,267 2239,512 154,512" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Información Sobre las Bases y el Plan General de Organización de la Liga de Mujeres Ibéricas e Hispano Americanas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="154,512 2239,512 2239,617 154,617" />
+      <TextEquiv conf="0.9778">
+        <Unicode>POR ELENA ARIZMENDI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="154,617 1222,617 1222,3234 154,3234" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Qué objeto tiene la Liga de Mujeres Ibé¬ ricas e Hispanoamericanas? 1. Ayudar a consolidar el espíritu de la Raza por medio de la unión de la mujer de habla española. 2. Laborar por elevar el espíritu de la misma. 3. Trabajar en bien del hogar, de la patria y de la humanidad. ¿Cómo se pueden llevar a la práctica es¬ tos propósitos? 1. La unidad de la mujer de la raza se logra fácilmente dentro de la comunicación espiritual. Para la pronta realización de esta idea se fundó “Feminis¬ mo Internacional”. 2. El espíritu de la raza se eleva con la construcción de mejores cimientos de edu¬ cación para la mujer hispana en general y dándole a ésta, oportunidades de indepen¬ dencia económica. 3. Los trabajos en bien del hogar, de la patria y de la humanidad tienen por base las enseñanzas científicas y prácticas que se dan hoy en día a las mujeres, y que les sir¬ ven para el mejor desempeño de su papel como hijas, esposas, madres y ciudadanas. 4. Se necesita combatir con firmeza las envidias, el egoísmo, los prejuicios, la ne¬ gligencia y todo lo que es obstruccionismo pues todo esto constituye la demora de los propósitos nobles. Quiénes deben integrar la Liga? Mujeres cultas y altruistas dispuestas a cooperar en provecho de la moral, de la cultura y del bienestar social. Cuáles son los deberes de los miembros de una Sociedad? Las personas que se asocian para traba¬ jar por el bien público, están moralmente obligadas a cumplir con los requisitos si¬ guientes: 1. Buscar medios apropiados para formar un lazo de unión entre personas de su sexo y de su raza. 2. No hacer opo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1222,617 2239,617 2239,3234 1222,3234" />
+      <TextEquiv conf="0.9988">
+        <Unicode>sición o competencia, sino brindar coopera¬ ción a todo esfuerzo o iniciativa que favorez¬ ca las empresas de esta naturaleza, que se encuentran a cargo de individuos particula¬ res, sociedades establecidas, la iglesia y el estado. 3. No permitir que en el seno de la sociedad haya discusiones o propagandas de carácter personal religioso o político, no admitir nada que no armonice con los sanos designios de la institución. El lema de los miembros de una institución debe ser: fra¬ ternidad humana, equidad y abnegación. Sus acciones deben concordar con estos principios. Cómo se puede fundar una Organización de la Liga? Un grupo de personas aunque sea muy pequeño, con miras nobles, pueden repre¬ sentar la energía y la buena voluntad sufi¬ cientes para poder organizar una sociedad y realizar una empresa por diícil que parezca. Mas es indispensable que las señoras que establezcan una asociación escojan como directoras de ella a personas autorizadas en saber y probidad, de amplitud de miras, entusiastas y activas. Aun en las poblacio¬ nes muy pequeñas, se encuentran señoritas profesoras que por humildes que sean re¬ presentan la observación, el saber, ellas po¬ seen una activa inteligencia y una incansa¬ ble perseverancia para guiar voluntades y formar caracteres, pues esa es su misión en la vida. Esas son las personas llamadas a representar cargos de responsabilidad. Los comités que encabecen estas direc¬ toras, tendrán amplios poderes de ejecución para hacerse cargo de gobernar los trabajos que se desarrollen por medio de la socie¬ dad. Las Mesas Directivas deberán nombrar tantos comités y sub-comités como proble¬ mas sociales se les presenten y que sólo por medio de la acción se pueden resolver.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

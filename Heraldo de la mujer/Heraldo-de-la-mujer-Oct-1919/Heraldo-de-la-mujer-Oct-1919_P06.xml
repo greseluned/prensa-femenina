@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:25:13</Created>
+    <LastChange>2026-12-23T21:25:13</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="359,565 419,565 419,617 359,617" />
+      <TextEquiv conf="0.9984">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1011,554 1445,554 1445,610 1011,610" />
+      <TextEquiv conf="0.9812">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="756,884 1715,884 1715,1024 756,1024" />
+      <TextEquiv conf="0.9478">
+        <Unicode>Vieja Canción</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="583,1094 1891,1094 1891,2606 583,2606" />
+      <TextEquiv conf="0.9986">
+        <Unicode>Quisiera ser hada, quisiera ser hada de los tiempos viejos y en figuras múltiples protéicas y raras de flor, ave o ninfa transformar mi cuerpo ya sobre una palma, verde, resonante, de flotantes frutos balancearme, y luego beber en sus ánforas vegetables, puras, bajo su penacho el líquido freseo. Quisiera ser hada, quisiera ser hada de los tiempos viejos. Quisiera volverme heroico soldado y entrar en batalla vibrando el acero. al aire las crines del corcel fogoso, que al bélico toque del elarín atento, con nariz nerviosa, olfateando el aire, de pólvora ardiente siguiendo un reguero botando furioso sobre sus arzones a aquel que sus lomos oprime soberbio mientras siente la espuela de plata horadar sus ijares sin miedo. Quisiera ser hada, quisiera ser hada de los tiempos viejos. Quisiera del tiempo salvando centurias vivir en los días de los galanteos y con mi chambergo orlado de pluma, que el viento amoroso desriza a sus besos mi capa terciada, mi negra tizona, mis altas polainas, mis anchos gregúescos, y tras la ropilla bordada de oro mirar dibujarse el rígido acero; buscando camorras, cruzar callejuelas en pos de aventuras, lances don juanescos, y allá en la alta noche escalar las tapias de algún soledoso pacífico huerto. Quisiera ser hada, quisiera ser hada de los tiempos viejos. Quisiera volverme con calzas de seda y guzla morisca, soñador trovero, cantándole amores a la castellana tras la celosía de su árabe encierro: subir a los tronos donde los juglares divierten los ocios de monarcas necios y dicen simplezas preñadas de espanto, y burlas que esconden puñales de fuego. Quisiera ser hada, quisiera ser hada de los tiempos viejos. Por fin ser un astro, y en noche serena lanzar mis fulgores desde el firmamento, de allí ver los hombres, pequeños gusanos, mirar extasíados a mi trono célico, y yo, descendiendo, filtrarme celoso por una vidriera del arte portento, y sobre la cuna de un niño dormido, de un niño dormidó co no un lirio bello, esplender un rayo de mi cabellera, que al quebrarse fúlgido sobre aquel lucero irradiara en torno, formándole un nimbo de fragantes rosas y amorosos besos. Quisiera ser hada, quisiera ser hada de los tiempos viejos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="583,2606 1891,2606 1891,2694 583,2694" />
+      <TextEquiv conf="0.9764">
+        <Unicode>La Hija del Caribe.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1011,3080 1445,3080 1445,3150 1011,3150" />
+    </ImageRegion>
+  </Page>
+</PcGts>

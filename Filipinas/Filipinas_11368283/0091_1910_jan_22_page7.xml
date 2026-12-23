@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:39</Created>
+    <LastChange>2026-12-23T20:24:39</LastChange>
+  </Metadata>
+  <Page imageFilename="0091_1910_jan_22_page7.jpg" imageWidth="3875" imageHeight="6046">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1569,375 2065,375 2065,459 1569,459" />
+      <TextEquiv conf="0.9474">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3208,363 3332,363 3332,429 3208,429" />
+      <TextEquiv conf="0.9982">
+        <Unicode>313</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="566,599 3181,599 3181,780 566,780" />
+      <TextEquiv conf="0.9822">
+        <Unicode>¡Ocasion! ¡Ocasion! ¡Ocasion!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="775,828 2988,828 2988,1131 775,1131" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Acaban de llegar nuevos calzados para niños, se¬ ñoras y caballeros, de glasé, charol y abellana y lana de cabritilla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="887,1131 2875,1131 2875,1378 887,1378" />
+      <TextEquiv conf="0.9867">
+        <Unicode>ACUDID A Escolta 30-32 THE SAN FRANCISCO Escolta 30-32</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="240,1481 1856,1481 1856,5048 240,5048" />
+      <TextEquiv conf="0.9917">
+        <Unicode>PILATOS Continuación de la página 312 carnero, ó ua mendruguillo. Jamás quiso ad¬ mitir moneda. ¿Digo bien? El loco afirmó grave nente: —Moneda, no. —Cuando había e fermos en las majadas, bajaba de su risco á exhortarlos. ¿Qué les decía? —Les decía—declaró el demente—la verdad: que el vivir no importa nada; que la vida más larga dura poco, y la más feliz es amarga; que este mundo es el destierro, y que murie¬ sen contentos, porque verían la cara del Padre —Y..... ¿no salía usted nunca de la sierra, sino para visitar á los pastores?—infistí —Sí, ha salido....—pronunció be ignamente el director.—Si no acierta á salir, no sabríamos nada acerca de él Pero es el caso que, en esta Semana Santa, tuvo el capricho de visi¬ tarnos..... ¿Verdad, Manuel, que quiso usted darnos una sorpresa? El loco afirmaba con la cabeza que sí. Y su acento grave, parecido á las hermosas voces de bajo que á veces se oyen en los coros de las catedrales, declaró: —Vine por orden del Padre. —Naturalmente.... Y el director nos hizo un guiño que indi¬ caba que cortásemos la conversación y nos des¬ pidiésemos. Ya en el patio, donde nos abani¬ caban las ramas de una acacia, sentados en un banco, comentamos al loco. —Parece—el director tiene la palabra—que es un antiguo seminarista.... Monomanía re¬ ligiosa.... Imaginerse el alboroto cuando se spareció por las calles, medio desnudo, con una cruz muy pesada, de medera tosca, á cuestas.... No, y crea usted que la escena hu¬ biese seducido á un pintor como usted. Era justamente la tarde del Jueves Santo, y la pro¬ cesión se tropieza al bueno de Manuel por¬ teando su cruz, y se para. El parecía otra efigie, otra escultura española, así quieto, mirando como arrebatado al Nazareno que se alzaba sobre las andas, y, no sé si de propósito ó casualmente, imitando su actitud hasta la ex¬ presión de su rostro. La gente estaba asom¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1938,1457 3526,1457 3526,4281 1938,4281" />
+      <TextEquiv conf="0.9855">
+        <Unicode>Las camas del Sr. Quiroga El acreditado fabricante de camas de bronce y hierro Sr. Quiroga acaba de firmar un con¬ trato con una importantisima casa comercial de Java para exportar á di¬ha Isla 400 mag¬ níficas camas de hierro y bronce todas MODELO QUIROGA único que en estas Islas se fabrica por obreros filipinos y que puede competir con la ma¬ nufactura Europea. brada, emocionala; pero los señores que alum¬ braban en la procesión, indignados de la pa¬ rodin. Allí mismo se le detuvo, y dieron con él en la cárcel; luego se cayó en la cuenta, y nos le remitieron aquí. Asegura que él bajó al pueblo para que la gente se acordase del Padre y del Hijo, á quienes tenemos, según dice, completamente olvidados. Había que ver la jeara del alcalde, que es un fabricante de conservas, al reprender á Manuel: “Se había usted propuesto alterar el orde !” Yo sentia una inquietud infiñita De buena gana hu¬ biese dado de puntapiés á la puerta de la celda y s cado á Manuel, enviándole á su sie¬ rra libre y luminosa, después de darle un abrazo fraternal: ¿Qué opina usted del demente? —inesistió el director, que iba á permitirse el lujo de fumar un cigarro, descansando un mo¬ mento de sus deberes profesionales. —¿Yo—declaré en tono significativo—no hallo culna en este hombre! El médico me mió, comprendiendo. —Se me figura lo mismo...... Pero lavo mis manos ¿Qué quiere usted! La Condesa de PARDO BAZAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2015,4401 3445,4401 3445,4964 2015,4964" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Diligentes damas. ¿quereis saber lo que hace falta en vuestra casa para que reine siempre la alegria? Com¬ prad un JAMON PIÑA de los que vende Vicente E. Genato, en su almacen de la Ecuolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="279,5067 3542,5067 3542,5466 279,5466" />
+      <TextEquiv conf="0.9848">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

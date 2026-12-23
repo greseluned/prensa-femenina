@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:57</Created>
+    <LastChange>2026-12-23T21:19:57</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="302,407 412,407 412,488 302,488" />
+      <TextEquiv conf="0.9985">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="412,407 2087,407 2087,488 412,488" />
+      <TextEquiv conf="0.9748">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="302,488 1215,488 1215,2305 302,2305" />
+      <TextEquiv conf="0.9970">
+        <Unicode>de los más enérgicos del siglo XIX o XX, porque entró en él en plena gloria, en plena actividad. Máme. Wagner fué hija de Listz, de origen más slavo que húngaro. Su madre fué la condesa Agonet, ilustre en la literatura francesa, bajo el pseudónimo de Daniel Stern; por lo que había en su sangre mezcla de francesa y alemana. Fué Cósima una personalidad sui géneris, de tino material de la raza slavo-húngara-francesa y alemana. De su padre heredó la flexibilidad slava, el sentido refinado de la música y de las artes. De su madre el gusto de todas las elegancias, el tacto, la delicadeza francesa, y la comprensión de ideas generales. El deseo de reinar haciendo algo grande: esa fué la esencia de su individualidad. Se educó en París por la madre de Listz. Se casó en Berlín con el pianista Hans de Bulow, y después de separada de él, se asoció al creador del dra¬ ma musical, amoldándose a una educación cosmopolita. Sin Cósima, el drama colosal, el famoso Rign, el anillo de la obra, la Fetralogía no se hubiera acabado, ni la corona del edificio. Parsifal no se hubiera levantado sobre el crepúsculo sombrío del siglo XIX. Sin su golpe de vista genial, sin su dirección inte¬ ligente, y firme, el teatro Bayreuth no hubiera tenido la consistencia de institución fija y definitiva. La viuda de Wagner estuvo un año de luto, y du¬ rante ese tiempo no estuvo visible para nadie. El maestro falleció en enero de 1883, y al año si¬ guiente Cósima surgió de su retiro, y se puso a la cabeza de la obra, comenzando por una reprise de Parsifal. Después llevó a términos los dos pensamientos del Maestro: la fundación de una Escuela de Canto, y la creación de un nuevo estilo dramático. Cósima continuó sus tareas con entusiasmo. Su triunfo fué digno de la obra del portentoso artista. Su hijo, Sigfrido Wagner, la secundó con poca habi¬ lidad en su trabajo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1215,488 2087,488 2087,2305 1215,2305" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Nota de la Redacción.—La música wagneriana ha sido muy discutida en Europa; pero en realidad de ver¬ dad, no tiene la gran importancia que se le atribuye; pues él para hacerse original, hubo de engrandecer los recursos de orquesta en perjuicio de la belleza. Además, a veces no lo es mucho, pues se ve la influencia de Me¬ yerbeer y Weber en su obras. ———</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="302,2305 1215,2305 1215,2498 302,2498" />
+      <TextEquiv conf="0.9639">
+        <Unicode>Aroterción a la Infancia Mutualidades Maternales</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="302,2498 1215,2498 1215,2589 302,2589" />
+      <TextEquiv conf="0.9907">
+        <Unicode>SECCION DE SOCIOLOGIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="302,2589 1215,2589 1215,2834 302,2834" />
+      <TextEquiv conf="0.9837">
+        <Unicode>Protección a la infancia, Mutualidades materna les. El Seguro Maternal, Reclamación del trabajo fe menino durante la erisis maternal, El trabajo de los niños, Los niños llamados botones de casinos círculos, Las artistas de teatro, El feminismo contr el duelo. SEGUION DE CIENCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="302,2834 1215,2834 1215,2870 302,2870" />
+      <TextEquiv conf="0.9778">
+        <Unicode>SECCION DE CIENCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="302,2870 1215,2870 1215,3041 302,3041" />
+      <TextEquiv conf="0.9891">
+        <Unicode>La mujer y la sanidad pública, Las condiciones orgánicas de la mujer, La supuesta superioridad de hombre sobre la mujer. La higiene de la casa, La Maternología, Los cuidados del niño de pecho, Le</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1215,2305 2087,2305 2087,2642 1215,2642" />
+      <TextEquiv conf="0.9934">
+        <Unicode>cuidados del embarazo. Los cuidados del puerper Organización de hospitales, Organización de asile Enseñanza de Fisiología vulgarizada, Enseñanza higiene vulgarizada, Medidas profilácticas contra enfermedades infecciosas comunes, Cuidados espec les para la mujer, Contra el alcoholismo, Casas maternidad, Contra la tuberculosis, La enferme La indumentaria femenina y la higiene.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1215,2642 2087,2642 2087,2705 1215,2705" />
+      <TextEquiv conf="0.9896">
+        <Unicode>SECCION DE LITERATURA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1215,2705 2087,2705 2087,3041 1215,3041" />
+      <TextEquiv conf="0.9869">
+        <Unicode>La literatura feminista en el mundo, Literat¬ feminista en España, Prensa feminista, Las redac¬ ras de los periódicos diarios, La novela y el femi¬ mo, El feminismo y el teatro, Psicología de la es tora, Historia de las mujeres célebres, Responsa lidad moral de la escritora, La poesia y la mujer. Celsia REGIS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:Seal;}">
+      <Coords points="1041,3122 1438,3122 1438,3175 1041,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

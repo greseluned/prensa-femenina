@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:50</Created>
+    <LastChange>2026-12-23T21:16:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,477 1445,477 1445,530 937,530" />
+      <TextEquiv conf="0.9747">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1993,477 2080,477 2080,540 1993,540" />
+      <TextEquiv conf="0.9997">
+        <Unicode>13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="280,565 1192,565 1192,649 280,649" />
+      <TextEquiv conf="0.9948">
+        <Unicode>MEDITACIONES DE AMADO NERVO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="280,649 1192,649 1192,1087 280,1087" />
+      <TextEquiv conf="0.9924">
+        <Unicode>El proverbio persa dijo: "no hieras a la mujer ni con el pétalo de una rosa”. Yo te digo: "no la hieras ni con el pensamiento”. Joven o vieja, fea o bella, frívola o austera, mala o buena, la mujer sabe siempre el secreto de Dios. Si el Universo tiene un fin claro, evidente, innega¬ ble, que está al margen de las filosofías, ese fin es la</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="280,1087 1192,1087 1192,3105 280,3105" />
+      <TextEquiv conf="0.9968">
+        <Unicode>mita Toro. En Rio Piedras la Srta. Vilá, y así en toda la isla. La mujer venciendo en las lides de la inteligencia. ¿Qué dirá a esto don Andrés Colberg? Nada, desengáñense los hombres presuntuosos; no consiste en el tamaño del cerebro el tener más o menos inteligencia. Los cerebros del elefante y rinoceronte, son más pesados que los del hombre, y ya ven ustedes... J—ulia Reyes Ruiz. Una prueba de que la mujer puertorriqueña es adaptable a todos los progresos, lo es la Srta. Julia Re¬ yes, que consagrando su inteligencia y actividades al co¬ mercio, ha logrado vencer por su tesonera voluntad. En la Plaza Baldorioty tiene hoy esta señorita dos tiendas, The Big Store y La Flor de Lis. En ambas en¬ cuentra el público preciosidades, productos de la indus¬ tria del país. K—ermese en Rio Piedras. Hermosa es la que se ha celebrado en los preciosos jardines de la Convalecencia, con el objeto de reparar la iglesia católica de esta ciudad. L—os Estudiantes. Está Rio Piedras lleno de maestros de la isla que han venido a mejorar sus títulos. Que vean cumplidos sus nobles deseos. En ellos está la esperanza de la pa¬ tria. O—bitos Don Pedro de Angelis nos ha dejado para siempre; ese luchador incansable, cuyos esfuerzos fueron siempre realzar la personalidad puertorriqueña. Alma luz, modelo de ciudadanos y de patriotas. A nuestra querida María Luisa, y a toda su familia nuestra condolencia. También la damos a las familias de doña Emilia Ramírez de Masferrer, muerta en Cuba. A la de don Victor Burset fallecido en Humacao, cuando aun le sonreía la juventud. A la del señor Maginoff, de Santurce con cuyos fa¬ miliares nos une una buena amistad. También ha dejado de existir en Ponce, don J.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1202,579 2095,579 2095,1087 1202,1087" />
+      <TextEquiv conf="0.9987">
+        <Unicode>vida: la Vida, única doctora que explicará el Misterio, y la perpetuación de la Vida fué confiada por el Ser de los Seres, a la mujer. La mujer es la sola colaboración efectiva de Dios. Su carne no es como nuestra carne. En la más vil de las mujeres hay algo divino. Dios mismo ha encendido las estrellas de sus ojos irresistibles. El destino encarna en su voluntad, y si el amor de Dios se parece a algo en este mundo, es sin duda seme¬ jante al amor de las madres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1202,1087 2095,1087 2095,3105 1202,3105" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Llorens Echavarría, escritor y compañero muy estimado. A su hija Caridad y demás familia nuestro sentido pé¬ same. Otro abogado, Don Arturo Aponte Rodriguez falle¬ ció en Humacao. Nuestra condolencia a la familia. P—omada Zelita. Ha tenido un éxito admirable en Nueva York, el uso de la pomada ZELITA, que convierte a la mujer en una bella rosa acabada de abrir, pues deja el cutis lim¬ pio de toda mancha e impureza. También vende un es¬ pecífico para el cabello Don Teodoro Aguilar, el cual completa la hermosura de la mujer. P—ara los Estatdos Unidos. Se embarcaron las profesoras María y Hortensia Valldejuli Duprey, nietas de nuestra Driectora. Bueñ viaje. P—uertorriqueñas eruditas. Son las que leen y consultan el Diccionario Enciclo¬ pédico Hispano-Americano, ese monumento del saber humano, que no debe faltar en las casas de toda madre de familia. Leyéndolo constantemente se adquiere ilus¬ tración amplísima. Por $5 al mes puede adquirirse hoy. Pueden diri¬ girse a nuestra Directora los que deseen adquirirlo. S—aludo Lo damos muy afectuoso al notable escritor español Sr. Linares Rivas, que es hoy nuestro huésped. HE¬ RALDO DE LA MUJER le desea un gran éxito en esta tierra amante de las letras y de todo lo bello. S—ombreros preciosos Los encontrarán las damas que nos visitan, en casa de Giusti y de Schira, las tiendas de moda en San Juan. S—ánchez Morales Les ofrecerá magníficos pianos, y a precios muy con¬ venientes. Prueba hace fe. S—uplicamos A las subscriptoras nos hagan efectivo, los recibos que enviamos, pues hoy la imprenta ha aumentado sus precios. Margarita DEL PRADO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1004,3140 1487,3140 1487,3245 1004,3245" />
+    </ImageRegion>
+  </Page>
+</PcGts>

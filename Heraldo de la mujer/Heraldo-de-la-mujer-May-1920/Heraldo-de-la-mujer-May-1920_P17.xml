@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:22:55</Created>
+    <LastChange>2026-12-23T21:22:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-May-1920_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="236,393 2038,393 2038,474 236,474" />
+      <TextEquiv conf="0.9955">
+        <Unicode>HERALDO DE LA MUJER 15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="236,474 2038,474 2038,596 236,596" />
+      <TextEquiv conf="0.9960">
+        <Unicode>PLUMAZOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="236,596 1145,596 1145,2175 236,2175" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Procura en tu tierra no valer nada; pues aunque comprendas que poco sabes, y la modestia siempre te guíe, si algo valieres, te hará pedazos la envidia insana, rebajando tus méritos, si los tuvieres; para traerte al nivel de los que pretenden poseer ellos solos, toda la ciencia del universo, y tolerar no pueden que haya quien perturbe su egolatría omnisapiente. En esta tierra aún primitiva en ciertos respectos, es gran pecado ayudar a su progreso con lo estudiado; pues el que alcanza a servir de algo sólo un poquito, blanco se hace de la inquina amarga, de los que se consideran sa¬ bios indiscutibles, porque han hojeado cuatro o diez pá¬ ginas de un libro raro, y ya se creen el non plus ultra de la sapiencia, y huecos como pavos se pavonean. Eso es muy nuestro Otros, en su latinismo, pretenden siempre, ser sólo ellos, los guardadores del almo, templo donde Minerva tiene su asiento. Y a pedrada limpia, reciben al osado que pretende la escala pisar cuitado. Si en este pueblo tan desgraciado, nadie puede ayudar a los suyos con las brillantes u opacas luces que Dios le ha dado, ¿cuál será su progreso? (Oido a la cja: Esto no pasa con los verdaderamente capacitados). Si sólo unos pocos tuvieran el derecho, inalienable y único, de darle al pueblo lo que sus entendederas claras o turbias les sugirieran? País que ataja el comercio de ideas, es tierra infor¬ tunada. La crítica es magnífica, y es acicate del buen estu¬ dio siempre la critica. Pero para ser crítico se necesitan tres cosas muy principales: Primero, ser caballero, para no echarse lodo a sí mismo y al respetable público que lee, empleando siem¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1153,596 2065,596 2065,2140 1153,2140" />
+      <TextEquiv conf="0.9970">
+        <Unicode>pre, ese lenguaje bien canallesco, que delata al inculto, que a falta de razones, van allá insultos. Luego, tener sensatez bastante para ser ecuánime en sus juicios, lo que sólo alcanza, el que la materia domi¬ na, de la cual trata. Y por último, ser progresista; para no espantarse, de las ideas nuevas, que a veces expone, el que con su ca¬ beza discurre, medita y piensa. La evolución de ideas es bien necesaria. Sin ella, ni América existiera aún para el mundo civilizado; ni brillarían los inventos que la humanidad en su brega va conquistando: siendo el estacionamiento signo de atraso. Pero la humanidad rebelde a dejar lo trillado, siem¬ pre apostrofa y zahiere al muy osado, que se lanza atre¬ vido a innovar ideas, por imposición del progreso que así le pide, que acepte el martirio, que todos los innovado¬ res han padecido. Desde Savonarola, Giordano Bruno, Jesucristo, Galileo, Colón y tantos otros, que pagaron con su muerte, cuando no con su fama, siempre zaherida, la previsión hermosa de los grandes misterios de nuestra vida. Y los que en pequeño vienen luchando en las socie¬ dades de nuestros días, cuando no lo muerte, (que tal vez de buena gana se la darían), reciben siempre fieros zarpazos con que les obsequia la baja inquina. Mas, ¿quién hace caso de boberías? Sigan los grillos cantando como les plazca, a dere chas o a tuertas entre las zarzas.....! Y serenos cumplamos con entereza, el mandato su premo que nos impulsa por ese camino abrupto, que el imperioso Destino firme nos traza, para servir a la patria, y al ideal bendito, grande, infinito, que allá en lo recón¬ dito de nuestro ser, alienta el alma......!! LOTYS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1153,2140 2065,2140 2065,2175 1153,2175" />
+      <TextEquiv conf="0.8736">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="advertisement" custom="readingOrder {index:5;} structure {type:advertisement;}">
+      <Coords points="236,2175 2065,2175 2065,3070 236,3070" />
+      <TextEquiv conf="0.9920">
+        <Unicode>Lo más necesario para su Hogar Es un buen equipo de Cocina Nosotros le Ofrecemos lo más Moderno en este Ramo. VISITENOS FERRETERIA FINLAY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1029,3140 1450,3140 1450,3210 1029,3210" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,509 1448,509 1448,558 937,558" />
+      <TextEquiv conf="0.9763">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1993,519 2043,519 2043,565 1993,565" />
+      <TextEquiv conf="0.9986">
+        <Unicode>5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="858,670 1542,670 1542,761 858,761" />
+      <TextEquiv conf="0.9754">
+        <Unicode>MI TIERRA PUERTORRIQUEÑA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="345,828 1145,828 1145,951 345,951" />
+      <TextEquiv conf="0.9838">
+        <Unicode>A LA COLONIA PUERTORRIQUENA DE LA HABANA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="310,1066 1173,1066 1173,1410 310,1410" />
+      <TextEquiv conf="0.9961">
+        <Unicode>En el centro de América famosa existe una isla primorosa, jardín edénico de flores, de luz, de belleza y de colores. El porvenir de esa isla es muy grandioso... Ella será faro esplendoroso que iluminando el paso de dos mares, de dos civilizaciones será el lazo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="310,1452 1173,1452 1173,3059 310,3059" />
+      <TextEquiv conf="0.9975">
+        <Unicode>Opinan algunos escritores que las Antillas son los picachos de la Atlántida, y nada más inverosímil, en nuestro concepto, que esta aseveración. Según dejaron consignado los autores antiguos, Sé¬ neca entre ellos, existió una gran isla al oeste de Africa cuyas cumbres muy bien pueden ser las Canarias. Las Antillas están muy alejadas del antiguo conti¬ nente, y por eso los europeos no habían tenido noticias de la América, desde tiempo inmemorial, como las tuvie¬ ron de la Atlántida. Más verosímil parece que la cordillera de los Andes curveó formando las Antillas, al seguir el derrotero de las Roquizas, y quizás si la cuenca del Mar Caribe fué el primoroso valle Andino, cesto de flores y de frutos, dada su posición topográfica; el cual hundióse tal vez al mismo tiempo que la Atlántida, por un cataclismo geológico, que cambió la topografía de parte de la América. Si fué así, las cumbres de la cordillera quedaron al descubierto, formando las preciosas islas, estas esmeral¬ das del mar que llamamos Antillas. Otra circunstancia hay para creer esta hipótesis pro¬ bable, y es la semejanza de nuestra flora con la de la parte septentrional de Sud América. Como quiera que sea, si algo hay primoroso en el mundo, son las tierras antillanas. Nuestra Boriquén—la más oriental de las grandes Antillas, la más pequeña y la de clima más benigno por bañarla de lleno la gran corriente superior de los Alisios, y no tener grandes selvas que, conservando la humedad como sucede en Cuba y Santo Domingo, la harían insalu¬ bre—es una tierra de encanto, un búcaro de flores flotan¬ do entre el movible espejismo de las aguas de un gran¬ dioso mar siempre azul y sonriente, y la transparencia de un cielo incomparable. Una esmeralda de cambiantes tonos sembrada de amapolas, convólvulos y cambusteras; donde se gallardea,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1207,849 2075,849 2075,3066 1207,3066" />
+      <TextEquiv conf="0.9971">
+        <Unicode>la palma del trópico con sus ánforas henchidas de sabroso néctar, y su gigantesco abanico de hojas siempre en con¬ tinua charla con la brisa. Donde la valiosa gramínea de nuestras costas ondea sus plumones de verdura,—a impulsos de los besos su¬ surrantes, cargados de oxígeno y nitrógeno, que sin cesar le envía el majestuoso Atlántico—semejando un mar ante otro mar. Donde las inquietas olas baten de contínuo sus pin¬ torescas playas, formando una música dulce y melancó¬ lica con el rumorar de las palmeras, y el perenne cán¬ tico de ensueño que producen al mecerse cadenciosamen¬ te nuestros árboles y plantas: es, pues, Puerto Rico una primorosa tierra en flor, donde la Poesía desgrana sus bellezas por campos y praderas, y el Hada sonorosa de las dulces melodías, repercute entre sus frondas, sus co¬ linas y su mar. Todo aquí es música, colores y armonía. Todo es encanto bajo el palio sin fin del firmamento que distinguimos a través de la diafanidad de nuestro cielo, siempre lúcido y resplandeciente, donde la Luna sin celajes, esparce su luz divina, y donde podemos con¬ templar el incesante titilar de todas las estrellas que for¬ man las constelaciones conocidas, desde las dos Osas y la Silla que rodean el polo boreal, hasta las más australes, como el Centauro, con nuestra vecina Alpha; el Navío Argos con Canopus, ese espléndido brillante de coloridas y múltiples facetas, el más esplendoroso de nuestro cielo que brilla en nuestras noches de invierno, haciendo pendant con Sirio, alfa del Canis Mayor, astro de blan¬ cura inmaculada, y que es uno de los más próximos a nuestro Sol. Allá en las profundidades del zenit brilla Orión, con su admirable nébula y su regia cohorte de Aldebarán, Procyón, los gemelos, y más tarde aún, la Cruz del Sur, adivinada por Dante, maravilloso asterisco invisible siempre para los europeos y estadunidenses. Todos esos mundos del espacio nos hablan un len¬ guaje misterioso, que lleva a nuestro entendimiento la certeza de otra vida superior a la cual nuestra alma ha de llegar en las brillantes o dolorosas etapas de su exis¬ tencia eterna e infinita...... ¡Oh, misterios tan hondos y profundos tras ese Uni¬ verso nuestro mundo!...... Donde la vida del hombre va adquiriendo la ciencia y experiencia necesarias a través de infinitas existencias, vividas entre penas y entre lágrimas......! ¿Qué es el hombre, por fin? ¿Quién lo adivina? Mariposa de luz que vagabunda recorre los mundos tras</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1041,3126 1448,3126 1448,3178 1041,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

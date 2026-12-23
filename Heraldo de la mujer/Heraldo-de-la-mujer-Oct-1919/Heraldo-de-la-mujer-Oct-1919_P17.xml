@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P17.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="236,509 2095,509 2095,579 236,579" />
+      <TextEquiv conf="0.9900">
+        <Unicode>HERALDO DE LA MUJER 15</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="236,579 2095,579 2095,754 236,754" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Good Bye Forever</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="236,754 1128,754 1128,2964 236,2964" />
+      <TextEquiv conf="0.9967">
+        <Unicode>A poco más de una legua, les esperaban en otra central vecina, la elegante viuda señora de Henares, y su hermano, solterón recalcitrante, que a pesar de sus cuarenta años. no había rendido tributo al amor serio: pues siempre dedicado a las faenas de la agricultura su vida era el trabajo, aunque sus ratos de ocio los em pleaba en leer, pues poseía una general cultura. Leopoldo había pasado sus primeros años en los colegios de Francia, y en medio de su aparente indife¬ rencia, no dejaba de ser un idealista soñador. No era tan ilustrada su hermana Irma; pero si muy educada y soberbiamente hermosa. Había casado muy joven con un español; el que murió a los pocos años, dejándola poseedora de una regular fortuna: asi es que la magnífica central de Las Palmeras pertenecía a los dos hermanos. Una bella alameda de almenñros, astromelias y flamboyanes, daba entrada a la finca, que se hallaba próxima al mar Caribe. A los lados de la alameda, se extendían espléndi¬ dos jardines donde las más hermosas flores del trópico y algunas exóticas lucían su galanura. A pesar de estar en el mes de diciembre, el caliente sol de nuestro invierno había llenado de rosas, juzmi¬ nes, amapolas, pavonias, trinitarias y gardenias las verjas y arriatas; en tanto el velo de novia, las cambus¬ teras con sus hojillas que semejan finísimo encaje. las glorias, viudas y belleza americana, formaban cortinas por entre las glorietas, y las auracarias de aquellos pri¬ morosos jardines. A la vera del camino, y sentada en un banco rústico estaba la bella Irma con un traje aereo de muselina rosa, guarnecido de encajes, rodeando su fino talle, un cinturón de escamas plateadas, y su pelo peinado a la griega estaba sujeto también por cintas rosas. Una rica sombrilla del mismo color la resguardaba del sol, dando a toda su persona ese matiz brillante, propio de la juventud y de la alegría. Bien sabía la hermosa que la sombrilla de tafeta rosa, embellece a la mujer, y ella deseaba aparecer bella, pues William le parecía muy guapo, y sabía que tenía una poderosa rival. Al verlos aparecer, levantóse la dama, y llamando a Yitzi, su hermoso perro blanco de soberbia melena, que ladraba furiosamente a los recién llegados, les dijo cariñosamente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1153,754 2095,754 2095,2964 1153,2964" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Novela por Ana Roqué de Duprey. ¡Oh, mis buenos amigos! Ha ya rato que esperaba a ustedes. —Señora Irma—dijole Don Guillermo—aquí tiene Ud. toda la gente de “La Magnolia”, (así se llamaba la Central de dicho señor), que viene deseosa de gozar de una jira a la portorriqueña. —Bien venidos sean, contestó Leopoldo, demon¬ tando en ese instante de su caballo. Todo está prepa¬ rado cerca del mar, en los acantiles de la costa. Allí están dos soberbios lechones que pronto estarán tosta¬ dos. —Magnífico, Leopoldo, eso es hacer las cosas all right. —YUd. Miss Storel. démela mano, decía William a la espiritual americana, junto al montadero, en tanto que Irma los saludaba ceremoniosamente. —¿Se baja Ud. de ese modo, Leika?—decía Mr. Knight a su prometida. —Sí, acostumbrada a andar siempre a caballo, no necesito el montadero para bajar. —YUd. Oris ¿no me da el brazo—decía Jorge cariñosamente, tomando el de la bella andaluza, como la llamaba la familia, mientras que Leopoldo servía de ca¬ ballero de Viola. Dirigiéronse todos hacia la espléndida casa de Irma, la cual iba del brazo del viejo anfitrón que no cabía en sí de gozo en tan valiosa compañía. La viuda. viendo a William tan obsequioso con Mis Storel. se mordía los labios de despecho. Apenas la había mirado, y antes del viaje a Nueva York, todas sus atenciones eran para ella. Subieron a la casa, y Viola, la artista, se apoderó del piano, tocando aires portorriqueños y españoles, ale¬ gres, como estaba su corazón de dieciocho años. Los criados sirvieron un rico vermouth con bisco¬ chos tostados para hacer boca. El salón estaba decorado con lujo espléndido, a pesar de ser una casa de campo; y macetas de preciosas flores adornaban la escalera y el balcón, demostrando la dueña de la casa, aunque no poseía una instrucción sobresaliente, como sus huéspedas era artista por instin¬ to, como lo son todas las portorriqueñas, debido a vivir en una tierra de luz y colores, donde la Naturaleza im¬ provisa las más soberbias obras de arte, y derrama en el ambiente la poesía de su belleza, y la armonía de míl ruidos de su brisa, sus frondas, sus fuentes, sus pája¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1029,3122 1463,3122 1463,3175 1029,3175" />
+      <TextEquiv conf="0.9866">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

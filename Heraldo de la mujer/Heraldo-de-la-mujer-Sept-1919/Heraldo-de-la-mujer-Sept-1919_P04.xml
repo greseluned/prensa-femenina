@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="473,516 2169,516 2169,2392 473,2392" />
+      <TextEquiv conf="0.9948">
+        <Unicode>LEVADURA EN POLVO ROYAL La famosa Royal Baking Powder americana Permite hacer en casa pronto y fácilmente tortas, biz¬ cochos, panecillos, pasteles, etc., exquisitos y sanos. Pida en la bodega donde Ud. compra una lata de ROYAL BAKING POWDER y pruebe la siguiente receta: PASTEL DEL DIARIO 5 cucharadas de mantequilla 2 cucharaditas de ROYAL 1 taza de azúcar BAKING POWDER 2 huevos 1/2 cucharadita de sal 1 cucharadita de aromatizante 1/2 taza de leche o agua Disuélvase la mantequilla; añadale el azúcar, el aromatizante y los huevos bien batidos. Ciérnanse juntos la harina, sal y levadura en polvo y agregue esto a la otra mezcla poco a poco, gradualmente añadiéndole la leche. Echese en una tartera untada con grasa y póngase en un horno no muy caliente de 35 a 45 minutos. Puede también hacerse en moldes chatos o moldes pequeños. El Manual Royal del Panadero y Pastelero, conte¬ niendo muchas otras recetas se enviará por correo gratis a toda persona que nos mande su nombre y dirección. Si la bodega donde Ud. compra no vende la levadura en polvo Royal, escribanos y le diremos dónde puede conseguirla. ROYAL BAKING POWDER CO., New York, U. S. A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="424,2392 2206,2392 2206,2957 424,2957" />
+      <TextEquiv conf="0.9924">
+        <Unicode>Ayude a los niños pobres. Es necesario que en cada municipio de esta isla, se organice la sociedad filantró¬ pica “EL ZAPATO DE LOS NINOS POBRES”. Esta sociedad viene trabajando desde hace ve rios años en San Juan, con tanto éxito que podemos asegurar que todos los niños pobres que asisten a las escuelas van debidamente calzados. No se necesita hacer sacrificios. Aceptamos cualquier donativo per insignificante que sea. Mándelo hoy mismo, si usted desea a Sra. María T. de Suárez, P. O. Box, 1122.—Sr. Emiliano Isales Aduana. Sr Juan Bautista Soto La Torre (Este anuncio lo publica gratis HERALDO DE LA MUJER) Advt</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:Seal;}">
+      <Coords points="1034,3091 1453,3091 1453,3136 1034,3136" />
+    </ImageRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="1706,635 2067,635 2067,1301 1706,1301" />
+    </ImageRegion>
+  </Page>
+</PcGts>

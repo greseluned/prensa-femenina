@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:32</Created>
+    <LastChange>2026-12-23T21:00:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="327,438 369,438 369,481 327,481" />
+      <TextEquiv conf="0.9993">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="987,431 1477,431 1477,481 987,481" />
+      <TextEquiv conf="0.9704">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="278,519 2102,519 2102,624 278,624" />
+      <TextEquiv conf="0.9952">
+        <Unicode>EL EMPRESTITO de la VICTORIA. La Sra. Josefa Aguayo de Ventura.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="278,624 1178,624 1178,2947 278,2947" />
+      <TextEquiv conf="0.9969">
+        <Unicode>El mundo acaba de contemplar la terminación de la guerra, más cruenta, inhumana y costosa de la historia. De sus consecuencias no se ha escapado un solo habitante de la tierra: donde quiera que ha habido un ser humano, no im¬ porta lo lejos que estuviera de la contienda, ha tenido que sentir la contribución forzosa en el mayor costo de vida o en menores comodidades para la misma, q. le impuso el gran conflicto. Epoca de zozobra, de agonizante expectación, ha sido la de todo el mundo ante la presencia del problema planteado en los campos de batalla europeos: ¿Triunfará el despotismo? ¿Se salvará la democracia? Un gran delito estaban cometiendo las naciones neutra¬ les absteniéndose de tomar parte en la contienda. El espí¬ ritu del mal amenazaba triunfar, pero los Estados Unidos recordaron sus tradiciones gloriosas y su posición en el mundo y con un entusiasmo y una determinación no supera¬ dos por la misma santidad de la causa, echaron su espada en el platillo de la balanza y la democracia fué salvada y la tranquilidad restablecida en todos los corazones. ¡Billones de dólares, y lo que es más emocionante, miles de genero¬ sas vidas fué el precio con que esta nación pagó ese sacrifi¬ cio redentor en beneficio de la humanidad! Las naciones latino-americanas deben ser las primeras en reconocer ese sacrificio, desterrando cualquier recelo q. la falta de un reciproco entendimiento haya podido crear en el pasado. No, la nación que derrama sangre de sus hijos y gasta liberalmente sus recursos presentes y futu¬ ros sin ningún egoísta interés, en beneficio únicamente de la paz y democracia del mundo, es una nación en que se debe confiar. El país de cien millones de habitantes, el país más poderoso del mundo que pudiendo ser su conquistador, propone una liga de naciones para evitar guerras y garan¬ tizar la independencia de los demás por pequeños que sean, es país que debe mirarse con respetuosa admiración, con ciega confianza, con cariñosa simpatía. Los latino-americanos debemos reconocer y exteriori¬ zar esos sentimientos que nos llevarán a una mejor inteli¬ gencia y a un mayor acercamiento con este país; que nos facilitará el desarrollo de las grandes riquezas naturales que tenemos; que nos asegurarán nuestra libertad política y económica y la independencia de nuestras repúblicas. En estos momentos se nos presenta la oportunidad de tra¬ tucir esos sentimientos en hechos: El empréstito de la vic¬ oria de la libertad será lanzado dentro de poco. ¡Coloque¬ mos todo el dinero que podamos en bonos de ese empréstito que servirá para pagar los grandes gastos de la guerra y demostremos así que hemos comprendido y apreciado los nobles esfuerzos de este país para asegurar la humanidad una vida mejor, tranquila y libre! Alfredo González. NOTA:—También las mujeres lattno-americanas debe¬ mos ayudar a la gran nación que nos está mostrando el camino de nuestra reivindicación social. Unámonos a ella en espíritu, todas las hijas de la noble América. La Redacción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1202,642 2110,642 2110,1761 1202,1761" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Hoy se honra nuestra Portada, con el retrato de la Sra. Aguayo de Ventura, inspirada composi¬ tora puertorriqueña, y excelente pianista, que nos ha obsequiado con varias preciosas piezas de su repertorio, tituladas: Barcarola, Lenguoje del Rui¬ señor (Reveríe), Por la Paz, Plegaria a la Virgen, (Música Sacra), Himno a mi Patria (Letra y mú¬ sica) Radiosa (Mazurka), Lydía, (Polka). Todas estas bellas composiciones tienen una dulzura y un encanto, que revelan a la primera audición que ha sido el alma elevada de una mu¬ jer, la que les dió forma. Cierto es que la Sra. Aguayo de Ventura pro¬ cede de una familia de artistas, por eso la armo¬ niosa y arrobadora Euterpe inspira sus bellas crea¬ ciones, que tienen la frescura del ambiente perfu¬ mado de esta tierra del sol. Como toda mujer superior, a quien no asustan los avances del progreso, esta émula de Mozart y de Bellini, es una ardiente feminista, porque está convencida de que el concurso de la mujer, es necesario para el progreso de su patria. Congratulamos a la Artísta, que así pone de relieve la Cultura Puertorriqueña, dando un valioso ejemplo a sus conciudadanas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1202,1761 2110,1761 2110,1912 1202,1912" />
+      <TextEquiv conf="0.9985">
+        <Unicode>PENSAMIENTOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1202,1912 2110,1912 2110,2947 1202,2947" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Cuando una reforma política o social ha de llevarse a cabo en el mundo, Dios en sus inexcru¬ tables designios, parece que elige al reformador, y le infunde el valor y energía necesarias yara llevarla adelante venciendo obstáculos a veces insuperables. Los que pretenden llevar a cabo una empresa trascendental, sin tener iluminado el espíritu, ni sentir fuego en el corazón, fracasan: no son los seogidos. Estudiando la Naturaleza se comprende a Dios. Buscando los trazos del humano saber en la literatura de todos los siglos, nos damos cuenta de los progresos del hombre sobre la tierra. ¿Qué porvenir aguarda a nuestra Borínquen? ¿Ser faro de luz que ilumine el paso de dos mares la conjunción de dos civilizaciones? ¿O ser tierra perdida en la obscuridad de su insignificancia? Sus hijos tienen la palabra......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1054,3105 1438,3105 1438,3164 1054,3164" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:20</Created>
+    <LastChange>2026-12-23T20:55:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="293,133 583,133 583,196 293,196" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2095,133 2353,133 2353,196 2095,196" />
+      <TextEquiv conf="0.9952">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="632,217 2043,217 2043,368 632,368" />
+      <TextEquiv conf="0.9904">
+        <Unicode>LA JUVENTUD DE MAXIMO GOMEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:cartoon;}">
+      <Coords points="558,368 2045,368 2045,719 558,719" />
+    </ImageRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,438 2353,438 2353,667 293,667" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Párrafos de la Conferencia oral dictada en Gibara, Cuba, en julio de 1919, por el Doctor Federico Henriquez y Carvajal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="293,789 1314,789 1314,3192 293,3192" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Procedía Máximo Gomez de familia de arraigo en el solar nativo. Había nacido en el pequeño valle, de césped florido, que el Gñera baña y ata¬ laya el Peravia, donde Baní semeja—con sus ca¬ sitas blancas y pulcras—un rebaño de ovejas de vellón de nieve. Su infancia había corrido, for¬ talecciéndose, sobre la esmeralda de menuda grama, en cerros y praderas, y cabe el colmado mantel de hatos y conucos, en un ambiente a la vez patriarcal y pastoril, bajo el ala de la égloga y bajo el ala del idilio. Que así era el florido va¬ lle: una Arcadia feliz dominicana. De la adolescencia a la juventud, primavera de la vida, solía ensanchar sus impresiones y sus conocimientos con sus visitas a la Ciudad Prima¬ da. Catorce leguas dista Baní de ese antiguo centro de cultura. Ya no le bastaba el párroco de la villa—algo más que un cura de aldea—que había mentor y maestro suyo. A los dieciocho años era ya un joven de apues¬ ta figura: erecto, delgado, ágil y elegante. Te¬ nía trigueña la faz, finos los labios, los ojos ne¬ gros, ondulado el cabello. Era ya el galán, mi¬ mado de las damas, que en breve dió la norma en bailes, veladas, paseos, amores y amoríos. Entonces fué, en 1855, cuando en la leva para la tercera campaña contra la invasión haitiana, se enroló con otros infantes en la caballería banile ja. Baní daba siempre el mayor contingente para los escuadrones armados de lanzas i ma chetes de cabo. Con el grado de sargento mar¬ cha al campamento. Como andante caballero de la patria en peligro, entra en la lid, y concurre a la reñidísima batalla de SANTOME, coronada por el triunfo en toda la línea, y obtiene la estre¬ lla de subteniente sobre el campo de batalla. No continúa, sinembargo, en el servicio de las armas. Acaso por la muerte de su padre. No luce en la paz marciales arreos. No figura acti vamente en la política militante. La Arcadia fe liz le retiene en su seno de holgada existencia ur bana y campesina. Permanece en el valle. Vi¬ ve satisfecho en su hogar y en su feudo. Es diestro cazador de palomas, al corzo y al vuelo. Como un pez en el agua—ora en “los tres char¬ cos”, ora en “la piedra del chivo”—se sumerje a diario y nada en ambas boyas del empedraderío. Jinete, en su corcel criollo, era de verlo en “las corridas de sortijas”, o en “las corridas de ma¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1351,789 2380,789 2380,3192 1351,3192" />
+      <TextEquiv conf="0.9939">
+        <Unicode>cutos”, en PAYA o en EL LLANO, señor y due¬ ño del campo de la amena justa, ganar uno y o¬ tro lauro y recibirlos con donaire de vencedor, ya de las blancas manos de una linda llanera, ya de las manos canelas de una gentil payesa. Era un bailador sin émulos. En vals, polka o mazurca era el primero. El dirigía siempre las contradanzas. Presumo que fuese él, i no otro, ga lán banilejo, quien ensayó en Baní los lanceros, baile en boga, llevado al país cuando la inconsul¬ ta reincorporación de la antigua Española a la corona insegura de la dinastía reinante en Espa¬ ña. El iba él, amante de la música y trovador noc¬ turno, alta la noche, en el grupo cantor de sere¬ natas que—a la luz de la luna y a los acordes de tiples o guitarras—solía desgranar, a dúo, can¬ ciones de amor y nostálgicas barcarolas. Algo de Cuba suspiraba en aquel ambiente: entre las canciones favoritas se contaba entonces la dulce y amorosa bayamesa. Puso también su pluma al servicio de las acti¬ vidades de la vida civil en diversas funciones pú¬ blicas locales. El Jefe comunal, el Juez—al¬ calde, el Síndico municipal y el cura de almas va¬ líanse a menudo de su péndola para actas y co¬ rrespondencia. La huella de su pluma podría rastrearse, quizás con éxito, en legajes de la Je¬ fatura, de la Alcaldía, del Ayuntamiento y de la Parroquia. Talvez haya por allí-si el doble incen¬ dio de la villa no las trocó en cenizas i humo-algu¬ nas hojas dispersas, de su juvenil epistolario e¬ rótico, arrancadas a la rosa de su fantasía, cuan¬ do nó a su úbicuo corazón amartelado...... Tal la juventud del simpático banilejo. Al final de ese período de su existencia—-cuan¬ do aún no había salido yo de la adolescencia y hallábame en vacaciones escolares—fué mi cono¬ cimiento personal de MAXIMO GOMEZ. El era¬ amigo de mis hermanos. Con el mayor asistía yo a la última gran fiesta tradicional del valle y de la villa: de aquel apacible y risueño Baní, de vida patriarcal i eglógica, tal como perdura en u¬ na novela de la época. Conservo bastante vivas las impresiones de ese fin de año, 1862, en el cual se prolongó la rumbosa fiesta, urbana y campestre, social y religiosa, la octava de la Virgen de Re¬ gla hasta Pascuas y Reyes......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

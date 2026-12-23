@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:12</Created>
+    <LastChange>2026-12-23T20:46:12</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,165 473,165 473,242 154,242" />
+      <TextEquiv conf="0.9876">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1976,165 2291,165 2291,242 1976,242" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Página 12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="977,547 1973,547 1973,730 977,730" />
+      <TextEquiv conf="0.9673">
+        <Unicode>Llanto de Abril. FUE-CASI UN SUEÑO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="414,772 1019,772 1019,1670 414,1670" />
+      <TextEquiv conf="0.9890">
+        <Unicode>No sé por qué mi destimo te vió en el largo camino que atravesaba mi fé! Llevabas sobre la frente como un tatuaje doliente; un dejo de no sé qué.. �:. Derramé, al verte aturdida todo el dolor de mi vida a tu oido blanco y me amaste quizás por esa vieja y sonora tristeza que a tu oído derramé! Me hace falta tu palabra compasiva, en la macabra agonía de mi fé, y cuando evoco tu nombre lloro a pesar de ser hombre iyo mismo no se por qué...!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1071,800 1988,800 1988,1565 1071,1565" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Estrella temblorosa que vacilas sobre el abrojo cruel de mi agomía, yo soñé anoche que eran tus pupilas ay! las pupilas de la muerta mía! Bien pueden ser los ojos de mi muerta, porque en la sombra de mis sueños vagos, vibra el ropaje de tu luz inciertu como en la noche de los Reyes Magos! Estrellita lejana que columbras la perpetua acritud de mi amargura, ya comprendes por qué cuando me alumbras hallo esta vida amarga menos dura....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="555,1779 1839,1779 1839,2603 555,2603" />
+      <TextEquiv conf="0.9861">
+        <Unicode>Hermano Amado Nervo: hoy se cumplen dos años en que la muerte impávida, con su guadaña gris grabó en mi alma el más grande iay! de los desengaños, y aím de aquella herida llevo la cicatriz...... Hermano Amado Nervo: yo no encuentro una puerta que gire bajo el grito de mi roto ideal y soy un errabundo desde que la ví muerta iI dejo tras mis pasos como un rastro fatal......! No encuentro quien me quiera, no encuentro quien se apiade de la herida proterva de mi vieja saudade por donde vá goteando la sangre de mi fé; y en el mar de tinieblas en qñe ha dos años bogo, con los ojos del alma al Arcano interrogo como si blasfemara: “Por qué, Señor, por qué.....?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="1547,2638 1802,2638 1802,2701 1547,2701" />
+      <TextEquiv conf="0.9858">
+        <Unicode>Abril 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="654,2736 1056,2736 1056,2806 654,2806" />
+      <TextEquiv conf="0.9856">
+        <Unicode>M. A. Peguero hijo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

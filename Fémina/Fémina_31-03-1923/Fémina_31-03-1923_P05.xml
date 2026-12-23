@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:20</Created>
+    <LastChange>2026-12-23T20:49:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+        <RegionRefIndexed index="21" regionRef="r21" />
+        <RegionRefIndexed index="22" regionRef="r22" />
+        <RegionRefIndexed index="23" regionRef="r23" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="243,217 1438,217 1438,288 243,288" />
+      <TextEquiv conf="0.9819">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1438,217 2268,217 2268,288 1438,288" />
+      <TextEquiv conf="0.9885">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="243,288 1438,288 1438,414 243,414" />
+      <TextEquiv conf="0.7310">
+        <Unicode>P</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="243,414 1438,414 1438,519 243,519" />
+      <TextEquiv conf="0.4986">
+        <Unicode>ENTRE LA CANTIDAD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="243,519 1438,519 1438,624 243,624" />
+      <TextEquiv conf="0.5601">
+        <Unicode>Filipinos a la continuacion</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="243,624 1438,624 1438,1922 243,1922" />
+      <TextEquiv conf="0.9753">
+        <Unicode>SRA. CONSUELO M. DE FRIAS Culta y atildada Redactora de FEMINA. La idoneidad y entusiasmo de esta comuniera es valiosa contribución</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="243,1922 1438,1922 1438,2028 243,2028" />
+      <TextEquiv conf="0.9573">
+        <Unicode>La idoneidad y entusiasmo de esta computera es vanosa continuacion a los éxitos de nuestra revista.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1438,288 2268,288 2268,414 1438,414" />
+      <TextEquiv conf="0.9951">
+        <Unicode>A UNA ESTRELLA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1438,414 2268,414 2268,519 1438,519" />
+      <TextEquiv conf="0.9787">
+        <Unicode>Imitación a la memoria del malogrado Bardo Para FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1438,519 2268,519 2268,1922 1438,1922" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Como un albo nenúfar del lago, límpia luces tu casta silueta, y en tu pálida faz hay un vago indeciso matíz de violeta. Tu pupila ilumina al poeta y tus rayos le brindan halago, y si fúlgida oscilas coqueta, él te ofrece cantares en pago. Blanca estrella que cruzas el cielo como nívea paloma que el vuelo lanza en pos de su fiel compañero. Luce al bardo en su aliento postrero y el calor de tu rayo primero le de aliento vital y consuelo. A LA MEMORIA DE RUBEN DARIO. Para FEMINA Tejen las musas inmortal diadema para tu frente gélida y marchita, donde entre myrtos y laurel, dormita de tu laud el misterioso emblema. Junto al pálido cirio que se quema, tu helado cuerpo, a meditar invita y tu grandioso espíritu, se ajita lanzando a la traidora un anatema. Que al soplo de la Parca circuido de grandeza y loor yace dormido para siempre en el seno de la gloria El cantor predilecto cuya historia es un poema divinal sentido en esta triste vida transitoria</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="credit" custom="readingOrder {index:10;} structure {type:credit;}">
+      <Coords points="1438,1922 2268,1922 2268,2028 1438,2028" />
+      <TextEquiv conf="0.9732">
+        <Unicode>Consuelo Montalvo de Frías. (Magmolia)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="243,2028 1438,2028 1438,2378 243,2378" />
+      <TextEquiv conf="0.9660">
+        <Unicode>DE RUBEN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="243,2378 1438,2378 1438,2498 243,2498" />
+      <TextEquiv conf="0.9828">
+        <Unicode>Para una cubana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="243,2498 1438,2498 1438,2603 243,2603" />
+      <TextEquiv conf="0.9472">
+        <Unicode>Poesía dulce y mística. Mi</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="243,2603 1438,2603 1438,2708 243,2708" />
+      <TextEquiv conf="0.9343">
+        <Unicode>buísca a la blanca cubana el ret que se asomó a la ventana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="heading" custom="readingOrder {index:15;} structure {type:heading;}">
+      <Coords points="243,2708 1438,2708 1438,2820 243,2820" />
+      <TextEquiv conf="0.9443">
+        <Unicode>como una visión artística. Misterio:a y cabalística, El</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="heading" custom="readingOrder {index:16;} structure {type:heading;}">
+      <Coords points="243,2820 1438,2820 1438,2947 243,2947" />
+      <TextEquiv conf="0.9651">
+        <Unicode>pueda dar celos a Diana, como con su faz de porcelana de una blancura eucarística. la ore</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="heading" custom="readingOrder {index:17;} structure {type:heading;}">
+      <Coords points="243,2947 1438,2947 1438,3122 243,3122" />
+      <TextEquiv conf="0.9666">
+        <Unicode>Llena de un prestigio asiático, Du roja, en el rostro enigmático, por s su boca púrpura finge, por p</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="heading" custom="readingOrder {index:18;} structure {type:heading;}">
+      <Coords points="243,3122 1438,3122 1438,3291 243,3291" />
+      <TextEquiv conf="0.9610">
+        <Unicode>I Y al sonreirse ví en ella Du el resplandor de una estrella la pir que fuese alma de una esfinge. en un</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="heading" custom="readingOrder {index:19;} structure {type:heading;}">
+      <Coords points="1438,2498 2268,2498 2268,2603 1438,2603" />
+      <TextEquiv conf="0.8172">
+        <Unicode>Por el sentarme a la mesa.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="heading" custom="readingOrder {index:20;} structure {type:heading;}">
+      <Coords points="1438,2603 2268,2603 2268,2708 1438,2708" />
+      <TextEquiv conf="0.8864">
+        <Unicode>(Continúa en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r21" type="heading" custom="readingOrder {index:21;} structure {type:heading;}">
+      <Coords points="1438,2708 2268,2708 2268,2947 1438,2947" />
+      <TextEquiv conf="0.9889">
+        <Unicode>bana-japonesa. aire acaricia y besa un amante lo haría, gullosa bizarría cabellera espesa.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r22" type="heading" custom="readingOrder {index:22;} structure {type:heading;}">
+      <Coords points="1438,2947 2268,2947 2268,3122 1438,3122" />
+      <TextEquiv conf="0.9611">
+        <Unicode>era un tesoro el Mikado sentirse acariciado orincesa tan gentil,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r23" type="heading" custom="readingOrder {index:23;} structure {type:heading;}">
+      <Coords points="1438,3122 2268,3122 2268,3291 1438,3291" />
+      <TextEquiv conf="0.8859">
+        <Unicode>(Continúa en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

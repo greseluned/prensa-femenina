@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:50</Created>
+    <LastChange>2026-12-23T21:16:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="302,438 419,438 419,523 302,523" />
+      <TextEquiv conf="0.9984">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="419,438 2105,438 2105,523 419,523" />
+      <TextEquiv conf="0.9933">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="915,547 1468,547 1468,698 915,698" />
+      <TextEquiv conf="0.9857">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="story" custom="readingOrder {index:3;} structure {type:story;}">
+      <Coords points="302,740 1202,740 1202,2456 302,2456" />
+      <TextEquiv conf="0.9977">
+        <Unicode>A—teneo Puertorriqueño. Nuestro primer centro cultural ha tenido dos fiestas magníficas. El Certámen de Poesías en celebración del 44 ani¬ versario de su fundación, y el Certámen de Música. En el primero, se premiaron varios Sonetos y Ma¬ drigales, entre los que sobresalió el del Sr. José Muñoz Rivera por su inspiración y delicadeza exquisita. HERALDO DE LA MUJER se complace en feli¬ citar a todos los poetas laureados. Por el gran número de composiciónes presentadas, se ve que Puerto Rico está en pleno florecimiento poéti¬ co; bueno es, pues la Poesía desgrana sus bellezas en esta tierra en flor, y todo invita aquí al canto y al ensueño. Pero no deben olvidar nuestros intelectuales lo que ha dicho con mucho acierto el gran escritor Armando Palacio Valdés: “Los pueblos niños hablan en verso, y los pueblos adultos estudian la Naturaleza y cultivan las Ciencias.” A una y otra cosa se presta nuestra bella y esplén¬ dida tierra tan llena de hermosura como de riquezas na¬ turales que explotadas por medio de la ciencia, serían muy provechosas para su progreso y cultura general. ¿Por qué se cultivará tanto en los países latinos la poesía erótica? Es a nuestro entender esa poesía pro¬ pia de los tiempos medioevales. La poesía científica, la poesía épica, que pinta la Naturaleza con toda su grandiosidad, es más edecuada al estado actual de cultura de los pueblos. Aquí y en España, hemos tenido algunos cultivado¬ res de la poesía científica, Quintana y Rafael del Valle, entre ellos, y sus poesías son inmortales, pues hablan al corazón y a la cabeza, por eso nos entusiasman y delei¬ tan. En el Certamen de Música, fueron premiadas tres de nuestras virtuosas en el piano: las Srtas. Riancho, Arteaga y Campoamor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="story" custom="readingOrder {index:4;} structure {type:story;}">
+      <Coords points="302,2456 1202,2456 1202,3070 302,3070" />
+      <TextEquiv conf="0.9968">
+        <Unicode>admirables actividades, y mujeres con capacidad mayor para gobernar su hacienda que muchos propietarios. “Tenemos mujeres letradas; pero aún no se les per¬ mite postular en las cortes, porque la mayor parte de las mujeres de las clases altas van cubiertas o están in Pur¬ dah (bajo el velo). Una mujer india fué la profesora de Sanscrito en la Universidad de Oxford. Otra daba mítines en el Africa del Sur para ayudar a sus compañeras a adquirir más libertades; y con su ayu¬ da, consiguió libertar 50,000 mujeres indias que estaban</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="story" custom="readingOrder {index:5;} structure {type:story;}">
+      <Coords points="1222,740 2117,740 2117,2456 1222,2456" />
+      <TextEquiv conf="0.9978">
+        <Unicode>A ese triunvirato de artistas, nuestra efusiva felici¬ tación. En el de Pintura, se concedieron algunos premios. Reciban los agraciados nuestra voz de aliento. B—oda en Naguabo. Espléndida resultó la de la Srta. Camelia Fuertes y el Sr. Gallardo. Ella, estaba bellísima con su traje de silver brocado, ornado de encajes de seda y flores de azahar. Que el Hada de la Felicidad les sonría siem¬ pre en el camino de la vida. D—os fechas luctuosas Muñoz Rivera se marchó a la vida del espíritu el 17 de julio, y José de Diego el 16. Fueron ellos los hom¬ bres de más talento y más patriotas de Puerto Rico. Nuestro pueblo no los olvidará jamás. D—on Manolo Negrón Collazo Se nos ha dicho que ha sido nombrado inspector de San Juan, este excelente profesor que tanto ama su pro¬ fesión. También ha sido nombrada Profesora de Castellano de la Alta Escuela de San Juan nuestra colaboradora, la espiritual Concha Meléndez. A ambos nuestra cordial enhorabuena. G—raduación Alicia Noya Duprey, nieta de nuestra Directora, ha sido graduada de Comercio, con brillantes notas, en Bay Ridge, Brooklyn, N. Y. También su hermana Haydée ha aprobado sus estudios de High School con magníficas notas. Adelante, que el porvenir es de los que estudian. En el Asilo de Niñas de Santurce han tenido lugar los ejercicios de graduación con notable éxito. A la Srta. Santaella, su directora, nuestro parabién. Por lo general, en toda la isla han venido dando las mujeres las notas más altas en el saber. En Ponce obtuvo el Valedictory, la ya notable escri¬ tora y pensadora Srta. Carlota Méndez. El Salutatory, Srta. Isabel Chardón, y Essay, Car¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="story" custom="readingOrder {index:6;} structure {type:story;}">
+      <Coords points="1222,2456 2117,2456 2117,3070 1222,3070" />
+      <TextEquiv conf="0.9959">
+        <Unicode>esclavizadas bajo las más inauditas condiciones, en las islas Fiji. Mrs. Annie Besant está ansiosa dq ene se les conce¬ da la franquicia del voto a las mujeres indias; pero com¬ prende que debe educárseles más, para que puedan hacer buen uso del poder que se pondría en sus manos. Los prejuicios de clases y castas son obstáculos que retarda¬ rán todavía los progresos de la mujer en el lejano Orien¬ te, donde el Gobierno Británico hace lo posible por des¬ pertar aquellos pueblos dormidos, y traerlos a la vida civilizada de nuestros días. LA REDACCION.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1039,3164 1463,3164 1463,3224 1039,3224" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:15</Created>
+    <LastChange>2026-12-23T20:37:15</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1463,0 2221,0 2221,137 1463,137" />
+      <TextEquiv conf="0.9788">
+        <Unicode>Archivo General de la Nación MEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="178,200 2239,200 2239,438 178,438" />
+      <TextEquiv conf="0.9908">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="521,488 1909,488 1909,589 521,589" />
+      <TextEquiv conf="0.9919">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="756,695 1691,695 1691,852 756,852" />
+      <TextEquiv conf="0.9887">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="325,961 2117,961 2117,1130 325,1130" />
+      <TextEquiv conf="0.9950">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="231,1203 419,1203 419,1263 231,1263" />
+      <TextEquiv conf="0.8090">
+        <Unicode>Año 1</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="783,1203 1661,1203 1661,1256 783,1256" />
+      <TextEquiv conf="0.9443">
+        <Unicode>San Tedero de Macorís, Noviembre 15 de 1922</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2013,1200 2209,1200 2209,1249 2013,1249" />
+      <TextEquiv conf="0.7131">
+        <Unicode>4 00. 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="578,1361 1867,1361 1867,1480 578,1480" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Pensando en mis Muertos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="196,1691 1222,1691 1222,3175 196,3175" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Y A comienzan a aparecer en el cie¬ lo de la tarde pequeñas nubes grises; ya se siente de vez en cuando el ruido que producen las hojas secas al ser barridas por el viento; ya estamos en Noviembre. El tañido lúgubre de las campanas de la Iglesia nos recuerda que hoy es el dia señalado por los vivos para recordar a los muertos. Y en cumplimiento de un deber sagrado la muchedumbre se dirige en pequeños grupos al Cementerio a poner en práctica la Santa religión de los recuerdos, rodean¬ do los lechos de los que están solos de flo¬ res y de luces. Pensando en los muertos, en nuestros muertos, en los seres queridos que el amor nos hacía creer imperecederos. Yo pienso en mis muertos, en mi padre, uno de los seres que mas he amado, el que me dió el ser y embelleció los dulces años de mi in¬ fancia. Sus restos descansan en el propio terruño de su nacimiento. No puedo visi¬ tar su tumba para llevar a ella flores, des¬ pués de todo testimonio mundano de valor</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1252,1659 2268,1659 2268,2964 1252,2964" />
+      <TextEquiv conf="0.9967">
+        <Unicode>relativo. Pero mi pensamiento salvando la distancia puede visitarle y le visita, pa¬ ra llevarle la ofrenda de una oración y de una lágrima. Y lo mismo que el pensamiento cruza hoy en un instante la distancia, asi se complace tambien hoy en retroceder en la extensión del tiempo para reprosentarme al hombre que me dió el ser y que me formó a hechu¬ ra y semejanza del, como le conocí en aque¬ llos tiempos mejores para mi, que pagaba con creces mi cariño, y le veo sonriente, a¬ fable y condescendiente con mis debilidades y flaquezas, pronto a mirar con el cristal de aumente de su desinteresado amor mis me¬ nores méritos, rodeándome, en fin, de esa atmósfera de afecto, sin la cual la vida re¬ sulta erial desapacible e ingrato, campo sin flores, desierto insoportable. “Somos polvo y en polvo hemos de con¬ vertirnos” repite el Sacerdote, triste verdad que hoy acude a la mente de los que algo mediten en este día.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="1252,2964 2268,2964 2268,3157 1252,3157" />
+      <TextEquiv conf="0.9744">
+        <Unicode>MARIA L. DE CANINO. Má corís 1 de Noviembre de 1922, "Villa Sol"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:image;}">
+      <Coords points="211,1680 412,1680 412,1996 211,1996" />
+    </ImageRegion>
+  </Page>
+</PcGts>

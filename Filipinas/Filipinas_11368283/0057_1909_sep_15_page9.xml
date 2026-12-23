@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:08</Created>
+    <LastChange>2026-12-23T20:20:08</LastChange>
+  </Metadata>
+  <Page imageFilename="0057_1909_sep_15_page9.jpg" imageWidth="3819" imageHeight="6132">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1623,374 2120,374 2120,454 1623,454" />
+      <TextEquiv conf="0.9558">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3277,392 3403,392 3403,466 3277,466" />
+      <TextEquiv conf="0.8827">
+        <Unicode>178</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="378,595 1058,595 1058,1024 378,1024" />
+      <TextEquiv conf="0.9730">
+        <Unicode>ABANICOS Portabanicos Sombreros Costureros HilosyAlgodone</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1363,613 2467,613 2467,1036 1363,1036" />
+      <TextEquiv conf="0.9579">
+        <Unicode>BAZAR... LA PUERTA DEL SOL 49 Escolta 49</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2746,625 3433,625 3433,1042 2746,1042" />
+      <TextEquiv conf="0.9582">
+        <Unicode>GRAN SURTIDO EN Peinetas con y sin piedras Crepes-Postizos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="199,1147 1860,1147 1860,5451 199,5451" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Una Ciudad de Suenos Continuación de la página 172 bía tenido. En una de las aberturas del balcón se escuchaba el continuo taquetaque de una má¬ quina de escribir, y, en otra un fonógrafo llenaba el aire con sus odiosos ruidos. Más allá, en la esquina de un parquecillo, encontré un remollino de voces americanas en actividad y aun atmósfera llena de animación lo invadía todo. Aun los pordioceros ciegos caminaban más á prisa, y de un modo más insistente, y en forma más mercantil ejercían su profesión. Del otro lado de la calle en los escalones del teatro Juárez, se hallaba un grupo de nativos— parecien los mismos que se sentaban allí hacía tres años—con sus ponchos cuyo color semeja un arco iris, rebosos azules y enormes sombreros, formando una pintura alegre, que mezclaba una pincelada del viejo mundo, con la novedad de esta espléndida creación moderna. Este teatro es uno de los más hermosos del mundo—hay quienes dicen ser el más hermoso. Aunque el terreno es tan precioso allí, se alza en un lote aislado, por símismo, haciendo frente á la plaza, y su bella entrada es el primer objeto que atrae la mirada del extranjero. Después que terminó la instrucción del edificio, permaneció sin ser usado por espacio de cinco años, esperando á que el Presidente Diaz lo inaugurara. Esto sucedió hace pocos años, y el Presidente con este motivo se ató con un lazo más al pueblo de esta vieja población. Las calles anteriormente alumbradas con lin¬ ternas de aceite, como deberían estarlo; pero ahora la luz eléctrica brilla en todas partes y ha acabado con la mitad de los encantos y som¬ bríos misterios de las antiguas cavernosas calle¬ juelas. En las noches que se alumbraban con estas linternas, había gran facinación en escu¬ rrirse por esos culebr ados pasillos en compañía de un gendarme, ó protejidos por un amigo que llevará en el bolsillo una pistola. Las viejas lin¬ ternas todavía cuelgan en las calles, con aspecto un tanto apesadumbrado, dando testimonio de los oportunos servicios que prestaron y desafiando á la municipalidad para que renuncie totalmente á ellas: su fidelidad compensa en parte la falta de brillo. (Se continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1910,1147 3533,1147 3533,3857 1910,3857" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Seccion Literaria Continuación de la página 172 Sé que tu amor no es una pasion vulgar creada por los caprichos del tiempo que varía según el calor ó la frialdid de los aconteci¬ mientos; no es un sentimiento efimero que tan pronto desaparece como desparecen las bur¬ bujas del agua al menor soplo del viento. No! Tu amor, es algo más que eso: es un afecto sublime, puro y noble que por su demasiada sublimidad se confunde con la adoración para formar con ella el amor sincero propia y ex¬ clusiva inspiración del alma. Que por qué sufres! Ah! Cuánto más inten¬ sos son tus sufrimientos tanto más se purifica esa pasion, ese amor, ardiente y sincera causa de tus penas Tu amor envuelto en las som¬ bras del misterio, guardado en el arca invio¬ lable del silencio es sin duda alguna la ins¬ piración de un sentimiento sublime creado solo para las que saben amar como los angeles del cielo..... En mis noches de insomnio, en mis horas de amarga soledad cuando todos se hallan me¬ ciéndose en los brazos de un dulce sueño, abro mi pecho para recoger tus quejidos, vuela mi alma pura consolarte en tus tristezas y pregunto á la noche, pregunto á la claridad de la luna y al murmullo suave de la brisa los miste¬ riosos secretos que en ellos confiára tu corazón..... ¡Qué tristes lágrimas; oh dios Amor arrancas del pecho de las almas más inocentes! Si pudiese odiarte, si pudiese aniquilarte..... existiría la felicidad en el mundo......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1910,3857 3533,3857 3533,4029 1910,4029" />
+      <TextEquiv conf="0.9660">
+        <Unicode>Agosto 30, 1909. MIMOSA PÓDICA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1910,4029 3533,4029 3533,4722 1910,4722" />
+      <TextEquiv conf="0.9591">
+        <Unicode>"LA PEREA" FABRICA DE BIZCOCHOS Y DULCES Plaza de Santa Cruz, Núma., 96 y 98.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1910,4722 3533,4722 3533,5451 1910,5451" />
+      <TextEquiv conf="0.9836">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y robustos para que en el dís de mañana sean dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de LA FOTUNA. Gastronomos, quereís comer cosas riquísi¬ mas? Probad los renombrados bizcochos de LA FOR TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

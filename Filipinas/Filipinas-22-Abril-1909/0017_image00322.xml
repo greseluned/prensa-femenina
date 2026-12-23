@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:13:34</Created>
+    <LastChange>2026-12-23T20:13:34</LastChange>
+  </Metadata>
+  <Page imageFilename="0017_image00322.jpg" imageWidth="1802" imageHeight="2741">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="344,200 420,200 420,247 344,247" />
+      <TextEquiv conf="0.9991">
+        <Unicode>14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="742,241 1265,241 1265,299 742,299" />
+      <TextEquiv conf="0.9844">
+        <Unicode>LA REINA DE ESPAÑA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="232,299 1656,299 1656,2165 232,2165" />
+      <TextEquiv conf="0.9929">
+        <Unicode>VICTORIA EUGE. NIA EVA DE BAT. TENBERG, esposa de Alfonso XIII, rey de España, hija del prin¬ cipe Enrique Batten¬ berg y de la Princesa Beatriz, hija menor de la reina Victoria I de Iuglaterra y del Principe Alberto de Sajonia - Coburgo. Go¬ tha y por tanto her¬ mana de Eduardo VII, nació en el cis¬ tillo de Balmoral el 24 de Octubre de 1887 y fué una de sus madrinas la empera. triz Eugenia, viuda de Napoleón III, em perador de los fran ceses. Por su matrimo¬ nio con Alfonso XIII la reina Vicioria pierde sus derechos— bien remotos por cierto—¡ la sucesión al Trono de la Gra¬ Bretaña. El Act of Settlement de 1.700, porvirtuddel cual ciñe la corona de aquel pais la actual casa reinante de Inglater¬ ra, dispone expresa¬ mente que cualquier miembro de esta que se una en matrimo¬ uio á una persona que profese la religión Ca¬ tólica Apostólica Ro¬ mana cesará por com¬ pleto, desde ese acto, en el disfrute de todos sus derechos á la sucesión al cetro Británico. Esta es la única prohibición que en sentido religioso determina aquella disposición que permite en cambio las alianzas matrimo¬ niales de indivíduos de la familia real inglesa con principes ó princesas que profesan el rito griego, y hasta con judios, musulmanes, budhistas y mormones. Pero aunque la reina actual de España haya perdido sus derechos de sucesión á la corona in¬ glesa, conserva todo su rango de princesa de la Gran Bretaña, y además, se le asigna. por un real decreto del monarca español, una dotación anual de 450.000 pesetas (P170,000 próximamente) mientras subsista su matrimonio con Alfonso XIII, y si sobrevive á éste, percibirá del presupuesto general del Estado la asignación anual de -P.250.000 pesetas. La reina de España es la única soberana de los autiguos y modernos tiempos que se llame Eva; nombre que al nacer se le dió juntamente con el de Eugenia, del que deriva la abreviación. Enaa con que generalmente es conocida en su pais.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="586,323 1643,323 1643,1815 586,1815" />
+    </ImageRegion>
+  </Page>
+</PcGts>

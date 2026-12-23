@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="481,516 2010,516 2010,856 481,856" />
+      <TextEquiv conf="0.9943">
+        <Unicode>HERALDO DE LA MUJER REVISTA MENSUAL DEFENSORA DE LOS DERECHOS DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="364,965 2117,965 2117,1221 364,1221" />
+      <TextEquiv conf="0.9867">
+        <Unicode>LEMA:—Las Autocracias y Democracias—a medias—están condenadas a desaparecer, barridas por el humano progreso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="table" custom="readingOrder {index:2;} structure {type:table;}">
+      <Coords points="364,1221 2117,1221 2117,1501 364,1501" />
+      <TextEquiv conf="0.9977">
+        <Unicode>SUSCRIPCION Un trimestre (pago adelantado)......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="364,1501 2117,1501 2117,1596 364,1596" />
+      <TextEquiv conf="0.9822">
+        <Unicode>AÑO II. SAN JUAN, P. R., SEPTIEMBRE DE 1919. NÚM. 24</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="364,1596 2117,1596 2117,1701 364,1701" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Entered as second class matter June 13, 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="488,1712 1988,1712 1988,1807 488,1807" />
+      <TextEquiv conf="0.9938">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="488,1807 1988,1807 1988,2701 488,2701" />
+      <TextEquiv conf="0.9975">
+        <Unicode>A SERAÿ ENO SERAÿ Ana Roqué de Duprey CAMPAÑA ANTITUBERCULOSA......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="992,3070 1487,3070 1487,3140 992,3140" />
+      <TextEquiv conf="0.9851">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="992,2789 1487,2789 1487,2894 992,2894" />
+    </ImageRegion>
+  </Page>
+</PcGts>

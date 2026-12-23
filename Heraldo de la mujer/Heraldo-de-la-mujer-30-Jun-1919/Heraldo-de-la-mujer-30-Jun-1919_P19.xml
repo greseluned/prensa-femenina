@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:06:49</Created>
+    <LastChange>2026-12-23T21:06:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="350,488 855,488 855,547 350,547" />
+      <TextEquiv conf="0.9837">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1909,467 1981,467 1981,533 1909,533" />
+      <TextEquiv conf="0.9985">
+        <Unicode>19</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="669,572 1639,572 1639,652 669,652" />
+      <TextEquiv conf="0.9853">
+        <Unicode>MUJERES DE LAS TRES AMERICAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="359,663 1187,663 1187,2487 359,2487" />
+      <TextEquiv conf="0.9984">
+        <Unicode>El Consejo Consultivo de la Alianza Femenina Latino-Americana, será presidido por Mrs. Car¬ rie Chapman Catt—presidenta de la Alianza In¬ ternacional de Mujeres Americanas, y de Mrs. Frank J. Shuler, secretaria de la misma. Ambas son muy conocidas por sus trabajos prominentes en favor del derecho de la mujer. Cuyos retratos publicaremos en el próximo nú¬ mero. —Con el objeto de auxiliar a la mujer en la Conferencia Científica Pan-Americana, las mu¬ jeres de Uruguay bajo la Jefatura de la Dra. Paulina Luisi de Montevideo, han organizado un Comité local para trabajar con el Interna¬ cional. Este está compuesto de 21 representan¬ tes de las tres Américas. La última edición de Acción Femenina, órgano oficial del Consejo Na¬ cional de Mujeres de Uruguay, está dedicado a los trabajos del Comité Pan-Americano. —La Dra. Alice Hamilton de Chicago ha sido nombrada profesora auxiliar de higiene indus¬ trial en la Harvard Medical School. La Sra. Hamilton es una notable bacterologista. —Es interesante saber que la República de Cuba, fué la primera, entre los países latino americanos en establecer una escuela de nurses, la cual fué anexada a la de medicina. Fué fundada en 1909, y su primera presdienta honoraria fué la Sra. América Arias de Gómez, esposa del primer presidente de la República. —Ha sido Argentina el sólo país americano, en el cual el gobierno ha conferido oficialmente, la Administración de Caridad a las mujeres. La Sra. Julia Lanter de Renshaw, que recientemen¬ te organizó el Partido Feminista en Buenos Ai¬ res, insiste en que bajo la constitución del país las mujeres poseen los mismos derechos que el hombre. —La Sra. Carmen Torres de Piñillos, una</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1185,660 2010,660 2010,2221 1185,2221" />
+      <TextEquiv conf="0.9970">
+        <Unicode>prominente dama del Perú, miembro de la Jun¬ ta auxiliar femenina de la Unión Pan-America¬ na, expone su creencia de que la psicología de un pueblo en orden a su apreciación en las apa¬ rentes contradicciones que existen entre sus idea les y aspiraciones, en el proceso de su desenvol¬ vimiento, es de capital importancia en la orga¬ nización del trabajo cívico de la mujer. Es esto un factor importante en la organiza¬ zación de la Alianza Latino Americana; pues las mujeres de los países latinos aspiran al su¬ fragio universal y en esto hay una aparente contradición. Pues las latino-americanas temen la crítica del círculo que las rodea, más que ninguna otra, y esto da lugar a una deprimente atmósfera de oposición que podría ser poderosa si no se la contrarrestase. Todavía no ha repercutido mucho este con¬ tagio en la mujer del Perú, respecto a su de¬ senvolvimiento intelectual. La Sra. Lastenia Larriva de Llona, de “La Mujer Peruana”, y las Srtas. Dora Mayer y Miguelina Acosta, directoras de “La Crítica” de Lima, son dignísimas representantes de la intelectualidad peruana. —Han aceptado la representación, como miembros de la Alianza Femenina Latino-Ame¬ ricana, en Puerto Rico, además de las indicadas en nuestro número anterior, la Sra. Mercedes G. de Hernández Usera de Guayama; Srta. Am¬ paro Fernández de San Juan y Sra. Mercedes Laborde de Torres de Juana Díaz. En Santo Domingo las Srtas. de Hostos. La Redacción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1185,2221 2010,2221 2010,2263 1185,2263" />
+      <TextEquiv conf="0.8900">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1210,2298 2010,2298 2010,2456 1210,2456" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Envíe un cheque por 75 centavos, y se le re¬ mitirá durante tres meses esta publicación. Escriba hoy a la administradora. Río Piedras.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="392,2533 1195,2533 1195,2912 392,2912" />
+      <TextEquiv conf="0.9927">
+        <Unicode>pesar también la sal, el café y las conciencias. Tiene Jammes tres novelas deliciosas en un tomo: Clara de Ellébense, Almaida de Etremont, y Manzana de Anís. Tres tipos distintos de mujeres: “la cavilosa e imaginativa, la apasionada y la tímida e ino¬ cente”.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1217,2512 2018,2512 2018,2891 1217,2891" />
+      <TextEquiv conf="0.9862">
+        <Unicode>De las primeras se ha dicho: “Es una mujer de ensueño, más que eriatura viviente, es una pintura al pastel.””“Nada falta ni sobra; es una obra perfecta”. Almaida y Manzana de Anís son muchachas encantadoras, que sonríen, con sonrisa de dolor. La historia de las tres muchachas commueve y deleita.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:Seal;}">
+      <Coords points="1026,3115 1463,3115 1463,3178 1026,3178" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:37</Created>
+    <LastChange>2026-12-23T20:52:37</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-05-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,133 409,133 409,189 149,189" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2020,112 2231,112 2231,172 2020,172" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="565,239 1815,239 1815,358 565,358" />
+      <TextEquiv conf="0.9825">
+        <Unicode>TRISTEZAS INTIMAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="243,470 2147,470 2147,1754 243,1754" />
+      <TextEquiv conf="0.9937">
+        <Unicode>LAS rosas del jardín de mi alma están marchitas!..... Pobrecitas! Se mustian de dolor!.... Ya no esparcen como enantes sus perfumes, están sus broches sin color y replegados como las menudas hojas de la tierna sensitiva, que al más mímimo contacto tímidamente se contraen.... En las frescas mañanitas de la dulce alborada de mi vida, mi sentimiento —solícito jardinero—las cuidaba con amor, y las rosas abrían sus corolas y esparcían sus fragancias en el albo recinto de mi alma. Siempre estaba alegre el jardinero cuidando sus rosales; cantando desper¬ taba en las mañanas, y se dormía cantando. Mas un día.... por defender de mano aleve que intentaba destruirla, la flor que en mas estima, del jardín tenía, el pobre jardinero quedó herido y está enfermo, casi muerto en el mas apartado rinconcito del jardín. Por eso, ya no cuida sus rosales, ya no canta, ya no ríe..... y..... tal vez se morirá!..... Y las flores, pobrecitas! ya no esparcen sus fragancias y sus tímidas coro¬ las, replegadas, para siempre quedarán!..... Ah! Las heridas del alma no se curan nunca!..... Y si se curan, dejan una huella tan profunda!.....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1408,1761 2092,1761 2092,1821 1408,1821" />
+      <TextEquiv conf="0.9579">
+        <Unicode>NATALIA ANGÚLICA GARCÍA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="930,2112 1463,2112 1463,2196 930,2196" />
+      <TextEquiv conf="0.9291">
+        <Unicode>Carta Lítica.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="875,2203 1728,2203 1728,2259 875,2259" />
+      <TextEquiv conf="0.9384">
+        <Unicode>A fa carta de Luisa Ozema de Menríquez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="poem" custom="readingOrder {index:7;} structure {type:poem;}">
+      <Coords points="667,2277 1715,2277 1715,3157 667,3157" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Oh Luisa Ozema: reposada, noble, melancólica y suave.... te adivino! Debes tener los labios bondadosos y la frente de linos. Y has de saber rezar... No es cierto, amiga? Las madres que han sufrido siempre rezan. ¡Siento instintivamente que rodea una aureola invisible tu cabeza! A través de las tierras y los mares vino tu carta de dulzura llena. Beso las manos que cordial me tiendes.... ¡Dios bendiga tu gesto, Luisa Ozema! JUANA de IBARBOUROU. Montevideo. Aensto 8 de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="677,3122 1391,3122 1391,3182 677,3182" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Montevideo, Agosto 8 de 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="830,1898 1559,1898 1559,1943 830,1943" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="337,1993 2077,1993 2077,3291 337,3291" />
+    </ImageRegion>
+  </Page>
+</PcGts>

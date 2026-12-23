@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:58:06</Created>
+    <LastChange>2026-12-23T20:58:06</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="327,414 2117,414 2117,702 327,702" />
+      <TextEquiv conf="0.9607">
+        <Unicode>"Heraldo de la Mujer"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="724,789 1691,789 1691,895 724,895" />
+      <TextEquiv conf="0.9515">
+        <Unicode>ESPAÑOL == ENGLISH</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="806,2368 1624,2368 1624,2519 806,2519" />
+      <TextEquiv conf="0.9801">
+        <Unicode>Sra. Josefa Aguayo de Ventura COMPOSITORA Y PIANISTA PUERTORRIQUENA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="302,2789 756,2789 756,2915 302,2915" />
+      <TextEquiv conf="0.9717">
+        <Unicode>Editada por la Tipografia "Victoria"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1649,2799 2013,2799 2013,2926 1649,2926" />
+      <TextEquiv conf="0.9819">
+        <Unicode>La más moderna de Humacao, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1054,3112 1430,3112 1430,3161 1054,3161" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1834,281 1971,281 1971,386 1834,386" />
+      <TextEquiv conf="0.9878">
+        <Unicode>20</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

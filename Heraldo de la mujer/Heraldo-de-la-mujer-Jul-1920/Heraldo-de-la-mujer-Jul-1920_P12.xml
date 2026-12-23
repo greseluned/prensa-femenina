@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:24</Created>
+    <LastChange>2026-12-23T21:16:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="369,372 1244,372 1244,453 369,453" />
+      <TextEquiv conf="0.9887">
+        <Unicode>10 HERALDO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="369,453 1244,453 1244,589 369,589" />
+      <TextEquiv conf="0.9886">
+        <Unicode>SECCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="369,589 1244,589 1244,877 369,877" />
+      <TextEquiv conf="0.9766">
+        <Unicode>EL DESCUBRIMIENTO DEL SISTEMA DE MUNDO, DESDE LOS GRIEGOS A COPÓRNICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="369,877 1244,877 1244,912 369,912" />
+      <TextEquiv conf="0.9724">
+        <Unicode>Por Camilo Flammarion.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="369,912 1244,912 1244,2245 369,2245" />
+      <TextEquiv conf="0.9954">
+        <Unicode>El movimiento diurno de la tierra fué adivinado enseñado por los pitagóricos Philolaus, Hicétas y Ec hantus, por lo que se ve que este descubrimiento se r monta al siglo V antes de nuestra era. Aristarco de Samos en el siglo III antes de nuest era, enseñaba el movimiento anual de la Tierra alred dor del Sul, conforme al sistema de Copérnico. Esta idea jamás ha desaparecido en la historia de Astronomía; las obras existían en las bibliotecas; l eruditos las conocían; los pensadores la deducían espo táneamente. Entre estos pensadores es necesario citar al céleb Nicole Oresme, obispo de Lisieux en tiempos de Carl V, que escribió en 1377 un Tratado del Cielo y del Mu do, comentario de la obra de Aristóteles, en la cual hac éste mención de la hipótesis pitagórica para combatirl Esta obra de Nicole Oresme no ha tenido la suer gloriosa de sus otros escritos, y jamás se imprimió. Exi te en dos manuscritos en la Biblioteca nacional, y un s bio bien conocido Pierre Duhem, los ha descubierto y s ñalado. El obispo de Lisieux, maestro en teología, antigu Deán del capítulo Rouen, estableció por una discusión r cional que las apariencias de los movimientos son l mismos; ya sea el cielo el que diera vueltas alrededor nosotros, o lo que es infinitamente más sencillo, el at buir el movimiento a nuestro pequeño globo. El demuestra, al mismo tiempo, que esta opini</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="369,2245 1244,2245 1244,2343 369,2343" />
+      <TextEquiv conf="0.9925">
+        <Unicode>LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="369,2343 1244,2343 1244,3101 369,3101" />
+      <TextEquiv conf="0.9968">
+        <Unicode>La baja estimación en que la mujer es tenida p un gran número de hombres, y la indiferencia con q la misma mujer lo acepta sin protestar de ello, a lo cu se añade que muchos hombres no la consideren sino con una mera conveniencia; la ignorancia y, por tanto, negación en que incurren muchos hombres acerca de l verdaderos poderes de la mujer, que son, sin embarg iguales a los de los hombres, constituyendo cuando rectamente comprendida y dirigida, un factor de la m yor importancia en la consecusión de todo gran éxtio todos estos inconscientes errores no hacen más que atra numerosos y gravísimos males sobre millares y millar de hombres esparcidos por toda la tierra.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1319,610 2236,610 2236,2014 1319,2014" />
+      <TextEquiv conf="0.9981">
+        <Unicode>puede estar acorde con algunos textos de la Biblia que aparecen ser contrarios, tales como las historias de Josué y de Ezechías, puesto que es más sencillo tratar de cues¬ tiones sobre la Tierra, que sobre las esferas celestes, y que la Biblia debió emplear el lenguaje vulgar para ser comprendida. Sus argumentos en favor del movimiento de la tie¬ rra, son los mismos que los que combatió Aristóteles, Pto¬ lomeo, y todos los adversarios de este movimiento. Nicole Presme, así como Aristarco de Samos, y lue¬ go Copérnico, admitieron la revolución de la Tierra y de los planetas al rededor del Sol, lo que se manifiesta tam¬ bién en su movimiento diurno. Eso era mucho para su tiempo. Era quizás demasiado, pues que su libro no fué impreso jamás. La hipótesis pitagórica era diametralmente contra¬ ria a la enseñanza Escolástica y a la Suma de Sto. To¬ más. En el siglo XV, en 1444 el cardenal de Cusa fué más adelante, proclamando el sistema de Copérnico, cien años antes que éste, y disertando así mismo sobre la plu¬ ralidad de mundos que afirmaba. Estos dos predecesores de Copérnico eran eminentes miembros del clero, como también Copérnico que era canónigo. Uno se pregunta por qué los jueces de Ga¬ lileo declararon herética la teoría pitagórica y coperni¬ cana “formaliter haeretica, expresse contraria Sacrae scripturaes Sto. Tomás de Aquino tenía las riendas de la enseñanza cristiana, y la divisa era como en tiempos de Aristóteles, Magister dixit. (1)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1319,2014 2236,2014 2236,2105 1319,2105" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Laura DE BENSAC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1319,2105 2236,2105 2236,2245 1319,2245" />
+      <TextEquiv conf="0.9948">
+        <Unicode>(1) Nota de la Redacción.—Enseñanza terrible que ahogaba la libertad de pensar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1319,2245 2236,2245 2236,2378 1319,2378" />
+      <TextEquiv conf="0.9831">
+        <Unicode>CANTO AL FUEGO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1319,2378 2236,2378 2236,3031 1319,3031" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Fuego, hermano mío, a tí mi canto de victoria. Tú eres la imagen rojo viva de la medrosa libertad. Tú meces por el cielo tus brazos, y corres tus dedos impe¬ tuosos por las cuerdas del arpa. Que hermosa, Fuego, la música de tu danza. Cuando mi día último llegue, y se abran mis puer¬ tas, tu harás ceniza esta traba de mis manos y mis piés Mi cuerpo será contigo, Fuego y cogerás mi corazón en tu frenético torbellino; y el ardor luciente que fué mi vida, saltará en un destello, y se unirá a tu llamarada. Rabindranath Tagore. De Nuestras Fuerzas Mentales, exceéente obra del americano Prentice Mulford.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="credit" custom="readingOrder {index:12;} structure {type:credit;}">
+      <Coords points="1319,3031 2236,3031 2236,3101 1319,3101" />
+      <TextEquiv conf="0.9919">
+        <Unicode>P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:Seal;}">
+      <Coords points="972,3185 1517,3185 1517,3262 972,3262" />
+    </ImageRegion>
+  </Page>
+</PcGts>

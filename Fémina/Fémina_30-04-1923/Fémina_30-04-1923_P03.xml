@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:43:00</Created>
+    <LastChange>2026-12-23T20:43:00</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="293,225 620,225 620,298 293,298" />
+      <TextEquiv conf="0.9803">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="620,225 2355,225 2355,298 620,298" />
+      <TextEquiv conf="0.9925">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="620,298 2355,298 2355,526 620,526" />
+      <TextEquiv conf="0.9492">
+        <Unicode>"UNOPALO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="620,526 2355,526 2355,614 620,614" />
+      <TextEquiv conf="0.9722">
+        <Unicode>Para EL DOCTOR E. BETANCES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="620,614 2355,614 2355,807 620,807" />
+      <TextEquiv conf="0.9856">
+        <Unicode>Para el que todos los hombres son buenos, pues su alma es de un blanco lumínico de nácares y ópalos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="620,807 2355,807 2355,912 620,912" />
+      <TextEquiv conf="0.9849">
+        <Unicode>Soledad — Dulzor — Misterio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="278,1017 1301,1017 1301,3245 278,3245" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Por qué jamás en la soledad me encuen¬ tro sola? Quienes son los genios que la pueblan? Cual es la bacante fantástica pa¬ tinadora del eter que me teje arabescos con los pies mientras danza, i me llena el am¬ biente con el perfume de sus gasas de ata¬ vío? Quien el mago que me trae las rosas blancas de las florestas ignoradas de la ilu¬ sión, la rima mística de la poesía infinita i el cuento ignoto? Por qué vienen a mi esos momentos de dulzuras infinitas como efluvios caídos de lo alto, semejante a una lluvia de florecillas blancas i perfumadas que se escapasen de la copa de un cedro corpulento, i me parece que las horas no vierten tan lentamente sus ánforas de acíbar ante mi? Es que hay una salida de sol para el espíritu en sombra, como la hai para la tierra sombría también? O es ésto la caricia de un sol pálido después de un día de lluvia, que sale para ocultarse de nuevo? O no se si es que mi espíritu es como esas mariposas nocturnas, que saben buscar mieles en los cálices de las rosas exá¬ nimes que cubren el sudario de una novia muerta? Dime, ser infinito de grandeza i de po¬ der, que le diste a las plantas un capullo co¬ mo lecho donde celebrar sus amores, i que hicistes a los vientos el Mercurio de esas mismas flores; que en el susurro de los céfi¬ ros en el ramage i en el murmullo de las aguas que corren para nivelarse, i en los rui¬ dos i quejas mil de la Naturaleza enseñaste al ruiseñor a buscar las notas con las que compone sus arpegios, i de los cuales tu so¬ lo i él conocen el secreto de las melodías; que le diste al hombre un corazón para sen¬ tirte i un cerebro para comáprenderte; i en alma una fuente para fertilizarla a la cual surte el dolor, i unos ojos despenadores de esa fuente interna que desborda el mismo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1334,1028 2348,1028 2348,3245 1334,3245" />
+      <TextEquiv conf="0.9973">
+        <Unicode>dolor; si has hecho caer en el fondo del al¬ ma de los hombres esas capas de negrura para extraer después de cristalizadas una gema, como de las negras capas de carbón extraes otra gema? Si la borrasca es una consecuencia de la vida misma, i si es justo que el turbión arranque los nidos suspendi¬ dos en las ramas, los capullos en flor, los frutos sin zasón, i arrastre las hovadas blan¬ cas de los cisnes que duermen empolladas en los juncos que pueblan las riberas de los torrentes? Si es que el sueño debe huir ba¬ jo el tropel de la idea como una bandada de nubes bajo los caballos del sol? I si el ideal es el verlo, no encarnara él la vida en el al¬ ma de los hombres, como la encarna el sol para la tierra? Oh dime en fin, tú, autor de la armo¬ nía, que llevas por células de tus tejidos las esferas; por espacios intercelulares los espa¬ cios interplanetarios, i por centros termoge¬ nos los soles, por microorganismos produc¬ tores de lipazas y cimazas reguladoras del metabolismo y anabolismo¬ de tu cuerpo a los hombres? Dime si cohesión, afinidad i gravitación no son estabilidad, armonía i amor? Si el hombre no comprenderá nun¬ ca esa triada de tu cuerpo que es su mismo cuerpo? Si el amor universal es don de un solo núcleo, i si ese núcleo ha de quedar vagan¬ do como un trino errante en el misterio de una fronda sola? Si no se unirán en un be¬ so múltiple, infinito i dulce como el beso de la luz, todos los hombres de la tierra? I si no prenderá la chispa divina de ese amor inmenso en su alma, para no extinguirse nunca, ese como el fuego sagrado q. arde en el altar de un templo único consagrado a un solo Dios?..... DR. EVANGELINA RODRIGUEZ. París, Enero 11 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

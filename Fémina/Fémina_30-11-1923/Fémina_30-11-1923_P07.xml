@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="243,232 620,232 620,309 243,309" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="620,232 2301,232 2301,309 620,309" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="724,2392 1849,2392 1849,2463 724,2463" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Las graciosas niñitas Durán-Amiama, de la ciudad Capital.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="253,2613 1267,2613 1267,2708 253,2708" />
+      <TextEquiv conf="0.9929">
+        <Unicode>COSETTE RIJO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="253,2708 1267,2708 1267,3255 253,3255" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Apenas comienza a cruzar el lago de la felicidad su barca cobijada de telas de seda y largas cintas de azul y violeta impregna¬ das en perfume de lila, en las noches de lu¬ na, cuando los alrededores del lago azulado están ocupados por sus eternos admiradores que contemplan en extasís el perfil de diosa de la angelical Coseta. Si en un jardín la vemos entre las azu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1292,2613 2320,2613 2320,3255 1292,3255" />
+      <TextEquiv conf="0.9959">
+        <Unicode>cenas, claveles, magnolias y loto, ella resal¬ ta como la rosa mas hermosa, como la flor mas perfumada, si nos detenemos en la pra¬ dera y buscamos un sitio perfumado por las adelfas, encontramos a un ruiseñor o a una alondra, que cantan melodias y himnos de amor, para la niña delicada que se desliza eternamente por entre los sueños de los poetas. MANUEL A. MENA HIJO. Sto. Dgo. 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="764,460 1765,460 1765,2354 764,2354" />
+    </ImageRegion>
+  </Page>
+</PcGts>

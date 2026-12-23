@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:11</Created>
+    <LastChange>2026-12-23T20:47:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="2038,165 2271,165 2271,214 2038,214" />
+      <TextEquiv conf="0.9939">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="404,344 878,344 878,446 404,446" />
+      <TextEquiv conf="0.9824">
+        <Unicode>New York 132-136 West 14 th. St.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1703,347 2159,347 2159,449 1703,449" />
+      <TextEquiv conf="0.9947">
+        <Unicode>San Juan, P. R. 76 Rafael Cordero St.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="709,474 1896,474 1896,688 709,688" />
+      <TextEquiv conf="0.9776">
+        <Unicode>Royal Card &amp; Paper Co. Port-Rico Paper Supply Co. Inc.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="407,786 1051,786 1051,933 407,933" />
+      <TextEquiv conf="0.9914">
+        <Unicode>JOSE C. VIÑAS Representante General para la República Dominicana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1589,789 2194,789 2194,937 1589,937" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Oficina Principal San Pedro de Macorís, R. D. Apartado No. 12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="674,1038 1926,1038 1926,1259 674,1259" />
+      <TextEquiv conf="0.9687">
+        <Unicode>Casa "Villamarzo" Colmado y Confitería.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="454,1280 2152,1280 2152,1445 454,1445" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Constante y gran surtido de Provisiones, Licores, Conservas y Dulces de todas clases y procedencias. Especial atención a ventas al por mayor para casas de familia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="540,1466 2065,1466 2065,1666 540,1666" />
+      <TextEquiv conf="0.9893">
+        <Unicode>La Casa que Mejor y más Barato Vende. Calle “Isabel la Católica” esq. a “Luperón” Apartado de Correos No. 175. Teléfono No. 144. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="610,1866 2025,1866 2025,2126 610,2126" />
+      <TextEquiv conf="0.9806">
+        <Unicode>Productos de LA TABACALERA:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="806,2231 1728,2231 1728,2561 806,2561" />
+      <TextEquiv conf="0.9732">
+        <Unicode>CIGARRILLOS LA FAMA OREMAS SPORT LA HABANERA EXCELSOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="826,2642 1802,2642 1802,3129 826,3129" />
+      <TextEquiv conf="0.9821">
+        <Unicode>CIGARROS ESPECUALES PALMITAS DIPLOMÁTICOS ARISTOCRÁTICOS CREMAS y CIBAEÑAS BREVAS y CORONAS MOCHOS y PANETELAS CORRIENTES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:06:49</Created>
+    <LastChange>2026-12-23T21:06:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P23.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="496,603 2025,603 2025,1761 496,1761" />
+      <TextEquiv conf="0.9966">
+        <Unicode>P. Schira &amp; Co. San Francisco, esq. San Justo Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Mo¬ derno, Telas primorosas de crepé de China, etamina Georgette, Punto, Taffeta, combinado todo con crespón aéreo. Vengan a esta casa las más bellas flores del pensil riqueño, y saldrán más bellas con tan rico atrezzo. San Juan, Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="496,1761 1530,1761 1530,2877 496,2877" />
+      <TextEquiv conf="0.9841">
+        <Unicode>Torrefacción de Café MOVIDA ELECTRICAMENTE E. Isern.—Prop. F. Isern.—Manager Café Tostado y Molido a todas horas. Depósito: Calle Nueva, Humacao, Puerto Rico. Fco. González Fagundo Ahogado y Notario Teléfono 52. P. O. Box No. Calle Domingo Quijano, HUMACAO, PUERTO RICO CLASES de Aritmética y Algebra para los estudiantes. ESPAÑOL para los autoricanos. por Ana Roqué de Duprey Río Piedras, P. R. “Marqués y Marquesa” —— “La mujer en el Arte” Por la conocida literata puertorriqueña CARMELA EULATE SANJURJO en casa de SANJURJO VIDAL San Juan, Puerto Rico</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="1530,1761 2474,1761 2474,2877 1530,2877" />
+      <TextEquiv conf="0.9919">
+        <Unicode>DISPONIBLE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1051,3055 1435,3055 1435,3101 1051,3101" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="496,603 935,603 935,1761 496,1761" />
+    </ImageRegion>
+  </Page>
+</PcGts>

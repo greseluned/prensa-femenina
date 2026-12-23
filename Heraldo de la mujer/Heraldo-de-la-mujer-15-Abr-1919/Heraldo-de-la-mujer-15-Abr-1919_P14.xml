@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P14.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,386 362,386 362,435 228,435" />
+      <TextEquiv conf="0.9994">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="362,386 2097,386 2097,435 362,435" />
+      <TextEquiv conf="0.9567">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,438 2097,438 2097,684 228,684" />
+      <TextEquiv conf="0.9949">
+        <Unicode>MUNDIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="228,684 1130,684 1130,761 228,761" />
+      <TextEquiv conf="0.9869">
+        <Unicode>LOS CANADIENSES SE REBELAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="228,761 1130,761 1130,2968 228,2968" />
+      <TextEquiv conf="0.9966">
+        <Unicode>En un campamento británico 5 personas fue¬ ron muertas, 21 fueron heridas y se causó daño a la propiedad. Muchos soldados fueron arrestados. El motivo del motín tuvo por causa la tardanza en pagarles y enviarlos a sus hogares. En un campamento de 25,000 canadienses, y al grito de: "Vengan losBolshevikis", asaltaron las tiendas y gran número de hogazas de pan fueron tiradas dentro del lodo. A estos desórdenes siguie¬ ron otros. Cuatro transportes fueron habilitados para llevar 10,000 al Canadá, de los que no esta¬ ban complicados en el tnmulto. POR AEROPLANO. En cuatro y media horas, de Dayton a Mineo¬ la, fué recorrida una distancia de 664 millas. El motor "Libertad" era de 400 caballos de fuerza. El vuelo de Mineola, L. I., a Dayton, Ohio, se hizo a una altura de 10,000 pies. LOS ALBANESES. Una delegación de Albania en las Conferencia de la paz, ha explicado a Clemenceau la cuestión griega, proponiendo que los Estados Unidos ad¬ ministren durante un año el territorio reclamado por los Albaneses, en el que está incluido Techa¬ mara al Sur, y toda la parte del territorio Albanés anexada a Montenegro y a Servia, y a Epiro al Norte, que tanto Grecia como Albania reclaman. LOS PAISES AMERICANOS. En unión de Portugal consiguieron importan¬ tes puestos en la Comisión de Finanzas y Econó¬ mías. En la Comisión de Finanzas obtuvieron los raíses Sur-Americanos mayoría, comparados con las pequeñas naciones de Europa. Perú obtuvo 14, Brazil 10, Bolivia 0, Panamá y Portugal 9 y el Ecuador 8. Los Latino-Americanos al darse cuenta de que las naciones europeas estaban en minoría, quisie¬ ron recomendar al Consejo se concediese a los europeos 4 asientos más en cada Comisión, pero los Europeos, excepto Portugal, se negaron a acep¬ tar la concesión. Ninguno de los paises Latino-Americanos par¬ ticiparon de la guerra, escepto el Brazil. Contrario a este informe, hay este otro: Las 16 pequeñas naciones están divididas por continentes, de este modo: Europa: Bélgica, Cze¬ cholovakia, Grecia, Polonia, Portugal, Rumania y Servia. Sur América:-Bolivia, Brazil, Cuba, Pa¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1160,719 2075,719 2075,2968 1160,2968" />
+      <TextEquiv conf="0.9962">
+        <Unicode>namá, Perú, Ecuador y Uruguay..Asia: China y Siam. Los Sur-Americanos han tomado muchos de los sitios de esas comisiones por virtud de la su¬ perioridad del número. El resultado indica una combinación de fuerzas con Portugal que esta atado oon viejos lazos al Brazil, y, es posible, que que con Siam. para obtener mayoría. TRATADOS DE BELGICA Y HOLANDA. Existían desde 1839. Ellas estaban unidas con la Gran Bretaña, Francia, Austria, Rusia y Prusia. Tres de esos estados poderosos han desaparecido. El tratado fué un �pedazo de papel� para Alema¬ nia, que lo violó, al invadir a Bílgica. A Bélgica se le restaurará su completa sobe¬ ranía. Holanda tendrá que comparecer ante los �cinco grandes poderes�. INTRIGA ALEMANA. Alemania intenta hacer una secreta alianza con los americanos �hyphernates�, con los holan¬ deses pro-alemanes y con lossuizos. Alemania les ofrece privilegios comerciales. Ellos creen que podrán explotar a Rusia. El centro de la intriga es Suiza. También hay agentes en París. Están dispuestos a ayudar a Alemania financieros pode¬ rosos y poco escrupulosos. LO QUE DICE ROBERTS, MINISTRO DE ALI¬ MENTOS. Con fecha 7 de marzo, dice Roberts desde Newcastle, Inglaterra: �Rumanía, Servia, Austria y Alemania se es¬ tán muriendo de hambre. Desde que se firmó el armisticio los Aliados están haciendo loque pueden para aliviar esa situación. Se han mandado provi¬ siones a estos países, pero no es bastante. Hay que prevenir una catástrofe, proporcionando mayor cantidad de alimentos. Nosotros no podemos estar satisfechos mientras sepamos que Europa se está muriendo de hambre; hemos ganado la guerra y el espíritu de esta nación es ayudar a mejorar la si¬ tuación de los que sufren, tan rapidamente como sea posible. POR ITALIA SE ENVIAN ALIMENTOS A LOS ESLAVOS. Mr. Hoover tiene en sus manos el problema de alimentar a Austria, Hungría, Czecheslevakia y Jugo slavia. Alemania necesita dos millones de to¬ neladas de provisiones, hasta que pueda recojer su próxima cosecha. Los países del Sur necesitan dia riamente 3,000 toneladas de alimentos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1061,3115 1430,3115 1430,3161 1061,3161" />
+    </ImageRegion>
+  </Page>
+</PcGts>

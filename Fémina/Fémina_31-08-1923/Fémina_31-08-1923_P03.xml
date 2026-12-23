@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="178,151 1215,151 1215,239 178,239" />
+      <TextEquiv conf="0.9789">
+        <Unicode>Página 3</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1215,151 2256,151 2256,239 1215,239" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="178,239 2256,239 2256,456 178,456" />
+      <TextEquiv conf="0.9185">
+        <Unicode>Mercedes Golá y Rodríguez</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="178,456 1215,456 1215,2912 178,2912" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Es tarea por demás dificil pretender bosquejar en las columnas de una revista, la prematura muerte de una Re¬ dentora de nuestra causa. La rápida desaparición del teatro de la vida de una mujer patriota, de una mu¬ jer sublime, de una mujer ideal. Las letras saltan a montones a mi vis¬ ta, por mis mejillas corren gruesas lágri¬ mas, que caen en las cuartillas en que tra¬ zo estas lineas, transformada en gotas de rocío. Es que se me hace casi imposible des¬ cribir a grandes rasgos la fecunda labor de la valiente feminista Srta. Mercedes Sola y Rodriguez. La Directora de la importante Revista “La Mujer del Siglo XX”, la Vice Presi¬ denta del Comité Local de la Liga Femeni¬ na Puertorriqueña, la mujer toda bondad, toda luz, toda candor ha muerto. La conocimos en la intimidad. En su misma mesa de labores periodísticas tra¬ bajamos juntas, luchamos por una mis¬ ma causa, por un mismo ideal. nos compe¬ netramos con su espíritu, nos unió amistad del alma, tan estrechamente, que ahora que ella ha muerto sentimos en la nuestra un doloroso desgarramiento. Cuando se ha eclipsado este brillante sol, de suprema inteligencia, ha querido el destino hacer poco notorio su fallecimien¬ to, produciendo en todos los ánimos la te¬ rrible impresión de la espantosa catástro¬ fe. Pero aparte del negro dolor que nos conmueve, por la inconmensurable desgra¬ cia que se cierne sobre la causa feminista puertorriqueño, hay otro dolor, no menos intenso por el desaparecimiento eterno de aquella ilustre patriota, mujer hidalga, ciega y fanática adoradora de la libertad y del derecho. Mujeres de esa alta talla moral son bien escasas, bajan al sepulcro, pero no mueren. Perdura su nombre al través del tiempo y del espacio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1215,456 2256,456 2256,2912 1215,2912" />
+      <TextEquiv conf="0.9978">
+        <Unicode>Mercedes a más de periodista, lucha¬ dora infatigable por los derechos de la mu¬ jer, fué también una oradora ateneista. Tenía su elocuencia, con el ímpetu y la impulsividad de gran polemista, chispazos de ironía que envolvían en ridículo las te¬ sis contrarias y cierta comunicativa virtud por la que Mercedes, hasta en la conversa¬ ción por poco que se animase, daba la im¬ presión de vivir sus frases y echar afuera el alma en la palabra. Así considerada ella, fué no sólo una de las más brillantes intelectuales del día, sino una de las mas brillantes feministas. Nosotras lloramos con la familia, con la patria y con la Liga Femínia Puertorri¬ queña la desaparición de una de sus co¬ lumnas más sólidas. Aún nos parece luchar junto a ella por la libertad de nuestra Patria y la li¬ bertad de nuestra hermana la mujer. A esta isla hermana de la nuestra lle¬ gó un día Mercedes, demandando un rin¬ cón en este suelo donde sembrar las semi¬ llas de nuestra causa. No encontró muy fértil el terreno, y a pesar de haber deja¬ do el gérmen del ideal regresó seguida a nuestro país encantada de la hospitalida l y de la bondad de este pueblo. Nosotras a distancia reclamamos del Ateneo Puertorriqueño que en su sala fi¬ gure el retrato de la abuegada mujer que todo lo sacrificó en aras de ideales gran¬ des y hermosos. Mercedes sacrificó, las comodidades del hogar, el cariño de su familia es decir, lo sacrificó todo para de¬ dicarse de lleno a nuestra causa. Si exis¬ ten Redentores Mercedes fué un Redentor del ideal Feminista. Adios, luchadora infatigable en favor del progreso de la mujer. Bien mereces la corona de laurel y miosotis que hemos con¬ sagrado a tu memoria. MARíA LUISA ANGELIS DE CANINO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

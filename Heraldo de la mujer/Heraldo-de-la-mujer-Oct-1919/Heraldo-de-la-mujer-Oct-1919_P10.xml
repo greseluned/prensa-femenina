@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:26:38</Created>
+    <LastChange>2026-12-23T21:26:38</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="399,603 1463,603 1463,656 399,656" />
+      <TextEquiv conf="0.9923">
+        <Unicode>8 HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="709,656 1787,656 1787,828 709,828" />
+      <TextEquiv conf="0.9898">
+        <Unicode>La Mujer del Siglo Veinte</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="1354,821 1735,821 1735,863 1354,863" />
+      <TextEquiv conf="0.9600">
+        <Unicode>POR CARLOTA MÓNDEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="399,937 1292,937 1292,2915 399,2915" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Hemos estado durante tan largo tiempo defen¬ diendo la labertad de las naciones, que no hemos tenido ocaión para ver que, aún en los países que tienen la li¬ bertad como estandarte, se niega silenciosamente, sin palabras casi, las derechos de la mitad del género humano. Desde tiempo inmemorial, siglos y siglos atrás, la mujer era completamente ignoada en el mundo activo. Pertenecía por completo al hombre, y tenía que obede¬ cerle, trabajar para él, sembrar sus vegetales y cons¬ truir su casa. Pasaron los años, y, mejorando su modo de vivir, el hombre no necesitaba ya del trabajo de su esposa. Tenía ahora esclavos, y la mujer vino a ser artículo de lujo. Para ella la vida era una larga, monótona cadena de años iguales pasados en su rica, pero tediosa prisión. Lejos del mundo, sólo conocía la vida bajo la falsa e hipó crita luz del mundo elegante. Los siglos se sucedieron. Vinieron a la vida nue¬ vas naciones; la luz de la libertad empezaba a penetrar en los más apartados rincones, y los hombres del mundo entero defendían sus derechos. Y, al grito de justicia, la mujer despertó, a reclamar su merecida parte de li¬ bertad y trabajo. El hombre le negó los derechos que él mismo anhe¬ laba. Pero era ya tarde; la mujer había empezado a defenderse, y, resuelta e incansable, marchó adelante. La sociedad censuraba su audacia; las universidades se negaron a admitirlas. Sin embargo, había decidido “hallar un camino o abrirse un camino”. Fué entonces, en 1849, que Elizabeth Blackwell asombró a los colegios americanos con la petición de ser admitida como estudiante de medicina. Ese era el tipo de mujer que se necesitaba y suya fué la fuerza que hizo saltar las puertas de hierro que los siglos habían puesto entre la mujer y el progreso. Más de una vez, muchos colegios contestaron negativamente; en mayores oca¬ siones, quedó sin respuesta. Pero no desmayó, y, final¬ mente un pequeño colegio del estado de Nueva York aceptó su proposición. Se graduó como primera doc¬ tora. A pesar de la opinión pública, muchas siguieron su ejemplo; colegios y universidades, unos primero y ótros más tarde, abrieron sus puertas, y la mujer alcan¬ zaba en ellos la misma educación que el hombre. No solamente doctoras, sino abogadas, dentistas, enferme¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1279,909 2169,909 2169,2891 1279,2891" />
+      <TextEquiv conf="0.9974">
+        <Unicode>ras y mujeres de negocio empezaron a entrar en el mundo a competir con los hombres y ayudarles a prepa¬ rar la sociedad futura. A principios del siglo veinte, el movimiento femi¬ nista progresaba rápidamente. En nuestros tiempos, la mujer ha penetrado todos los campos de acción. Las puertas se han abierto, y triunfa en todas partes El arte ha dado por hija a Sarah Bernhart; la lite¬ ratura ha producido novelistas y poetisas, y la cienci¬ ha progresado considerablemente bajo el suave, per firme impulso de la fuerte mujer del siglo veinte. A su alcance están también los cargos públicos, donde se le ha dado el derecho de votar, de hacer esas mismas leyes que tiene que obedecer el adelanto ha sido tan grande que es imposible dejar de notarlo. La salud pública es mucho mejor, los niños son más fuer¬ tes, las escuelas más modernas y los hospitales y cárceles mejor cuidados, todo a un gasto más reducido que antes, porque las mujeres conocen y se interesan más en las necesidades de la niñez, la pobreza y la desgracia. La educación ha dado su fruto, y en la guerra re¬ ciente, mientras los hombres luchaban por la libertad las mujeres, olvidando placeres, olvidándolo todo por la lealtad y el amor, tomaron sus puestos en oficinas y fá¬ bricas. Trabajaron como nunca lo habían hecho, ha¬ ciendo lo que se consideraba fuera del alcance de sus fuerzas físicas y mentales, siguiendo el trabajo que los hombres habían tenido que abandonar, y aun buscando un poco de tiempo para trabajar con la Cruz Roja, cul¬ tivar una hortaliza y economizar un centavo para los hombres que luchaban. No trabajaba la mujer en su pueblo solamente; sus servicios se extendían hasta la línea de fuego. Era ella el contrapeso de Alemania. Todo el afán del Kaiser era hacer la guerra sangrienta y terrible; por el contra¬ rio, la mujer concentraba todos sus esfuerzos por amino¬ rar los sufrimientos. Bajo el fuego más cerrado o los gases más venenosos iba a ayudar a los heridos, hacia que los hospitales reflejaran el hogar lejano y propor¬ cionaba un rato de descanso y diversión y nuevo interés por la vida a los estenuados soldados de las trincheras. La guerra ha llegado a su fin, y nos es posible una vez más dirigir la vista hacia la justicia en nuestra pa¬ tria. En nuestras manos está ahora continuar la labor de tantas mujeres verdaderas. Con gran esfuerzo, lu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1041,3055 1445,3055 1445,3108 1041,3108" />
+    </ImageRegion>
+  </Page>
+</PcGts>

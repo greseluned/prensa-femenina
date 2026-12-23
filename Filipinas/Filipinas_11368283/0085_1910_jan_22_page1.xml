@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:11</Created>
+    <LastChange>2026-12-23T20:24:11</LastChange>
+  </Metadata>
+  <Page imageFilename="0085_1910_jan_22_page1.jpg" imageWidth="4061" imageHeight="6073">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="305,395 3716,395 3716,698 305,698" />
+      <TextEquiv conf="0.9902">
+        <Unicode>REGISTRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE Año I. Manila, I. F., Sábado 22 de Enero de 1910 Núm. 39.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="2116,2587 3517,2587 3517,2684 2116,2684" />
+      <TextEquiv conf="0.9749">
+        <Unicode>POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1974,3261 3696,3261 3696,4840 1974,4840" />
+      <TextEquiv conf="0.9817">
+        <Unicode>Hagan os que comprendan nuestros hijos el abis¬ mo existente entre el sentimiento patriótico y el egoismo mal llamado patriotismo, en nombre del cual los pueblos fuertes oprimen á los débiles, en nombre del cual la Europa del siglo XIX tomó las armas para quiméricas reivindicaciones y el alba del nuevo siglo tuvo que presenciar inauditas violencias. — Ipatalastas natin sa ating mña anák na arg pag¬ luha ay aring sarili nñ mña walang magagawa. Ang Bayan kung nagtabanñon sa kaniyang pag¬ kalugami, ang Bayan kung naghilhígantí, nama¬ mayani at humaharap nñ toong banñis sa sumi¬ siil nñ kaniyang nña dakilang katwiran ay hindi lumuluha.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="406,789 3716,789 3716,5830 406,5830" />
+    </ImageRegion>
+  </Page>
+</PcGts>

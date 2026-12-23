@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:24</Created>
+    <LastChange>2026-12-23T20:14:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0006_1909_apr_2_page6.jpg" imageWidth="1812" imageHeight="2729">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="252,306 362,306 362,398 252,398" />
+      <TextEquiv conf="0.9979">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="362,306 1631,306 1631,398 362,398" />
+      <TextEquiv conf="0.9912">
+        <Unicode>PARA LA HISTORIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="680,1897 1288,1897 1288,1949 680,1949" />
+      <TextEquiv conf="0.9724">
+        <Unicode>JOSEPHINE LEOPOLDINE TAUFER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="306,1957 1691,1957 1691,2388 306,2388" />
+      <TextEquiv conf="0.9842">
+        <Unicode>Retrato esculpido sobre mudera durísima por el Dr. Josó Rizal, cuando este se encon¬ traba en Dapitan. Hablando de la jóven Josephina el Dr. Rizal escribe lo siguiente: “Dapitan, 15 de Enero de 1896. “Mi muy querida madre: Recibirán ustedes un poco de pescado salado que ha sa¬ lado la persona que vive en mi casa. Ella es buena, obediente y sumisa. No tenemos más sino que no estamos casados, pero como usted misma dice: MAS VALE á.. EN GRACIA DE DIOS QUE CASADO EN PECADO MORTAL. Hasta ahora no hemos refido, y cuando le hago “pansaral” no contesta. Si V. viene y la trata, espero que se llevará bien con ella. Además, no tiene á nadie en el mundo más que á mí. Su afmo. hijo que le quiere, Jose Rizal.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="487,412 1460,412 1460,1886 487,1886" />
+    </ImageRegion>
+  </Page>
+</PcGts>

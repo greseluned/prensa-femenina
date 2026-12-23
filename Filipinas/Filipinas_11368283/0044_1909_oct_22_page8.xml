@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:19:24</Created>
+    <LastChange>2026-12-23T20:19:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0044_1909_oct_22_page8.jpg" imageWidth="3955" imageHeight="6192">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="538,341 668,341 668,415 538,415" />
+      <TextEquiv conf="0.9665">
+        <Unicode>212</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1756,328 2250,328 2250,409 1756,409" />
+      <TextEquiv conf="0.9272">
+        <Unicode>"FILIPINAR"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="451,545 1341,545 1341,656 451,656" />
+      <TextEquiv conf="0.9846">
+        <Unicode>ABANICOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="451,656 1341,656 1341,780 451,780" />
+      <TextEquiv conf="0.8659">
+        <Unicode>Portabanicos Sambanas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="451,780 1341,780 1341,892 451,892" />
+      <TextEquiv conf="0.9655">
+        <Unicode>Sombreros Costureros</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="451,892 1341,892 1341,1003 451,1003" />
+      <TextEquiv conf="0.9133">
+        <Unicode>HilosyAlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1459,545 2472,545 2472,656 1459,656" />
+      <TextEquiv conf="0.8732">
+        <Unicode>BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1459,656 2472,656 2472,842 1459,842" />
+      <TextEquiv conf="0.9661">
+        <Unicode>LA PUERTA DEL SO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1459,842 2472,842 2472,1003 1459,1003" />
+      <TextEquiv conf="0.9967">
+        <Unicode>49 Escolta 49</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="2852,545 3583,545 3583,1003 2852,1003" />
+      <TextEquiv conf="0.9203">
+        <Unicode>GRAN SURTIDO EN Pel nestas com y sin pledras Crepes Postizos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="336,1090 2001,1090 2001,1232 336,1232" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Niños infelices</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="336,1232 2001,1232 2001,1313 336,1313" />
+      <TextEquiv conf="0.9814">
+        <Unicode>Continuacón de la página 211</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="336,1313 2001,1313 2001,5412 336,5412" />
+      <TextEquiv conf="0.9960">
+        <Unicode>ciones. Creen ellos que labran su felicidad proporcionándoles todos los pueriles goces que ansía esa edad inconsciente, sin pensar en que la ventura real y positiva de la existencia tiene por único fundamento la rectitud de los senti¬ mientos y la austeridad de las costumbres que son consecuencia natural de esos sentimientos. Hondamente preocupados vemos de contínuo á los padres por subvenir á las necesidades físi¬ cas de sus tiernos vástagos, ya sean aquellas natu¬ rales ó ya sean creadas por los refinamientos sensuales de nuestras modernas sociedades; pro¬ fundamente cavilosos suele traerlos también el trascendental problema del desarrollo y buena dirección que ha de imprimirse á sus faculta¬ des intelectuales, pero muy poco se cuidan salvo honrorísimas excepciones, del cultivo de sus pren¬ das morales, de la corrección de las malas ten¬ dencias que algunos niños manifiestan desde su más temprana edad. ¿Por qué este absurdo pro¬ ceder? No alcanzamos á explicárnoslo; pero el hecho existe, como hemos dicho en el otro articulo, hablando de los otros niños desgraciados. Ahora, convendreis con nosotras en que si hay algo más triste, más desgarrador que un niño desgraciado, es un niño malo. ¿No es cierto, madres que leéis lo que escribimos, que todas vosotras preferíais tener un hijo víctima á un hijo verdugo?—iPero nol puede ser que haya niños malos!—dirán muchas de vosotras.—No puede germinar la semilla del mal en esos co¬ razoncitos que conservan aún la marca de los divinos dedos que lo formaron!—Y sin embargo, el gérmen del mal existe latente aún en lo que parece más puro en esta impura Humanidad! A los padres corresponde aniquilar ese maldito gérmen tan pronto como lo vean aparecer, por más escondido que se halle entre otros brotes de nobles y generosas cualidades. Para esto es preciso comprender bien que la energía y la justa severidad no están en modo alguno refidos con el verdadero amor á los hijos, sino que más bien suelen estarlo la debilidad y la excesiva condes¬ cendencia. Es tan imperfecta nuestra humana naturaleza, que aún ciertas virtudes no son más que vicios disfrazados de tales, y, hasta en el amor ma¬ terno, sucede que entra á veces por mucho el amor propio. No es esto vituperable cuando se trata de un amor propio noble y elevado; to¬ mando lo que en justicia nos corresponde, cuando se elogia merecidamente en nuestra presencia y los hijos de nuestras entrañas; pero sí lo es, y mucho, cuando ese amor propio mal entendido Termina en la página 214</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="2033,1090 3702,1090 3702,1232 2033,1232" />
+      <TextEquiv conf="0.9901">
+        <Unicode>La heroina de Alquezar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="2033,1232 3702,1232 3702,1313 2033,1313" />
+      <TextEquiv conf="0.9865">
+        <Unicode>Continuacón de la página 211</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="2033,1313 3702,1313 3702,4297 2033,4297" />
+      <TextEquiv conf="0.9910">
+        <Unicode>entibles: Alquézar. Está enclavada sobre una alta montaña. Su iglesia,—que tal vez dió no nbre al pueblo, —era hace siglos, quizás cuando la anarquía árabe hizo surgír los reinos de taifas, suntuoso alcázar de un principe musulmán, pariente tal vez de Almostaín, que dominaba á Zaragoza. Esta iglesia, de primitivo estilo medioevall se eleva majestuosa en la más alta meseta de la montaña y al borde de un profundo, pe± ñascoso y casi perpendicular precipicio, en cuyo pe lregoso fondo, casi siempre sombreado y frío por la ausencia de los rayos solares, las aguas cristalinas de un riachuelo discurren ris¬ canter y retozonas. El principe de Alquézar, cuyo nombre nó ha conservado la tradición, era, según pública fama, un hombre cruel y sanguinario, despó tico y libertino... Los cristianos de la comarca, que le aborre¬ cían mortalmente, habían maquinado muchos planes para librarse de su tiránico yugo, pero con el fracaso de todos los realizados, sólo con¬ siguieron enfurecer á su enemigo, atraerse ho¬ rrorosos escarmientos, padecer nuevos é insopor¬ tables tributos y hacer más triste y desesperada su suerte. La situación era insostenible. Para agotar la poquísima paciencia que podía quedar á los cristianos, cuya desesperación pre¬ tendía exacerbar con objeto de que, rebelán¬ dose contra él, le diesen motivo para exter¬ minarlos, el principe envió á varios de sus más leales guerreros con órden de traerle las doncellas más hermosas de los pueblos vecinos. La noticia sembró la ira en los hombres, el desconsuelo en las madres y el terror pánico entre las mozas... Aquello era ya insufrible. Se veía claro el propósito excerminador del enemigo de su fé.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="credit" custom="readingOrder {index:16;} structure {type:credit;}">
+      <Coords points="2033,4297 3702,4297 3702,4384 2033,4384" />
+      <TextEquiv conf="0.9967">
+        <Unicode>(Se Continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="heading" custom="readingOrder {index:17;} structure {type:heading;}">
+      <Coords points="2033,4384 3702,4384 3702,4644 2033,4644" />
+      <TextEquiv conf="0.9920">
+        <Unicode>CARMEN FARIÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="heading" custom="readingOrder {index:18;} structure {type:heading;}">
+      <Coords points="2033,4644 3702,4644 3702,4793 2033,4793" />
+      <TextEquiv conf="0.9938">
+        <Unicode>DENTISTA MUY AFAMADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="2033,4793 3702,4793 3702,5164 2033,5164" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Escolta N.o 75, (altos)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="paragraph" custom="readingOrder {index:20;} structure {type:paragraph;}">
+      <Coords points="2033,5164 3702,5164 3702,5412 2033,5412" />
+      <TextEquiv conf="0.9703">
+        <Unicode>Gastronomos, quereía comer cosas riquís¬ mas? Probad los renombrados bizcochos de LA FOR¬ TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

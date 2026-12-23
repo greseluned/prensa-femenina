@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:49</Created>
+    <LastChange>2026-12-23T21:04:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="414,484 493,484 493,537 414,537" />
+      <TextEquiv conf="0.9990">
+        <Unicode>12</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1515,505 2013,505 2013,554 1515,554" />
+      <TextEquiv conf="0.9851">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="679,589 1703,589 1703,656 679,656" />
+      <TextEquiv conf="0.9717">
+        <Unicode>IN ANSWER TO MIGUEL GUERRA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="397,670 1192,670 1192,2877 397,2877" />
+      <TextEquiv conf="0.9982">
+        <Unicode>When the Honorable Representative Miguel Guerra told the Camara that he was not sure that the Jones Act allows for 300,000 more voters, did he imagine that the women of Porto Rico would bow in humble submission to this edict and allow it to pass for a fact? If he did—then pheraps it would be well for Mr. Guerra to consider the following authorita¬ tive advice—from United States Senator Miles Poindexter—a member of the Committee, res¬ ponsible for the Jones Act. The information comes thru the Congressional Committee of the National American Woman Suffrage Associa¬ tion, at Washington, by Mrs. Helen H. Gard¬ ener, Vice Chairman of the Committee and 5th. Vice President of the National American Asso¬ ciation. Washington, May 27, 1919. My dear Mrs. Froscher: I am in receipt of a letter from Mrs. Shuler, Corresponding Secretary of the National Ame¬ rican Woman Suffrage Association, requesting me to learn for you whether or not the organic act passed by the Congress of the United States in 1917 authoriped the Legislature of Porto Rico to enfranchise the women of that country. I have been trying to get at the men who were on the committee which passed the act, known as the “Jones Act.” Senator Shafroth (Demo¬ crat) who had charge of it I believe, says that it is his recollection and it was his understan¬ ding that the act was so worded, after much discussion, as to leave in the hands of the Porto Rican legislature that power. He advised me to try to see the only two other men now living here who were on that committee and get their opinions. I was able to see Senator Miles Poindexter (Repubican), who was one of the members of the committee, and he has today sent me a letter, copy of which I enclose. You will see that it is his understanding that the Legislature of Porto Rico has that power conferred upon it and that was the intention of the Act. I also went to the Department of the Interior and secured from the Secretary a copy of the original law and a copy of the organic act pas¬ sed in 1917. I mailed the printed matter to you in a franked envelope from the Department of</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1217,684 2010,684 2010,2884 1217,2884" />
+      <TextEquiv conf="0.9977">
+        <Unicode>the Interior, marking page 25 which gives the authority in Section 35 and am enclosing here¬ with a copy of that Section. I had the opinion of the legal advisor for Porto Rico in the Department of the Interior, the opinion of the Senator Poindexter. All of them believed and believe now that the power resides in your Legislature to enfranshise the women of Porto Rico. Two of them believe THAT THE WOMEN OF PORTO RICO ARE ALREADY ENFRANCHISED AND HAVE SIMPLY TO TEST IT BY REGISTERING UN¬ DER THE SAME LAWS THAT EFFECT THE MEN AND GOING TO THE POLES AND VOTING. I hope that this is clear to you, and that some of you will test the JONES ACT at the earlist opportunity. With best wishes, believe me, Very sincerely you, (Signed) Helen H. Gardener. (Enclosure) UNITED STATES SENATE Mayo 24, 1919. My Dear Mrs. Gardener: In the confusion of calls upon me at the Sena¬ te yesterday, and on account of being diverted by participation in an important debate which was taking place, I entirely forgot to get you a copy of the Porto Rican Government Act, and I regret it very much. I enclose a copy of the Act herewith. Section 35 relates to suffrage. You will notice the pro¬ vission there that after the first election the only qualifications required of voters is that they shall be “citizens of the United States, 21 years of age, or over.” This includes, of course, women who are citizens of the United States, 21 years age or over, since the world male is not used. There is the further provision that voters shall have such additional qualifi¬ cations as may be prescribed by the Legislature of Porto Rico.” It is my opinion that under this provision women 21 years or over, citizens of the United States, in Porto Rico have the right of suffrage,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1041,3101 1453,3101 1453,3150 1041,3150" />
+    </ImageRegion>
+  </Page>
+</PcGts>

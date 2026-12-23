@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:26</Created>
+    <LastChange>2026-12-23T20:25:26</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-08-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,109 508,109 508,182 228,182" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2045,74 2291,74 2291,151 2045,151" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:cartoon;}">
+      <Coords points="419,351 2117,351 2117,1537 419,1537" />
+    </ImageRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="922,1572 1644,1572 1644,1680 922,1680" />
+      <TextEquiv conf="0.9857">
+        <Unicode>GLORIA DE LA PRADA, ILUSTRE ESCRITORA ESPAÑOLA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="947,2024 1592,2024 1592,2133 947,2133" />
+      <TextEquiv conf="0.9854">
+        <Unicode>CONDICIONES:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="228,2280 1289,2280 1289,2743 228,2743" />
+      <TextEquiv conf="0.9924">
+        <Unicode>"Fémina" saldrá cada quincena. La colaboración será solicitada. Toda la correspondencia debe ser diriji¬ da a la Directora. Se cangeará con los periódicos literarios y de información del país y con los litera¬ rios del extrangero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1706,2266 2305,2266 2305,2666 1706,2666" />
+      <TextEquiv conf="0.9859">
+        <Unicode>Anuncios: $12.00 6.00 3.00 1.50</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="228,2799 1289,2799 1289,3196 228,3196" />
+      <TextEquiv conf="0.9849">
+        <Unicode>Suscripción: Un mes en Macorís $0.50 Un mes en el interior 0.50 Un mes en el extranjero 0.75 Número suelto 0.25</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1314,2701 2355,2701 2355,3196 1314,3196" />
+      <TextEquiv conf="0.9880">
+        <Unicode>Administradora, Petronila Angélica Cémez. Oficina: José Reyes No. 10.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

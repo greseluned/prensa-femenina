@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:36</Created>
+    <LastChange>2026-12-23T20:37:36</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1922_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="211,133 483,133 483,239 211,239" />
+      <TextEquiv conf="0.9784">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="483,133 2095,133 2095,239 483,239" />
+      <TextEquiv conf="0.9603">
+        <Unicode>Fé</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="483,239 2095,239 2095,526 483,526" />
+      <TextEquiv conf="0.9371">
+        <Unicode>Los Deligtos del "Flitt"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="483,526 2095,526 2095,2877 483,2877" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Llorosa y acongojada, una amiga me confiaba las las penas de su alma. —Oye quieres—me decía—, yo también quise fir¬ tear, para conocer lo q. era esa cosa alegre y ligera q. practican con tanto éxito las mujeres extranjeras. Ahora la triste experiencia me ha demostrado que no servimos las españolas para ese juego. Porque firtear es jugar con el amor; en éste juego el acierto está en no poner más que el espiritu; pero es muy dificil, por¬ que amenudo, sin que una se de cuenta, toma parte el corazón y.. —¿Y?.. —Y puede venir la desgracia de toda la vida. Llega un momento en que posesionadas de nuestro papel de firteadoras, no queremos escuchar al propio corazón, para poder seguir jugando, y sucede que cuando por fin le prestamos atención ya es tarde... Yo tuve, un.. ¿novio?, un ¿flirte?.. No sé como llamarlo; era un hombre que me gustaba infinitamen¬ te; quizá por eso me dediqué a hacerlo sufrir. Quise firtear, ser coqueta quería probar “eso” y jugué con su corazón, haciéndome la frívola, la cruel, la coqueta, por fin conseguí con mis imprudencias apartarlo de mi lado. Cuando me di cuenta de q. lo quería con toda mi alma, de q. me había enamorado verdaderamente, era ya tarde, estábamos separados por mil rencillas y ya era demasiado orgullosa para pedirle perdón y con¬ fesarle mi amor. Mas tarde, por despecho o por no sé que, me ca¬ sé con un hombre rico, mejor tipo que él, y que ade¬ más me adora, pero a quien yo no quiero ni podré querer ya. Flirteé demasiado, y ahora sufro mi castigo. Siento la nostalgia de mi amor, y esto me hace ser des¬ graciada... ¡Pobre amiga mía! Estaba tan triste al contarme esto, que no tuve valor para reñirla un poco. ¡Pobre mariposa, que quiso jugar con fuego y se quemó las alas! No supo ver que un hombre es nuestro mientras siente que somos suyas, al igual que una mujer es de un hombre mientras comprende que el cariño de éste le pertenece completamente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="483,2877 2095,2877 2095,3034 483,3034" />
+      <TextEquiv conf="0.9858">
+        <Unicode>LEONOR DE OLÓZAGA. (Española).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="434,263 2095,263 2095,3175 434,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

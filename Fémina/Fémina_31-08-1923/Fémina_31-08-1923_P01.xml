@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="161,228 2219,228 2219,456 161,456" />
+      <TextEquiv conf="0.9910">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="161,456 2219,456 2219,614 161,614" />
+      <TextEquiv conf="0.9907">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="161,614 2219,614 2219,859 161,859" />
+      <TextEquiv conf="0.9881">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="161,859 2219,859 2219,1070 161,1070" />
+      <TextEquiv conf="0.9963">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="161,1070 2219,1070 2219,1175 161,1175" />
+      <TextEquiv conf="0.8954">
+        <Unicode>Elmo 2 San Pedro de Macorís, Agosto 31 de 1923 Alto. 26</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="161,1175 2219,1175 2219,1421 161,1421" />
+      <TextEquiv conf="0.7477">
+        <Unicode>Ulra Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="161,1421 1202,1421 1202,3192 161,3192" />
+      <TextEquiv conf="0.9973">
+        <Unicode>N O puede ponerse en tela de duda esta gran verdad: El feminismo va día por día avanzando en el amplio campo de su desenvolvimiento, sobre todo en la gran extensión de tierras comprendidas, limitadas por Venezuela, Co¬ lombia i las Guayanas al Norte i el Cabo de Hornos al Sur. La doctrina—si lo es— tiene, finalida¬ des mui nobles; mui grandes, mui sabias i por ende mui útiles. La mujer debe ocupar el puesto que le corresponde en la sociedad. Despreciando prejuicios i nutriendo su intelijencia debe, tiene la obligación imprescindible de aspirar a prepararse de modo a quedar completa¬ mente extraña a la especie de tutelaje a que se la tiene uncida como un carro al hombre, por los códigos; estos la tratan no como un menor, no como un ser incapacitado, sin personalidad jurídica, sino como un objeto más o menos hermoso y atrayente; de niña está bajo la patria potestad en veces tiránica i bestial; de casada sale de una tutela para entrar ciega por la pasión, apremiada por la necesidad, acosada por el miedo al celibato, o Dios sabe por qué, en otro domi¬ nio quizá peor que el primero; de viuda o divorciada en lugar de estar sujeta a un amo queda a merced de innúmera falanje de amos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1202,1421 2219,1421 2219,3192 1202,3192" />
+      <TextEquiv conf="0.9951">
+        <Unicode>I es que el hombre, so pretexto de de¬ fender sus derechos negando a la mujer los suyos oculta con malicia la defensa de sus vicios a fin de que ningún control pueda re¬ primirlos. Copiemos de 'Eva Futura, novela fe¬ minista del atildado escritor Francisco Gic¬ ca, Director de 'El Progreso, vocero libre¬ pensador de Buenos Aires: “ "Este libro es verbo de combate i de redención para el sexo oprimido. Es decálogo de sus futuros derechos. Es NORTE hacia el cual las siervas marchan, pidiendo justicia, igualidad i dig¬ nificación. Estas páginas tratan de vulgarizar los anhelos feministas, reformando la vetusta conciencia del hombre, i formando una nue¬ va conciencia en la mujer. I la infamia que durante siglos reinó proclamando: LA MUJER ES PROPIE¬ DAD DEL HOMBRE" seguirá la era de justicia cuando la humanidad, MARCHANDO EN POS DEL IDEAL proclamará: LA MUJER ES IGUAL AL HOMBRE" Para esta alta finalidad es preciso que la mujer se prepare para la lucha mui ruda que inpone el logro de sus justas aspiracio¬ nes: la adquisición de sus derechos civiles i políticos. Ya en Sur América cuenta como leader feminista peruana, con Maria Jesusa Alva¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="161,1456 1202,1456 1202,1789 161,1789" />
+    </ImageRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="161,1789 1202,1789 1202,3192 161,3192" />
+    </ImageRegion>
+  </Page>
+</PcGts>

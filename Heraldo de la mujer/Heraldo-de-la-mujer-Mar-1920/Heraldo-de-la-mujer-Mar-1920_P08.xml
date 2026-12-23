@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:30</Created>
+    <LastChange>2026-12-23T21:19:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="384,386 483,386 483,474 384,474" />
+      <TextEquiv conf="0.9972">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="483,386 2219,386 2219,474 483,474" />
+      <TextEquiv conf="0.9905">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="483,474 2219,474 2219,596 483,596" />
+      <TextEquiv conf="0.9708">
+        <Unicode>El Poeta y la Besconocido</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="483,596 2219,596 2219,684 483,684" />
+      <TextEquiv conf="0.9913">
+        <Unicode>A Trinidad Geyls, con todo mi afecto. daz, un espíritu selecto con delicadezas muy raras en un alma de hombre.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="384,684 1289,684 1289,2070 384,2070" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Cuando en este siglo de desquiciamiento. la hu¬ manidad fatigada busca nuevos rumbos y nuevos idea¬ les de perfección; cuando Leadbeater en su “Inner Life” y Maeterlinck en su libro “La Mort” analiza las teorías espiritualistas acerca de los destinos del hombre. cuando se funda en París una sociedad que con el nombre de Metapsiquia y teniendo por miem¬ bros pensadores y hombres de ciencia (Flammarión entre ellos), estudia problemas de ocultismo, una re¬ vista americana, al morir la poetisa Ella Wheeler Wilcox, la juzga mediocre, porque se dió la mayor parte de su vida al estudio de la Teosofía, y a través de sus composiciones se nota la influencia filosófica de estos estudios en la luz espiritual que irradia en sus estrofas. ¿Es que desconocen que el amor al misterio ha sido entodos los tiempos rasgo distintivo de los grandes poetas? Ese amor, que Emilio Carrere llama “aristocracia de espíritu” forma una parte esencial en la moderna literatura poética. Victor Hugo y Teófilo Gautier no lo desdenaron. Alfredo de Musset y Lamartine nos hablan de ilumi¬ naciones divinas y la Teoría de la Reencarnación solamente ha inspirado tantos poemas, que todos jun¬ tos formarían varios volúmenes. Oid a Amado Nervo: ¿En cuál de estos torneos tus colores llevé, y en cuál castillo tus loores entonaron mis labios halaguenos? Y si nunca te ví ni te amé viva, ¿por qué hoy vas y vienes pensativa por la bruma de nácar de mis suenos? Toda la obra del sublime bardo mejicano está llena de notas como ésas, porque era un intuitivo au¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1314,614 2219,614 2219,1929 1314,1929" />
+      <TextEquiv conf="0.9956">
+        <Unicode>daz, un espíritu selecto con delicadezas muy raras en un alma de hombre. Y no son únicamente los poetas enfermizos y neurasténicos los que emplean su tiempo en arroba¬ mientos místicos: Santos Chocano, el fuerte; el de los versos robustos y sonoros como la naturaleza de nuestra América, tiene algunas estrofas como ésta: ¿De qué estrella he venido sin que sepa el porqué a estas tierras de Indias donde acaso encarné ya otros veces, y guerras de otros siglos viví? En Puerto Rico la influencia es clara y directa en algunos de nuestros poetas más notables. Tal ocurre en Pérez Pierret, Negrón Flores, Eugenio Astol, los hermanos Ribera..... Pérez Pierret en sus “Bronces” rotundos, lapi¬ darios, aunque se muestra a veces incrédulo sin “la más leve creencia” debe a la musa misterio muchas cosas sugestivas: “Ya no te acuerdas, Luisa? Te llamabas Kendjé, y eras todo el tesoro del fellah Abou'l-Bekr, entraste en la mazmorra envuelta en tu alquicel, yo era un “perro cristiano” de la testa a los pies. De José J. Ribera, revolotea en mi cerebre un hemistiquio, como una mariposa de alas cándidas que dice: “Creo en la celeste reencarnación......? Ella Wheeler cantó los ideales de fraternidad y sano optimismo que forman la base de la filosofía teosófica. De su noble vida y de su poesía consola¬ dora he de ocuparme en otra ocasión.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1314,1929 2219,1929 2219,1982 1314,1982" />
+      <TextEquiv conf="0.9873">
+        <Unicode>Concha MELENDEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="marginalia" custom="readingOrder {index:7;} structure {type:marginalia;}">
+      <Coords points="1314,1982 2219,1982 2219,2035 1314,2035" />
+      <TextEquiv conf="0.8992">
+        <Unicode>1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="384,2070 2219,2070 2219,2263 384,2263" />
+      <TextEquiv conf="0.9914">
+        <Unicode>NIVEO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="384,2263 1289,2263 1289,3070 384,3070" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Jugando están los ángeles con plumones de cis¬ nes, copos de espuma y gotas de rocío. Con tanta rapidez, y en tan contínuos giros caen sus aéreos ju¬ guetes sobre la ciudad iluminada por la luz artificial, que muy pronto quedan los más altos edificios, las amplias avenidas, las aceras, escalinatas, barandajes, automóviles, tranvías y transeuntes revestidos de al¬ bo y deslumbrante ropaje, mientras los ángeles ríen y tras los cristales se agrupan niños, jóvenes y ancia¬ nos contemplando sonrientes la primera nevada. Re¬ suenan grítos infantiles y exclamaciones de alegría por todas partes celebrando el juego celestial que idealiza y embellece cuanto ha tocado y hace pensar que no nos tiene completamente olvidados nuestro Padre que está en los cielos. ICuantos necesitan del frío y de la nieve para reponer su salud! Mi hermana a quien adoro por ser adorable y porque también es para mí en tierra extraña, imagen viva, representación diaria, reminis¬ cencia contínua de un hogar que ya no exis¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1314,2298 2219,2298 2219,2894 1314,2894" />
+      <TextEquiv conf="0.9939">
+        <Unicode>te sinó como culto sagrado del alma y de la mente; como luz inextinguible que disipa las sombras iluminando el camino largo o corto por recorrer.... es una de los miles que esperan recuperar salud, ale¬ gría y fuerza gracias al frío, y llena de fé y de amor, ha salido a darse en la escalinata, rodeada de amigas y amigos de todas las edades, el primer baño de nieve que recibe gozosa con el bello semblante vuelto ha¬ cia arriba, y las manos extendidas cual si enviara una oración o cual si recogiera con los nuevos copos las bendiciones de nuestros amados ausentes, que desde el cielo velan por sus hijos con la misma ter¬ nura y abnegación con que lo hacían en el hogar. lOh, Dios! también sobre el papel caen gotas de rocío de mi corazón......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="1314,2894 2219,2894 2219,2999 1314,2999" />
+      <TextEquiv conf="0.9920">
+        <Unicode>LUISA AMELIA DE HOSTOS, (Asiul Ailema).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="marginalia" custom="readingOrder {index:12;} structure {type:marginalia;}">
+      <Coords points="1314,2999 2219,2999 2219,3070 1314,3070" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Nueva York, Dic. 15, 1919.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:Seal;}">
+      <Coords points="1041,3122 1463,3122 1463,3210 1041,3210" />
+    </ImageRegion>
+  </Page>
+</PcGts>

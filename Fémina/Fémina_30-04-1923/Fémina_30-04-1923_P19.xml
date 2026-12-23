@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:13</Created>
+    <LastChange>2026-12-23T20:46:13</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1487,0 2330,0 2330,228 1487,228" />
+      <TextEquiv conf="0.7235">
+        <Unicode>Apobito Constituciones de la Nacion</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="620,438 2020,438 2020,895 620,895" />
+      <TextEquiv conf="0.9468">
+        <Unicode>-FEMINA-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="620,2526 2020,2526 2020,2964 620,2964" />
+      <TextEquiv conf="0.9890">
+        <Unicode>PAISAJE DE PLAYA MUERTA S. P. DE MACORIS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="359,1186 2243,1186 2243,2228 359,2228" />
+    </ImageRegion>
+  </Page>
+</PcGts>

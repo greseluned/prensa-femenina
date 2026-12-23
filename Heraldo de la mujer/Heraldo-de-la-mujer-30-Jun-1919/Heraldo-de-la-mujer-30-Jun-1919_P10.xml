@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:48</Created>
+    <LastChange>2026-12-23T21:04:48</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="451,442 1272,442 1272,519 451,519" />
+      <TextEquiv conf="0.9986">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1272,442 2090,442 2090,519 1272,519" />
+      <TextEquiv conf="0.9771">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="451,519 1240,519 1240,1537 451,1537" />
+      <TextEquiv conf="0.9967">
+        <Unicode>ra así evitar la gangrena que pudiera corroer el conjunto. La importancia de la novela en la cultura y mejoramiento de los pueblos, es innegable. La novela instruye, deleita y moraliza. Por su forma amena y sencilla, puede ser comprendida por todos, sabios e ignorantes. Y sus útiles lecciones, en vez de aburrir a las personas poco dadas al estudio, atraen e intere¬ san, tanto por el encanto de la narración, como por presentarse revestidas con el espléndido ropaje de la belleza, siempre admirable y admi¬ rada aún por los seres menos elevados mora¬ mente. Además, ningún género literario como la novela tiene la propiedad de conmover tan hon¬ damente las fibras del sentimiento; de hacer vibrar, de poner en conmoción las impresiones y sensaciones del alma: de aquí su acción mora¬ lizadora. ¡Por qué, pues, esa indiferencia inexplica¬ ble?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1259,554 2050,554 2050,1466 1259,1466" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Los editores no se atraven publicar las nove¬ las puertorriqueñas, porque dicen que el pueblo no lee y no las compra. Es esto cierto? No en absoluto. Hemos obser¬ vado que las novelas en español de autores ex¬ tranjeros son muy buscadas: aquí, pues, se lee algo. Pero no se protege la bibliografía regional. Se miran con desden las obras de autores puer¬ torriqueños, porque no tienen la perfección de un Blasco Ibañez. Y eso viene de lo alto, de lo más culto, de aquellas personas que por su ilus¬ tración y su decantado patriotismo, ni compran obras puertorriqueñas, y hasta ni pagan con puntualidad la prensa puertorriqueña; cuan do debían de ser los primeros en alentar y ayu¬ dar a los escritores genuinamente puertorri¬ ños. Otro día seguiremos ocupándonos de este asunto.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1259,1466 2050,1466 2050,1537 1259,1537" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="451,1537 1240,1537 1240,1754 451,1754" />
+      <TextEquiv conf="0.9821">
+        <Unicode>JOSE LEYENDA PUERTORRIQUENA Ana Roqué de Duprey</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="451,1754 1240,1754 1240,1831 451,1831" />
+      <TextEquiv conf="0.9963">
+        <Unicode>(Continuación)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="451,1831 1240,1831 1240,2831 451,2831" />
+      <TextEquiv conf="0.9888">
+        <Unicode>—¡Uf, qué oscuridad, dijo el administra¬ dor, asomando la cabeza por la puerta que a¬ duras penas podía abrir, pues el viento se lo impedía. —¡Tienes miedo, Aurora?—dijo Belén. —¡Qué voy a tener miedo! En esta casa esta¬ mos seguros, ¡verdad? —Lo malo es que se nos entre el mar—repli¬ có el administrador. —Y, ¡puede suceder? arguyó Belén. —Esta gente del barrio dice que hace muchos años penetró el mar en el caserío. Todos callaron, prestando atención al ruido ensordecedor del temporal. Aullaba el viento furiosamente, y bramaba el mar: todo era confusión y estruendo. —¡Cuándo amanecerá!—dijo Aurora. —El mar, el mar, se oyó de pronto, y un cla¬ nor inmenso salía de todas las bocas. —¡No juegues!—dijo don Sebastián—Esa sí que sería fatalidad, que al mar se le antojara nacer alguna de las suyas......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1259,1607 2050,1607 2050,2771 1259,2771" />
+      <TextEquiv conf="0.9954">
+        <Unicode>—Don Sebastián—gritó Suárez, otro aduane¬ ro, desde fuera. —¡Qué pasa? —Que el mar se nos viene encima. —¡Y qué se puede hacer? —¡Oh, Don, yo creo que no tenemos más reme¬ dio que confiar en la Divina Providencia, ella nos salvará. —Ya viene el día, gritaban las voces de los cuatrocientos vecinos del poblado. En efecto, una raya luminosa se divisaba en el horizonte, velado por las nubes, y la fuerte llu via que continuamente caía y cesaba de pronto. —Pero, el mar, el mar sube, sube, se oía. En tanto, en la pobre casa del cojo don Pepe, que se estremecía como la hoja en el árbol, se véa al niño José durmiendo tranquilo con la serenidad de la inocencia, y María y su esposo rezando padrenuestros y avemarías con el fer vor de verdaderos creyentes. —La está de día—dijo Belén—y Dios nos sal¬ ve, pues esto cada vez va en aumento. Más así Aurora como Belén eran valerosas y estaban tranquilas. —Señora, señora, entró gritando la sirvienta despavorida, nos arropa el mar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="1259,2771 2050,2771 2050,2831 1259,2831" />
+      <TextEquiv conf="0.9985">
+        <Unicode>(Continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:Seal;}">
+      <Coords points="1021,3105 1463,3105 1463,3164 1021,3164" />
+    </ImageRegion>
+  </Page>
+</PcGts>

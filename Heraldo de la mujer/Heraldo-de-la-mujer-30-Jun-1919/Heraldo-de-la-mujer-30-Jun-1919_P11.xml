@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:04:49</Created>
+    <LastChange>2026-12-23T21:04:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="416,519 1996,519 1996,758 416,758" />
+      <TextEquiv conf="0.9801">
+        <Unicode>THE WOMAN'S HERALD FOR WOMEN - AMONG WOMEN - BY WOMEN Organ of the Latin American Woman Suffrage Alliance.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="credit" custom="readingOrder {index:1;} structure {type:credit;}">
+      <Coords points="416,758 1996,758 1996,828 416,828" />
+      <TextEquiv conf="0.9576">
+        <Unicode>Editor: -GERALDINE MAUD FROSCHER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="302,856 2087,856 2087,2873 302,2873" />
+    </ImageRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:cartoon;}">
+      <Coords points="992,2456 1289,2456 1289,2877 992,2877" />
+    </ImageRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="302,2894 764,2894 764,2940 302,2940" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Courtesy of Woman Citizen.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="987,2894 1381,2894 1381,2936 987,2936" />
+      <TextEquiv conf="0.9841">
+        <Unicode>OUT OF THE WORLD.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1046,3112 1443,3112 1443,3157 1046,3157" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

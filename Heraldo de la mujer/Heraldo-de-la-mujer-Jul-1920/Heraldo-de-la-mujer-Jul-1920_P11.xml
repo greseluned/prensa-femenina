@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P11.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,428 1453,428 1453,477 937,477" />
+      <TextEquiv conf="0.9869">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2010,428 2055,428 2055,477 2010,477" />
+      <TextEquiv conf="0.9997">
+        <Unicode>9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="699,509 1691,509 1691,635 699,635" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Una hoja del pasado</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="699,635 1691,635 1691,719 699,719" />
+      <TextEquiv conf="0.9880">
+        <Unicode>Por Dolores Bolio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,719 1187,719 1187,3059 293,3059" />
+      <TextEquiv conf="0.9974">
+        <Unicode>También con una expresiva dedicatoria, acabamos de recibir la última novela de la eminente escritora me¬ jicana Sra. Dolores Bolio, a quien damos las más expre¬ sivas gracias por el obsequio. Hace algunos años que habíamos tenido el gusto de ver en “La Mujer Moderna” el retrato de la Sra. Bolio, que es en verdad una mujer, que a su gran ilustración une una gran belleza, y deseábamos conocer sus obras. Ayer nos sorprendió el correo con su hermoso libro. También es una inspirada poetisa la señora Bolio. Ha publicado en verso: De Intimidad, A tu Oído y El Do¬ lor de la Vida, y en prosa Aroma Tropical; teniendo va¬ rias obras en preparación, una de ellas Rumores de Arte y y de Vida. Respecto al libro que hemos leído con interés cre¬ ciente, es una novela de costumbres, de la alta aristocra¬ cia mejicana, escrito con ese delicioso estilo modernista, cortado, conciso, que tanta vida y tanto nervio da a la expresión del pensamiento, sin esas largas parrafadas que encontramos aún en las mejores novelas españolas. El protagonista de esta novela, nos recuerda un veleidoso personaje de una obra de Blasco Ibañez, en algunos de sus rasgos. En esta obra, la autora nos hace vivir su novela. La acción brota espontánea de la hábil pluma de la escri¬ tora, sin decaer jamás y cada vez inspirando mayor inte¬ rés. Parece una sucesión de cuadros en los cuales la au¬ tora ha ido incrustando pensamientos profundos, aureo¬ lados con el ropaje espléndido de una imaginación meri¬ dional, que presta alma y colorido a las ideas más no¬ bles y más sensatas de las que, cual reguero de brillantes gemas, está salpicada la obra, haciendo el estilo elegante y delicioso a la vez que elevado. Sobre todo, lo que más lo realza, es esé modo espe¬ cial que tiene cada país latino-americano de expresar el español, que, separándose del purismo castellano, carac¬ teriza el modo original de hablar de los españoles de la nueva América, dándole gracia y esa sabrosa sal, que le imprime sabor local a la narración, haciéndola más ame¬ na e interesante. El hablar nosotros, los españoles de América, con el clacisismo y la pureza de un Cervantes, sería en nuestro concepto una falta imperdonable, contraria a la verdad; pues debemos seguír la evolución que el medio ambiente y la libertad y renovación de los tiempos nos imponen. Eminente feminista la Sra. Bolio, pone estas pala¬ bras en boca de doña Edelmira, mujer sensata y pensa¬ dora, al arguirle a un caballero que le dice lo siguiente: —“Opino, señorita, que la misión exclusiva de la mujer es la de ser madre. —Entonces—replica ella—pues que hay más de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1212,719 2097,719 2097,3059 1212,3059" />
+      <TextEquiv conf="0.9945">
+        <Unicode>siete mujeres para cada hombre, debía legislarse la poli¬ gamia..... Sólo así podría cumplir su misión todo el género femenino, sin escándalo”. "Doña Edelmira pasea su mirada con pizca de mali¬ ciosa observación y prosigue: —"Digame, buen amigo—¿si la misión de la mujer se redujese a ser madre, los hijos, viniesen con firmas de más o menos en el registro civil, no debían ser reconoci¬ dos en todas partes como un honor de la mujer? —"¡Oh, eso es diferente... El honor! —"¡El honor! Niegue usted que cumplir con la misión para que nacimos púede ser deshonroso y pondrá en riña la moral, con la naturaleza. —"¿Hijos sin padres legítimos? —"Pues tendremos que rendirnos a una evidencia. O los legisladores decretan la poligamia, desechada ya por la civilización, o no han nacido para madres todas las mujeres. La naturaleza o las leyes se equivocaron. —"No me convencen sus argumentos, señorita, los fisiólogos afirman.... bueno, la que todos conocemos. —"Dicen los fisiólogos muchas cosas, pero práctica¬ mente ¿qué se vé? yo pienso que el orden ideal de la sociedad, podría ser igual al de la colmena. Madres y obreras, ya que la naturaleza o las leyes se oponen a que las tres cuartas partes de la humanidad cumpla su misión.... con honor, (prosigue ella con iro¬ nía,) pienso que debe facilitarse como un derecho a las mujeres, como a los hombres, la manera de hacerse una personalidad en todos sentidos. —El ser humano, es decir, el ser inteligente, racional y libre, se siente impulsado a buscar un puesto tan ele¬ vado entre sus semejantes, como sus facultades le dan derecho a aspirar; no solamente necesita nutrir su cuer¬ po sino su vida ideal. —Si el único ideal de la mujer es la maternidad ¡cuántas encontrarían como corona a su virtud el fracaso de su vida! ¿Por qué no encaminar estas energías a di¬ ferentes actividades? —El hombre no sentiría que la mujer le usurpa un puesto, o como generalmente juzga el vulgo latino ameri¬ cano, cuando ella sigue una carrera científica, política o artística, etc.” Concluye la escritora con estas palabras que parecen ser la norma que le ha guiado con verdadero éxito: —La novela breve, sencilla de lenguaje, honda, pero no sentimental, si es posible concisa; que describa con dos palabras, que pinte con dos toques de acuarela, que filosofe en un corto diálogo y que no atormente ni apre¬ mie para moralizar, etc.” Quizás pronto podamos apreciar a la insigne autora también como poetisa, en tanto, nuestra felicitación. Ana ROQUE DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="1011,3164 1468,3164 1468,3234 1011,3234" />
+    </ImageRegion>
+  </Page>
+</PcGts>

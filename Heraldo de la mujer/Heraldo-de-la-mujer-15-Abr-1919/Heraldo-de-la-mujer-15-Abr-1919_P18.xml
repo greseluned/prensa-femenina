@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:07</Created>
+    <LastChange>2026-12-23T21:02:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,393 362,393 362,453 228,453" />
+      <TextEquiv conf="0.9977">
+        <Unicode>16</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="362,393 1988,393 1988,453 362,453" />
+      <TextEquiv conf="0.9789">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,453 1988,453 1988,589 228,589" />
+      <TextEquiv conf="0.9916">
+        <Unicode>PLUMAZOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,589 1096,589 1096,2813 228,2813" />
+      <TextEquiv conf="0.9920">
+        <Unicode>Si a la mujer derecho le dan dice un Señor, (cuyo nombre ignoramos, gracias a Dios,) para votar, mi saludo le negaré. ¡Ah vive Dios! y si parada la veo en el tren, lo que es mi asiento ne le daré ¡que le he de dar! y si veo que un rufián la ultraja delante de mí, me reiré de la gracia, cómo que hay Dios. Y si un malvado la roba o le pega le ayudaré, joh, si señor! aunque ésta sea mi ma¬ dre o hermana, ya se acabó para la mujer con de¬ rechos humanos, toda atención. Prefiero ser yo un rufián de baja ralea, peor que un león; pues a veces el rey de las selvas no bleza mostró, y yo no puedo ser noble, ni atento y cortés con ese ser abyecto que llaman mujer; y que pretende ¡gualárseme ante la ley! a mí, AL HOM BRE, a quien nadie en el mundo supera, (cuando a gatas se arrastra ante EL SER ABYECTO que le dió el ser!) ¡Si será humano ese tío! ¡Si tendrá aún la sangre del chango metida en la piel! ...... o bien más atrás en la especie, la del chimpancé!... ¿Qué pasará? ¿Habrá amagos de tempestad? Los submarinos vienen acá, dan un vistazo y a la Culebra se van de paso. Parece estos mares están custodiando. ¿Qué pasará? ¿Será un desembarco de mogolitos, amarillitos, de esos que están ha¬ ciendo muecas y piripetas a nuestro Sam? ¿O a¬ menaza a nuestra islita una intentona bolchevikis¬ ta? O simplemente los pajarracos del mar artero vienen buscando, los tibios rayos de un sol de fuego. Tal vez será o no será. ¡Pst!......lo que fuere ya sonará! Con el Cine por maestro, los títeres y titireras han aprendido los tunos, a robar...... carteras. Nueva industria lucrativa nos resulta a la verdad, la de carteristos y carteristas de la encan¬ tada ciudad. ¿Quién le tose en este punto a la bellísima San Juan? ...... ¿Nos quedaremos tal vez como el gallo de Mo¬ rón cacareando y sin plumas? ...... ¿Nos quitarán de una vez la enseñanza superior? ¡Cosas había que ver! que nuestra Legislatura volviera a los viejos tiempos de Adán o de Betsa¬ bé ...... o si queréis, aún más cerca, al siglo dé¬ cimo octavo. ¡Se necesita tupé para hacer ese PLANCHADO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1096,589 1988,589 1988,1936 1096,1936" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Tenga la Legislatura por decontado, que una golondrina no hace verano. Que la mujer riqueña siempre ha mostrado ser progresista. Siempre aspirando, a lo elevado, a lo más alto, a aquello que ennoblece a los huma¬ nos. En ciencias y artes, en conocimientos, siem¬ pre ha aspirado a llegar a la meta de lo alcanzado, por el hombre en la tierra, en esos ramos. Marchar para atrás JAMAS. No, ni pensarlo, a los tiempos de gallos y de galleras, y de borra¬ chos andando por donde quiera; nada, que nada, guerra al atraso, marchar adelante, siempre ade¬ lante; escalar las cumbres con valentía, y buscar en los templos do la luz brilla, el alimento precio¬ so, el pan de vida que nutre las almas con inmor¬ tales esencias, cuyas semillas, regadas luego en fértiles campos, proporcionan al pueblo, todo el bienestar hermoso que da el Progreso. Cuando un templo se abre una vez para que penetre la luz de la vida, NO DEBE CERRAR¬ SE JAMAS. El día que se cerrara una escuela de las exis¬ tentes en Puerto Rico, excepto las de Ciencias Do¬ mésticas que están demás, toda la isla debería vestir de luto. Sería el principio de nuestra anulación. Mar¬ charíamos a pasos agigantados a convertinos en una playa de pescadores, o una factoría de labriegos ¿Estaría conforn e con eso esta Isla de Arte, esta Tierra Luz?.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="1096,1936 1988,1936 1988,1982 1096,1982" />
+      <TextEquiv conf="0.9697">
+        <Unicode>Lotys.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1096,1982 1988,1982 1988,2101 1096,2101" />
+      <TextEquiv conf="0.9896">
+        <Unicode>De Administracion.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1096,2101 1988,2101 1988,2603 1096,2603" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Suplicamos a nuestros subscriptores (aferte¬ nadamente muy pocos) que no han abonado el úl¬ timo semestre de Album Puertorrigueño que ven¬ ció en febrero, se sirvan abonarlo a la mayor bre¬ vedad, pues esta empresa ti ne gastos imprescin¬ dibles, y confiando en la honorabilidad de personas que siempre han gozado de buena reputación, les hemos enviado los recibos. Con este número también recibirán todos los subscriptores los recibos del primer trimestre de “Heraldo de la Mujer cuyo abono esperamos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1096,2603 1988,2603 1988,2705 1096,2705" />
+      <TextEquiv conf="0.9774">
+        <Unicode>"Heraldo de la Mujer" y "Picturial Review"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1096,2705 1988,2705 1988,2848 1096,2848" />
+      <TextEquiv conf="0.9957">
+        <Unicode>Si se toma la suscripción de estos dos periódi¬ cos UNIDOS, en esta Redacción, costarán $5.00 al año ambos. Pago adelantado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:Seal;}">
+      <Coords points="1046,3045 1445,3045 1445,3108 1046,3108" />
+    </ImageRegion>
+  </Page>
+</PcGts>

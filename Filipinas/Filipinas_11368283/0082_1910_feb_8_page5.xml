@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:24:11</Created>
+    <LastChange>2026-12-23T20:24:11</LastChange>
+  </Metadata>
+  <Page imageFilename="0082_1910_feb_8_page5.jpg" imageWidth="4075" imageHeight="6007">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="163,270 2343,270 2343,408 163,408" />
+      <TextEquiv conf="0.9594">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2343,270 3688,270 3688,408 2343,408" />
+      <TextEquiv conf="0.9979">
+        <Unicode>331</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="326,469 1976,469 1976,871 326,871" />
+      <TextEquiv conf="0.9784">
+        <Unicode>MULTIMILLIONARIAS SOCIALISTAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="326,871 1976,871 1976,4055 326,4055" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Paris, 30 Diciembre.—Las señoras multimi¬ llonarias yanquees, entre las cuales estí actual¬ mente muy de moda el espíritu democrático, han tomado partido por la huelga que recien¬ temente han planteado las costureras de blusas de Nueva York. La célebre Ana Morgan, hija del famoso rey de los reyes del dollar, es la presidenta del Sindicato huelguista, y ayer, acompañada de su hermana Alina y de algunas amigas archi¬ millonarias como ellas, se trasladó al barrio en que las costureras celebraban una reunión. Al verlas llegar en lujosos automóviles y en¬ vueltas en riquísimas pieles, las huelguistas creyeron que aquellas elegantes damas iban al meeting por puro “snobismo”, por extrava¬ gancia y por parar el rato; pero pronto se con¬ vencieron de que el propósito de aquellas pri¬ vilegiadas de la suerte era apoyar eficazmente sus reivindicaciones. Ana Morgan pronunció un vehemente dis¬ curso justificando la huelga, y diciendo que este movimiento, que pronto habría de exten¬ derse á las demás obreras y á los demás Es¬ tados de la Unión, conduciría infaliblemente á una organización sindicalista de todas las cos¬ tureras, que las pondría en condiciones de emanciparse del yugo patronal, que tan incon¬ sideradamente las explota. Aunque las ideas de Ana Morgan difieren de las de su padre, éste según parece, no la contraría. No ha faltado quien sospeche que ante esta actitud radical de Ana, su padre iba á desheredarla; pero los hechos desmienten tal suposición pues esta Navidad, Morgan ha regalado á su hija un espléndido “cheque”, á pesar de saber que gran parte de ese di¬ nero sería para las huelguistas. Las costureras en huelga, acompañadas de los estudiantes, hicieron ayer una gran ma¬ nifestación de simpatía en la quinta Avenida ante la maguífica morada de sus protectoras,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="326,4055 1976,4055 1976,4896 326,4896" />
+      <TextEquiv conf="0.9849">
+        <Unicode>Sabed, amables lectores, que el JAMON PIÑA que se vende en el almacen de Vicente E. Genato es el más ba¬ rato de los de su clase por tener mayor peso. Madres, quereis criar á vuestros hijos sanos y robustos para que en el dís de mañana sean diguos apoyos de la Pátria querida? Alimentadlos con les fabricados bizcochos, de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1976,469 3688,469 3688,4896 1976,4896" />
+      <TextEquiv conf="0.9956">
+        <Unicode>La lucha contra la enfermedad de la "pereza" Esta dolencia, conocida en medicina con el nombre de "unciniaris" causa grandes estragos en las provincias del Sur de los Estados Unidos, acarreando al mismo tiempo importantes pérdidas económicas. Hace descenios de años ya que en aquellas comarcas se conoce bajo el nombre de "lazy sickness," una enfermedad consuntiva, cuyos principales síntomas consisten en que el enfermo, por ella atacado, muestra dicidida aversión contra todo esfuerzo, por pequeño que sea sin que, al parecer, su estado de salud le obligue á guardar cama. Poco á poco se pre¬ sentan todos los síntomas de una fuerte anemia contra la cual son impotentes todos los remedios. El paciente se ve atacado á menudo de una especie de hambre canina, que le induce á devorar hasta la tierra, la arena y la arcilla. En el estado de Georgia estos enfermos son conocidos con el nombre de: "elag eaters." Hasta hace pocos años la ciencia médica se vió impotente á esta extraña dolencia. Al doctor Charles Stiles iniciador de la sección zoológica del departamento de Higiene le cabe el mérito de haber descubierto el agente de la mencionada enfermedad, que resulta ser un pa¬ rásito, el uncinario, que se ve en los intestinos del hombre nutre principalmente la sangre de éste. En la autopsia encontró el doctor Stiles, á menudo, de 700 á 800 de estos parásitos en el intestino humano. La gran extensión que éstos han adquirido en las provincias Sur de la Unión, es debido al lamentable atraso de la higiene pública en aquellas regiones, donde faltan hasta las más primitivas medidas sanitarias. El número de personas atacadas de la "lazy sickness" se calcula en millones. El trata¬ miento de esta enfermedad es considerado como sencillo y consiste mayormente en la aplicación de timol y de sulfato de magnesia. El coste del tratamiento por persona no excede de un dollar. El archimillonario Mr. Rockefeller acaba de destinar un millón de dollars para la lucha contra la mencionada dolencia. Pero antes que nada es menester ilustrar á la población de las comarcas infestadas respecto á las causas de esta enfermedad á lin de que consientan en someterse al tratamiento y á las medidas sani¬ tarias indispensables. Gastronomos, querela comer cosas riquisi¬ mas? Probad los renombrados bizcochos de LA FOR¬ TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="326,4896 3688,4896 3688,5196 326,5196" />
+      <TextEquiv conf="0.9906">
+        <Unicode>IMPERIAL LIVERY STABLE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="326,5196 3688,5196 3688,5436 326,5436" />
+      <TextEquiv conf="0.9527">
+        <Unicode>Cervantes n.o 380.—Telésono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

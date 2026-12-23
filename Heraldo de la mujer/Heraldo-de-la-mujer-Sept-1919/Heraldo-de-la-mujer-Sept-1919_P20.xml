@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:30:16</Created>
+    <LastChange>2026-12-23T21:30:16</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="987,498 1539,498 1539,642 987,642" />
+      <TextEquiv conf="0.9554">
+        <Unicode>MODAS AGOSTO Y SEPBRE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="367,1522 1240,1522 1240,1565 367,1565" />
+      <TextEquiv conf="0.9949">
+        <Unicode>ción, tanto para las señoras como para los niños de todas edades.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="367,1565 1041,1565 1041,1614 367,1614" />
+      <TextEquiv conf="0.9750">
+        <Unicode>SEDAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="367,1614 1041,1614 1041,2084 367,2084" />
+      <TextEquiv conf="0.9965">
+        <Unicode>En seda los tejidos más en uso, son los ligeros y delicados �Crepe de China. Georgette, Chi¬ ffon, Tussah, Muselina de seda, etc. Todas estas telas son lustrosas, y hermosísimas, y sumamente artísticas, a pesar de su delicadeza. Nada más bello y sugestivo que un grupo de jovencitas vestidas con estas telas primorosas, pues semejan un jardin en plena florecencia, con la ventaja de que la mujer es una flor con alma que por su hermosura y expresión eclipsa</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1487,1579 2132,1579 2132,2084 1487,2084" />
+      <TextEquiv conf="0.9932">
+        <Unicode>HECHURAS Como se ve en estos modelos, los trajes no se llevan exageradamente cortos, aunque si bas¬ tante estrechos en su parte inferior lo que es un poco molesto para las señoras. El secreto de la elegancia está en el buen corte del vestido, y en saberlo llevar con gra¬ cia y desenvoltura También, en escoger los colores que mas favorecen a cada tipo feme¬ nino y a la hechura que se adapte mas a su físico. Siempre se ha dicho que en la sencillez es¬ á la suprema distinción, y eso es tan cierte, que ningún traje sobrecargado de adornos, se e bien en ninguna mujer por bella que ésta sea Los colores claros son signo de buen justo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1036,2392 1487,2392 1487,2947 1036,2947" />
+      <TextEquiv conf="0.9909">
+        <Unicode>a las flores más preciadas del más esplendoroso jardín. Estos trajes de calle con mu¬ cho volantito favorecen en gran manera a las jóvenes delgadas, y los trajes de listas o cuadros a las gruesas. Las blu-as para diario cada día se confeccionan con más ar¬ te y contribuyen a realzar la belleza de la muj¬r. Los patrones de estos modelos pueden conseguirse en casa de Villamil Co. San Juan, P, R</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1631,2891 2008,2891 2008,2926 1631,2926" />
+      <TextEquiv conf="0.7217">
+        <Unicode>8g58 8g56 8g5o</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1041,3094 1448,3094 1448,3136 1041,3136" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="369,656 1016,656 1016,1505 369,1505" />
+    </ImageRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1016,656 1215,656 1215,1540 1016,1540" />
+      <TextEquiv conf="0.9825">
+        <Unicode>Son estos del verano los más espléndidos y bellos, en los que se llevan telas muy igeras, como ola¬ nes, muse¬ linas,velos tisáes,cre¬ pés,organ dis, ma¬ drases, y el gracioso Ginghan galaxi, que ostenta variados to nos A pe¬ sar de sus bellos co¬ lores, son estas telas lavables, y propias pa¬ ra la pre¬ sente esta¬ de todas edades</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="1215,656 2117,656 2117,1470 1215,1470" />
+    </ImageRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:image;}">
+      <Coords points="369,2084 1016,2084 1016,2905 369,2905" />
+    </ImageRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:image;}">
+      <Coords points="1066,1600 1448,1600 1448,2364 1066,2364" />
+    </ImageRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="1497,2098 2152,2098 2152,2926 1497,2926" />
+    </ImageRegion>
+  </Page>
+</PcGts>

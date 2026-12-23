@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:50</Created>
+    <LastChange>2026-12-23T21:14:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="402,474 1297,474 1297,540 402,540" />
+      <TextEquiv conf="0.9718">
+        <Unicode>16 HERALDO L</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="382,575 1274,575 1274,1733 382,1733" />
+      <TextEquiv conf="0.9907">
+        <Unicode>estén más preparadas que nosotros para el día en que rijamos en absoluto nuestros propios destinos. Por eso no me asusta el que se les dé el voto a las mujeres. REFERENDUN. Si fuese cierto que se lleve a cabo el plebiscito en nuestra isla, para determinar nuestro status político, ¿pensarán hacerlo sin contar con la mujer? Entónces podría llamarse semi-plebiscito, y sólo sería la opi¬ nión de medio país. Que no se tome nuestra opinión, y ve¬ remos el desaguisado que saldrá de ahí. Al tiempo...... Debe confiarse en la opinión sensata de la mujer puertorriqueña. REGRESO. Han regresado de Estados Unidos las señoritas Meléndez. Bienvenidas. R—ESTABLECIDOS. Lo están ya el señor Giorgetti y la se¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1349,572 2236,572 2236,1733 1349,1733" />
+      <TextEquiv conf="0.9949">
+        <Unicode>ñora de Huyke, de la indisposición que les aquejara. Lo celebramos. R—EPRODUCIDO. El importante periódico “La Crítica” de Lima, reproduce el artículo “Todo el mundo despierta”, escrito por nuestra di¬ rectora señora Ana Roqué, y publicado en este periódico. Agradecemos la deferen¬ cia. V—OCE NUOVA. Hemos recibido este semanario femi¬ nista que se publica en Milán (Italia). De¬ jamos establecido el canje. V—ALIOSO DESCUBRIMIENTO. Lo es sin duda el poder estirpar el Matizado de la caña. Felicitamos al señor del Valle Zeno. V—ALEN NUESTRAS MUJERES. También falicitamos a la señorita Ma¬ ría Villarini, por el triunfo obtenido en su último exámen. Margarita del Prado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="531,1852 1592,1852 1592,1940 531,1940" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Nuestras Tiendas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="382,2028 1279,2028 1279,2684 382,2684" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Todas las señoras y señoritas que visitan a San Juan se encuentran atraídas y sugestionadas por nuestras hermosas tiendas. El arte y el buen gusto acumula en ellas los mil objetos que inventa la civilización y que nos va enviando la gran urbe americana. Es el “París Bazar” uno de esos emporios de la moda en donde lo elegante y lo chic hace compe¬ tencia con lo rico y de excelente calidad. Allí se encuentra el surtido más completo de telas de seda Georgette lisos y estampados. Tules de seda y algodón. Adornos variadísimos y de un gusto exquisito para trajes. Encajes primerosos, Cintas, Bordados, Organdis, etc.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1354,2031 2241,2031 2241,2677 1354,2677" />
+      <TextEquiv conf="0.9911">
+        <Unicode>“González Padín” como siempre, hace de su establecimientos, ricos museos en donde se encuen¬ tra todo nuevo, bello y Flamante. En el bazar de “P. Schira”, encontrarán nues¬ tras bellas, y también los feos magnifica ropa he¬ cha, para todos los casos, y a piecios de situación. Las aficionadas al arte de Euterpe, pueden hallar en casa de “Sánchez Morales”, magniflcos pianos. tan buenos y acreditados como los que vende Teodoro Aguilar. Y por último, recomendamos a todas las ellas los maravillosos productos “Zelita” si quieren os¬ tentar en su cutis, la frescura de la rosa, y la aterciopelada y pura suavidad de la gardenia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="382,2715 1279,2715 1279,3038 382,3038" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Torrefaccíon de Café Movida electrícamente E. Isern—Prop. F. Isern—Manager. Café tostado y Molido a todas horas. Depósito: Calle Nueva Humacao, Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1354,2715 2241,2715 2241,3038 1354,3038" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Francisco González Fagundo ABOGADO y NOTARIO Teléfono 52. P. O. No.. Calle Domingo Quijano. Humacao, Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:Seal;}">
+      <Coords points="1026,3154 1473,3154 1473,3213 1026,3213" />
+    </ImageRegion>
+  </Page>
+</PcGts>

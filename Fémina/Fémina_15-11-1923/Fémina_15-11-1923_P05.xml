@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="305,165 575,165 575,242 305,242" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2040,165 2320,165 2320,242 2040,242" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="764,1645 1864,1645 1864,1726 764,1726" />
+      <TextEquiv conf="0.9855">
+        <Unicode>Una Vista de la Playa de Boca Chica</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="788,1817 1839,1817 1839,1996 788,1996" />
+      <TextEquiv conf="0.8561">
+        <Unicode>¡¡ Qimonías Notivas ¡¡</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="367,2087 1220,2087 1220,3203 367,3203" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Delicioso paraje de leyenda, encantadora Villa! Por el seguro de tus viejas glorias, desde el alcázar de tus fantasías, exaltas al poético delirio y pones en la rima la imájen de Sultana legendaria, anhelosa, romántica y altiva! Encantadora Villa que mueves al poético delirio! Anhelosa pareces, porque es estrecho para tí el retiro; porque te ciñe abrazo de montañas, como muralla de feudal castillo, que aprisionar quisiera tus ensueños y antes que agenos, sepultarlos vivos! Ciudad encantadora: Romántica te digo, porque es la virgen alma de tus vírgenes tu tesoro y tu asilo: (almas blancas, nenúfares que bogan en remansos divinos!) La dulce moradora de tus lares prodiga en tus recintos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1413,2087 2224,2087 2224,3203 1413,3203" />
+      <TextEquiv conf="0.9939">
+        <Unicode>lc que las primaveras te negaron: belleza y lozanías de paraíso! Sultana legendaria que te entregas a la añoranza de los tiempos idos.... Yo te aseguro Altiva, porque luciste los laureles íclitos de los tiempos brillantes, cuando la Gloria fabricaba nimbos! Y te inmortalizastes en las páginas que a tu grandeza reservó el destino, cuando bajo tu cielo, entre montañas, brotó la roja flor del heroismo! Peravia de leyenda, que anhelosa y altiva, desde las eminencias del pasado a más felices lontananzas miras: Para el brumoso devenir del tiempo, sea faro la esperanza que te anima, y en la noble ambición lleves la fragua donde forjar los sueños que fabricas: y así se diamanticen los ciclos de tu vida! JUAN G. BLANO Julio, 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:image;}">
+      <Coords points="382,365 2236,365 2236,1589 382,1589" />
+    </ImageRegion>
+  </Page>
+</PcGts>

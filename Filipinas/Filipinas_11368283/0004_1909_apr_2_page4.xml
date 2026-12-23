@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:24</Created>
+    <LastChange>2026-12-23T20:14:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0004_1909_apr_2_page4.jpg" imageWidth="1796" imageHeight="2726">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="289,338 345,338 345,387 289,387" />
+      <TextEquiv conf="0.9993">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="542,322 1358,322 1358,379 542,379" />
+      <TextEquiv conf="0.9790">
+        <Unicode>NUESTROS VOLCANES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="788,1249 1142,1249 1142,1287 788,1287" />
+      <TextEquiv conf="0.9796">
+        <Unicode>EL VOLCAN MAYON</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="277,1314 1672,1314 1672,2355 277,2355" />
+      <TextEquiv conf="0.9964">
+        <Unicode>La acción volcánica ha ejercido constantemente en Filipinas poderoso influjo, mar¬ cándose dos zonas paralelas, una que recorre la parte oriental del país y otra la occiden¬ tal, en la dirección aproximada de SSE. á NNO. Uno de los volcanes existentes en la isla de Luzon es el MAYON situado en la pro¬ vincia de Albay, que es el más importante de Filipinas y uno de los más notables del mundo. La meseta de la cumbre mide 2.734 piés sobre el nivel del mar. Su cráter se halla en los 127� 20'10" de longitud del meridiano de Madrid y 130� 14'10" de latitud N., al O. del pueblo de Libog y al NO. del de Albay. Su base no tiene menos de 26 kilómetros de diámetro. La cordillera en que se encuentra sirve de límite á las provin¬ cias de Camarines Sur y Albay. Su base no tiene menos de 26 kilómetros de diámetro. La cordillera en que se encuentra sirve de límite á las provincias de Camarines Sur y Albay. El MAYON se descubre desde gran distancia, sirviendo de faro á los buques que atraviesan el estrecho de San Bernardino. La figura del volcan es cóníca. Elévase ais¬ lado, altivo, majestuoso, imponente. La primera erupción de este volcan de que se tiene noticia, ocurrió en Febrero de 1616. En Junio de 1766 arrojó cenizas, arenas y grandes piedras, sintiéndose repetidos temblores.—El 23 de Octubre de 1767 tuvo lugar una muy terrible, que destruyó total¬ mente el pueblo de Malinaw y ocasionó grandes dafios á los de Cagsawa, Camalig, Bud¬ yaw, Guinobatan, Polangui y Ligaw. En el afio de 1800 ocurrió otra gran erupción des¬ pidiendo arena, cenizas y piedra en considerable cantidad. Mucho más asoladora aun fué la acaecida el 1.o de Febrero de 1814.—En 1827, 1834 y 1835 hubo fuertes erup¬ ciones, aunque menos desastrosas.— El 21 de Enero de 1845 principió otra erupción que duró ocho días.—En 1851 se registran dos erupciones de ceniza. El 27 de Julio de 1853 acaeció otra. En 1855 y 1857, nuevas erupciones llevaron el pánico á los habitantes de la comarca. El 2 de Octubre de 1872 otra erupción produjo grandes perjuicios á los pueblos.—La que tuvo lugar el 12 del mismo mes en que arrojó gran cantidad de pie¬ dra y arenas, cortó por completo el volcan, desde su cumbre hasta un tercio del mismo. La cortadura presenta un ancho de 40 á 50 metros. También en 1875 despidió enormes, piedras.—El 16 de Julio de 1881 hubo una erupción de lava. Posteriormente han ocu¬ rrido varias erupciones, y aun ahora continua despidiendo espesas nubes de humo y ro¬ jizos resplandores que lo revisten de imponente aspecto y majestuosa esbeltez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="232,393 1683,393 1683,1243 232,1243" />
+    </ImageRegion>
+  </Page>
+</PcGts>

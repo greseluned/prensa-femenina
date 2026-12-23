@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P15.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="171,361 2139,361 2139,453 171,453" />
+      <TextEquiv conf="0.9845">
+        <Unicode>HERALDO DE LA MUJER 13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="171,453 1123,453 1123,526 171,526" />
+      <TextEquiv conf="0.9689">
+        <Unicode>D-OCTOR MARTINEZ ALVAREZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="171,526 1123,526 1123,3080 171,3080" />
+      <TextEquiv conf="0.9977">
+        <Unicode>No podemos menos de felicitarle por su interés en promover en Pto. Rico el cultivo de la música se¬ ría la de los grandes maestros. Quizás tenga ahora éxito esa tentativa, que ya otros en años pasados, in¬ tentaron fomentar entre nosotros, y murió tan her¬ moso paso de avance de nuestra verdadera cultura. La música clásica es a la música, como las obras cien¬ tíficas, a las literarias. Quizás lo que no pudo arraigar entre un pueblo frívolo, ahora que sus estudios son más concienzudos, tenga éxito. E—L Sr. FRANCISCO DE PAULA ACUÑA. Nuestro distinguido y respetable amigo, que fué el fundador del Ateneo, ha sido uombrado Socio de Honor de ese centro. Distinción merecidísima. E—L PRIMER ATTORNEY PUERTORRIQUEÑO. Es el señor Mestre, al que congratulamos since¬ ramente E—L CLUB "BLUE BIRD". En Humaeao se ha constítuído este Club, inte¬ grado por distinguidas señoritas. Que prospere son nuestros deseos. E—L TEATRO ORIENTE. Este magnífico teatro de Humacao es uno de los mejores ornatos de tan bella ciudad. F—RATERNIDAD. Damos las más expresivas gracias a este distin¬ guido colega por el artículo encomiástico que nos de¬ dica a cuyos elogios no nos consideramos acreedoras. Aunque con escasos méritos, por una necesidad de nuestra alma, procuraremos ayudar én la medida de nuestras fuerzas a la cultura patria Pero hemos de decir a nuestro estimado colega, que después de estudiar durante cuarenta años el es¬ piritismo y sus fenómenos, abrigamos la convicción firme de que es la ciencia la que ha de estudiar; con independencia de toda idea religiosa, sus fenómenos. Ningún nexo tiene ni puede tener el espiritismo, con iglesia alguna; por lo tanto en nada pu de perju¬ dicar las distintas creencias que profesa la humani¬ dad. Es una ciencia, a la que se ha agregado la moral cristiana en toda su pureza; pero la cual nada influye ni puede influir en los fenómenos, que nos dan la evi¬ dencia de la vida ultra terrestre, y que son tan dignos de estudio, como los efectos de la electricidad, de las ondas hertzianas y otros fenómenos físicos que ocu¬ pan hoy la atención de los más eminentes científicos del mundo. H—EMOS RECIBIDO DE BALTIMORE. Un precioso vals con que nos obsequia su autor, el joven Julio Roqué Marín. Mil gracias. L—A GRANJA MASONICA. Brillante ha sido la inauguración de la Granja Masónica de Bayamón. Es otra casa de Diós que se levanta, donde se le</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1123,453 2139,453 2139,3080 1123,3080" />
+      <TextEquiv conf="0.9942">
+        <Unicode>da culto a ese Ser Supremo, practicando la Caridad, la más excelsa de las vírtudes. L'—ASTRONOMIE. Acabamos de recibir ese magnífico periódico cien¬ tífico que publica "La Sociedad Astronómica de Fran¬ cia”, bajo la dirección de Flammarion. M—R. ST. JOHN. Nos ha obsequiado el Dean de la Universidad con un catálogo de ésta, por el que le damos las más ex¬ presivas gracias. 0—BITO. Nuestra más sincera condolencia a las familias respectivas de los estímados amigos fallecidos recien¬ temente: Doña Carmen Otero de Galvez, fallecida en la Ha¬ bana, madre del señor Julio Gálvez Otero nuestro amigo. El Sr. Reyes Ruiz Soler, que acaba de morir en Santurce, el cual fué nuestro discipulo muy querido. Sra. Clemencia de Valdejully, muerta en Yabucoa. Ledo. Jose Marcial López, antiguo y estimado amigo. Srta. Pepita Conte, la dulce poetisa, cagueña, al¬ ma blanca, abierta a todo lo noble y grande, Doña Micaela Nusa de López, mujer superior y notable por muchos conceptos, esposa que fué de don Ramón B. López, y madre de nuestra compañera Mila López, y de la señora del Dr. Asford. Don Santiago Córdova, en Barceloneta. Doña Isabel Gelgel de González, fallecida en Es¬ paña y la esposa del Sr. Benedicto, nuestro actual Go¬ bernador, que murió en San Juan. También expresamos nuestra condolencia a la querida amiga Trina Padilla de Sanz, por la muerte de su nietecito. �Dichoso el que muere sin experimen¬ tar las amarguras del vivir! PERIODICOS NUEVAMENTE RECIBIDOS. "El Universo”, revista masónica, muy bien escri¬ ta y bien presentada. Es semanal. "El Piloto”, redactado por los Caballeros de Co¬ lón, revista quincenal muy interesante. "Revista Femenina Ilustrada”, revista mensual, de Managua, Nicaragua. Muy bien escrita. Direc¬ tora: Josefa T. de Aguerri. A todos deseamos larga vida y prosperidad. R—EGRESO. Aunque tarde, por la suspensión temporal del periódico, damos la bienvenida a los señores Teodoro Aguilar y señora, y a don Genaro Cautiño, que han retornado a la isla. T—EMBLORES DE TIERRRA. Desde octubre viene temblando la tierra a inter¬ valos. Primero Venus, luego tres de los más grandes planetas han venido acercándose a la-tierra, Júpiter, Saturno y Neptuno, pero ahora en marzo empezarán a alejarse. En abril seacercará un poco Marte. Lue¬ go, hasta octubre no tendremos más temblores pro¬ bablemente.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="1014,3185 1463,3185 1463,3241 1014,3241" />
+    </ImageRegion>
+  </Page>
+</PcGts>

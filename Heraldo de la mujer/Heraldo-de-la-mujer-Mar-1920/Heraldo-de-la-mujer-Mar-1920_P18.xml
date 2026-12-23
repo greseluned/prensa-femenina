@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="912,393 1450,393 1450,467 912,467" />
+      <TextEquiv conf="0.9859">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="709,624 1666,624 1666,758 709,758" />
+      <TextEquiv conf="0.9806">
+        <Unicode>Modas Parisienses</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="404,965 942,965 942,1466 404,1466" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Estos bellísimos trajes se pueden usar con o sin una túnica unida al corpiño. Cuello Directorio. Pueden hacerse de la tela que se desee Todos son elegantísimos y se adaptan a todos los tipos femeninos. ------ Estos trajes de niños son deli¬ ciosos para la presentación. - Puede verse en estos modelos que les trajes no se llevan muy cortos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="967,1533 1735,1533 1735,1600 967,1600" />
+      <TextEquiv conf="0.8061">
+        <Unicode>9221 F 1 9243 9219</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="481,2701 1834,2701 1834,2891 481,2891" />
+      <TextEquiv conf="0.9854">
+        <Unicode>LOS PATRONES SE VENDEN EN LA CASA DE VILLAMIL SAN JUAN, PUERTO RICO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="992,3122 1487,3122 1487,3192 992,3192" />
+      <TextEquiv conf="0.9850">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:image;}">
+      <Coords points="414,817 1931,817 1931,1614 414,1614" />
+    </ImageRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="414,1649 1931,1649 1931,2684 414,2684" />
+    </ImageRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="414,2684 1931,2684 1931,3017 414,3017" />
+    </ImageRegion>
+  </Page>
+</PcGts>

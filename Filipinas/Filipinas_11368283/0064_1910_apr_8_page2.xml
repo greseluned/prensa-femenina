@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:51</Created>
+    <LastChange>2026-12-23T20:20:51</LastChange>
+  </Metadata>
+  <Page imageFilename="0064_1910_apr_8_page2.jpg" imageWidth="4061" imageHeight="6032">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="455,296 536,296 536,410 455,410" />
+      <TextEquiv conf="0.9990">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1852,320 2433,320 2433,446 1852,446" />
+      <TextEquiv conf="0.9421">
+        <Unicode>FILI PINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="382,470 2075,470 2075,754 382,754" />
+      <TextEquiv conf="0.9944">
+        <Unicode>La flor de la amistad</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="382,754 2075,754 2075,5477 382,5477" />
+      <TextEquiv conf="0.9892">
+        <Unicode>A vosotras, y solo á vosotras, las que os ha llais en la primavera de la vida, en pleno flo recer de la existencia, van dedicadas estas lineas. Os hablan el corazón y la experiencia. La since ridad y la convicción profunda de los pensa mientos y de las ideas que voy á emitír algo valen.. ásí lo creo yo que el tortuoso camino vengo cruzando, lentamente, lentamente, y sin cesar. La juventud es un periodo glorioso de la vida. Ella es depositaria de la revelación de vuestro porvenir. En ella florecen las esperanzas. Todo lo que nos rodea tiene secretos encantos y nos es grato y placentero. Todo incita á la alegría. Por eso en la juventud no se piensa más que en go zar. La tristeza no halla refugio en nuestro pe cho, que rebosa entusiasino. ¿Oh, la alegría de vivir! Mas, no lo olvideis, queridas jóvenes: La juventud ofrece todas las mejores oportunidades de prepararse para el futuro, y el afán de dis traerse y gozar y "matar el tiempo", suele ser la causa de que esas oportunidades no se apro vechen debidamente. El egoismo suele dominar á la juventud, seducida por impulsos misteriosos y atracciones fantásticas Esas oportunidades no vuelven. Yo no es digo que os hagais pesimistas y atrabiliarias, y que abomineis del mundo y sus pompas. Yo lo comprendo. Juventud es alegría, fe licidad, ensonación. Joyas, flores, lazos, triunfos sociales... ¡Desgraciada el alma jóven que no vea el mundo de color de rosa! Pero el secreto del éxito se encuentra sabien do combinar el instinto egoista, por decirlo así, con los sentimientos más delicados. Esa feliz combinación si que constituye la suprema feli cidad, si felicidad existe en la tierra. Imaginaos por un momento que todo os sonrie, que nada os falta, que teneis á vuestro alcance todo lo que necesita una jóven para triunfar en el mundo, para ser admirada, para gozar, para hacer grata la vida. ¿Podreis ser completamente felices, y por mucho tiempo? Yo os aseguro que no, á menos que os anímen sentimientos geperosos; que semí buenas, amables, simpáticas. Existen tres cosas que pueden por si solas haceros agradable la existencia: la fé, la esperanza y el amor. Esos tres dones son mensajeros de la paz del alma y del consuelo en la tribulación. Cultiva un pensamiento y cosecharás una acción; cultiva una acción, y cosecharás un hábito; cultiva un hábito, y cosecharás un carácter; cultiva un car racter, y cosecharás tu destino. En vuestra peregrínación por el mucho en contrareis, joh, bellas jóvenes! ocasión de conocer y tratar á otros viajeros. Estos serán vuestros amigos. La amistad es el tesoro de la vida. Hay amistades que se rompen, pero siempre dejan alguna impre sión en el espiritu. Nuestro carácter lleva el sello del carácter de nuestros amigos. Nuestras cuali dades suelen absorber la de las personas de nuestra amistad, sean buenas á malas. ¬¿Cuál es el secreto de vuestra vida?¬pre guntó en cierta ocasión Elizabet Barrett Browning</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2075,513 3773,513 3773,5332 2075,5332" />
+      <TextEquiv conf="0.9886">
+        <Unicode>¡Y no es este mismo el secreto de múestras existencias triunfales? Emerson dijo: «Nuestra principal aspiración en la vida es encontrar algun amigo que nos es¬ timule á hacer lo que podemos hacer?�. Ese es¬ en efecto, el verdadero servicio y el fin de la amistad. Segun un escritor, «algunas personas actúan sobre nosotros como un tónico, como una estimu¬ lante y fresca brisa. Nos hacen sentir cual si fuéramos otro ser. Bajo el influjo de su presencia, podemos decir y hacer cosas que no diramos ni bariamos en otras circunstancias. Unos estimulan mi pen¬ samiento, vigorizan mis facultades, iluminan mi intelecto, despiertan el sentimiento de la poesia dentro de mi y abren el caudal de mi elocuencia; mientras otros abogan mis entusiasmos, cierran la valvula á mis espunsiones y me encierran dentro de mi propio ser. De su persona enana una atmósfera que paraliza mis sentidos espiritua¬ les y anula mi fuerza de expresión. Pero aquellos que nos aprecian, que procuran infundirnos con¬ tuanza, en vez de destruirla, acrecientan nuestras energias para llegar al fin. En su presencia nos sentimos fuertes, con una fortaleza casi igual á la magnitud de las dificultades que se nos opongan¬ ¡Ah, no existe un auxiliar, un estimulante, un mejor causante de alegría que un verdadero amigo! Bien pudo decir Ciceron: «Ellos parecian querer arrancar el sol del firmamento, porque les arrebató de la vida un amigo; pues no hemos recibido de los dioses inmortales nada mejor ni más grato¬ La amistad es un intercambio de cualidades es¬ pirituales, es una virtud colateral. No puede haber amistad sin reciprocidad. No puede uno recibirlo todo y no dar nada, y darlo todo y no recibir nada, para experimentar el placer y la gloría del verda¬ dero compañerismo. Yo os digo, amables jóvenes: Si teneis ami¬ gos, no vacileis en expresarle vuestra amistad. Si admirais á una persona, si le amais ¡por qué no revelárselo? Si os agrada la compañía de alguno ¡por qué no manifestarlo francamente? Ello no cuesta nada, y puede significarlo todo para vuestro amigo y para su amistad. Fué preguntada una señora cómo se arre¬ glaba para poder hallarse tan bien entre gente de trato desagradable. «Es muy sencillo, replicó ella; todo lo que hago es procurar imitar sus cualidades buenas y no prestar atención á las desagradables�. Ninguna fórmula mejor para gran¬ gearse amistad. Los que quieran tener amigos sinceros, deber cultivar las virtudes que infunden admiración y cariño. Si sois mezquinos tacaños, egoistas nadie os apreciará: debeis cultivar la ge¬ nerosidad y la longanimidad; debeis ser magná¬ nimos y tólerantes; debeis tener cualidades positi¬ vas; debeis ser valientes, porque al cobardo nadie le admira. Debeos confiar en vosotras mismas, de lo contrario, nadie confiará en vosotras. Hay que mirar alto; abrigar esperanzas, ser comunica¬ tivas, cultivar el optimismo. El pesimista es siem¬ pre repulsivo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="2075,5332 3773,5332 3773,5477 2075,5477" />
+      <TextEquiv conf="0.9679">
+        <Unicode>MARY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

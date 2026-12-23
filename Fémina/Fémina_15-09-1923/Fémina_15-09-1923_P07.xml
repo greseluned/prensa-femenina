@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,151 915,151 915,232 218,232" />
+      <TextEquiv conf="0.9587">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="915,151 2246,151 2246,232 915,232" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="218,232 2246,232 2246,968 218,968" />
+      <TextEquiv conf="0.9983">
+        <Unicode>por el altruismo de pocos, sino una institución positiva, una sociedad nacional que por conducto de sus orga¬ nismos dirijentes, sea fian¬ za de orden i progreso para los coasociados. Por lo demás si de este recuento de valores morales que se hace en el mundo no le viene una gran des¬ gracia a los pueblos débiles colocados en la ruta de la civilización, el porvenir anti¬ llano debe esperar mucho del movimiento socialista que nos viene de Europa, si al atravesar los mares po¬ demos depurarle de tal exa¬ jeraciones conque lo ha a¬ dulterado la reacción vio¬ lenta que ha producido en él la acción opresora de las caducas dinastías europeas. Creemos con José Victirino Lastarria que en América</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="218,968 2246,968 2246,1052 218,1052" />
+      <TextEquiv conf="0.4495">
+        <Unicode>A</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="218,1052 2246,1052 2246,1544 218,1544" />
+      <TextEquiv conf="0.9241">
+        <Unicode>Oh Tú!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="218,1544 2246,1544 2246,1684 218,1684" />
+      <TextEquiv conf="0.9807">
+        <Unicode>En el album de la Srta. MARINA MOYA. O qui que vous soyez, Montelle ou diesgel FENELON.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="218,1684 2246,1684 2246,1775 218,1775" />
+      <TextEquiv conf="0.9572">
+        <Unicode>Para Fémina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="218,1775 2246,1775 2246,2652 218,2652" />
+      <TextEquiv conf="0.9943">
+        <Unicode>No sé si eres mortal o si eres diosa; pero he podido adivinar que eres la más bella de todas las mujeres de mi florida tierra milagrosa; que te admiran también por virtuosa; porque ofreces sonrisas como Ceres frutos; i porque logras cuanto quieres, como una Reina amada i majestuosa; porque las Gracias ríen al mirarte creyéndote su hermana; porque inspiras pasiones i plegarias indiscretas.....; porque eres mirto en el jardín del Arte i leit motiv en el vibrar de liras de un entusiasta coro de poetas.....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="218,2652 2246,2652 2246,2722 218,2722" />
+      <TextEquiv conf="0.9731">
+        <Unicode>QUITERIO BERROA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="218,2722 2246,2722 2246,2792 218,2792" />
+      <TextEquiv conf="0.9467">
+        <Unicode>1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="342,1003 2097,1003 2097,3157 342,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

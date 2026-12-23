@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:16:23</Created>
+    <LastChange>2026-12-23T21:16:23</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Jul-1920_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="402,424 1294,424 1294,495 402,495" />
+      <TextEquiv conf="0.9962">
+        <Unicode>6 HERALDO DE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="402,495 1294,495 1294,614 402,614" />
+      <TextEquiv conf="0.9815">
+        <Unicode>MAS CERCA D</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="marginalia" custom="readingOrder {index:2;} structure {type:marginalia;}">
+      <Coords points="402,614 1294,614 1294,684 402,684" />
+      <TextEquiv conf="0.9313">
+        <Unicode>Par</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="402,684 1294,684 1294,1035 402,1035" />
+      <TextEquiv conf="0.9945">
+        <Unicode>El noble William Pen dejó bien cimentada su fama de hombre inteligente y bueno, al escoger estas bellísi¬ mas tierras que llevan su nombre! Aquí puede excla¬ marse con el gran poeta chileno Guillermo Matta. (cuyo retrato hecho por Eugenio M. de Hostos, íntimo amigo suyo, en “Meditando”, nos lo presenta como una de las personalidades más simpáticas de América).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="402,1035 1294,1035 1294,1368 402,1368" />
+      <TextEquiv conf="0.9826">
+        <Unicode>—Completa soledad! Léjos del mundo, En tu seno magnífico y fecundo, Madre Naturaleza, se alboroza El espíritu, y ansias de infinito, Ansias de eterno a tu contacto goza”....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="402,1368 1294,1368 1294,1508 402,1508" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Estos son los pensamientos que se atropellan en los labios cuando ascendemos mi hermana y yo, las monta¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="402,1508 1294,1508 1294,1789 402,1789" />
+      <TextEquiv conf="0.9960">
+        <Unicode>los mundos, sin saber jamás por do camina, ni el fin que persigue tras sus vidas...! Amor, dolor, penar serán tan solo, sombras de un existir donde lo ignoto camina siempre delante de los ojos, ocultándonos la luz esplendorosa de esa Verdad que</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="402,1789 1294,1789 1294,1894 402,1894" />
+      <TextEquiv conf="0.9831">
+        <Unicode>nos abisma y que en vano el alma busca ansiosa....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="402,1894 1294,1894 1294,3052 402,3052" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Mas dejando a un lado lo insondable volvamos la vista a nuestros campos, donde los frutos del trópico flo¬ recen y guardan en el seno de sus cálices, tesoros escon¬ didos que aún se pierden. ¡Cuán delicioso es el ambiente perfumado de nues¬ tras noches divinas de verano! Aquí, en las colinas del ensueño luce el cafetó sus blanquísimas guirnaldas de primorosas estrellas aroma¬ das. Y en sus uvas ya verdes ya rojizas, nos brinda el licor apetecido que al intelecto da el vigor perdido. Más allá los floridos limoneros con sus flores de amor y de pureza, y sus pomas de oro nos prodigan lagos de frescor y de ambrosía. Y la piña fruto divino de estas zonas, cuajando per¬ las que en su seno guarda, dulces cual la miel hiblea, rica en esencia erguida se levanta. Y el níspero, conjunto de embriagueces, y el mango fuente de regalos, y el dulce banano de la selva, pan na¬ tural, que pródiga Pomona quiso regalarnos. Y aún el tabaco, simiente bien traidora, que cual hastchiz protervo y encantado, lleva en sí el ensueño y la dulzura, y en sí lleva veneno despiadado. Aquí el búcare en invierno florecido, nuestro suelo sin igual alfombra, y el flamboyán más luego va cubrien¬ do las alamedas con sus flores rojas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1321,702 2221,702 2221,1140 1321,1140" />
+      <TextEquiv conf="0.9979">
+        <Unicode>ñas que nos rodean coronadas de pinos, o escondidas por tupidas selvas cuya voz misteriosa nos llama incesante¬ mente, y que, como todas las cosas, deja de atraer si ya se sabe que tras de la espesura y el misterio encontraremos veredas, encrucijadas, manatiales de agua cristalina que cantan dulcemente, predios cultivados con esmero, laderas cubiertas de margaritas o de helechos, peñascos tapizados de musgo unas veces o mostrando sus pupilas caras pizarrosas, otras.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1321,1140 2221,1140 2221,1508 1321,1508" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Cerca de la casa estilo antiguo en que nos hospeda¬ mos, construída en una colina, y que parece por su aspec¬ to y su distribución una de esas posadas suizas descritas por los novelistas entusiastas de la tierra de Guillermo Tell y Andrés Hoffer, corre un hermosísimo estero de le¬ cho tortuso cuyas irregularidades, tanto como las gran¬ des piedras que lo forman, producen a cada paso una cascada bullidora que el aire desgrana en brillantes o</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1321,1508 2221,1508 2221,2000 1321,2000" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Y el cedro gigantesco se levanta con el indiano lau¬ rel y la caoba. Y el árbol de Ilang-ilang con sus verdes flores es¬ trelladas, en la costa del sur su aroma esparce llenando el ambiente de fragancia. Y la ceiba de la selva soberana lleva en su regio sé¬ quito orgullosa, los príncipes de la flora indiara: el nogal con sus blancas flores; el ausubo gigante; el tama¬ rindo copudo y arrogante; el cupey y las burseras, que resinas primorosas nos regalan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1321,2000 2221,2000 2221,2052 1321,2052" />
+      <TextEquiv conf="0.5868">
+        <Unicode>-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1321,2052 2221,2052 2221,3052 1321,3052" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Pero volvamos la cara a nuestro pueblo: Aquí estamos viviendo nueva vida, aquella a que el Progreso nos convida. Pero penetra en los cerebros tan despacio, porque en extraña lengua aquí estudiamos. Las Ciencias, lo más grande conocido, si en el habla de Cervantes nos las dieran, ¡Qué hermosura! cuan pronto nuestro pueblo, los adelantos científicos modernos comprendiera. Pero eso de aprender el tecnicismo con palabras exóticas, que nunca traducidas a nuestra hermosa habla ven los niños, es lo mismo que estudiarlas en sanscrito, y no entender en jamás de los jamases su raro e intrinca¬ do simbolismo. Pero aún así, mi tierra muy amada, este búcaro de flores columpiado entre las ondas movibles resonantes del poderoso Atlante, va en progreso, buscando ese futuro deslumbrante, de ser en no lejano día, la Antorcha del Progreso Hispano, en el Centro del Mundo Americano, y formar con sus bellísimas hermanas, la CONFEDERA¬ CION DE LAS ISLAS ANTILLANAS.....!! Ana ROQUE DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r14" custom="readingOrder {index:14;} structure {type:Seal;}">
+      <Coords points="992,3157 1487,3157 1487,3227 992,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

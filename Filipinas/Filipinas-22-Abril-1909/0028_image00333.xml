@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:02</Created>
+    <LastChange>2026-12-23T20:14:02</LastChange>
+  </Metadata>
+  <Page imageFilename="0028_image00333.jpg" imageWidth="1784" imageHeight="2724">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="89,300 830,300 830,395 89,395" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Halaga ng pagpapasulat</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="89,395 830,395 830,1607 89,1607" />
+      <TextEquiv conf="0.9910">
+        <Unicode>Ang ibig tumangap ng pahayagang ito y mag¬ papauna ng bayad, alinsunod sa sumusunod na mga halagá: Sa mga taga Maynila y P0.30 bawa t bwan at kung magbayad ng paminsanan sa apat na bwan ay P1.20. Sa mga taga lalawiga y P1.20 bawa t tatlong bwan. Ang mag pauna ng P4.80 na bayad sa isang taón ay hahandugan ng tatlong li¬ brong wikang tagalog ó wikang castila, ayon sa magalingin ng nagbayad. Isang peseta bawa t talata ó renglon ang halaga ng mga palathala, kailan man at ang palathala y nauukol sa kagalingan ng isa ó ilang tao lamang; ngunit walang bayad kung nauukol sa ikagagaling ng kalahatan. Sino mang kababayang ibig na tumulong, ng pagsulat sa aming pahayagan ay ilalathala namin ang kanilang sulatin, kailan man at ma¬ galing ang pagkasulat at nauukol sa kagalingan ng Filipinas. Hindi kami nagsasauli ng original na ipa¬ dalá sa amin, mapalathala man ó hindi. Anó mang ibig ipabili rito sa Maynila ng mga “suscritora” ng FILIPINAS na taga lalawi¬ gan ay amin garanaping lubós at agad agad ng walang bayad sa aming pagpapagal, sapagka t mithi naming makatumbás ng karapatdapat sa mga tumatangkilik nitong FILIPINAS. Ipalakip sa pabilin ang halagá ng ipinabibilí at gayon dia ang akalaing katatagang gugol sa pagpa¬ padalá sa Correo, sa ferrocarril ó vapor. Ang mga “suscritorang” taga Maynila y ma¬ kapag-uutos sa amin sa bawa t kaya at ligaya</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="847,300 1588,300 1588,477 847,477" />
+      <TextEquiv conf="0.9853">
+        <Unicode>naming malaki ang kami'y makapaglingkod sa kanila. Ipadalá ang lahat ng sulat sa namamatnugot nitong pahayagan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="847,477 1588,477 1588,858 847,858" />
+      <TextEquiv conf="0.9588">
+        <Unicode>Antonio F. Oliveros DENTISTA Carriedo 82 altos del almacen Madrilena. Teléfono 4205.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="847,858 1588,858 1588,1267 847,1267" />
+      <TextEquiv conf="0.9599">
+        <Unicode>CLINICA ODONTOLOLOGICA - DE- Francisco de Guia CIUDAD DE CEBU, CEBU</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="847,1267 1588,1267 1588,1594 847,1594" />
+      <TextEquiv conf="0.9667">
+        <Unicode>Guillermo Flavier Pablo ABOGADO Y NOTARIO. PUBLICO. Calderon de la Barca 6 Plaza de Binondo N.o 213, Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="89,1607 1588,1607 1588,2084 89,2084" />
+      <TextEquiv conf="0.9737">
+        <Unicode>BAGO NÓ BAGONG DATING LINGO-LINGO! SINAMAY LEGASPI MAGAGANDA'T MATITIBAY RENGUENG ILOILO SAKDAL NG KARIKITAN Máa Alahas, Brillante, Perlas, atbp. Ipinagbibill nú tingian at pakyawan man sa calle Obando N.o 5, Sta. Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="89,2084 1588,2084 1588,2574 89,2574" />
+      <TextEquiv conf="0.9764">
+        <Unicode>FOTOGRAFIA LA MAS ARTíSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS Se hacen regalos a proposito INTERNATIONAL STUDIO 39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

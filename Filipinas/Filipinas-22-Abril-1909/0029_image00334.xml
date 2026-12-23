@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:02</Created>
+    <LastChange>2026-12-23T20:14:02</LastChange>
+  </Metadata>
+  <Page imageFilename="0029_image00334.jpg" imageWidth="1637" imageHeight="2729">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="65,177 1539,177 1539,232 65,232" />
+      <TextEquiv conf="0.9698">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="65,232 1539,232 1539,396 65,396" />
+      <TextEquiv conf="0.9809">
+        <Unicode>MANILA FILATELICA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="65,396 1539,396 1539,655 65,655" />
+      <TextEquiv conf="0.9843">
+        <Unicode>Es el título de una librería genuinamente filipina, que á pesar de su pe¬ queñez, figura como la mejor de esta capital por su clientela distinguida é ilustrada. En la misma se hallan en venta obras de Derecho —Legislación—Jurispru¬ dencia—Científicas—Filosóficas—Parlamentarias — Politícas — Socialistas Históricas—Literarias—Poéticas — Médicas—Escolares—Ciencias ocultas— Magias—Hipnotismo, Magnetismo—Sugestión y Espiritismo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="65,655 1539,655 1539,750 65,750" />
+      <TextEquiv conf="0.9741">
+        <Unicode>Calle Soler, 453 Apartado 70</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="65,750 786,750 786,1010 65,1010" />
+      <TextEquiv conf="0.9836">
+        <Unicode>La Campana</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="65,1010 786,1010 786,1283 65,1283" />
+      <TextEquiv conf="0.9871">
+        <Unicode>Gran surtido en Dulces finos, Horchata de Almendras helada, Sorbetes, Merengues helados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="65,1283 786,1283 786,1487 65,1487" />
+      <TextEquiv conf="0.9574">
+        <Unicode>"EL SOL"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="65,1487 786,1487 786,1828 65,1828" />
+      <TextEquiv conf="0.9485">
+        <Unicode>Almacen de Comes¬ tibles y bebidas :</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="786,750 1539,750 1539,1010 786,1010" />
+      <TextEquiv conf="0.9806">
+        <Unicode>Agua de Sibul Contra las dispepsias, infartos hepáticos y catarros gastro-intestinales crónicos Embotellada en el mismo manaptial ven-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="786,1010 1539,1010 1539,1283 786,1283" />
+      <TextEquiv conf="0.9546">
+        <Unicode>DEPOSITO "EL GUADALETE" CRFSPO, 78</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="786,1283 1539,1283 1539,1487 786,1487" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Francisco Carreon Vende piedras de Maycawayan de varias</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="786,1487 1539,1487 1539,1828 786,1828" />
+      <TextEquiv conf="0.9470">
+        <Unicode>DESPACHO Meycawayan, Bulacan; I. F. ó Sacristia No 50, Binondo. Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="65,1828 1539,1828 1539,2006 65,2006" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Ang "Noli me tangere" at "Filibusterismo" sa wikang tagalog</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="65,2006 1539,2006 1539,2456 65,2456" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Sa bowang darating, Junio ng 1909, ipalilimbag ni G. Saturnina Rizal (Neneng Rizal,) at ipamamahagui sa máa suscritor sa towing araw ng lingo ang isang entrega ó cuaderno na may labing anim na mukha, ang papel ay satinado at may kalakip na isang mainam na larawan, sa papel-cromo. Sampong céntimo lamang ang halaga ng bawat cuaderno. Kung tagarito sa Maynila ang suscritor ay magpapauna ng dalawang pesetang bayad sa apat na cuaderno at apat na larawan. Kung taga lalawigan ay piso (P100) ang ipagpapauna, bayad sa walong cua¬ derno at walong larawan at sa halaga ng franqueo at certificado ng sinabi nang walong cuaderno at walong larawang ipadadalang paminsanan sa correo. Ipadadala ang máa sulat tungkol sa baga na ito, at gayon din ang salapi, kay G. Saturnina Rizal, sa daang Lacoste, bilang 182, Sta. Cruz.--Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

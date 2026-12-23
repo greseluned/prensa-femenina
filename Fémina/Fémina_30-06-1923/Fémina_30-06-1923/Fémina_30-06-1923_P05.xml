@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:40</Created>
+    <LastChange>2026-12-23T20:46:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="255,225 1289,225 1289,298 255,298" />
+      <TextEquiv conf="0.9748">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1289,225 2330,225 2330,298 1289,298" />
+      <TextEquiv conf="0.9702">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,298 1289,298 1289,351 255,351" />
+      <TextEquiv conf="0.9701">
+        <Unicode>Conclusión</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="255,351 1289,351 1289,3361 255,3361" />
+      <TextEquiv conf="0.9949">
+        <Unicode>rraba, por meses enteros, a alguno de sus castillos del condado, haciendo en él vida de ermitaño, sin mas compañía que su mu¬ jer y algunos servidores. Pensais que Elsa, acostumbrada a la libertad y al bullicio de las fiestas, se rebe¬ laría, emancipándose del tirano que la secuestraba? Pues no fué así: Elsa fué un modelo de esposa paciente y dulce; y cuan¬ do se la veía aparecer, tras uno de aquellos largos destierros, jamás se la oyó una sola palabra de protesta, esquivando, con sonri¬ sa satisfecha, la curiosidad que pretendía sondear su corazón. La mujer es un misterio — concluyó la Sra. Pérez—— y no se puede vaticinar sobre ella, aún partiendo de causas tan concretas como lo son el carácter y el medio am¬ biente. —En robustecimiento de lo que acaba¬ mos de oir, — dijo la Sra. Ruiz — citaré un caso, constatado por mí misma en el que se vé cuan poco influye en algunos seres el medio ambiente. ¿Os acordais de Nisia, la muchacha que estuvo en mi casa hasta el verano pasa¬ do? Ella había quedado huérfana de padre y madre a los siete años y, a esa edad, sus parientes la interna on en un colegio de monjas que radicaba en la provincia. Doce años más tarde, en decadencia la institu¬ ción religiosa, el colegio fué clausurado y trajeron a Nisia a mi casa. Vivían conmi¬ go mis nietas Carlota y Susana, dos chiqui¬ llas traviesas y malcriadas, por mi excesiva benevolencia para con ellas. Yo me dije: “Nisia, educada entre páéticas religiosas, debe ser un dechado de mansedumbre y virtudes: mis nietas tendrán en ella un mo¬ delo que imitar”. A poco de estar con nosotras dijéronme mis nietas: “Abuela, ¿qué mal viento sopla en esta casa desde la llegada de Nisia? No encontramos nuestros pañuelos; perdemos nuestras agujas, nuestros dedales, nuestras tijeras”...... —Vosotras sois unas locuelas—decíalas yo: tened mas orden y vereis como no per¬ deis nada. Un día, empero, tuve ocasión de temer que algún espíritu maléfico anduviese en el hogar trastornando y embrollándolo todo. Un trajecito blanco de Carlota, que ella tenía en gran estima por ser de su primera comunión, desapareció del ropero; y por más que eché abajo la ropa, y abrí todas las gabetas, no logré encontrarlo. Al cabo de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1289,351 2330,351 2330,3185 1289,3185" />
+      <TextEquiv conf="0.9961">
+        <Unicode>un tiempo, necesitando un modelo de bor¬ dado que tenía Nisia, y no estando ella en casa aquel momento para pedírselo, fuí a su cómoda a buscarlo. Qué pensais lo que hallé en la búsqueda? Pues, el trajecito blanco de Carlota hecho pedazos. Cuando regresó Nisia la interrogué so¬ bre el caso. Palideciendo balbuceó: —No.... no he sido yo. —¿Quién, pues? —Sería Martina. Debo deciros que Martina es la vieja criada, con diez y ocho años a mi servicio y en quien tengo plena confianza. —Conque Martina, éh? La llamaré para interrogarla. Nó; nó—repitió ella — no fué Martina: sería la misma Carlota. —Criatura! — la dije indignada por el embuste — iría Carlota contra sus propios intereses? No la has oído lamentar la pér¬ dida de su traje? Confiesa que fuiste tú. —No: yo no he sido.... No pude lograr que confesara su falta: sinembargo la prueba estaba palpable y clara. Yo tuve un gran disgusto, y desde aquel día perdí la confianza en ella. Cómo aque¬ lla muchacha, educada por religiosas, que iba a misa y comulgaba con frecuencia, te¬ nía tanto aplomo para mentir; tanta sereni¬ dad para imputar a inocentes, hechos puni¬ bles cometidos por ella, convirtiéndose luego, entre quejas y lloriqueos, de acusada en acusadora; de víctimaria en víctima? No pude conformarme con tanta contradicción: enteré a un pariente de lo que sucedía y él la llevó a su casa. —Y no volvió V. a verla? —Nó: un día, en diligencias particula¬ res, llegué a la ciudad en que vive. Deseo¬ sa de hacerla una visita, fuí a su casa.... Saben Vds. lo que me sucedió?.... el pa¬ riente me dió con la puerta en las narices, pretextando que yo había calumniado a Nisia. —Oh! oh! —esclamaron todos, escan¬ dalizados. —De modo que la teoría del medio-am¬ biente—dijo la Sra. de Pérez—en el caso de Elsa y Gisela, como en el de Nisia, nos ha dado un soberbio mentís. Amigos míos, de rarezas iguales está llena la psicología fe¬ menina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="1289,3185 2330,3185 2330,3280 1289,3280" />
+      <TextEquiv conf="0.9841">
+        <Unicode>ISABEL A. VDA. PELLERANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="1289,3280 2330,3280 2330,3361 1289,3361" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Santo Domingo, Junio 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

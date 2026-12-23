@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:32</Created>
+    <LastChange>2026-12-23T20:21:32</LastChange>
+  </Metadata>
+  <Page imageFilename="0066_1910_apr_8_page4.jpg" imageWidth="3982" imageHeight="6019">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="486,295 557,295 557,397 486,397" />
+      <TextEquiv conf="0.9991">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1880,283 2405,283 2405,391 1880,391" />
+      <TextEquiv conf="0.9869">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="526,433 2118,433 2118,752 526,752" />
+      <TextEquiv conf="0.8864">
+        <Unicode>CARTAS Á PEPUTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="526,752 2118,752 2118,993 526,993" />
+      <TextEquiv conf="0.9621">
+        <Unicode>Pudor mal comprendido</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="526,993 2118,993 2118,5453 526,5453" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Mi querida Pepita: Si me víeses no me conocerías. Estoy tan vieja, tan flácida y tan derrengada, que estoy ins¬ pírando lástima creo que hasta á los pedruscos del arroyo. Supongo que estos detalles trístes no le harán cobrar aseo a tu antigua maestra de la¬ bores ni disminuirán un ápíce el afecto que me has guardado de ní�a. Pero mira ¡qué cosa más rara! Con mis ca¬ bellos blancos y mís temblores seniles y todo, voy sintiendo que el gusto de vida no se me ha¬ ido, antes al contrarío parece afirmarse más en mi enclenque personalidad y no sé si á restituíme por milagros de Padre Celestial, algunos adarmes de buen humor para pegar hebra contigo, siquiera epistolarmente, mientras llega para nil la hora de¬ finitiva. Yo quiero decirte, mi querida Pepita, una pequeña confidencia que hasta la fecha ha per¬ manecido inédita, inconfesada. ¿Te sonries, niña?... Créeme que hará muy mal. Lo que voy á re¬ velarte es muy grave y muy sérío, tanto que no se lo he comunicado ni á mi mismo Director es¬ piritual, y eso que le estímo y venero profunda¬ mente. ¿Sabes de qué se trata? ¿lo adivinas por lo menos? No, no; tá eres aún muy joven y muy de tus pobres abuelos que en gloría estén y que creían á píes juntillas que el teléfono era cosa del diablo. Cuando seas mayor y te duelan un poco en el cor zoneito las penas de la vida y hayas corre¬ tendo algunos kilómetros más de mundo, enton¬ ces te será dado saber por qué yo, que soy vieja y que ya apenas si como por falta de dientes, ano, sín embargo, las novedades de estos siglos, me abro un cuminito de luz para mi uso parti¬ cular y abjuro solemnemente de cuanto huela á retroceso, á misoneismo, á parada en la vía, á quietud de aguas muertas, en una palabra. Ya te estoy viendo con los ojuelos abiertos en asombro y duda de lo que te digo. Es posible que hasta llegues á pensar que tengo pactos con el Mengue y que no voy á misa siquiera. Error, error, mi adorable Pepíta! Yo gusto de los dirigibles Zeppelin, de los aeroplanos Wright, o Antoínette, de las teorías de Marx, de los tiquís¬ míquís psieológicos de Hoffding o de Oswald Kulpe del valor de la energia molecular según los des¬ cubrimientos últimos de Jean Perrin, de la Hald schute o escuela al aire libre y hasta del presu¬ puesto de Lloyd-George y del que pronto van a someter á nuestra Asamblea en Bagyo, y, sin em¬ bargo de todo esto, yo gusto también de creer en un Sér Supremo, de leer el Kempis, hacer obras de caridad y dar, cuando no tiene ni madre, ni padre ni perro que le ladre, un poco de arroz o un beso del corazón á un pobre haraposo y sucio Imaginome, mi amadísima niña, que todo esto y mucho más que me callo, me otorgan pleno dere¬ cho á darte algunos equejos sobre casos y cosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2190,457 3811,457 3811,5441 2190,5441" />
+      <TextEquiv conf="0.9876">
+        <Unicode>de la vida filipina, bajo la forma de cartas, que ire publicando si esta arterio-esclerosis de que estoy enferma me da salud y tiempo para recrear las horas de mi vejez con estos desahogos cordia¬ les. Dame la garantia de tu indulgencia, dime que escucharás compluciente á tu antigua maestra que ya no puede, porque tiene los dedos insegu¬ ros y todo el cuerpo temblón, ni hacer crochet, ni edar un pañuelito de piña, ni bordar con estam¬ bres multicolores unas zapatillas para regalárselas á tu novio (si ya lo tienes), pero que si siente ga¬ nas muy fuertes, casi una comezón vivisima de decirte que, en la hipótesis de que hayas hallado un dulce-corazón—-y perdona que traduzca la pala¬ bra inglesa, porque a mi me resulta un trabalen¬ guas eualquier idioma de más consonantes que vo¬ cales—tú no debes ponerte roja como la flor del hibiseo, que nosotros llamamos gumamela, porque tus rubores de colegiala no tendrian, en tal caso, núnguna razón de ser, ya que hablar de noviazgos, cosa la más natural del mundo, no es motivo su¬ ficiente para que el rostro de una joven se arre¬ bole con la grana de fáciles pudibundeces. Y mira tú por dónde, Pepita de mis en¬ trañas, llego sin querer al tema de esta, como yo, descuajaringada epistola. Pudor! pudor! oirás exclamar á todas horas, proclamandolo como el único recurso, ó cua¬ lidad de la mujer, sobre todo de la filipina. Yo no voy á negarlo. Más aún, yo lo afirmo y ratifico con todo el peso de mis setenta años, tan llenos de alegrías y venturas como de tris¬ tezas y contrariedades. ¡Castigueme Dios si miento al decirte lo que te digo con el alma en los labios! Pero tú has de saber, mi inolvidable Pepita, que si el pudor verdadero es una prenda exce¬ lente por su valor moral y porque nos da á las mujeres yo¬no sé qué suave apariencia de rosas primaverales, el fingido, en cambio, aquel pudor mal entendido, remilgoso y monjil, que es, según mis propias observaciones, el más co¬ rriente en plaza, causa±una±impresión tan desas trosa y chocante al ánimo, que éste, aún siendo el más tolerante en materia de critica femenina, prescinde de toda otra consideración y se va derecho á pensar y creer que ciertos aspectos ó manifestaciones del pudor son sencillamente ó una hipocresia refinada ó una±concepción hiper¬ bólica, cuando no falsa, de la pudibundez de nuestro sexo. Supongo que habrás asistido á fiestas, jiras y otras reuniones honestas de la buena sociedad filipina; supongo que no te faltan amigos, porque no hay manera de evitarlos, sobre todo cuando se tienen los ojos negros y los labios húmedos y rojos y la tez suavemente morena como tú: y supongo, en fin, que te han invitado alguna que otra vez á una comida de confianza en casa de cualquiera de tus amistades. Pues bien, mi querida Pepita; si tú has formado rancho aparte en esas reuniones, como si estuvieses aquejada de misantropía ó temieses que los hombres padecieran de alguna dolencia contagiosa; si tú, al saludarte ellos con un apretón de manos, les has alargado solo dos dedos ó á lo sumo tres de la tuya, y si luego, te has ido corriendo á encerrarte en el cuarto y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

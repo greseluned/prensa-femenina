@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:06:49</Created>
+    <LastChange>2026-12-23T21:06:49</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="451,530 518,530 518,586 451,586" />
+      <TextEquiv conf="0.9989">
+        <Unicode>20</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1517,519 2018,519 2018,575 1517,575" />
+      <TextEquiv conf="0.9551">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="724,624 942,624 942,681 724,681" />
+      <TextEquiv conf="0.9496">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="456,712 1244,712 1244,2863 456,2863" />
+      <TextEquiv conf="0.9979">
+        <Unicode>HERALDO DE LA MUJER saluda afectuo¬ samente a la culta ciudad de San Juan y a su digna prensa. Ajenas a nuestra voluntad.—Han sido las cau¬ sas de la interrupción sufrida por nuestra revis¬ ta. La marcha de la Sra América Duprey de López, hija de nuestra directora, para los Esta¬ dos Unidos, con toda su familia, nos obligó a ausentarnos de la culta ciudad de Humacao, donde dejamos con pena numerosos amigos que estimamos. La dificultad de conseguir una imprenta en San Juan ha retardado la salida del periódico, pero los suscriptores no pagarán el tiempo de suspensión. Amigos viajeros.—Han embarcado para los Es¬ tados Unidos, la Sra. Isabel A. de Aguilar, Srta. Carlota Matienzo, Sra. Josefa G. de Cartagena, Sr. C. Coll y Cuchí y señora. Para España, Sra. Polita de Diego de Llull. Deseamos impresiones agradables a los viajeros. Azahares.—Han unido sus destinos en Ponce la distinguida señorita Anita Romagueras y el joven Rafael Fábregas de San Juan y la señori¬ ta Rosalinda Fajardo con el Sr. Annexy en Ma¬ yaguez. Que la diosa de la Felicidad, les sonría eternamente. Biblioteca de Caguas.—A iniciativa de los ma¬ sones, cuyo presidente es el Sr. Santos Sanchi¬ drián, se están realizando grandes mejoras en la altruista ciudad del Turabo. No sólo la biblio¬ teca, sino los Asilos de niños pobres, y de Tu¬ berculosos, a favor del cual e acaba de hacer una fiesta en el Teatro Arcelay, con un lleno desbordante; pues Caguas es una Ciudad que se¬ cunda con entusiasmo toda obra de progreso o beneficencia. La señora esposa del dueño del teatro cedió el local. El Asilo de Desamparados sostiene ya 50 po¬ bres. Estos hermosos ejemplos son dignos de imitación. Boletín Histórico de Puerto Rico.—Hemos re¬ cibido el último número de tan notable publi¬ cación lleno de datos interesantes para nuestra historia patria. Todo el que ame a su país debe suscribirse a tan indispensable publicación. También hemos recibido algunos Boletines lel Colegio de Agricultura de Mayaguez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1247,617 2038,617 2038,2852 1247,2852" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Deploramos.—Los horrorosos incendios de Are¬ cibo y de Mayagúez; este último, que tantas vi¬ das ha costado, sobre todo niños, parece ha sido producido por una bomba criminal. Eso es ho¬ rrible. Dyer.—Mucho se interesa este representante por el bienestar de Puerto Rico, captándose nuestras simpatías. Este pueblo digno, nunca olvida a sus bene¬ factores, como tampoco olvida a sus detractores. Ejercicios de graduación.—Llena el alma de sa¬ tisfacción considerar el adelanto que en el cam¬ po intelectual, realiza la isla, y sobre todo la mujer, cada año. En la Universidad, el número de mujeres gra¬ duadas supera al de los hombres. En toda la isla estos actos han revestido la solemnidad que el caso requiere. Es la marcha triunfal hacia el Progreso que realiza Puerto Rico, con el aplau¬ so y el orgullo del país entero. Es el sucño rea¬ lizado de los Acosta, Baldorioty, Corchado, y todos aquellos prohombres llenos de patriotismo que precedieron. El Colegio Puertorriqueño ha tenido éxito también. Cerrar los Templos del Saber, jamás: multi¬ plicarlos hasta el infinito, es la aspiración uná¬ nime. El Feminismo y la religión.—Hemos visto con¬ signado en nuestro apreciable colega “El Ami¬ go de Todos”, que el feminismo no debe existir sin religión. Creemos que el autor de ese dicho no ha re¬ capacitado bien sus conceptos. El feminismo, que es la aspiración de la mu¬ jer a que se le reconozcan sus derechos, que, como ciudadana de un país democrático le co¬ rresponden, no tiene ningún punto de contacto ni en pro ni en contra de religión determinada. Es una aspiración política, común a todas las religiones, y que no perjudica a creencia algu¬ na. A los hombres no se le exige determinada religión para hacer uso del voto, y del mismo modo debe considerarse a la mujer. Por fortuna vemos que todas las instituciones religiosas, verdaderamente cristianas, favorecen tan legítima aspiración. La Liga Antituberculosa.—La Legislatura ha asignado $80,000 para un sanatorio. Y la Liga ha nombrado nueva directiva, bajo la presidencia de la Sra. Obdulia Cottes de Lá</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:Seal;}">
+      <Coords points="1046,3080 1443,3080 1443,3126 1046,3126" />
+    </ImageRegion>
+  </Page>
+</PcGts>

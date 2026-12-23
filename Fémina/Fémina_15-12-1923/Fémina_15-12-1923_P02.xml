@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:01</Created>
+    <LastChange>2026-12-23T20:41:01</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="248,133 1240,133 1240,210 248,210" />
+      <TextEquiv conf="0.9823">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,133 2355,133 2355,210 1240,210" />
+      <TextEquiv conf="0.9877">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="248,210 2355,210 2355,351 248,351" />
+      <TextEquiv conf="0.9830">
+        <Unicode>LIRIOS MIOS. Para "Fémina"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="248,351 1240,351 1240,1456 248,1456" />
+      <TextEquiv conf="0.9910">
+        <Unicode>-¡ Indiscreción ¡- Si al pasar cual viajero dilijente por el rincón de las nostalgias mías, escribiera una pájina en tu frente, de amorosos recuerdos... qué dirías...? Si fuera con un beso de repente, detrás de tus verdosas celosías, a humedecer tus labios... ¿del ausente en ese instante te recordarías...? Si traspusiera tu ventana en una de esas noches de ausencia gris de luna, al verme en la penumbra... qué dirías...? Mientras te viese yo desnuda y sola, con picaresca gracia de manola, en vez de despedirme... te reirias...?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1240,351 2355,351 2355,1456 1240,1456" />
+      <TextEquiv conf="0.9886">
+        <Unicode>¬ ¡Amo la Soledad ¬ Voy por las calles solo, trémulo y dolorido; la canalla se agolpa y charla en el hotel, y huyendo del bullicio alegre del Placer busco la soledad de la fuente y el nido... No soy un pesimista que vive retraído para negar al mundo con gárrulo desdén, y si en algunas tardes por el camino erré, fué para recordar los sueños que he vivido. Amo la soledad del río y del pinar; i porque amo la vida de Horacio o de Fray Luis de León, embriagadas de campesina paz, detesto altivamente las charlas del hotel, y huyendo del bullicio alegre del Placer, jdialogo con las musas de mi interior jardín...! Higney, R. D. PEDRO E. DICOUDRAY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="248,1456 1240,1456 1240,3157 248,3157" />
+      <TextEquiv conf="0.9965">
+        <Unicode>incubadora de hijos; sino que se consulta para los negocios, que sabe dar el consejo sabio o la frase de consuelo, que comparte sus preocupaciones, no por instinto sino po asimilación espiritual. Así pues desde su comienzo este feminis mo no ha seguido las huellas de sus precur soras de otra raza, sino que tomando de aquéllas solo lo que armonizaba con su tar diferente educación, ha hecho un feminismo con faldas, que no arma a la mujer contra el hombre, sino que le acerca mas a él robusteciendo los lazos espirituales que sor los que mas fuertemente consolidan y atar la hermosa vida del hogar. La mujer chilena no aspira a derechos políticos ni a sacar tal o cual candidato porque sabe muy bien que cualquiera que sea el elegido tiene a su lado una mujer, ya sea la madre, la esposa o la amiga que le murmura al oído una palabra suave y per suasiva: "Feminismo", palabra que el hom bre no teme, porque no le sabe a pedradas en los cristales del Congreso, sino a perfu me esparcido en el hogar. Y es por eso que ellos mismos abogar hoy por nuestra libertad civil. Un inteli gente y joven abogado cuyo nombre no se podía dejar en el tintero al escribir de estas cosas, hizo por medio de la prensa una activa campaña en pro de los derechos civi</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,1456 2355,1456 2355,3157 1240,3157" />
+      <TextEquiv conf="0.9967">
+        <Unicode>les de la mujer, y hoy día, tres señores se¬ nadores, que son tres eminencias en las ac¬ tividades políticas del país, han presentado al senado los proyectos de leyes que le da¬ rán la independencia económica y la colo¬ carán en el marco que requiere su cultura de hoy. Son muchas las instituciones femeninas que se han levantado en estos últimos años y cada una de ellas es un grupo de mujeres conscientes que se preocupan de elevar el ni vel moral de las que vienen tras ellas for¬ mando la interminable cadena humana que asciende, penosa pero seguramente hacia la meta. Es imposible dejar de nombrar algunas de esas mujeres y de esas instituciones: La primera es sin duda, la Sra. Echeberria de Larrain, que acaba de ser investida acadé¬ mica y que con el pseudónimo de �Iris� llenó muchas columnas de �La Nación� con ar¬ tículos vibrantes que sacudieron las volunta¬ des femeninas. La señora Luisa Linch de Morla que fué la iniciadora del �Club de Señoras� i la Sra. Delia Matte de Izquierdo, que desde su fun¬ dación es presidente de ese club. �El Cen¬ tro Femenino de Estudios� fundado hace tres años, por la que esta escribe, y que hoy dia es una institución floreciente que reune en su casa a centenares de señoras y señori¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

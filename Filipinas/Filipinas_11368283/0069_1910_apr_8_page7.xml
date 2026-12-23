@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:21:33</Created>
+    <LastChange>2026-12-23T20:21:33</LastChange>
+  </Metadata>
+  <Page imageFilename="0069_1910_apr_8_page7.jpg" imageWidth="4115" imageHeight="5992">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1444,4979 2560,4979 2560,5105 1444,5105" />
+      <TextEquiv conf="0.9720">
+        <Unicode>Srta. Carmen Edaño.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="276,5153 3728,5153 3728,5507 276,5507" />
+      <TextEquiv conf="0.9909">
+        <Unicode>El presente grabado con que engalanamos este número de nuestro semanario, pertenece á una de las jóvenes que más se distinguen por su cultura é ilustración en el pueblo de Lucena, de la provincia de Tavabas donde vió la luz primera. Tiene sus dieciocho Abriles, y en la actualidad regenta el magisterio de la escuela pública de dicho pueblo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:image;}">
+      <Coords points="337,533 3658,533 3658,4866 337,4866" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:11:58</Created>
+    <LastChange>2026-12-23T21:11:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Abr-1920_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="302,393 1210,393 1210,474 302,474" />
+      <TextEquiv conf="0.9943">
+        <Unicode>14 HERALDO DE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="293,509 1220,509 1220,3070 293,3070" />
+      <TextEquiv conf="0.9949">
+        <Unicode>la CENIZOSA DE LA HISTORIA, en el concierto de la Nación Americana, que va a la vanguardia del progreso mundial con sus progresistas colonias: Hawaii, Filipinas, Alaska, Islas Virgenes donde todas las mu¬ jeres votan. Y nosotras, mujeres puertorriqueñas, áQUé SOMOS? No nos movemos áver¬ dad? Esperamos que los hombres se mue¬ van, y nuestros hombres no se moverán en jamás de los jamases: su sangre mora se lo impide. Pero ese conceqto tan deprimente en que estamos ante nuestra nación y ante el mundo entero, (áme atreveré a decirlo?) ¡NO EN¬ ROJECE NUESTRO ROSTRO?...... ¿No tenemos sangre en las venas?......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1240,509 2154,509 2154,1537 1240,1537" />
+      <TextEquiv conf="0.9967">
+        <Unicode>T—EMBLORES. En la noche del 12 al 13, se sintió un tem¬ blor, cuando el planeta Marte, que se nos va¬ acercando más y más en estos dias. Estaba en el cenit. El día 15, ya cerca de la una de la tarde, se ha sentido otro de corta duración, cuando Marte estaba en el nadir. El 28 de este mes, el planeta rojo, que ve¬ mos brillar hacia el este todas las noches, estará más cerca de la Tierra. Desde esa fecha empieza a alejarse. Probablemente no habrá más temblores hasta octubre, después de este mes, si nuestros cálculos se confirmar. FELICITACIONES Nuestra Directora ha recibido valiosísimas felicita¬ ciones, ya por telégrafo como por correo, de toda la isla, por su nombramiento como miembro de la Sociedad As¬ tronómica de Francia. Muy reconocida queda ella por esas atenciones. Así también lo está al importante colega “El Uni¬ verso”, por las frases que le dedica.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="1240,1537 2154,1537 2154,1642 1240,1642" />
+      <TextEquiv conf="0.9923">
+        <Unicode>Margarita del Prado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1240,1642 2154,1642 2154,1852 1240,1852" />
+      <TextEquiv conf="0.9988">
+        <Unicode>EL TELESCOPIO MAS GRANDE DEL MUNDO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,1852 2154,1852 2154,3070 1240,3070" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Lo es el de Mr. Wilson en California. Su lente mide 2.50 metros de diámetro y da perfectas imágenes, mostrando detalles de estructura del más alto interés. Ahora se está haciendo el mapa entero del cielo, y trabajan en él 22,000 fotógrafos. Cuando se obtiene una fotografía se le aplica el microscopio el que va reve¬ lando la existencia de mayor número de estrellas. A la simple vista apenas si se alcanzan a contar 5,000. Con ese telecopio ya han podido fijarse 8,000,000, y eso que por su latitud California no puede estudiar bien las cons¬ telaciones australes. Un telescopio como ése en Puerto Rico, revelaría más de dos millones de estrellas más. Aquí se disting uen a la simple vista desde el llano, el Toucan, el Paon, el Phenix, el Altar, el Horno quí¬ mico, y la brillante Achernar con otras constelaciones australes que son esplendor de nuestro cielo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="992,3140 1487,3140 1487,3227 992,3227" />
+    </ImageRegion>
+  </Page>
+</PcGts>

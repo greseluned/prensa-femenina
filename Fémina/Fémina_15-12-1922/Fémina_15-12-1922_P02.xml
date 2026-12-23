@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:40:05</Created>
+    <LastChange>2026-12-23T20:40:05</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1922_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="178,88 1227,88 1227,158 178,158" />
+      <TextEquiv conf="0.9724">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1227,88 2293,88 2293,158 1227,158" />
+      <TextEquiv conf="0.9840">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="178,158 1227,158 1227,1824 178,1824" />
+      <TextEquiv conf="0.9974">
+        <Unicode>ciedad tiene poco que hacer para defen¬ derse. Creemos que tratándose de esa especie de egoismo colectivo, apesar de que se pre¬ senta sin antifaz y por tanto fácilmente se deja conocer, la sociedad mucho tiene que hacer para defenderse, pues no existiendo el principio de la equidad y de la justicia, el mas débil se sentirá arrollado por el mas fuerte, y este, por lo pronto tiene todas las probabilidades de triunfar. Y si nos referimos a esa otra especie de egoismo que existe en el elemento social, mucho también tiene que hacer la sociedad para defenderse, pues el individuo se nos presenta casi siempre con su cara de bon¬ dadoso. El egoismo en esta forma, es decir, con antifaz, ataca el derecho y el mérito extra¬ no; se ríe de la caída y sufre con el bien de los demás hombres, y no mirando más que lo que conviene a su propio ser, va propagándose poderosamente en el campo de los que laboran por el bien, y cuantas veces no ha llegado hasta causar la des¬ ventura de toda una familia! Cómo combatir pues, esta destructora enfermedad social? Consideremos que hay que atacar el mal en su raiz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="178,1824 1227,1824 1227,2087 178,2087" />
+      <TextEquiv conf="0.9926">
+        <Unicode>A Un Poeta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="178,2087 1227,2087 1227,3070 178,3070" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Hermano poeta: tu alma y la mía se nutren de vanas, pueriles quimeras, y en las locas alas de la fantasía nuestras ilusiones se marchan lijeras. De la vida amamos la melancolía, y son las tristezas nuestras compañeras, nunca en nuestras almas triunfó la alegría ni gozamos nunca dichas verdaderas. ¿Amor?..Cuantas veces mi alma soñadora siguiendo el encanto de alguna silueta se vió mal herida por mano traidora o por los desvíos de alguna coqueta... Así... no te extrañe si mi lira llora, que el Amor es triste, muy triste, poeta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="178,3070 1227,3070 1227,3175 178,3175" />
+      <TextEquiv conf="0.9671">
+        <Unicode>León BRAVO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1252,158 2293,158 2293,1824 1252,1824" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Toca a la madre en el hogar, cuando brote de manera casi natural, surgiendo de la discordia por los juguetes y los dulces. entre sus hijos; toca a la maestra en aula, cuando observe que su discípulo siente el dolor de que su compañero haya ganado el justo premio a su labor o a su conducta. Toca pues a nosotras ora de un modo práctico, ya con la sana prédica, cortar el mal en su raiz, que ya llegará el día en que trasmitiéndose de generación en genera¬ ción, un noble contrario sentir buscará albergue en nuestros pechos y la revindi¬ ción irá en progreso: de las sociedades mo¬ dernas a las sociedades futuras; del indivi¬ duo a la colectividad y se habrá desterrado esa injustificable e insana pasión, que de¬ prime también la propia personalidad del hombre. Este entonces, sintiéndose verdadera¬ mente independiente, será un verdadero ser racional; y los elementos sociales soli¬ dariamente respetados, serán felices, por¬ que habrán formado pueblos moralmente civilizados y unidos por los vínculos de la fraternidad humana que ha sido el ideal más alto de la regeneradora civilización cristiana. P. A. G.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1252,1824 2293,1824 2293,2087 1252,2087" />
+      <TextEquiv conf="0.9948">
+        <Unicode>La Zambra.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1252,2087 2293,2087 2293,3070 1252,3070" />
+      <TextEquiv conf="0.9954">
+        <Unicode>La zambra gitana tiene la salvaje, la loca alegría de los primitivos; vedlos, como saltan, revuelto el pelaje, vibrantes los cuerpos en gestos lascivos. Ved aquella moza de bermejo traje, ved, cual se extremecen sus senos cautivos entre la blusilla calada, de encaje, al compás gracioso de sus pies activos. Vedla; ya se acerca con paso garboso, sus mejores galas son sus quince abriles. En tanto que sirven el vino sabroso y cesa el estruendo de los tamboriles, entona una copla, un viejo gangoso que llora sus idos años juveniles.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="credit" custom="readingOrder {index:9;} structure {type:credit;}">
+      <Coords points="1252,3070 2293,3070 2293,3175 1252,3175" />
+      <TextEquiv conf="0.9710">
+        <Unicode>León BRAVO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:image;}">
+      <Coords points="2293,702 2479,702 2479,1579 2293,1579" />
+    </ImageRegion>
+  </Page>
+</PcGts>

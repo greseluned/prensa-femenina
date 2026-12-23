@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:10</Created>
+    <LastChange>2026-12-23T20:47:10</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-06-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="379,235 588,235 588,288 379,288" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="379,305 2323,305 2323,624 379,624" />
+      <TextEquiv conf="0.9933">
+        <Unicode>NUESTROS POETAS JOVENES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="379,624 2323,624 2323,800 379,800" />
+      <TextEquiv conf="0.9939">
+        <Unicode>YO SE QUE NO VENDRAS...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="379,800 2323,800 2323,873 379,873" />
+      <TextEquiv conf="0.9911">
+        <Unicode>A LA AUSENTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="379,873 2323,873 2323,2764 379,2764" />
+      <TextEquiv conf="0.9963">
+        <Unicode>Te huiste de mi amor, y desde entonce te espero lleno de un dolor cobarde, ay! cuando el sol, como adalid de bronce miente amores al alma de la tarde.... I he interrogado a todos los viajeros y todos me refieren pensativos, que te han visto cruzar por los senderos envuelta en tus ensueños fugitivos.... Algo dice a mi oído que ya tú no vendrás, que en vano abiertas, esperándote siempre, he mantenido de mi palacio lírico las puertas! I en la derrota de mi vida trunca sé que no volverás; que al rezo mío no tornarás los ojos regros nunca; que el pobre nido quedará vacío! I sin embargo, mi inquietud te espera, y no puedes negarme la rendida ilusión de aguardar tu primavera para el precoz otoño de mi vida! Te espero en cada tarde temblorosa, cuando el viejo dolor de las campanas prende un eco de amor en cada rosa y un recuerdo fatal en las persianas! I de tanto esperar, tristes y huecas, las que ayer fueron dulces ilusiones, van cayendo como esas hojas secas que el viento arranca de las ramazones! He recorrido triste y solitario los sitios donde te besé en la frente: la sombra de aquel tilo centenario.... y los escaños rotos de la fuente.... El balcón, los macizos verdecidos, la acacia, la campánula oportuna, bajo cuyos ramajes florecidos más de una vez nos sorprendió la luna.... I no vendrás después de amarme tanto! Ya no hilaré en la rueca de tu boca los besos de mi lírico quebranto.... por eso aquel dulce recuerdo, troca mi vida en duelo, mi sonrisa en llanto! No vendrás, no vendrás! Algo agorero repite a mi ilusión que no te espere, —en el viento que pasa— y yo te espero porque pienso en mi lívida agonía, que esta misma nostalgia que hoy me hiere puede amargar tu corazón un día! Yo lo sé. No vendrás a darme el vino embriagador de tu mirada vaga. En vano he de esperarte en el camino como una débil llama que se apaga! I medito en mi duelo sobrehumano, piadoso y condolido de aquel amor deshecho, que no en vano la ausencia es precursora del Olvido! Pero te espero con el alma ansiosa en cada tarde triste y temblorosa, cuando el viejo dolor de las campanas prende un eco de amor en cada rosa y un recuerdo fatal en las persianas.... MIG. ANG. PEGUERO HIJO. Junio 21, 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="930,2894 1807,2894 1807,3143 930,3143" />
+    </ImageRegion>
+  </Page>
+</PcGts>

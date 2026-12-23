@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:30</Created>
+    <LastChange>2026-12-23T21:19:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="473,361 1973,361 1973,561 473,561" />
+      <TextEquiv conf="0.9601">
+        <Unicode>Heraldo de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="399,554 2043,554 2043,674 399,674" />
+      <TextEquiv conf="0.9960">
+        <Unicode>REVISTA MENSUAL DEFENSORA DE LOS DERECHOS DE LA MUJER Representante en Puerto Rico de la Alianza Internacional de Mujeres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="300,674 2142,674 2142,849 300,849" />
+      <TextEquiv conf="0.9806">
+        <Unicode>DIRECTORA ADMINISTRADORA: ANA ROQUé DE DUPREY LEMA:—LAS AUTOCRACIAS Y DEMOCRACIAS—A MEDIAS—ESTAN CONDENADAS A DESAPARECER, BARRIDAS POR EL HUMANO PROGRESO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="300,849 2142,849 2142,1287 300,1287" />
+      <TextEquiv conf="0.9926">
+        <Unicode>COLABORADORAS Trina Padilla de Sanz (La Hija del Caribe) A. F. de M. (Ateme) Teresita Mangual de Cestero (Migdalia) Sisilia Arce de Astol Carmela Eulate Sanjurjo Carmen García de Quintero (Esmeralda) Amparo Fernández Náter Conchita Meléndez Luisa Amelia de Hostos (Asiul Ailema) María Angelina de Hostos Dr. Don Manuel Fernández Juncos. Dr. Don Cayetano Coll y Toste Dr. Don Francisco del Valle Atiles. Ferdinand R. Cestero María Luisa de Angelis</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="300,1287 2142,1287 2142,1358 300,1358" />
+      <TextEquiv conf="0.9794">
+        <Unicode>SUSCRIPCION ANUNCIOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="table" custom="readingOrder {index:5;} structure {type:table;}">
+      <Coords points="300,1358 2142,1358 2142,1501 300,1501" />
+      <TextEquiv conf="0.9484">
+        <Unicode>Un trimestre en el extranjero 1.00 Un semestre 1.50</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="300,1501 2142,1501 2142,1572 300,1572" />
+      <TextEquiv conf="0.9841">
+        <Unicode>AÑO II. SAN JUAN, P. R., MARZO DE 1920 NúM. 27.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="300,1572 2142,1572 2142,1642 300,1642" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Entered as secon class matter June 13, 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="764,1659 1691,1659 1691,1740 764,1740" />
+      <TextEquiv conf="0.9860">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="300,1740 2142,1740 2142,2996 300,2996" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Sociedad Astronómica de Francia......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="300,2996 2142,2996 2142,3070 300,3070" />
+      <TextEquiv conf="0.9608">
+        <Unicode>MODAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1036,3157 1453,3157 1453,3213 1036,3213" />
+      <TextEquiv conf="0.9872">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,365 1497,365 1497,414 937,414" />
+      <TextEquiv conf="0.9843">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2053,365 2132,365 2132,414 2053,414" />
+      <TextEquiv conf="0.9419">
+        <Unicode>11</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="771,442 1691,442 1691,568 771,568" />
+      <TextEquiv conf="0.9919">
+        <Unicode>Good bye forever.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1358,593 2067,593 2067,660 1358,660" />
+      <TextEquiv conf="0.9449">
+        <Unicode>Novela por Ana Roqué de Buprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="290,698 1210,698 1210,3094 290,3094" />
+      <TextEquiv conf="0.9948">
+        <Unicode>—Muy bien, don Guillermo, ahí pasando la vida entre el pueblo y la campiña. —Pues va a ser nuestro convidado hoy. —Con mucho ¡usto; lo que es a comer lechón asado con plátano y “ajilimójili ” siempre estoy dispuesto. ¿Ha visto usted, don Guillermo, tanto uvero como te¬ nemos por aquí? —Sí, hay muchos, pero es raro el que crece alto en esta costa. —Usted sabe que la costa sur por ser tan seca. no es tan exuberante su vegetación, como la occiden¬ tal. que es la mas primorosa de esta isla. En Isabela al noroeste, cerca de la Sardinera, los uveros son ár¬ boles altos, aunque no copudos. —Y pensar, don Pedro que nosotros tenemos una riqueza en esos uveros. —¿Cómo así! ¿Porqué? —Porque esta especie es la llamada Cocoloba de Jamaica, tan empleada como materia tintórea en los Estados Unidos, en la que emplea muchos miles de dólares. —¿Y porqué en vez de comprarlo al extranjero no se extrae de nuestras uvas que crecen espontáneas en todo el litoral, y sería una industria que nos bene¬ ficiaría? —Porque parece que los americanos, tan empren¬ dedores, no han fijado su atención en tan útil planta; y los puertorriqueños sacándolos de la caña, tabaco y café, creen que nada más vale. Dejemos a los dos amigos comunicándose sus im¬ presiones y volvamos hacia la gente joven. Por algunas horas sólo se oía el gritar, el correr y el reír de los convidados, por aquella playa caldeada por el sol de fuego de Puerto Rico, que aun en invier¬ no quema el rostro y lo colorea. Pero protegidas las damas con sus rústicos som¬ breritos de paja, desafiaban los ardientes rayos del sol del trópico. Todo era armonía allí; pues el bullicioso reir de argentinas voces, con el susurrar de las palmeras, el oleaje del mar en su contínuo vaiven y las voces divi¬ nas de Caruso, Lázaro, Melba o Barriento. formaban tal contraste, y tal conjunto encantador, que aquella juventud dichosa, jamás podría olvidar tan hermoso día. !Oh recuerdo imborrable! ¡Como formaría época en la vida de aquellos seres halagados por la fortuna. Pero transcurrían las horas. y ya apenas si la sombra del sol se inclinaba un tantico hacia el sur, marcando el medio día, cuando Leopoldo, con una campanita, empezó a llamar desde la enramada. De todas partes venian corriendo los rezagados, llenas las manos de cucuruchos de uvas, icacos y ca¬ racoles. Acomodáronse todos, de dos en dos. en los ban¬ cos de piedra, y unas campesinas frescas y bastante bellas, empezaron a servir trozos de lechón asado, en platitos cubiertos con hojas de uvero remojado con el típico ajilimójili, y acompañado de ricos congos asa¬ dos en las brasas, que aun se veían brillar en un horno improvisado con tres piedras grandes que estaba a cargo de Marcola, la muchacha de de servicio de Irma¬ que preparaba los admirables musa regia, a maravilla.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1240,698 2159,698 2159,3017 1240,3017" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Cada galán sentóse al lado de su dama, y don Guillermo le tocó la viuda, que llena de ansiedad, y viendo sentado en frente de ella a William, muy obse¬ quioso con Miss Stored, seguia mordiéndose los labios, y llena de furiosos celos, hubiera querido abrasarlos con la mirada. Don Pedro, el vecino era muy decidor y ocurren¬ te, a cada paso les soltaba una copla campesina. Lac muchachas le aplicaron el mote de el “Solita¬ rio”, por no tener compañera en su pedrusco. Pero él, lejos de amarrar emajagua, como se dice por estos campos, tenía más correa, que un leguleyo; pues jibaro acomodado, y con don de gentes, poseía más gramática parda, que todos aquellos señoritos educados en universidades extranjeras. Después de hacer las debidos honores al lechón, y al arroz con pavo, que se sirvió después, llegó el mo¬ mento de los brindis, y como a causa de la prohibi¬ ción no tenían cerveza, ni otros licores, el ladino de Leopoldo había hecho traer de su despensa un rico licor de piña, producto de su industria, y que no des¬ meiecía del mejor Oporto. Así es que D. Guillermo el primero, levantando su copa, brindó porque pudieran volver a reunirse dentro de cien años. —Caspitina!—dijo don Pedro—si para allá me las gnarda...... Todos rieron; y estando callado el fonógrafo, tomó don Pedro un cuatro, que había traído Leopoldo, y después de brindar por todos, en especial por las fer¬ mosas damas, cantó con una voz gangosa que hacía reir, lo siguiente: Solitario me tenéis en esta reunión de amigos, por no tener una jembra a quien ofrecer cariño; Pero no le jase eso ní a mí me importa un comino; pues entre tanta hermosura, mi amor a todas prodigo, —Bien por Dn. Pedro—dijeron todos. Entonces Leopoldo, por no ser menos, tomando el cuatro, el que demostró sabía rasguear, como buen puertorriqueño, cantó con una bella voz de barítono; pero con ese dejo quejumbroso de nuestros campasi¬ nos: —Dicen que en el cielo privan las rubias; porque las morenas, tienen zandunga. Mas yo soy poeta y me abismo en el cielo de una Violeta. Levantóse Mr. Knight, y brindando por las be¬ llas mujeres puertorriqueñas dijo en su chapurreado español: Yo no sé cómo tocar el cuatro; pero yo querer decir, que sobra este belio Porto Rico está lleno de encantos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="marginalia" custom="readingOrder {index:6;} structure {type:marginalia;}">
+      <Coords points="1839,3038 2092,3038 2092,3094 1839,3094" />
+      <TextEquiv conf="0.9918">
+        <Unicode>(Continuará).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1026,3185 1463,3185 1463,3241 1026,3241" />
+    </ImageRegion>
+  </Page>
+</PcGts>

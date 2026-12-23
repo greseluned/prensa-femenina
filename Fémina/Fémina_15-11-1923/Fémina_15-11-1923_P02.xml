@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:37:59</Created>
+    <LastChange>2026-12-23T20:37:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-11-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,53 2231,53 2231,193 149,193" />
+      <TextEquiv conf="0.9595">
+        <Unicode>Archivo General de la Nación HEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="149,193 2231,193 2231,438 149,438" />
+      <TextEquiv conf="0.9914">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="149,438 2231,438 2231,649 149,649" />
+      <TextEquiv conf="0.9901">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="149,649 2231,649 2231,859 149,859" />
+      <TextEquiv conf="0.9905">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="149,859 2231,859 2231,1105 149,1105" />
+      <TextEquiv conf="0.9963">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="149,1105 2231,1105 2231,1245 149,1245" />
+      <TextEquiv conf="0.9183">
+        <Unicode>Año 2 San Pedro de Macorís, Noviembre 15 de 1923 Nov. 31</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="149,1245 2231,1245 2231,1456 149,1456" />
+      <TextEquiv conf="0.9979">
+        <Unicode>SOLUCIONANDO UN PROBLEMA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="149,1456 1240,1456 1240,3245 149,3245" />
+      <TextEquiv conf="0.9958">
+        <Unicode>P LENAMENTE convencidas de la necesidad de fomentar en Santo Domingo la noble causa que con tesonero afán hemos venido sus¬ tentando limitadas a nuestra trilo¬ gía periodística, venimos hoy ar¬ madas del derecho a convocar a todas las nobles damas que alienten como nosotras en sus almas la hermosa idea redentora que anidó en nuestros corazones; el sublime pensamiento de penetrar en la psicología dominicana para llenar las páginas en blan¬ co que dejara en ella la mediocridad y el pesimismo de nuestra pretérita generación. Somos optimistas y por tanto, confiamos en el triunfo. Si álguien nos llama visionarias, no im¬ porta. ¡Visionario fué llamado Colón antes de legar al mundo la hermosa realidad de un hemisferio.....! Visionarios fueron también llamados otros autores de obras monumentales que han dado al mundo luces y a los hombres pro¬ vecho, cuando tuvieron en embrión el pro¬ yecto de sus creaciones. Nada de extraño tendrá que creamos rea¬ lizable este sueño de una moribunda noche del siglo veinte.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1240,1456 2231,1456 2231,3245 1240,3245" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Es preciso poner en práctica el hermoso lan de vida activa que daremos -a conocer nuestras compañeras en la primera asam¬ lea que tenga lugar en esta república, para poner en relieve nuestras actitudes, para compartir con entereza nuestro pensar y co¬ tregir las deficiencias del medio. ¡Sedientas estamos de ciencia, de libertad de progreso, y a la fuente viva venimos a nitigar nuestra sed! El cielo nos ofrece fosforescencias en sus stros luminosos, y la tierra nos brinda su rugifero suelo para cosechar el fruto que ará sustento a nuestro espíritu soñador. Luego, pletóricas de rica savia, vertere¬ nos en nuevos surcos la fecundante semilla que haga brotar en la nueva era la explen¬ idez de una pradera en flor. Venid pues, a compartir con nosotras, ueridas compañeras, el delicioso festín de unión femenina. Y brindaremos en delicada copa por la bertad de nuestra patria y por el triunfo de causa de la mujer. CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:image;}">
+      <Coords points="149,1456 1240,1456 1240,1842 149,1842" />
+    </ImageRegion>
+  </Page>
+</PcGts>

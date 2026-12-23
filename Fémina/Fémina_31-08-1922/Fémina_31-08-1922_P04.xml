@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:52:59</Created>
+    <LastChange>2026-12-23T20:52:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="228,32 620,32 620,98 228,98" />
+      <TextEquiv conf="0.9821">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="620,32 2345,32 2345,98 620,98" />
+      <TextEquiv conf="0.9890">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,98 2345,98 2345,239 228,239" />
+      <TextEquiv conf="0.9969">
+        <Unicode>Discurso de Bienvenida</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,239 2345,239 2345,449 228,449" />
+      <TextEquiv conf="0.9968">
+        <Unicode>Pronunciado ante el Delegado Apostólico, por el Rdo. P. Venancio de Ecija, Misionero Capuchino y Cura de la Parroquia de San Pedro de Macorís, el día 7 de Agosto de 1922, con motivo de la solemne y canónica Coronación de Nuestra Señora de la Altagracia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="228,449 2345,449 2345,3157 228,3157" />
+      <TextEquiv conf="0.9966">
+        <Unicode>Excmo. Sr. Delegado de Su Santidad: Al entreabrir mis labios y pronunciar e¬ mocionado mi tosca palabra en estos mo¬ mentos de júbilo intenso y profundo en la historia de este pueblo hidalgo por exce¬ lencia, todo él, conmovido hoy, en alas de su fé y de su amor, hácia la que es Madre, Señora, Reina y Soberana de su corazón, Nuestra Señora de la Altagracia, bien quisiera hoy, con mayor empeño que en otras ocasiones, enmudecer del todo, y se¬ llar mis labios con las ardorosas lágrimas, que a torrente, brotan de lo hondo del co¬ razón. Levanto los ojos, Excmo. Sr., y, en torno mío, contemplo asombrado y casí extático, la ingente masa de todo un pueblo creyen¬ te, cuyo corazón palpita de manera inusi¬ tada, porque adora y ama: adora a su Vir¬ gen, Madre de Dios, Reina y Soberana de la Altagracia, y ama con acendrado verda¬ derísimo amcr a V. Excia. que ha de ceñir con áurea corona, la frente augusta de su Madre y Sra. de la Altagracia. Hay, sin embargo, Excmo. Sr. otro moti¬ vo asaz poderoso que hace latir con rítmica, y dulces palpitaciones, el corazón del pue¬ blo macorisano: ¡Roma, la Ciudad Eterna!.... No, no es, Excmo. Sr. el pueblo macorisano, insen¬ sible ni mucho menos indiferente a las glorias pretéritas de la eterna Ciudad do¬ minadora del mundo entero; hoy, como ayer, admira este pueblo amasado con san¬ gre española, y fundido en el crisol divino de la Cruz de Cristo Jesús, la Roma engen¬ dradora y maestra de los Gracos, Cicerón y Escévolas; Salustio, Tito Livio y Tácito; Virgilic, Horacio y Ovidio.... La Roma de los Cónsules, Reyes y Emperadores; la de los tribunos, pretores y jurisconsultos; la del Foro, Coliseo y Termas; Duomos, Baptisterios y Camposantos.... La Roma de Rafael y Miguel Angel, Dante, Petrar¬ ca, Ariosto y Tasso; de Fra Angélico Vinci</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="228,3157 2345,3157 2345,3508 228,3508" />
+      <TextEquiv conf="0.7104">
+        <Unicode>A service provided by a service provided</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

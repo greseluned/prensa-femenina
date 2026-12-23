@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,158 1240,158 1240,246 149,246" />
+      <TextEquiv conf="0.9804">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1240,158 2355,158 2355,246 1240,246" />
+      <TextEquiv conf="0.9925">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="149,246 1240,246 1240,877 149,877" />
+      <TextEquiv conf="0.9627">
+        <Unicode>JAPONERIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="149,877 1240,877 1240,940 149,940" />
+      <TextEquiv conf="0.9899">
+        <Unicode>La postal representa una japonesa en traje nacional</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="149,940 1240,940 1240,2298 149,2298" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Dime japonesita: quién eres tú? con kimono de seda raro y luciente, y quitasol de gasa, oro y bambú, de donde vienes, dime, vienes de Oriente? Qué arrozal a tu paso se ha doblegado por encontrar tu porte mas gentil que él? Qué mandarín, tu junco, dime, ha fletado? Me traes almendras dulces como la miel?.... Y ardiendo en impaciencia, que es natural, curiosa me pregunto áquién será, quién? En ese extraño idioma tan gutural dime, que significa tu nombre Jo ah Len? Pero es en vano todo, no me contesta, mueve ligeramente su quitasol, y ansiosa me pregunto: quién será ésta? Me olvidaba, no entiendes el español! Pero no importa, mira, te hablo por señas, y aunque es lengua de suyo dificultosa, que ese idioma comprendes muy bien diseñas, en tu mirada oblicua tan maliciosa. Cuando lejos, muy lejos el sol Naciente entreabra los capullos de Ilang Ilang, y coqueta y graciosa bañes tu frente, con perfumes exóticos de Ceilán; mira y no se te olviden estos encargos: una mesa de laca y un abanico, (y aunque ya mis caprichos van siendo largos)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="1240,246 2355,246 2355,947 1240,947" />
+      <TextEquiv conf="0.8710">
+        <Unicode>NIÑNOS? POR QUE MUEREN LOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1240,947 2355,947 2355,2298 1240,2298" />
+      <TextEquiv conf="0.9937">
+        <Unicode>¿Por qué, Señor, los mandas a este mundo si presto han de morir? Por qué sus frentecitas combadas de azucenas la muerte ha de abatir? Cuando miro un cortejo de esas blancas cajitas que parecen de dulces o de suaves perfumes, cual revuelo de espuma, como los cisnes graves, caminar bajo el palio del crepúsculo bruma, mi corazón rebosa una intensa amargura y el cristal de mi llanto roto asoma a mis ojos.. iOh qué triste el armiño cubriendo esos despojos tan pequeños..... en mi pecho se abre la llaga de mi amor cual rosa de ternura al ver qué poco ruido hace al morir un niño. La Hija del Caribe. Puerto Rico. una cigueña blanca de rojo pico.... rebosando de almendras un bombonero, de patchulí me mandas una raiz, y amante de esas plantas, yo también quiero las flores mas hermosas de tu país. Altagracia Saviñón. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="149,2298 2355,2298 2355,2421 149,2421" />
+      <TextEquiv conf="0.9961">
+        <Unicode>FLORES DE LA TARDE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="149,2421 1240,2421 1240,3245 149,3245" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Haciendo a la enredadera una caricia dorada su postrera llamarada prendió el sol, en mi vidriera. Yo quise, ardiente y ligera imitar al sol, callada y hundí la mano enjoyada en tu fina cabellera. Estaba la enredadera temblorosa y perfumada de jazmines, salpicada, de estrellas de Primavera. Y el sol pudo, en su postrera caricia, tibia y dorada, besar, así, de su amada la juventud hechicera. .. En tu fina cabellera</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1240,2421 2355,2421 2355,3245 1240,3245" />
+      <TextEquiv conf="0.9665">
+        <Unicode>no enjoyada. arde éalmada ica era e, cual si hubiera ignorada esperada ore postrera..... de primavera, perfumada cura inviolada dar quisiera. idez de cera ante adorada or qué, cuitada cabellera, a y ligera nano enjoyada</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="149,246 2355,246 2355,789 149,789" />
+    </ImageRegion>
+  </Page>
+</PcGts>

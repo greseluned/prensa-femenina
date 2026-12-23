@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:55</Created>
+    <LastChange>2026-12-23T20:48:55</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,232 1212,232 1212,309 228,309" />
+      <TextEquiv conf="0.9694">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1212,232 2271,232 2271,309 1212,309" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,309 2271,309 2271,547 228,547" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Información Sobre las Bases y el Plan General de Organización de la Liga de Mujeres Ibéricas e Hispano Americanas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="1212,547 2271,547 2271,624 1212,624" />
+      <TextEquiv conf="0.9720">
+        <Unicode>POR ELENA ARIZMENDI.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="228,695 1212,695 1212,789 228,789" />
+      <TextEquiv conf="0.9754">
+        <Unicode>[Conclusión]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="228,789 1212,789 1212,877 228,877" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Cómo impulsar la educación.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="228,877 1212,877 1212,3245 228,3245" />
+      <TextEquiv conf="0.9983">
+        <Unicode>Los comités de educación tienen una misión ardua y delicada, tener en conside¬ ración las mútiples influencias para com¬ binarlas y contrarrestarlas: la idiosincra¬ cia y las influencias del medio que nos ro¬ dea, de la sociedad en que vivimos. Con el concurso de particulares y pro¬ fesionales, personas de recursos intelectua¬ les y morales, se da impulso a la educación, para esto se organizan conferencias instruc¬ tivas que ilustren a las masas. Aun en las lejanas comarcas existen personas cultas; profesores, médicos y sa¬ cerdotes dispuestos a dar su tributo para extender el conocimiento de preceptos úti¬ les al hogar y productivos en la sociedad. A los ranchos apartados, por medio de las excursiones organizadas con este obje¬ to, estimulando la circulación de los diarios y libros instructivos se propaga la educa¬ ción. Para el cultivo de los espíritus se es¬ tablecen bibliotecas en todos los lugares de reunión, haciendo colectas de libros que no necesitan abundar en cantidad mas si en calidad. Beneficencia. Los comités de beneficencia deben es¬ forzarse por darle auxilio inmediato a los niños abandonados, a los huérfanos y a las jóvenes desamparadas, a las inmigran¬ tes, y a las que no lo sean, sin tener en cuenta religión, raza o nacionalidad. Con las observaciones y experimentos hechos en este país para mejorar la condi¬ ción del niño, se ha descubierto que resul¬ ta más económico pasar una pensión mode¬ rada a las familias que aceptan hacerse cargo del cuidado de los niños, que soste¬ ner los fuertes gastos que originan los asi¬ los. Mas todavía, los niños desarrollados dentro de los hogares, con este sistema, su¬ peran física y moralmente a los niños que crecen encerrados en las casas de asilo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1252,712 2271,712 2271,3248 1252,3248" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Para las mujeres sin familia, se toman casas que ofrecen amparo a la mujer. En ellas se abren agencias destinadas a bus¬ car trabajo a las que carecen de él, facili¬ tando así los medios de subsistencia, y a estas casas también se lleva instrucción a las jóvenes a quienes se les proporcionan también sanos recreos. Finanzas. Los comités encargados de procurar fondos para cubrir los gastos que la socie¬ dad erogue, deben emplear todas las for¬ mas lícitas y no agotar ningún esfuerzo en este sentido. Para esto se imponen cuotas, aunque moderadas, se piden donativos, se hacen colectas, y se organizan funciones teatrales, conciertos, bailes y otros entrete¬ nimientos. Una persona responsable y apta debe siempre encabezar esta clase de comités. A ella corresponde aprobar las transaccio¬ nes, y la inversión que se dé a los fondos de la sociedad. Miembros honorarios de la institución. Las presidentas honorarias de la Liga de Mujeres Ibéricas e Hispanoamericanas, se ha aprobado que sean las primeras da¬ mas de cada nación: La Reina de Espa¬ ña y las esposas de los presidentes de las republicas Hispanoamericanas. En esta empresa ellas tienen el inelu¬ dible deber patriótico de cooperar. Inmen¬ so es el trabajo que en todo género de ac¬ tividades se ofrece, urge prepararlo y a¬ diestrarlo para desempeñarlo cumplida¬ mente. Hoy más que nunca, el lauro del triunfo debe ceñir la frente de la mujer sana, inteligente y perseverante; y esta condición de éxito aplícase a las mujeres de todas las clases so¬iales, y muy parti¬ cularmente a las damas que ocupan el puesto más elevado en una nación. El titulo de miembros honorarios debe darse a damas de gran prestigio adquirido</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

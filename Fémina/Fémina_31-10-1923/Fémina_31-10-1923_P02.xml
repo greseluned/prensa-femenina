@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:53</Created>
+    <LastChange>2026-12-23T20:54:53</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-10-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="307,70 538,70 538,123 307,123" />
+      <TextEquiv conf="0.9959">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="699,277 1891,277 1891,438 699,438" />
+      <TextEquiv conf="0.9781">
+        <Unicode>EL PASAJE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="816,498 1790,498 1790,610 816,610" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Cuesta Hnos. &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="374,652 2191,652 2191,891 374,891" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Gran surtido de calzados a precios bajos. Haga una visita. Duarte 34.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="647,989 1914,989 1914,1154 647,1154" />
+      <TextEquiv conf="0.9546">
+        <Unicode>Casa "Villamarzo"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="878,1154 1671,1154 1671,1224 878,1224" />
+      <TextEquiv conf="0.9501">
+        <Unicode>Colmado y Confitería.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="419,1235 2139,1235 2139,1635 419,1635" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Constante y gran surtido de Provisiones, Licores, Conservas y Dulces de todas clases y procedencias. Especial atención a ventas al por mayor para casas de familia. La Casa que Mejor y más Barato Vende. Calle “Isabel la Católica” esq. a “Luperón” Apartado de Correos No. 175. Teléfono No. 144. Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="419,1831 2125,1831 2125,2021 419,2021" />
+      <TextEquiv conf="0.9858">
+        <Unicode>La Vendedora C. por A.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="761,2115 1775,2115 1775,2221 761,2221" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Santiago y Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="761,2315 1777,2315 1777,2922 761,2922" />
+      <TextEquiv conf="0.9885">
+        <Unicode>Unicos distribunidores para la Repú¬ blica Dominicana de los productos de la COMPAÑIA ANONIMA TABACALE¬ RA y LA TROPICAL C. por A. Oficina y depósito en Santo Domin¬ go, Calle Isabel la Católica No. 88.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1180,2961 1611,2961 1611,3077 1180,3077" />
+      <TextEquiv conf="0.9917">
+        <Unicode>E. B. FREITES. Gerente</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:45:43</Created>
+    <LastChange>2026-12-23T20:45:43</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="146,172 473,172 473,256 146,256" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1961,172 2288,172 2288,256 1961,256" />
+      <TextEquiv conf="0.9941">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="146,256 2288,256 2288,582 146,582" />
+      <TextEquiv conf="0.9416">
+        <Unicode>CAINDE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="146,582 2288,582 2288,698 146,698" />
+      <TextEquiv conf="0.9490">
+        <Unicode>Para FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="146,698 1222,698 1222,3340 146,3340" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Era en el caseróo de Polebo, situado a las orillas del río Guaní. Polebo estaba alegre; había una animación como nunca se había visto allí. Se celebraba el cumple¬ años de la hija única del Patriarca del lugar, del viejo Larey que había fundado el puebli¬ llo y lo gobernaba hacía más de veinte años. La choza de Larey, dentro de su rusti¬ cidad, estaba espléndida. Las paredes tos¬ cas estaban forradas de pencas de guano y papeles de china de variados colores, pues¬ tos de modo que imitaban animales salvajes y objetos diversos. Colgaban del techo fa¬ rolitos de papel con velas que iluminaban ténuemente la sala; los taburetes lucían en sus espaldares cintas rojas y azules termina¬ das en moñas. En un rincón; los músicos. Uno con una guitarra encintada, otro con una enor¬ me botija, otro con un guiro rayado y el úl¬ timo tocaba un cuero estirado sobre un ba¬ rril. La mayor animación reinaba; las mo¬ zas bulleras con sus trajes pintarrajeados. Los mozos luciendo su mejor camisa y sus inmensos pañuelos rojos en el cuello, y más allá, sentada con una pierna montada sobre la otra, Caindé; la hija del viejo Larey. Dos largas trenzas le envolvían el pecho, cayendo suaves, cual dos vívoras de seda hasta. la parte anterior de la cintura. Su frente amplia y obscura, ceñida por un cin¬ tillo dorado de oro y sus ojos de fuego, que emitían un soplo misterioso de magnetismo. Las miradas de los hombres se dirijían a ella involuntaríamente, pero de soslayo, con cierta timidéz, ninguno la miraba de frente. ....Comenzó el baile. Los dedos tos¬ cos del guitarrista se deslizaban rápidos so¬ bre las cuerdas, entonando un aire atrope¬ llado. El de la botija soplaba; el del gui o acompañaba y el del tambo se esforzaba por seguir el aire infumable que el guitarris¬ ta dejaba oir. Las parejas alegres danzan¬ do sin cesar, tropezaban a cada paso. La Reina de la fiesta; Caindé, no se movía de su asiento. Con sus ojazos magnéticos se¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1222,698 2320,698 2320,3340 1222,3340" />
+      <TextEquiv conf="0.9948">
+        <Unicode>guía a todos; de vez en vez se sonreía sua¬ vemente y montaba la pierna cansada sobre la otra. Dos o tres mozos probaron a sacarla para bailar. Pero fracasaron. Caindé se negaba amablemente. Mientras el bullicio interminable se acrecentaba por momentos, al paso que lle¬ gaban otras parejas de las cercanías; en un rincón de la adornada sala, en un taburete, permanecía recostado un hombre obscuro, de pelo largo, barba abundante, un enorme pañuelo en la cintura amplia a modo de fa¬ ja, sostenía un gran puñal de cabo blanco. Le llamaban Celarán. Desde el comienzo de la fiesta se aisló allí solitario no hablaba ni se sonreía, pare¬ cía petrificado. Sólo se notaba que sus oji¬ llos pardos, inquietos, buscaban siempre a Caindé. La fiesta se prolongó hasta la madru¬ gada, cuando el Alba anunciaba el nuevo día, el viejo Larey se levantó y lanzó la voz de final. Como impulsados por una fuerza uniforme, todo el mundo comenzó a desfilar paulatinamente, despidiéndose del cacique y su hermosa hija. Cuando la sala quedó vacía, sólo un hombre permanecía inmóvil en un rincón, pero no dormía, velaba; era Celarán. Caindé se estremeció, La pre¬ sencia singular de aquél hombre de aire mis¬ terioso le produjo un miedo profundo, im¬ comprensible para ella; temblaba, sin saber por qué. Celarán se paró rápidamente y ponien¬ do su mano huesuda sobre el hombro de La¬ rey, díjole; "Quiero hablar con Ud. a so¬ las”. "Hablemos", contestó Larey. Y los dos hombres salieron al portal. Caindé quedó inmovil, un sudor abundante y frío la envolvía..... La entrevista duró largo rato. Celarán se despidió......Ya asomaba por Oriente el reflejo de oro del Sol..... Al siguiente día por la tarde el viejo La¬ rey llamó a su hija al portal, y en voz baja, como si temiera herir sus oídos, le dijo así; "Hija mía, ese hombre que me habló es</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

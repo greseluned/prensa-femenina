@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:42:32</Created>
+    <LastChange>2026-12-23T20:42:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_28-02-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="253,168 979,168 979,267 253,267" />
+      <TextEquiv conf="0.9724">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="979,168 2333,168 2333,267 979,267" />
+      <TextEquiv conf="0.9888">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="253,267 2333,267 2333,438 253,438" />
+      <TextEquiv conf="0.8331">
+        <Unicode>Almas Cristes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="credit" custom="readingOrder {index:3;} structure {type:credit;}">
+      <Coords points="253,438 2333,438 2333,579 253,579" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Para FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="253,579 1284,579 1284,3245 253,3245" />
+      <TextEquiv conf="0.9956">
+        <Unicode>SUELTA ese instru¬ mento de música. No toques mas. Arroja esa maldita partitura q. me hace mucho daño. A¬ paga las luces. Siéntate a mi lado. Asómate ahora al bal¬ cón. Mira como la luna riela sobre las mansas aguas de aquel charco pestilente. Observa como canta la rana y como cru¬ zan zumbando por el es¬ pacio los mosquitos. Escucha ahora la vo¬ cinglería en aquel barrio cercano. Es un baile. ¡Cuántas y cuántas veces en mis horas de tristeza o de aburrimiento estuve en medio de aquella zam¬ bra grotesca! Cantares bárbaros y gruñidos de borracho apagaban los sonidos de la música, po niendo en los ojos ojero¬ sos de las tentadoras odalíscas fosforescencia de pupila gatesca.... Pon atención. Parece que ha cesado el ruido. Nos favorece el aire. ¿No oyes cómo desgranan raudales de armonías? Dijérase que las impre¬ cauciones, las rebeldías, las tempestades y los in¬ finitos dolores acumulados en aquel salón en donde se agitan epilépticos los danzan¬ tes, tienen atroces desgarramientos de do¬ lor, de acerba amargura del vivir. No llores. Limpia esas lágrimas. Cesa con ese hipo. Desecha por esta noche la tristeza. Serénate. Que no te abrumen las penas. Que no se enseñoree de ti las estúpidas puerilidades de los pasados re¬ cuerdos.... Bien sabes que el amor son cenizas que, con los desengaños, se marchi¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1284,579 2333,579 2333,3245 1284,3245" />
+      <TextEquiv conf="0.9905">
+        <Unicode>ta arrebatado por los vientos de la ingrati¬ tud y del olvido. Resígnate. Confiésame que estás trau¬ quila. Que no lloras. Que no suspiras. Ni tampoco que gimes. Bien. Así me gusta. Ahora estás mas bella. Perdóname que sea inoportuno. Tus ojos hablan de ensueños y de trágicas emociones. Tus labios evocan algo de mis¬ terios inquietantes. Eres en este momento feliz, todo ternura, todo pasiones y todo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="987,617 2271,617 2271,2529 987,2529" />
+    </ImageRegion>
+  </Page>
+</PcGts>

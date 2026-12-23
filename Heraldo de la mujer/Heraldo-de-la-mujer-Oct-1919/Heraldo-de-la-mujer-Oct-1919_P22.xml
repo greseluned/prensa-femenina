@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P22.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="709,1691 1815,1691 1815,1810 709,1810" />
+      <TextEquiv conf="0.9584">
+        <Unicode>PIANOS "HOWARD"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="513,1856 2033,1856 2033,2701 513,2701" />
+      <TextEquiv conf="0.9882">
+        <Unicode>CONOCIDOS EN TODAS PARTES DEL MUNDO Elogiados por los Artistas más Famosos. Fabricados especialmente para los países Tropicales. El HOWARD es el piano elegido por la ma¬ yoría de los grandes Conservatoríos de música En Puerto Rico hay más de UN MILLAR en uso. VISITENOS SANCHEZ MORALES &amp; Co., Inc. (LA CASA QUE VENDE LO MEJOR) San Juan. : - - - : Ponce. : - - - : Mayaguez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1046,3108 1440,3108 1440,3150 1046,3150" />
+      <TextEquiv conf="0.9874">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="729,737 1815,737 1815,1691 729,1691" />
+    </ImageRegion>
+  </Page>
+</PcGts>

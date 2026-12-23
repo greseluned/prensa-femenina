@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:26:39</Created>
+    <LastChange>2026-12-23T21:26:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P12.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="402,572 506,572 506,624 402,624" />
+      <TextEquiv conf="0.9833">
+        <Unicode>10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="506,572 2191,572 2191,624 506,624" />
+      <TextEquiv conf="0.9865">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="506,624 2191,624 2191,754 506,754" />
+      <TextEquiv conf="0.9979">
+        <Unicode>LAS MUJERES Y LAS FLORES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1745,789 2085,789 2085,996 1745,996" />
+      <TextEquiv conf="0.9754">
+        <Unicode>Sois de Natura una sonrisa con que suaviza nuestro dolor. ***</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="414,1028 1284,1028 1284,2256 414,2256" />
+      <TextEquiv conf="0.9956">
+        <Unicode>¡Oh, rosas! ¡Oh jazmines perfumados! ¡Oh, lindas violetas, cuán bellas sois!...... Constituís vosotras el encanto de la vida, oh her¬ mosas flores! que sin cuidados de la existencia os mecéis ufanas en vuestros flexiblse tallos, acariciadas por la suave y perfumada brisa del amanecer! ¿Qué virtud misteriosa existirá en vuestros suaves aterciopelados pétalos, que tanto impresiona vuestro contacto al corazón de la mujer? Si es una verdad que el sentimiento de lo bello es innato en nuestra alma, ¿habrá alguna mujer en el mundo que no ame las flores? En la mañana de la vida todo sonríe en torno nues¬ tro, el cielo nos parece más azul, los campos más rientes, el sol brilla con más intensidad en el profundo espacio, la luna, esa melancólica hada de la noche, se nos presen¬ ta rodeada de dulcísimos misterios, el aire tiene armo¬ nías y rumores desconocidos, y los espléndidos colores de las flores nos hablan de felicidad, de amor, de pasión infinita...... Es la lira de la juventud que canta en nuestro yo interno los hermosos madrigales del vivir. Mas, a ese arcoíris de bellezas que brilla un punto ante nuestros ojos, al llegar a los umbrales de la juven¬ tud, sucede la obscuridad y la quietud del desencanto.....! Todo pasa en la vida! La mujer pierde sus belle¬ zas, y las flores su delicada esencia. Todo se marchita, todo muere o se trasforma por</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="414,2256 1284,2256 1284,2343 414,2343" />
+      <TextEquiv conf="0.9980">
+        <Unicode>LAS OBRAS DEL GRAN HOSTOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="414,2343 1284,2343 1284,2940 414,2940" />
+      <TextEquiv conf="0.9961">
+        <Unicode>En España continúan editándose, día por día, las obras del ilustre portorriqueño. La “Editorial América”, sociedad general española de librería, ha publicado la “Moral Social” del insigne portorriqueño, a la que dedica los párrafos siguientes: “Como las facetas de un diamante que fulguran tornasoles diferentes, puede considerare la labor litera¬ ria de este escritor portorriqueño. En todos sus aspectos brilla el fondo que produce los resplandores de la verdad, base de toda moral: así este libro de “Moral Social” es de un valor inapreciable, porque está ecrito por un hombre ítegro que tuvo la</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1314,1021 2191,1021 2191,2175 1314,2175" />
+      <TextEquiv conf="0.9963">
+        <Unicode>la ley ineludible del destino; y lo que ha sido, no es. Y lo que es, pronto dejará de ser. Los goces, el amor, el dolor y los placeres, todo es fugaz; todo corre tarde en el espacio, y cumple el cielo de su existencia impuesta por la ley divina que ordena también a las mujeres y a las flores marchar a prisa a realizar su efímera misión. Así la juventud de la mujer es fugaz como la vida de una flor. Es brillante meteoro que con luz vivísima fulgura un punto en el espacio, para desaparecer presto en el mundo del olvido! Dichosa la mujer que al declinar su vida, deja tras sí, cual estela luminosa, el recuerdo de sus virtudes y de sus buenas acciones o los destellos de su talento! Para éstas abre sus puertas la inmortalidad. Pues sus actuaciones en la vida, la harán digna de la veneración y el cariño de las generaciones que le sucedan. Por eso la mujer no debe aspirar a poseer la belleza perecedera de la rosa y la gardemia, que mueren al de¬ clinar la tarde; sino tratar de adquirir las virtudes de la eterna siempreviva, que, aunque modesta, sabe resistir a los embates del tiempo y las edades. La virtud y el talento son flores inmortales, llenad vuestro huerto de esas flores y viviréis con la posteri¬ dad......!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1314,2175 2191,2175 2191,2256 1314,2256" />
+      <TextEquiv conf="0.9759">
+        <Unicode>ELSA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1314,2256 2191,2256 2191,2543 1314,2543" />
+      <TextEquiv conf="0.9939">
+        <Unicode>altiva nobleza de despreciar honores, categorías y dinero. Sólo hombres conformes con la naturaleza de su espíritu on capaces de tan puras bellezas”. Nota de la Redacción: Bien puede decirse que nadie es profeta en su tierra. Las obras del más sabio de los portorriqueños, apenas se conocen en su patria.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1314,2543 2191,2543 2191,2649 1314,2649" />
+      <TextEquiv conf="0.9968">
+        <Unicode>SOLUCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1314,2649 2191,2649 2191,2940 1314,2940" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Solución a la charada del número anterior: MAR¬ GARITA. Han remitido la solución, la Sra. E. de H., y las señoritas María Santí, América Nigaglioni, Ana Ha¬ rritong, María Quiñones, Rosa Ursula Carlo, Josefa Amelia García, María Berríos y Melitina Graciani.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:Seal;}">
+      <Coords points="992,3087 1487,3087 1487,3157 992,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

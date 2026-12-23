@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:40</Created>
+    <LastChange>2026-12-23T20:55:40</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="196,172 412,172 412,242 196,242" />
+      <TextEquiv conf="0.9854">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1931,137 2204,137 2204,214 1931,214" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="436,309 1755,309 1755,453 436,453" />
+      <TextEquiv conf="0.9822">
+        <Unicode>EL YAQUE DEL NORTE...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="788,460 2030,460 2030,575 788,575" />
+      <TextEquiv conf="0.9946">
+        <Unicode>(Primer premio de poesía en el concurso de los Juegos Florales celebrados recientemente en Santiago, R. D.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="171,677 1039,677 1039,2985 171,2985" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Como una vena enorme sobre el seno esmeralda del llano, te vé sinuar el tiempo, viejo hermano del mar distante y del azul sereno. Eres manso y tranquilo. Tu discurrir despreocupado y lento se inicia con sigilo desde tu nacimiento. Y a veces, si en la altura vierte la lluvia su caudal grandioso, sonoro y majestuoso desbordas tu gran cauce que ya augura por la inmensa extensión que fertilizas, entre espumoso encaje tu cólera salvaje, y triunfalmente en ella te deslizas.... El caudal de tus aguas que lo mismo vieron el heroismo flotar en ellas y besar la historia —lumínico, luciente, como un breve relámpago de gloria— que, ante la indiferente frialdad de los traidores tuvo gestos heróicos, brindó santos ejemplos redentores a patriotas estóicos frente al ultraje de los invasores! En tí dormita como noble herencia la fiereza del indio, el prodigioso valor que en tu existencia es el desenfrenado, el caudaloso impulso de tus aguas cuando ruje vengativa en tu entrana la gran creciente que de la montana le dá a tus aguas el soberbio empuje.... Y sobre tus orillas que la suerte hizo trágicas cuando terriblemente en su corcel la muerte con sangre de héroes iba rubricando la indígena derrota plantó el destino, fuerte, como un roble, un árbol de grandeza, y cada gota fué la simiente de la herencia noble.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1113,663 2018,663 2018,2757 1113,2757" />
+      <TextEquiv conf="0.9986">
+        <Unicode>Y cuando el tiempo con los años corte alguno de esos árboles que han sido glorias indígenas, contra el olvido tu los preservarás, Yaque del Norte. Tu seguirás tu curso como un viejo resignado y altivo, y copiarás, a veces, el reflejo de algún lucero triste y pensativo. En las tardes tranquilas, como un santo rumor de monasterio, tu musitas el canto de tus dormidas aguas de misterio. Y en las noches oscuras, bellamente miras pasar, como pasó su vida, el alma de la raza cuya herida sirve de cauce para tu corriente! Así, tortuoso y al discreto halago de tus encantos, eres más grandioso cuando marcas el trazo caprichoso que ofreces a Santiago. En tus arenas, como dulce ofrenda a tu belleza, cuidadosamente teje en tí la leyenda su red resplandeciente. Y bajo el claro cielo, noble y fiero avanzas hacia el mar, como a la gloria la adolorida patria de Febrero, luminosa y triunfal como su historia. Y tal su propia alma, con el mismo recuerdo doloroso de su pena haces de tu heroismo, la mas grandiosa acaso la más buena de las ofrendas, para que recobres nueva belleza, mientras te derramas y te confundes con el mar que amas entre un millón de lágrimas salobres!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1113,2757 2018,2757 2018,2880 1113,2880" />
+      <TextEquiv conf="0.9945">
+        <Unicode>ARMANDO OSCAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="1113,2880 2018,2880 2018,2985 1113,2985" />
+      <TextEquiv conf="0.9918">
+        <Unicode>San Pedro de Macorís.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:02</Created>
+    <LastChange>2026-12-23T20:36:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="293,154 620,154 620,225 293,225" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2107,154 2330,154 2330,225 2107,225" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="293,225 2355,225 2355,368 293,368" />
+      <TextEquiv conf="0.9949">
+        <Unicode>EL IDEAL SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="293,368 942,368 942,1070 293,1070" />
+      <TextEquiv conf="0.9955">
+        <Unicode>EN este trabajo en el cual sólo se podrá tener una visión de conjunto, la ob¬ servación nos ha permitido establecer la mística trini¬ dad numérica que proteje las jestas máximas del pue¬ blo dominicano: son tres los factores que deben coadyu var al cumplimiento del Ideal Nacional: el pueblo, conci¬ encia del organismo social;</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="992,368 1649,368 1649,1070 992,1070" />
+      <TextEquiv conf="0.9966">
+        <Unicode>el mentor, intelijencia i pro¬ ducto de ese organismo; i el gobernante, brazo, vo¬ luntad del aludido organis¬ mo. En todo medio sociótico los males se producen por la exaltación i por la omi¬ sión de los procederes so¬ ciales. Entre nosotros los males del primer grupo, no existen en su jenuino sentido</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1698,368 2367,368 2367,3175 1698,3175" />
+      <TextEquiv conf="0.9983">
+        <Unicode>sociolójico: nuestros que¬ brantos sociales se producen por la inercia de indolencia a q. estamos solicitados por razones atávicas, económi¬ cas i jurídicas. Precisa al efecto ordenar la sociedad encauzándola hacia el tra¬ bajo, hacia la práctica del derecho i hacia el cumpli¬ miento del deber. Para este trabajo educa¬ cional es necesario distin¬ guir dos clases de sociedad: la urbana i la rural. La pri¬ mera necesita de un réji¬ men vigorizante de educa¬ ción cívica desposeida de frases sin sentido: para esa educación es bueno que ad¬ virtamos que no es proce¬ dente la enseñanza simbóli¬ ca, noble i altruista, pero propia para llevarla a cere¬ bros preparados; lo proce¬ dente es que se le enseñe a querer el terruño por las ven¬ tajas positivas que se deri¬ ban de la felicidad del te¬ rruño. Para la población cam¬ pesina la educación cívica debe desenvolver mui espe¬ cialmente estos elementos: el hogar o sea la noción de persona i el concepto de la propiedad. Difundir la dis¬ ciplina moralizadora de la constitución lejítima de los hogares, establecer entre los padres e hijos ineludibles relaciones de derecho i de deber, exaltar la diguidad de modo que el nombre del padre sea el blasón del hijo, distinguir (que nos perdone el autor del Quijote esta an¬ danza) en los tiempos ac¬ tuales, lo tuyo de lo mío, e¬ dificar así el concepto de la propiedad, es hacer que se ameno una patria concebida</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="caption" custom="readingOrder {index:6;} structure {type:caption;}">
+      <Coords points="689,3034 1326,3034 1326,3175 689,3175" />
+      <TextEquiv conf="0.9658">
+        <Unicode>Ledo. Luis C. del Castillo. Prestigioso Abogado Dominicano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="327,1084 1666,1084 1666,3013 327,3013" />
+    </ImageRegion>
+  </Page>
+</PcGts>

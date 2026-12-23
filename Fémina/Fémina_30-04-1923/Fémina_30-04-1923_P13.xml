@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:12</Created>
+    <LastChange>2026-12-23T20:46:12</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P13.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,232 808,232 808,309 228,309" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Página 13</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="228,309 808,309 808,365 228,365" />
+      <TextEquiv conf="0.8419">
+        <Unicode>Paginas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="228,365 808,365 808,428 228,428" />
+      <TextEquiv conf="0.9628">
+        <Unicode>Revista.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,428 808,428 808,2428 228,2428" />
+      <TextEquiv conf="0.9911">
+        <Unicode>"Fémina" es el tí¬ tulo de una impor¬ tante revista quince¬ nal que desde hace poco tiempo en la ciudad de San P. de Macoris, publica un distinguido grupo de apreciables damas. Dicha revista es un verdadero expo¬ nente de cultura, y pone de muy alto re¬ lieve la capacidad in¬ telectual de su Direc¬ tora y Redactoras; y ello dice, muy elo¬ cu entemente, de cuanto ha podido ha¬ cer “la más bella mi¬ tad del generohuma¬ no” a traves de las edades en las justas del saber. Nosotros que ad¬ miramos con júbilo, el avance de la mu¬ jer dominicana en la noble lid de la inteli¬ gencia, enviamos nuestra sincera feli¬ citación al culto per¬ sonal de la revista en referencia. R. M. P. A. (De “El Ciudadano” de Baní).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="808,253 2301,253 2301,323 808,323" />
+      <TextEquiv conf="0.9921">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="808,323 2301,323 2301,2428 808,2428" />
+      <TextEquiv conf="0.7719">
+        <Unicode>Monumento a los Padres de la Palma San F. de Anacones al 10 Ayobar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="808,2428 2301,2428 2301,2596 808,2596" />
+      <TextEquiv conf="0.9550">
+        <Unicode>Contestando un Mensaje.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="228,2596 2301,2596 2301,3298 228,3298" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Para la culta dama Doña Altagracia Brea de Sanó Ya todo terminó, la ilusión que pasajera un día logró extirpar fugaz del alma mía otra chispa de amor.... Pasó el ensueño, su crucis lisongera fué tan breve que de su vida leve solo resta un recuerdo.... El recuerdo sutil de una visión que con su sombra azul, tan llena de quimeras, cubrió de nuevo a mi alma placentera e hirió otra vez de un bardo el coraíón.... Así es la vida.... tan solo ofertas y luego desengaños, el porvenir nos brinda en el arcano; sangrante herida que en el pecho humano jamás se cicatriza.... Por éso entristecido como un lirio que reza en la floresta, yo voy sobre mi alfombra hacia la huerta de nuevas ilusiones, hasta morir en brazos del Destino.... EUSBALDO ROMERO RODRIGUEZ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:image;}">
+      <Coords points="808,323 2301,323 2301,2428 808,2428" />
+    </ImageRegion>
+  </Page>
+</PcGts>

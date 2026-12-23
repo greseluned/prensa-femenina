@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:55</Created>
+    <LastChange>2026-12-23T20:15:55</LastChange>
+  </Metadata>
+  <Page imageFilename="0025_1909_apr_30_page_13.jpg" imageWidth="1800" imageHeight="2733">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="268,169 1663,169 1663,224 268,224" />
+      <TextEquiv conf="0.9694">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="268,224 1663,224 1663,1230 268,1230" />
+      <TextEquiv conf="0.9856">
+        <Unicode>K A T A G A L U G A N GERMINAL COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS Samahang ganap na filipino sa paggawa ng tabaco't cigarrillo MARQUES DE COMILLAS 4, MANILA, I. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PA. NÉULO sa maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamidades publicas.—NANÉU. NÉUNA sa pagsaclolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANÉULO sa taglay na lalong mga karapatán sa pagtangi at pagkalu¬ god ng boog bayang Filipinas. Exijanse las marcas: Hingin ninyo ang mga may saglsag na: GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL. FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="268,1230 1663,1230 1663,1858 268,1858" />
+      <TextEquiv conf="0.9847">
+        <Unicode>TE JOE BUSH CLEANING &amp; DYEINK WOKS Tiñe con toda clase de colores á toda clase de ropas y tejidos. Garantizado inalterable. Nagtitina nñ lahat nñ bagay na mña kulay sa lahat nñ bagay na mña damit at habi. Sinasagot na hindi kumukupas ang tina. 23—Plaza de Sta. Cruz—Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="268,1858 1663,1858 1663,2432 268,2432" />
+      <TextEquiv conf="0.9777">
+        <Unicode>La Esperanza CHINELERÍA Y ZAPATERÍA DE GENEROSA Y HERMANA SAÑ PEDRO 99, QUIAPO Se recibe toda clase de trabajos concernientes al ramo, á precios sin competencia en plaza</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:07</Created>
+    <LastChange>2026-12-23T20:48:07</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="843,193 1698,193 1698,333 843,333" />
+      <TextEquiv conf="0.9455">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="583,414 1971,414 1971,533 583,533" />
+      <TextEquiv conf="0.9873">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="806,617 1755,617 1755,789 806,789" />
+      <TextEquiv conf="0.9932">
+        <Unicode>DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="382,895 2177,895 2177,1070 382,1070" />
+      <TextEquiv conf="0.9950">
+        <Unicode>REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="293,1137 481,1137 481,1196 293,1196" />
+      <TextEquiv conf="0.7971">
+        <Unicode>Año 1</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="830,1130 1715,1130 1715,1189 830,1189" />
+      <TextEquiv conf="0.9653">
+        <Unicode>San Tedro de Macorís, Noviembre 30 de 1922</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2070,1130 2266,1130 2266,1182 2070,1182" />
+      <TextEquiv conf="0.6767">
+        <Unicode>4 00. 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="620,1298 1944,1298 1944,1410 620,1410" />
+      <TextEquiv conf="0.9848">
+        <Unicode>Al Rededor de un Problema.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="253,1515 1277,1515 1277,3143 253,3143" />
+      <TextEquiv conf="0.9965">
+        <Unicode>BUSCANDO en el piélago infinito, la profunda mirada del Hacedor Supremo, hemos emprendido la difícil tarea que nos ocupa, como implorando su aprobación a nuestra atrevida empresa. No esperamos que el feminismo presente sea como el de los tiempos pretéritos, cuyas absurdas inclinaciones fueron atacadas re¬ sueltamente por Robespierre, Chauntte y otros tantos, quienes hicieron mil veces bien al combatir el monstruoso feminismo que, negando a Dios, no perseguía mas q. una libertad que amenazaba de ruina la moral y la religión, sin las cuales sería la mujer una especie de obstáculo para la buena marcha de la vida del hogar para el cual está destinada como factor principal. Tampoco veríamos con buenos ojos la igualdad de sexos, porque esto otro contra¬ ría las leyes de la sabia Naturaleza que ha dotado al hombre fisicamente de mas forta¬ leza porque ha sido creado para un fin dis¬ tinto al de la débil mujer. Amamos al Ser infinitamente grande y poderoso que nos ha dado este hermoso pedazo del Universo que llamamos patria donde sentimos flotar su imagen invisible, como un misterioso perfume que nos em¬ briaga y que emerge de todas las maravi¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1304,1491 2320,1491 2320,3129 1304,3129" />
+      <TextEquiv conf="0.9985">
+        <Unicode>llas que contemplamos en esta adorada región. Basadas en sus leyes divinas, vamos en pos de un perfeccionamiento moral e inte¬ lectual que nos capacite a obtener la vali¬ dación de nuestro derecho de humanidad consciente. Hemos establecido comparaciones entre el feminismo de las naciones mas civiliza¬ das, desde Francia, donde surgió en 1789, hasta los Estados Unidos de América don¬ de impera y se abre paso en el presente, y debemos confesar que adelanta orientán¬ dose por la senda de la perfección y modi¬ fica sus tendencias en sentido tan razona¬ ble que merece el apoyo y adhesión del sexo contrario, y surgen las defensas en pro de la noble causa. Es este el paso de avance que nos acerca al triunfo, ya que solo buscamos la eman¬ cipación para un fin que enaltece y redi¬ me a la mujer virtuosa. De aquí que, erguida la frente que sue¬ ña con tales cimas, escalemos como el á¬ guila alturas incomparables y agitemos nuestras alas a impulso de la magna fuer¬ za que nos imprime nuestro espíritu in¬ quebrantable, noblemente inspirado en el santo ideal de Libertad. CONSUELO MONTALVO DE FRIAS. (Magnolia)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="268,1508 466,1508 466,1821 268,1821" />
+    </ImageRegion>
+    <ImageRegion id="r11" custom="readingOrder {index:11;} structure {type:graphic;}">
+      <Coords points="1512,0 2256,0 2256,210 1512,210" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:49:20</Created>
+    <LastChange>2026-12-23T20:49:20</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-03-1923_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="679,3140 1790,3140 1790,3199 679,3199" />
+      <TextEquiv conf="0.9936">
+        <Unicode>RUBEN DARIO EN SU LECHO DE MUERTE.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r1" custom="readingOrder {index:1;} structure {type:image;}">
+      <Coords points="258,288 2221,288 2221,3070 258,3070" />
+    </ImageRegion>
+  </Page>
+</PcGts>

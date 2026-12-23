@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:25:13</Created>
+    <LastChange>2026-12-23T21:25:13</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="449,558 1924,558 1924,758 449,758" />
+      <TextEquiv conf="0.9857">
+        <Unicode>Heraldo de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="635,786 1790,786 1790,863 635,863" />
+      <TextEquiv conf="0.9979">
+        <Unicode>Revista Mensual defensora de los derechos de la mujer.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="342,989 2082,989 2082,1228 342,1228" />
+      <TextEquiv conf="0.9883">
+        <Unicode>LEMA:—Las Autocracias y Democracias—a medias—están condenadas a desaparecer, barridas por el humano progreso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="table" custom="readingOrder {index:3;} structure {type:table;}">
+      <Coords points="342,1228 2082,1228 2082,1547 342,1547" />
+      <TextEquiv conf="0.9588">
+        <Unicode>SUSCRIPCION Un trimestre (pago adelantado ... $ 0 75 Un trimestre, en el extranjero...... 1 00 Un semestre 1.50</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="342,1547 2082,1547 2082,1715 342,1715" />
+      <TextEquiv conf="0.9833">
+        <Unicode>AÑO II. SAN JUAN, P. R. OCTUBRE DE 1919. NUM. 25 Entered as second class matter June 13, 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="952,1761 1443,1761 1443,1831 952,1831" />
+      <TextEquiv conf="0.9587">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="441,1901 1983,1901 1983,2722 441,2722" />
+      <TextEquiv conf="0.9985">
+        <Unicode>VIEJA CANCION ......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1046,3062 1443,3062 1443,3112 1046,3112" />
+      <TextEquiv conf="0.9888">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r8" custom="readingOrder {index:8;} structure {type:graphic;}">
+      <Coords points="1063,2796 1373,2796 1373,2905 1063,2905" />
+    </ImageRegion>
+  </Page>
+</PcGts>

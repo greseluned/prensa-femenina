@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:43:00</Created>
+    <LastChange>2026-12-23T20:43:00</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P02.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="114,232 1185,232 1185,309 114,309" />
+      <TextEquiv conf="0.9639">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1185,232 2400,232 2400,309 1185,309" />
+      <TextEquiv conf="0.9851">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="114,309 1185,309 1185,512 114,512" />
+      <TextEquiv conf="0.9597">
+        <Unicode>¡ASI ERES TU, MACORIS!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="114,512 1185,512 1185,1754 114,1754" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Eres tu de Quisqueya, la ciudad más hermosa. Manantial de riquezas y de ingente progreso. Y el sol de nuestra Zona imprimió, con su beso en tu fecundo vientre, el sello de industriosa. El caudaloso Higuamo, que tus riberas baña, lo copian en sus ojos tus divinas mujeres, y son ellas muy dulces, dulces, porque tu eres la que fecunda el polen de la sabrosa caña. En esta amarga hora, fué tu nacionalismo el que encendió la hoguera del muerto patriotismo, con tu viril protesta, con alma iluminada; y a veces, te he soñado, eual la figura inerme de Duarte, el que lucha; no Duarte el que duerme el sueño de la gloria, en la Ciudad Primada. MANUEL ALFARO REYES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="114,1754 1185,1754 1185,1824 114,1824" />
+      <TextEquiv conf="0.9594">
+        <Unicode>1916.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="114,1824 1185,1824 1185,2052 114,2052" />
+      <TextEquiv conf="0.9705">
+        <Unicode>QUISQUEYANAS. MENDETTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="114,2052 1185,2052 1185,3333 114,3333" />
+      <TextEquiv conf="0.9907">
+        <Unicode>VENDETTA. Y mientras yo, con asombro le escu¬ chaba, Beppo, aquel poeta corso mal aclimatado en unestro país, proseguía: —-Así transformado, e impregnadas las potentes garras y el corvo pico en el veneno de mis rencores, hendí los aires y penetré en su alcoba. Ella dormía. Sobre la almohada esfu¬ mábase en ondas su cabellera, su lujuriosa cabellera que tantas veces el céfiro me ha¬ bía usurpado. Los entornados párpados parecían pétalos de rosa acariciados por dos mariposas negras, sus pestañas. En su bcca pequeña revoloteaba la triunfante de siempre, maldita sonrisa, que la deses¬ peración me había enseñado a odiar. —— ....Murió rápidamente, sin tiempo casi para dirigirme la última mirada; una mirada triste, dulcísima, que a mí me pa¬ reció llena de amor póstumo e imposible.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:photograph;}">
+      <Coords points="1294,389 2137,389 2137,1663 1294,1663" />
+    </ImageRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1294,1663 2137,1663 2137,1754 1294,1754" />
+      <TextEquiv conf="0.7896">
+        <Unicode>SE DE M ALEADO DEVES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1294,1754 2137,1754 2137,1824 1294,1824" />
+      <TextEquiv conf="0.9704">
+        <Unicode>SR. DN. M. ALPARO REYES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1294,1824 2137,1824 2137,3333 1294,3333" />
+      <TextEquiv conf="0.9827">
+        <Unicode>potentes garras de condor se hal adido en su seno, y la sangre fluía. te y a borbotones, pintando de roj jiente almohada de seda, las bla ciduras del lecho y el leve cortinaj a. Después corrió por la alfom ndó la alcoba, rebosó y volvió a s gremente, alegremente como el agu fuente rumorosa. Al fin, vencidos ella marejada de sangre, los mue aron como mástiles de una embarca hecha por las olas. Y flotó el lech abandonar mi presa, agité las ala el oleaje y me bañé en sus honda pura, perfumadas y tibias. La eml de este supremo goce me produ tigo, y rodé sobre el lecho....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

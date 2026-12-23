@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:02</Created>
+    <LastChange>2026-12-23T20:41:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="154,133 1227,133 1227,239 154,239" />
+      <TextEquiv conf="0.9738">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,133 2219,133 2219,239 1227,239" />
+      <TextEquiv conf="0.9875">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="154,239 1227,239 1227,1947 154,1947" />
+      <TextEquiv conf="0.9961">
+        <Unicode>rias del tiempo y de los hombres, caídos en el seno misericordioso de la muerte, lejos del hogar deshecho el uno, fuera de la tierra amada el otro, tardíamante ex¬ humados de sendas humildes tumbas sus respectivos huesos, para ser inhumados en la capilla consagrada a los próceres egregios, se encontraban al fin, camino del épico baluarte, como—de no haberse visto obligado el primero a huir de las ga¬ rras del patíbulo, inminente, con el inicia¬ dor y jefe del movimiento revolucionario— se habrían hallado juntos en la noche in¬ mortal del veintisiete. Tal vez al encontrarse en la misma ruta, camino del desagravio y de la gloria, los restos del periodista y los del tribuno, am¬ bos de la legión trinitaria, se estremecie¬ ron de póstera complacencia sobre los bra¬ zos juveniles conductores de una y otra ur¬ na. * * E iban ahora las dos comitivas, reunidas en un solo séquito reverente, a colocar am¬ bas urnas bajo el Arco de Triunfo que es la vetusta Puerta del Conde y su altivo Ba¬ luarte de Febrero. Desde allí, amorosa¬ mente cubiertas por la tricolor bandera de la cruz, irán hoy, en paseo cívico triunfal, por la misma calle de la amargura trocada para ellos en vía de apoteósis a ocupar pues</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1227,239 2219,239 2219,1842 1227,1842" />
+      <TextEquiv conf="0.7933">
+        <Unicode>Continúa en la pagina 2.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1227,1842 2219,1842 2219,1947 1227,1947" />
+      <TextEquiv conf="0.9906">
+        <Unicode>FED. HENRIQUEZ Y CARVAJAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="154,1947 2219,1947 2219,2192 154,2192" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Nocturno del Recuerdo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="154,2192 2219,2192 2219,3070 154,3070" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Fragante noche en que el amor desborda y en que el recuerdo a la ilusión se aduna: noche solemne en que la triste luna flores de plata en el silencio borda. El aire tibio, el claro firmamento, la agreste soledad, todo convida al vuelo espiritual del pensamiento, al sueño azul y la canción florida. Todo parece suspirar de amores: la nube errante, el pálido lucero, el verde rosedal pleno de olores y la torcaz oculta en el sendero. Surge sutil de la nostalgia obscura del grato ayer el juvenil tesoro: mi vida intensa de pasión fulgura con suave luz en los antaños de oro. ¡Oh noche en que solloza la divina tristeza misteriosa del pasado! Hora de la añoranza peregrina, de la quimera y del abril dorado.... FROILAN TURCIOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="154,3070 2219,3070 2219,3140 154,3140" />
+      <TextEquiv conf="0.4437">
+        <Unicode>A SEME DE LA AMARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

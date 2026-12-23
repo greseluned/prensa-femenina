@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:30</Created>
+    <LastChange>2026-12-23T21:19:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="258,393 2117,393 2117,453 258,453" />
+      <TextEquiv conf="0.9883">
+        <Unicode>HERALDO DE LA MUJER 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="258,453 2117,453 2117,719 258,719" />
+      <TextEquiv conf="0.9734">
+        <Unicode>No ha llegado la hora</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="258,719 1175,719 1175,3066 258,3066" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Aunque la humanidad, es por lo general, rehacia a todo progreso, pues no se ha dado un paso adelante en el mundo, sin la gritería y protesta de los San¬ chos; cuando en el reloj del Destino suene la hora sagrada del adelanto de un pueblo, el Progreso, como una avalancha irresistible, se impondá a las sociedades. Pues bien, después de luchar nosotros por espacio de más de treinta años, porque la mujer puertorrique¬ ña tuviera el derecho de estudiar al nivel del hombre. Y luego, porque se nos concediera el derecho justo y humano de votar, para tratar de mejorar nuestra so¬ ciedad con leyes que protegieran a las madres desgra¬ ciadas y a los niños desamparados, y evitar las injus¬ ticias que con la débil mujer se cometen a cada paso, ha venido a nuestra alma la convicción de que NO HA LLEGADO LA HORA DE LA REDENCION DE LA MUJER EN PUERTO RICO. Nuestros hombres, progresistas a su manera, procuran su adelanto, luchan por mejorar su status. Pero con el egoismo más refinado conocido, no conci¬ ben que sus madres sus esposas y sus hijas, vayan a su lado con la frente levantada, como seres cons¬ cientes, gozando de iguales derechos y siendo sus asociadas, sus cooperadoras en la tarea magna del perfeccionamiento de los pueblos. Nuestros hombres, con muy raras excepciones. miran con recelo los adelantos de la mujer. Los intelectuales de nuestra Edad de Oro, los Acosta, Tapia, Brau, el Caribe, Rafael del Valle, Stahl, Corchado, Sama, Dr. Alonso, Pablo Morales, Gautier, Julián Blanco, Justo Derecho, M. Elzaburu, Dr. Goico, los Padial, los Ramírez Casablanca, Mu¬ ñoz Rivera, R. Marín, Baldorioty, Hostos, y tantos tantos hombres de valer como realzaron la cultura puertorriqueña en la generación que pasó de la cual sólo nos queda Fernández Juncos, siempre el mismo, con el alma abierta a todos los progresos. y el Dr. Coll y Toste tan sabio y progresista como él, jamás miraron con indiferencia, ni con desconfiauza los avances de la mujer, y la estimulaban; pnes no temían que ésta pudiese dejarlos desairados en las distintas materias que abarcan los conocimientos humanos. Cierto es que entonces la mujer estudiaba poco, pero así descollaron algunas cuyos méritos trataban de realzar todos, porque eran verdaderos patriotas, y sabían que todo intelectual, y sobre todo mujer, daba honra a Pto. Rico: Allí donde la mujer :ea ilustrada, lo será el pueblo, puesto que existirá una escuela en cada casa. Ahora bien. Se nos ha asegurado que nuestra</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1200,719 2117,719 2117,3066 1200,3066" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Legislatura de 1920, no aprobará el Bill del Sufragio Femenino. Nuestro pueblo sigue erre que erre tomando el rábano por las hojas respecto al feminismo. La mayor parte de nuestras mujeres cree que ser feminista,es ser marimacho; vivir fuera del hogar, dejándolo abandonado; confiar sus hijos a las sirvien¬ tas; no ocuparse en trabajos de mujer; andar a hor¬ cajadas a caballo por los campos buscando electores, para conquistar puestos, etc., etc. Nada, las hojas del rábano. ¿Donde tendrán la sesera esas mujeres y esos hombres, pues hay muchos q. también comen ¡dábienos? Nosotros creemos que ésas son las prédicas de los hombres egoístas y retrógrados; (se nos hace duro creerlos ignorantes), de esos hombres desposeídos de mérito alguno, que predican eso, para impedir que la mujer salga de sus rincones, y los deslumbre con su buen criterio y sensatez, nobleza y desinterés. Rezagado, pues, Pto Rico con respecto a España su antígua metrópoli, que ha reaccionado gallarda¬ mente aceptando las ideas modernas; y respecto a su nueva metrópoli americana, que camina, ella y sus colonias, a la vanguardia de los pueblos humanos, siendo esa nota, la que mejor que otra alguna, de¬ muestra su mayor cultura, parece que no le preocupa su actitud desairada a la zaga de tanta gloria, con la apariencia de un cangrejito a quien molesta los res¬ plandores de la época moderna. Bien está, no habrá llegado su hora. Parece que los puertorriqueños, casi eu general, rechazan el feminismo; le temen quizás, y creemos que sería lo más prudente dejarles dormir. Cuando llegue la hora YA DESPERTARAN. LO QUE HA DE SER SERá. Ahora vemos a los obreras levantar la bandera del feminismo: tienen toda nuestra simpatía. Dios las ayude. Se ve que en la humanídad las i eas progresistas hacen su evolución siempre de abajo arriba; ejemplo tenemos en el Cristianismo. La burguesía ha sido en todos los casos la última en llegar al cabo de la calle, y eso cuando no ha teni¬ do más remedio que echar adelante. Trabajemos por el progreso de la mujer, ya que el reconocimiento de sus derechos parece tan lejano. Este periódico se propone ser cada día más femenino, ya que el ser muy feminista parece que es predicar en desierto. HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="1002,3150 1477,3150 1477,3220 1002,3220" />
+    </ImageRegion>
+  </Page>
+</PcGts>

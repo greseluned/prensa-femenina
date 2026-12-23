@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:08</Created>
+    <LastChange>2026-12-23T20:48:08</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="154,53 1215,53 1215,158 154,158" />
+      <TextEquiv conf="0.9627">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1215,53 2293,53 2293,158 1215,158" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="154,158 1215,158 1215,2157 154,2157" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Todo el campo estaba sumerjido en el silencio y en el sueño, y Pauna lo recorrió aun a la luz de la luna, llamando algunas veces en voz baja: —¡Tannas! A menudo oía un quejido por respuesta: se acercaba a quien lo había lanzado, le daba de beber, y se alejaba en seguida, moviendo tristemente la cabeza. Llegó finalmente el alba y poco a poco fué palideciendo la luna. Entonces notó algo que relucía, y acercándose a ella en¬ contró un muerto a quien habían despoja¬ do de su casaca, pero cuya mano, en la que brillaba un anillito, oprimía con tanta fuerza algo que pendía del pescuezo, que evidentemente, los despilchadores se ha¬ bían visto obligados a desistir de abrirle los dedos. Pauna reconoció su anillo, y exclaman¬ do en un grito ¡Tannas!, cayó desvanecida junto a él, cuyo rostro bañado en sangre era apenas reconocible. Al poco rato volvió en sí, y púsose a lavar aquel rostro querido y pudo ver al través de sus lágrimas que los ojos y la nariz le habían sido cortados de un sólo tajo. Mas vió bien que la sangre brotaba de nuevo y comprendió con júbilo que su novio vivía aún, y se apresuró a refrescar¬ le los labios, y a enjugarle y vendarle las heridas con las hilas y el pañuelo. Enton¬ ces él exhaló un suspiro, y oyendo pronun¬ ciar su nombre, empezó a agitar sus ma¬ nos en el aire y a acariciar la cara a Pauna. —Miquerida Pauna—díjole con un débil</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1240,158 2305,158 2305,2157 1240,2157" />
+      <TextEquiv conf="0.9947">
+        <Unicode>hilo de voz,—déjame morir, estoy ciego; ya no soy nada en la tierra. —Sí, sí—gritó Pauna—eres mi prometido y si Dios quiere, oh amado móo, dentro de poco serás mi esposo. Pero por ahora calla, calla. III Han transcurrido muchas semanas des¬ pués de aquella alborada; y durante todo ese tiempo, Pauna ha velado día y noche a la cabecera de la cama de Tannas y lo ha asistido sin cansarse nunca. Ese día dos caminantes remontaban la calle príncipal de la aldea: un ciego en¬ vuelto en una capa militar y con una con¬ decoración en el pecho, y una mujer que lo guiaba con tierna solicitud, diciendo a todos con sonrisa feliz: —Este es mi prometido: es un héroe, lleva la señal sobre el pecho. —¡Y en la cara!—agregaba Tannas suspi rando. Nunca se celebró en la aldea más esplén¬ dida boda. La gente acudió de lejos y de cerca, para compadecer a la hermosa Pau¬ na, al lado del ciego. Pero ella decíale a todos con la sonrisa en los labios: —¿Qué mayor honra? ¡Tengo un héroe por marido, y gracias a Dios, soy sana y robusta y puedo trabajar por dos! La montaña que se vió arder, fué llama¬ da desde entonces Predra Ardida, y los cazadores de gamuzas juraron al día si¬ guiente del suceso, habían hallado las ro¬ cas completamente calcinadas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="302,2238 2162,2238 2162,3157 302,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

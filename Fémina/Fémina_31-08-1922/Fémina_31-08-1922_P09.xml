@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:53:27</Created>
+    <LastChange>2026-12-23T20:53:27</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1922_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="149,53 1227,53 1227,158 149,158" />
+      <TextEquiv conf="0.9885">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1227,53 2343,53 2343,158 1227,158" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="149,158 1227,158 1227,403 149,403" />
+      <TextEquiv conf="0.8355">
+        <Unicode>Por el Mus</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="149,403 1227,403 1227,3210 149,3210" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Y pasó.... Mezclado con el alborozo de la grandiosa festividad de la canónica coronación de Nuestra Señora de Altagracia, el magno día del anióersario de nuestra Restaura¬ ción Política, pasó. no sin recordar a aque¬ llos héroes que levantaron en Capotillo el pendón de nuestra segunda independencia. Llegada de la Virgen. En la tarde del 18 de Agosto, con moti¬ vo de la llegada de la Virgen de Altagra¬ cia, una verdadera ola humana invadió la carretera del iugenio Cristóbal Colón. Ja¬ más se había visto en esta ciudad un nú¬ mero tan considerable de almas en aconte¬ cimiento alguno. Esto denota el gran fer¬ vor que siente este pueblo por tan venera¬ da imagen. Milagros. Como para demostrar su poderío y mise¬ ricordia para con sus hijos, ha realizado a su paso por esta región, la milagrosa Vir¬ gen, luminosos acontecimientos que arrai¬ gan nuestra fe y levantan con fervor cató¬ lico los corazones escépticos. Entre otros, se destaca el acaecido en la persona de Elio Contín, en Hato Mayor, quien hacía tiempo se encontraba paralíti¬ co y la Virgen le devolvió completamente su actividad física. Bienvenida. Después de breves días de ausencia se encuentra de nuevo entre nosotros, nues¬ tra luchadora e inteligente Directora, quien ha recogido muy gratas impresiones en la ciudad Capital, trayendo consigo im¬ portantes datos acerca de la Coronación. Llegada de Redactor. Ha regresado a ésta, de su viaje a la Ca¬ pital el señor Vetilio Valera R., Redactor de “Fémina”. Le saludamos. Azahares. Se han unido en esta ciudad con los la¬ zos de Himeneo, nuestros apreciados ami¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1227,403 2343,403 2343,3210 1227,3210" />
+      <TextEquiv conf="0.9970">
+        <Unicode>gos Don José E Fernández (Tasito) y la dulce y simpática Señorita Melaní Winter Que sean felices. Opúsculo. Con atenta dedicatoria hemos recibido un opúsculo intitulado “Movimiento Pos¬ tumista”, en el cual, un grupo de jóvenes, amantes de las letras, imprime con ideas originales, un nuevo giro a la literatura moderna. Gracias mil por el envío, y deseamos mucha luz para esa nueva senda. Hogar de plácemes. Alegra el hogar de los esposos Mejía-de la Rocha, el advenimiento de su primogé¬ nita, en recientes días. Nuestra enhorabuena a los felices pa¬ dres. Bodas en New York. Han celebrado nupcias en la populosa ciudad de New York, el Señor Manuel Es¬ carramán, de esta ciudad, y la encantadora Sra. Julita Mejía, de la Capital, a quienes deseamos una eterna luna de miel. Bienvenida. Damos la bienvenida a todos los que re¬ gresan de presenciar la festividad católica recien celebrada en la ciudad Capital, y muy especialmente a nuestra querida cola¬ boradora Doña María Luisa de Canino. Muerte de Fedora. Recientemente ha rendido la jornada de la vida, en New York, la joven Fedora Pe¬ llerano, flor temprana del jardín capitale¬ ño, hija amantísima de Don Arturo Pelle¬ rano Alfau. Director de nuestro distingui¬ do colega “Listín Diario”. Presentamos vuestra sincera condolencia. Lamentable fallecimiento. Casi repentinamente, ha fallecido en es¬ ta ciudad el apreciado joven Lorenzo Bo¬ bea, miembro de la estimada Bobea Monte¬ ro, de esta sociedad. Nuestro pésame sincero a sus familiares,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

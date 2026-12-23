@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:35</Created>
+    <LastChange>2026-12-23T21:29:35</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="384,544 459,544 459,614 384,614" />
+      <TextEquiv conf="0.9978">
+        <Unicode>4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="459,544 2120,544 2120,614 459,614" />
+      <TextEquiv conf="0.9853">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="459,614 2120,614 2120,789 459,789" />
+      <TextEquiv conf="0.9715">
+        <Unicode>Novelas Puertorriqueñas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="459,789 2120,789 2120,965 459,965" />
+      <TextEquiv conf="0.9802">
+        <Unicode>POR Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="459,965 2120,965 2120,2017 459,2017" />
+      <TextEquiv conf="0.9900">
+        <Unicode>En dos elegantes tomitos se publicarán las siguientes: FLOR DEL PANTANO UNA LECCIÓN DE ASTRONOMíA LA SERENATA DE LOS ANGELES EL HADA DEL SORATA (Cuento) FLABELLA UN LANCE DE CARNAVAL SIN ALMA LA FIESTA DE REYES (Premiada) El 3o por 1oo del producto de cada tomo se dedicará a obras de beneficencia. Lo que corresponda al primer tomo, será entregado al Instituto de Bienestar Social a ayudar con algo a la implantación de la Casa Reformatoria de jóvenes desampa¬ as. Las personas que deseen suscribirse al primer tomo, se servirán avisarlo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="459,2017 2120,2017 2120,2122 459,2122" />
+      <TextEquiv conf="0.9949">
+        <Unicode>SU PRECIO SERA DE UN DOLLAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="459,2122 2120,2122 2120,2228 459,2228" />
+      <TextEquiv conf="0.9949">
+        <Unicode>ATENCION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="459,2228 2120,2228 2120,2929 459,2929" />
+      <TextEquiv conf="0.8879">
+        <Unicode>La Administracion.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1029,3087 1450,3087 1450,3140 1029,3140" />
+      <TextEquiv conf="0.9857">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

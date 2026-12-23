@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:02:32</Created>
+    <LastChange>2026-12-23T21:02:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-30-Jun-1919_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="426,484 2023,484 2023,691 426,691" />
+      <TextEquiv conf="0.9877">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="426,691 2023,691 2023,866 426,866" />
+      <TextEquiv conf="0.9559">
+        <Unicode>ANTES "ALBUM PUERTORRIQUEÑO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="426,866 2023,866 2023,958 426,958" />
+      <TextEquiv conf="0.9861">
+        <Unicode>ORGANO DE LA ALIANZA FEMENINA LATINO—AMERICANA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="426,958 2023,958 2023,1066 426,1066" />
+      <TextEquiv conf="0.9859">
+        <Unicode>Directora Administradora:—Ana Roqué de Duprey. English Editor:—Geraldine Maud Froscher.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="426,1066 2023,1066 2023,1189 426,1189" />
+      <TextEquiv conf="0.9837">
+        <Unicode>LEMA:—Las Autocracias y Democracias—a medias—están condenadas a desaparecer, barri¬ das por el humano progreso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="table" custom="readingOrder {index:5;} structure {type:table;}">
+      <Coords points="426,1189 2023,1189 2023,1410 426,1410" />
+      <TextEquiv conf="0.9557">
+        <Unicode>SUBSCRIPCION Un Trimestre (pago adelantado)... $0.75 Un trimestre, en el extranjero .... 1.00 Un semestre .... 1.50 ANUNCIOS 1 página ...... $8.00 1/2 página ...... 5.00 1/4 página ..... 3.00</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="426,1410 2023,1410 2023,1487 426,1487" />
+      <TextEquiv conf="0.9920">
+        <Unicode>AÑO II. SAN JUAN, P. R., JUNIO 30 DE 1919. Núm. 22.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="426,1487 2023,1487 2023,1558 426,1558" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Entered as second class matter June 13, 1918, at the Post Office at Humacao, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="426,1558 2023,1558 2023,1754 426,1754" />
+      <TextEquiv conf="0.9890">
+        <Unicode>SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="426,1754 2023,1754 2023,2140 426,2140" />
+      <TextEquiv conf="0.9939">
+        <Unicode>SOMARIO Señora Cambucha de Sanchidrián Portada. Heraldo de la Mujer La Redacción. Contestación al Sr. Miguel Guerra La Redacción. Primer amor de Chopin Carmela Eulate Sanjurjo. A Salvador Brau, Poesía La Hija del Caribe. A tí, Poesía Diego de la Tejera. Los Certamenes del Ateneo Ana Roqué de Duprey. José, Leyenda puertorriqueña Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="426,2140 2023,2140 2023,2245 426,2245" />
+      <TextEquiv conf="0.9930">
+        <Unicode>SECCION INGLESA Editor: Mrs. Geraldine Maud Froscher.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="426,2245 2023,2245 2023,2701 426,2701" />
+      <TextEquiv conf="0.9924">
+        <Unicode>In Answer to Miguel Guerra The Redaction. The Danger of Mistaken Policy Dora Mayer. In Sufrage Circles Mrs. G. M. F. Babhuska Anne O'Hagan. Brillante Trabajo Carlota Méndez. Mundial Ateme. Mujeres de las tres Américas La Redacción. Social Margarita del Prado. Plumazos Lotys.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="426,2701 2023,2701 2023,2764 426,2764" />
+      <TextEquiv conf="0.9812">
+        <Unicode>MODAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="426,2764 2023,2764 2023,2848 426,2848" />
+      <TextEquiv conf="0.4966">
+        <Unicode>O SE A CELEBRA EL SEMENARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1041,3094 1445,3094 1445,3143 1041,3143" />
+      <TextEquiv conf="0.9882">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

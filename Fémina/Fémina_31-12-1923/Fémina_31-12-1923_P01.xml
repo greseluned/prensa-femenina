@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:55:21</Created>
+    <LastChange>2026-12-23T20:55:21</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-12-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="243,193 2293,193 2293,386 243,386" />
+      <TextEquiv conf="0.9090">
+        <Unicode>FEMINA No. 34</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="773,3003 1758,3003 1758,3087 773,3087" />
+      <TextEquiv conf="0.8692">
+        <Unicode>Seta. Genoveva Eluveres Abren.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="325,3087 2206,3087 2206,3185 325,3185" />
+      <TextEquiv conf="0.9916">
+        <Unicode>Sus ojos hermosísimos tienen el incendio de la noche en sus pupilas. Ella es todo gentileza. De hermosura soberbia, esplendorosa!....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="248,438 2281,438 2281,2947 248,2947" />
+    </ImageRegion>
+  </Page>
+</PcGts>

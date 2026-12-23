@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:11</Created>
+    <LastChange>2026-12-23T20:47:11</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="290,214 478,214 478,267 290,267" />
+      <TextEquiv conf="0.9621">
+        <Unicode>AÑO 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="741,151 1790,151 1790,323 741,323" />
+      <TextEquiv conf="0.9179">
+        <Unicode>"FEMINA"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2025,225 2234,225 2234,274 2025,274" />
+      <TextEquiv conf="0.9875">
+        <Unicode>NO. 28</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:cartoon;}">
+      <Coords points="481,523 2055,523 2055,2750 481,2750" />
+    </ImageRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="426,2813 2102,2813 2102,2968 426,2968" />
+      <TextEquiv conf="0.9689">
+        <Unicode>Srla. Graciosa Nomano, BELLA Y CANDOROSA FLOR CAPITALEÑA. TODA LLENA DE GRACIA Y GENTILEZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="248,365 2281,365 2281,3143 248,3143" />
+    </ImageRegion>
+  </Page>
+</PcGts>

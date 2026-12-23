@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:32</Created>
+    <LastChange>2026-12-23T21:00:32</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="937,453 1423,453 1423,495 937,495" />
+      <TextEquiv conf="0.9472">
+        <Unicode>�HERALDO DE LA MUJER�</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2010,446 2043,446 2043,484 2010,484" />
+      <TextEquiv conf="0.9991">
+        <Unicode>5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="357,551 2025,551 2025,670 357,670" />
+      <TextEquiv conf="0.9889">
+        <Unicode>REPRESENTANTES DE "HERALDO DE LA MUJER"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="283,789 2097,789 2097,2133 283,2133" />
+      <TextEquiv conf="0.9973">
+        <Unicode>En vista del favor que vienen dispensando a nuestra Revista Femenina, tanto las más distinguidas Señoras, como los Caballeros más cultos, hemos decidido nombrar una señora o señorita, entre las más prestigiosas de cada población de Puerto Rico, como Re¬ presentante de “HERALDO DE LA MUJER, que es el PORTAESTANDARTE DE LA CULTURA FEMENINA. No exigimos a nuestra representante que sea precisamente una feminista convenci¬ da; basta que sea una mujer progresista y que se interese por la cultura de las puertorri¬ queñas. Este cargo es honorífico; pudiendo dichas representantes nombrar agentes en cada población para la propaganda y cobro de suscripciones, cuya comisión abonaremos noso¬ tros. Esta Señora o Señorita, representará a “HERALDO DE LA MUJER, en toda fiesta o acto social y público de la localidad; y, si le es posible, nos enviará unas ligeras notas de él, sin ser esto indispensable. Se le entregará una tarjeta en donde conste la representación que obstenta, como porta-estandarte de la cultura femenina; y su nombre, si no lo lleva a mal, figurará en el periódico, e iremos publicando los retratos de todas las representantes. Más tarde, cuando hayamos logrado formar la gran LIGA INTERNACIONAL LA¬ TINO-AMERICANA, integrada por las literatas y mujeres más prestigiosas de la Amé¬ rica-Latina, será un miembro de ella. Estamos recibiendo cartas de aceptacion a nuestra patriótica idea, y quizás en el nú¬ mero próximo, empezaremos a publicar los nombres de las prestigicsas señoras que ya han aceptado. Por una combinación que hemos hecho con Pictorial Review de Nueva York, la subs¬ cripción anual de ambos periódicos unidos, solo costará $5. Dentro de pocos meses “Heraldo de la Mujer, se publicará en San Juan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="283,2168 2097,2168 2097,2343 283,2343" />
+      <TextEquiv conf="0.9976">
+        <Unicode>EN LA OFICINA POSTAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="283,2343 2097,2343 2097,2508 283,2508" />
+      <TextEquiv conf="0.9971">
+        <Unicode>La siguiente información ha sido suministrada al Sr. Postmaster de Humacao, en su oficina postal de esta Ciudad, de acuerdo con el acta del Congreso de agosto 24 de 1912.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="283,2508 2097,2508 2097,2964 283,2964" />
+      <TextEquiv conf="0.9984">
+        <Unicode>"HERALDO de la MUJER"......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1051,3105 1430,3105 1430,3154 1051,3154" />
+      <TextEquiv conf="0.9864">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

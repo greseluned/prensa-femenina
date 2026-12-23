@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:27:04</Created>
+    <LastChange>2026-12-23T21:27:04</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P19.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="992,579 1425,579 1425,638 992,638" />
+      <TextEquiv conf="0.9632">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="707,656 1735,656 1735,824 707,824" />
+      <TextEquiv conf="0.9585">
+        <Unicode>Novelas Puertorríqueñas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="843,842 1611,842 1611,1000 843,1000" />
+      <TextEquiv conf="0.9671">
+        <Unicode>POR Ana Roqué de Duprey</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="359,1070 2095,1070 2095,1772 359,1772" />
+      <TextEquiv conf="0.9980">
+        <Unicode>En dos elegantes tomitos se publicarán las siguientes: EL REY DEL MUNDO (premiada) FLOR DEL PANTANO LUZ Y SOMBRA UNA LECCIÓN DE ASTRONOMíA LAS HIJAS DEL SOL (cuento) LA SERENATA DE LOS ANGELES ANDINA (cuento) EL HADA DEL SORATA (Cuento) LA VIRGEN DEL MAR (leyenda) FLABELLA EL RAMO DE JACINTOS UN LANCE DE CARNAVAL GOOD BYE FOREBER SIN ALMA EL SECRETO DE UNA SOLTERA (premiada) LA FIESTA DE REYES (premiada) El 30 por ciento del producto de cada tomo se dedicará a obras de beneficencia. Lo que corresponda al primer tomo, será entregado al Instituto de Bienestar Social, para ayudar con algo a la implantación de la Casa Reformatoria de Jóvenes Desamparadas. Las personas que deseen suscribirse al primer tomo, se servirán avisarlo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="359,1772 2095,1772 2095,1842 359,1842" />
+      <TextEquiv conf="0.9923">
+        <Unicode>SU PRECIO SERÁ DE UN DOLLAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="359,1842 1202,1842 1202,2280 359,2280" />
+      <TextEquiv conf="0.9796">
+        <Unicode>Torrefacción de Café movida eléctricamente E. ISERN, Propietario. F. ISERR, Manager. Café tostado y molido a todas horas. DEPÓSITO: CALLE NUEVA. HUMACAO. : : : : : : : PUERTO RICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1252,1842 2095,1842 2095,2280 1252,2280" />
+      <TextEquiv conf="0.9744">
+        <Unicode>Francisco González Fagundo. ABOGADO y NOTARIO. Teléfono 52. CALLE DOMINGO QUIJANO, HUMACAO PUERTO RIGO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="359,2280 2095,2280 2095,2894 359,2894" />
+      <TextEquiv conf="0.9890">
+        <Unicode>CLASES DE INGLES EN RIO PIEDRAS Las dará Miss Nora Hackley a horas particulares Puede ir también a Santurce. PRECIOS MCDICOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1041,3034 1450,3034 1450,3105 1041,3105" />
+      <TextEquiv conf="0.9840">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

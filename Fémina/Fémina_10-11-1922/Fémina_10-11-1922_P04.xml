@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P04.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="843,624 1537,624 1537,768 843,768" />
+      <TextEquiv conf="0.9195">
+        <Unicode>Sangre Nueva...</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="669,831 1715,831 1715,2498 669,2498" />
+      <TextEquiv conf="0.9989">
+        <Unicode>Como si dijéramos savia nueva, vigor intelec¬ tual, fuerza del espíritu luchador. Así se nos presenta el nuevo portavoz cuyo simbólico nombre encabeza estas líneas. He tenido el placer de saborear algunas de sus bien sentidas páginas y no puedo menos que admirar la elegancia de estilo de sus bien selec¬ cionados autores. Indudablemente es una espe¬ ranza para las letras patrias, porque nos mues¬ tra desde su artístico formato la bien desarro¬ llada estética que porta su cuerpo de redacción. Sangre Nueva es una promesa para la refor¬ ma sociológica, porque al desviarse de la rutina característica de nuestra prensa ilustrada, busca en los escarpados derroteros aurifera sustancia para incrustar los brillantes que orlarán su regio estandarte. En su primera página, como galante defe¬ rencia, hace una hermosa defensa a los ideales femeninos, que no podemos menos que admirar, al mismo tiempo que nos regocijamos al contar con tan valioso continjente en nuestras lides contra las leyes absurdas de nuestro sexo. A manera de los caballeros de otras edades, inicia su jornada poniendo por divisa la dama y la espada. Viene este nuevo adalid pleno de inspiración y buen sentido; combatiendo la impunidad de la ignorancia y edificando la cultura, dando mérito al saber. Sea bienvenido el ilustrado colega que aduna su criterio al nuestro en el progresista ideal, y que siga siempre guiado por la rectitud, reco¬ giendo triunfos en la lucha por reformar el medio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="credit" custom="readingOrder {index:2;} structure {type:credit;}">
+      <Coords points="669,2498 1715,2498 1715,2649 669,2649" />
+      <TextEquiv conf="0.9889">
+        <Unicode>CONSUELO MONTALVO DE FRIAS. (Magnolia)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="1760,526 1834,526 1834,2736 1760,2736" />
+    </ImageRegion>
+  </Page>
+</PcGts>

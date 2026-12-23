@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:15:55</Created>
+    <LastChange>2026-12-23T20:15:55</LastChange>
+  </Metadata>
+  <Page imageFilename="0020_1909_apr_30_page_08.jpg" imageWidth="1867" imageHeight="2727">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="258,169 976,169 976,224 258,224" />
+      <TextEquiv conf="0.9122">
+        <Unicode>28 Fil</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="258,224 976,224 976,464 258,464" />
+      <TextEquiv conf="0.9141">
+        <Unicode>Consejos las madres</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="258,464 976,464 976,532 258,532" />
+      <TextEquiv conf="0.9959">
+        <Unicode>LA PRIMERA EDUCACIÓN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="258,532 976,532 976,2127 258,2127" />
+      <TextEquiv conf="0.9931">
+        <Unicode>La educación debe comenzar desde que el niñ nace. Todos los sábios, todos los hombres ex perimentados, todos los maestros de mora hasta los paganos, así lo han proclamado: día en que el niño abre por primera vez su primeros gemidos, se les imponen á cuanto le rodean, una série de deberes concerniente á su educación. La educación de estos primeros tiempos, es fondo, es la base de todo lo que más adelant recibirá desarrollo en una educación más an pliada y que ha de tener aplicación durant todo el curso de la vida, En cualquier neg cio ó empresa, el todo depende del principio es una verdad trivial á fuerza de ser verda dera; pero, sobre todo, tratándose de educ ción, es preciso tener esmeradísimo cuidado atenerse á los mejores y más sólidos principios sentarlos fijamente desde luego, y seguirlos de pués con perseverancia. Oíd como se expres Platón, el célebre filósofo de la antiguedad ¡ En cualquier asunto, el principal quehacer est en el comenzar. mayormente, tratándose de sér niños y tiernos, porque entonces es cuando modelan y reciben el sello que se les quier imprimir." Hay padres completamente ignorantes de s obligación respecto á la primera educación c sus hijos, y sobre todo, tan imprudentes e la selección de los que cuidan á los niños, q es inútil insistir sobre eete punto, y para el vitaremos lo que decía sobre el particula Plutarco: "Hay que poner todo esmero atención en escojer nodrizas que se encargue de la primera educación. Efectivamente, si necesarío modelar los miembros de los niño en cuanto vienen á este mundo, para que r contraigan una deformidad física, nunca se demasiado pronto para formar su carácter sus costumbres" Deben, por consiguiente, los padres de u niño, especialmente la madre, fijar mucho s atención en los criados y demás personas q rodean al niño, porque lo que éste aprene cuando empieza á hablar y á tener conciene del mundo exterior, puede grabarse profund mente en su ánimo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="258,2127 976,2127 976,2168 258,2168" />
+      <TextEquiv conf="0.9794">
+        <Unicode>KINDERGARTEN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="258,2168 976,2168 976,2332 258,2332" />
+      <TextEquiv conf="0.9626">
+        <Unicode>Estracto de leche, harina de trigo y añúce Estos elementos purísimos integran la Ha¬ rina Lacteada Nestle.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="258,2332 976,2332 976,2476 258,2476" />
+      <TextEquiv conf="0.9687">
+        <Unicode>Castronomos, quereís comer cosas riqui mas? Probad los renombrados bizcochos de LA FO TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1032,224 1766,224 1766,464 1032,464" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Medicina e Higiene</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1032,464 1766,464 1766,518 1032,518" />
+      <TextEquiv conf="0.9884">
+        <Unicode>ENFERMEDADES DE LOS DIENTES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1032,518 1766,518 1766,2018 1032,2018" />
+      <TextEquiv conf="0.9940">
+        <Unicode>El trabajo de la dentición ocasiona frecuen¬ temente trastornos en la salud de los niños, que pueden hallarse afectados de diarreas, de vómitos, convulsiones, erupciones en la piel ó fuego de la denticion. ó bien no duer¬ men, lloran y suelen enflaquecer. TRATAMIENTO.--Se moderará la diarrea, ad¬ ministrando el agua de arroz, de cebada, el agua de panada con azucar ójarabe de goma, y se aplicará mañana y tarde, un cuarto de enema de agua de arroz ó de cebada perlada. Se dará un baño templado de 15 ó 20 mi¬ nutos diariamente, ó cada dos días, para cal¬ mar las erupciones de la piel. Se friccionarán suavemente las encías con la yema del dedo cubierta de miel; se intro¬ ducirá en la boca de los niños un trocito de raiz de malvavisco, untada también en miel, ó bien un trocito de orozuz ó palo dulce. Los adultos cuidarán de tener sus dientes limpios para evitar las caries; todas las ma¬ ñanas se enjuacarán la boca con agua temolada y algunas de agua de Colonia ó aguardiente; se frotarán con suavidad los dientes por medio de un cepillo suave ó una esponja pequeña, la punta de una servilleta y carbóu en polvo muy menudo. No emplearán cuchillos, ni corta¬ plumas ú objetos de hierro para quitar el sarro ó túrtaro que se forma alrededor de los dientes. Los mondadientes de pluma son los mejores. TRATAMIENTO.--Si los dientes están cariados hay que emplomarles ó extraerles cuando pro¬ ducen dolores fuertes y frecuentes; la presencia de un diente cariado es causa del mal olor de boca, y puede ocasionar fluxiones, abcesos de las encías Los DOLORES DE MUELAS se mitigarán intro¬ duciendo en la parte cariada una bolita de al¬ godon empapada en lándano, y otra en el oido del lado enfermo. Si el dolor es nervicso, es decir, si no existe caries, se enjuagará la boca con el cocimiento de cabeza de adormidera; se darán pediluvios sinapizados y se cubrirá el carrillo correspon¬ diente con un trozo de algodon.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1032,2018 1766,2018 1766,2086 1032,2086" />
+      <TextEquiv conf="0.9977">
+        <Unicode>La Educacion de la Mujer</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1032,2086 1766,2086 1766,2476 1032,2476" />
+      <TextEquiv conf="0.9919">
+        <Unicode>para concederle como es justo, parte en la dirección de los pueblos, en ciertos, deter nina¬ dos y adecuados servicios de la economía ad¬ ministrativa es por dos causas. La pimera por la justicia, y la segunda porque en la mujer se encuentran condiciones que para ciertos servicios no tiene el hombre. En el curso de la série de artículos que va¬ mos á publicar respecto á este trascendental¬ asunto trataremos de él con el detenimiento que merece.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

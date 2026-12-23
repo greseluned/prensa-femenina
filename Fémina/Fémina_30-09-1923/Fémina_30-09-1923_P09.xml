@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:47:39</Created>
+    <LastChange>2026-12-23T20:47:39</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-09-1923_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,168 1227,168 1227,242 228,242" />
+      <TextEquiv conf="0.9841">
+        <Unicode>Página 9</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="228,242 1227,242 1227,456 228,456" />
+      <TextEquiv conf="0.9959">
+        <Unicode>VOCES CORDIALES Y ALENTADORAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="228,456 1227,456 1227,1971 228,1971" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Santo Domingo 15 de Marzo 1923. Sta. Petronila. Angélica Gómez. San Pedro de Macorís. Mi estimada discípula: Hace algunos dias recibí varios ejempla¬ res de su simpática revista Fémina, en uno de los cuales tuvo usted la bondad de repro¬ ducir un artículo mío, acompañado de mi retrato. Yo le doí las gracias por esa defe¬ rencia que produjo en mi alma verdadera satisfacción, no por la alabanza que hace usted de mi pobre escrito, sino porque me trajo el recuerdo de dias más felices, como lo eran en efecto para mi. aquellos en que yo escribía. Su revista representa un esfuerzo gene¬ roso q. merece ayuda, i no dudo que ha de encontrarla Ud. mas eficaz que la mia. Por lo pronto, tenga la bondad de contarme en el número de los suscritores, i no dude que le remita luego para su publicación al¬ go, nuevo o viejo, de mi pobre pluma. Soi de Ud. afectísimo S. S. i amigo. A. GARCIA MELLA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="228,1971 1227,1971 1227,3094 228,3094" />
+      <TextEquiv conf="0.9911">
+        <Unicode>Santo Domingo, Sep. 5. 1923. Sta. Petronila A. Gómez i Sras. Consuelo M de Frias i Maria L. de Canino. Habiendo recibido su mui atenta carta, no he podido menos que sentirme feliz al ver que en ésta Patria nuestra tambien hai mujeres de espíritu feminista. Para mi será un placer daros la colabo¬ ración que de mi deseais, i un honor per¬ tenecer al grupo de mujeres que sostienen vuestra revista “Fémina” con tan gran propósito. Les saluda atentamente. Mignon Coiscou Henriquez. FEMINA.- San Pedro de Macorís, Repu¬ blica Dominicana.- Revista de literatura,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1252,168 2268,168 2268,242 1252,242" />
+      <TextEquiv conf="0.9931">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1252,242 2268,242 2268,674 1252,674" />
+      <TextEquiv conf="0.9813">
+        <Unicode>ciencias i artes, consagrada a la mujer, Directora: Petronila Angélica Gómez. El número que nos ha visitado trae un ar¬ tículo de nuestro antiguo colaborador Dr. Fed. Henriquez i Carvajal, titulado “Fe¬ minismo isufragismo” (De la Revista “Orto” Manzavillo Cuba)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1252,674 2268,674 2268,842 1252,842" />
+      <TextEquiv conf="0.9834">
+        <Unicode>A MI HERMANA DELIA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1252,842 2268,842 2268,1586 1252,1586" />
+      <TextEquiv conf="0.9865">
+        <Unicode>Para "Fémina" Qué triste miras hoy! "Tu semblante está pálido como una perla... Qué te preocupa? El alba despierta. Vamosa tomar el ai¬ re fresco de la mañaua. Vuelve a tu color. No oyes los armoniosos cantos de los pá¬ jaros que vienen a alegrar tu corazón? Tu melancolia necesita un paisaje celes¬ tial, una tierra de sueños...... Tu semblante está pálido como una per¬ la......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="credit" custom="readingOrder {index:8;} structure {type:credit;}">
+      <Coords points="1252,1586 2268,1586 2268,1666 1252,1666" />
+      <TextEquiv conf="0.9946">
+        <Unicode>ELENA CURIEL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1252,1666 2268,1666 2268,1754 1252,1754" />
+      <TextEquiv conf="0.9958">
+        <Unicode>Santo Domingo, 1922.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1252,1754 2268,1754 2268,1971 1252,1971" />
+      <TextEquiv conf="0.9953">
+        <Unicode>ANIVERSARIO DE FEMINA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1252,1971 2268,1971 2268,2848 1252,2848" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Esta simpática revista de Macorís del Su¬ deste, dedicada a la mujer, ha lanzado a la publicidad con motivo de su primer ani¬ versario, una nutrida edición que enaltece y honra el propósito cultural de su Cuerpo Directivo donde empeña sus altos ideales nuestra compañera en la prensa, Srta. Pe¬ tronila Angélica Gómez su Directora— Ad¬ ministradora. �Ecos del Valle� que amerita la labor reu¬ dida por esas cultas e inteligentes damas les envia sus parabienes deseando, a la vez que cumpla muchos aniversarios mas para prestigio de la mujer dominicana. De “Ecos del Valle”, de Baní.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1252,2848 2268,2848 2268,3094 1252,3094" />
+      <TextEquiv conf="0.9829">
+        <Unicode>Solución a la Charada No. 13: AQUILINO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

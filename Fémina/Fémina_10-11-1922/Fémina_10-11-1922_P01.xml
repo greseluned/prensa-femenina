@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:25:51</Created>
+    <LastChange>2026-12-23T20:25:51</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P01.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,35 2293,35 2293,123 149,123" />
+      <TextEquiv conf="0.9227">
+        <Unicode>Archivo General de la Nacña</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="149,123 2293,123 2293,403 149,403" />
+      <TextEquiv conf="0.9851">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="149,403 2293,403 2293,965 149,965" />
+      <TextEquiv conf="0.9961">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER. DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal. REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="149,965 2293,965 2293,1070 149,1070" />
+      <TextEquiv conf="0.9476">
+        <Unicode>Año 1 San Pedro de Macorís, Noviembre 1o. de 1922 No. 7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="149,1070 2293,1070 2293,1280 149,1280" />
+      <TextEquiv conf="0.9978">
+        <Unicode>El Medio Ambiente Social.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="149,1280 1227,1280 1227,3192 149,3192" />
+      <TextEquiv conf="0.9970">
+        <Unicode>EXISTE entre la masa de los pue¬ blos una especie de norma para poner en planta, todas las activi¬ dades sociales y a la cual debe¬ mos adaptarnos para poner en práctica nuestras acciones. Esta norma que no es otra cosa que el medio ambiente social, el vulgo, tomando epitomadamente la frase, ha dado en deno¬ minarla medio social o simplemente medio que para mayor claridad de nuestros aser¬ tos interpretaremos el epítome por la pala¬ bra costumbre. Y no es que la tal línea de conducta ha¬ ya de sentar sus precedentes en todas las actividades sociales; sino que, sea cual fue¬ re la índole de los pueblos, para cada una actividad social, ella va señalando con su índice un MODUS OPERANDI, y al igual de la gran ley que rige el movimiento de los astros en el espacio, se va haciendo cada vez mas invariable. Y a pesar de la tan pregonada civiliza¬ ción, de tal modo y tan grande es la in¬ fluencia que ejerce la costumbre en la ín¬ dole de los pueblos, que estos creen ya un error desviar la senda que les marca el índice del hábito. Sucede a veces, que la norma que dicho medio establece resulta ser tan eficaz para la consecución del propósito deseado y pa¬ ra la cuestión puesta en práctica, que el laborador al fin de la jornada se sonríe sa¬ tisfecho y bendice mil veces haber puesto</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1227,1280 2293,1280 2293,3192 1227,3192" />
+      <TextEquiv conf="0.9975">
+        <Unicode>su habilidad en adoptar como guía el me¬ dio aquel al que cree debido su triunfo. Otras veces ocurre lo contrario; el labo¬ rador no cosecha un triunfo al final de su empresa y entonces maldice el medio en que actúa, atribuyéndole la causa de su fracaso. ¿Cómo desplegar pues, nuestras energías cuando nos sintamos activos para realizar un propósito y darle forma viva a un ideal? En qué forma dirigir la visual que vis¬ lumbre el triunfo, prescindiendo de la exi¬ gencia aquella de tener que adaptarse al medio? Necesario es pues y tiempo es ya de que nos armemos de dos elementos primordiales que denominaremos: profilaxis social, y cu¬ ración social, como condiciones esenciales para evitar y curar esas enfermedades so¬ ciales que con el pretexto de costumbres nos alejan de la civilización y armándose las mas de las veces del egoismo, aniquilan la capacidad de que dispone un elemento social que concluye por ahogar sus huma¬ nos sentimientos condenándose a sí mismo, declarándose impotente para una empresa a la cual estaba destinado. Nos atrevemos a encargarnos de propo¬ ner a la mujer reglas para la práctica de esos dos modos de adaptación, corroboran¬ do con la gran máxima del Conde de Segur: Los hombres hacen las leyes; las mujeres hacen las costumbres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:image;}">
+      <Coords points="198,1351 409,1351 409,1666 198,1666" />
+    </ImageRegion>
+  </Page>
+</PcGts>

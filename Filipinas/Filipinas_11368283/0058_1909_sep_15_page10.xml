@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:20:50</Created>
+    <LastChange>2026-12-23T20:20:50</LastChange>
+  </Metadata>
+  <Page imageFilename="0058_1909_sep_15_page10.jpg" imageWidth="3930" imageHeight="6132">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="354,337 1945,337 1945,491 354,491" />
+      <TextEquiv conf="0.9195">
+        <Unicode>174 FILI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="354,491 1945,491 1945,1134 354,1134" />
+      <TextEquiv conf="0.9575">
+        <Unicode>MÉ A MAKIKISIG NA BABAENG PU anyong bago ang mña kagamitan ninyo sa Ipadala ninyo sa CITY PLATI na na sa daang Arlegui, blg. 86 Kiapo, 6 kay</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="354,1134 1945,1134 1945,1564 354,1564" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Educacion domestica</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="354,1564 1945,1564 1945,1809 354,1809" />
+      <TextEquiv conf="0.9833">
+        <Unicode>ESCABECHE DE BESUGO Y OTRAS CLA¬ SES DE PESCADOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="354,1809 1945,1809 1945,3710 354,3710" />
+      <TextEquiv conf="0.9959">
+        <Unicode>En los mares de Filipinas se crían v cojen en bundancia muchos géneros de ricos pescados, que á las pocas horas de cojidos empiezan á corromperse y hay que tirarlos. Una ama de casa habilidosa y económica puede, cuando hay gran abundancia y bara¬ tura de ellos en el mercado, prepararlos y conservarlos durante semanas con la receta si¬ giuente: Se limpia y prepara hien el pescado, se le echa un poco de sal bien molida, y se deja una hora colgado á la sombra en punto ven¬ tilado; despues se parte á trozos, ó entero si es pequeño, y se frien todos en aceite de olivo hasta que estén dorados; y este mismo aceite, con una parte de agua y tres de vinagre fuerte, unas rajas de limon, gengibre y hojas de lau¬ rel, se echa en la olla misma en que se han arreglado los trozos del hesugo y se tapa muy bien. A los diez ó doce días ya se podrá servir. Ese escabeche resulta muy rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="354,3710 1945,3710 1945,3924 354,3924" />
+      <TextEquiv conf="0.9910">
+        <Unicode>Influencia de las letras en la Educacion Continuación della página 171</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="354,3924 1945,3924 1945,5519 354,5519" />
+      <TextEquiv conf="0.9896">
+        <Unicode>ceso del espíritu festivo, alegre, jovial; obras unas y otras que pueden ser exuberantes de vida, de color, de riqueza, de energía, de esplendidéz, de espíritu. Pero aquí debemos insistir algo sobre la in¬ fluencia que está ejerciendo en las costumbres, esto es, en la moral de la presente sociedad una rama de la literatura que en este siglo ha to¬ mado inmenso desarrollo y que en vez del in¬ menso bien que habrá podido producir, ha con¬ tribuido más que el resto de las manifestacions. literarias á la desmoralización que lamentamose Inútil sería que nos referimos á la novela. No está en nuestro ánimo el propósito de condenar la novela en absoluto, porque no se nos oculta su significación, y aún comprende¬ mos la importancia que podría tener, especial¬ Es una verdadera bendición del cielo para los iífos la Harina Lacteada Nestle que os libra de muchas enfermedades.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1985,1134 3635,1134 3635,1564 1985,1564" />
+      <TextEquiv conf="0.9794">
+        <Unicode>Seccion recreativa</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1985,1564 3635,1564 3635,1686 1985,1686" />
+      <TextEquiv conf="0.9956">
+        <Unicode>MUSELINA INCOMBUSTIBLE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1985,1686 3635,1686 3635,2606 1985,2606" />
+      <TextEquiv conf="0.9946">
+        <Unicode>Sabido es que la muselina se imflama con suma facilidad. No obstante, y prescindiendo de toda composición química, puede ponerse impunemente en contacto con una brasa ardiendo. Tómnese al efecto un objeto cualquiera de metal que esté bien pulido, por ejemplo una pieza esférica de cobre: aplíquese en ella la muselina, bien tirante y apretada: colóquense juego encima ascuas vivas; sóplese en ellas. La muselina quedará intacta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="1985,2606 3635,2606 3635,2729 1985,2729" />
+      <TextEquiv conf="0.9825">
+        <Unicode>ESCRIBIR CON CARACTERES LUMINOSOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1985,2729 3635,2729 3635,3710 1985,3710" />
+      <TextEquiv conf="0.9908">
+        <Unicode>Trácense en una pared caracteres ó dibujos con un pincel mojado en una solución acuosa ú oleosa de fosforo. En la oscuridad los di¬ bujos aparecen luminosos, y pcuantos espíritus pusilámines no se han espantado en tan sencillo procedimientr. Es que el fósforo que el pincel deja en la pared se une al exígeno del aire á causa de su gran afinidad con dicho gas, y desprende las luces fosforecentes que en él acompañan siempre esta verdadera combustión lenta.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1985,3710 3635,3710 3635,4446 1985,4446" />
+      <TextEquiv conf="0.9960">
+        <Unicode>mente para el estudio de las costumbres actuales ó de otras épocas. Pero quisiéramos que no se saliese nunca de sus dominios; que no sirviera de fomes á las malos pasiones, á los males deseos; que no pervirtiera las ima¬ ginaciones calentándolas con ideales seductores de la inmoralidad, del desorden, del vicio, del crimen.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1985,4446 3635,4446 3635,4752 1985,4752" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Conservad los emboltorios de las latas de la Harina Lacteada Nestle cada em¬ voltorio vale para un premio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1985,4752 3635,4752 3635,5519 1985,5519" />
+      <TextEquiv conf="0.9779">
+        <Unicode>Kun sino ang kumatha ng "Florante” Sinulat ni HERMENEGILDO CRUZ.—Kasaysayan ng buhay ng bantog na makatang si Fran¬ cisco Baltazar. Taglay ang ilan sa mga tulá niyang di pa napapalimbag. Ipinagbibili sa lahat ng Libreria dito sa Maynila—Kung pa¬ kiyaway magsadyá sa Liwasan ng Sta. Cruz. bilang 15.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

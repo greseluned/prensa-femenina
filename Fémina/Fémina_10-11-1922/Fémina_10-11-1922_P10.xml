@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:26:14</Created>
+    <LastChange>2026-12-23T20:26:14</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_10-11-1922_P10.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="149,140 1202,140 1202,246 149,246" />
+      <TextEquiv conf="0.9734">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1202,140 2268,140 2268,246 1202,246" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Página 10</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="149,246 1202,246 1202,491 149,491" />
+      <TextEquiv conf="0.8684">
+        <Unicode>Por el Mun</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="149,491 1202,491 1202,3245 149,3245" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Gobierno Provisional. El día 21 del pasado mes tomó posesión del alto cargo de la Primera Magistratura de la Na¬ ción, el correcto ciudadano Don Juan Bautista Vicini Burgos, por cuyo justo motivo fue decre¬ tado de fiesta ese día. Que sea para bien de nuestra sufrida patria y que surja de este punto de partida, la absoluta soberanía nacional.... Día de la Raza. Pasó como un raudo meteoro, dejando tras sí la luminosa estela del recuerdo, el grandioso día de la joven América; el glorioso 12 de Octubre, en que arribó felizmente a la soñada tierra de sus afanes el valeroso nauta don Cristóbal Co¬ lón, que para gloria de Quisqueya, duerme el sueño eterno bajo regia arquitectura en el es¬ pléndido monumento que guarda la preciosa urna con sus inmortales despojos. Sub-Director. El popular diario de la tarde “Boletín Mercan¬ til” ha hecho una valiosa adquisición, nombran¬ do Sub-Director del mismo al Sr. L. J. Bobea, motivo justo para que felicitemos al colega y al amigo. Día de San Rafael. El día 24 del pasado mes celebró la iglesia ca¬ tólica el día de San Rafael. Con tal motivo feli¬ citamos a nuestros amigos que respondan a este simpático nombre, especialmente a la culta y virtuosa señorita Rafaela H. Gómez y al precoz Rafael Elpidio Peña, hermana la primera y so¬ brinito el segundo, de nuestra Directora la se¬ ñorita Gómez. Esponsalicia. El dios travieso ha tendido su red entre dos corazones, y ha logrado enlazarlos con la dulce cadena del amor. Ella la agraciada y gentil se¬ ñorita Mirta Pichardo, y él, el correcto joven Dr. Julio Dewindt. Que muy en breve realicen sus sueños de ven¬ tura. Azahares. En estos últimos días se unieron ante Dios y la ley, en esta ciudad, los apreciables jóvenes Miguel Anjel Fiallo, de la Capital, y la culta y delicada señorita de esta ciudad, Narcisa Soñé. Que el hada de la felicidad haga eterna su luna de miel. Señor Benedicto. En estos últimos días tuvimos el gusto de sa¬ udar al señor Emilio Benedicto, agente viajerol</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1202,491 2268,491 2268,3245 1202,3245" />
+      <TextEquiv conf="0.9971">
+        <Unicode>de “La Tropical”, C. por A., quien estuvo en es¬ ta ciudad en gestiones de su importante cargo. Exito le deseamos. Cumpleaños. El día 18 del ppdo. Octubre cumplió 17 prima¬ veras la inteligente y simpática señorita amiga nuestra, María Ballis. Felicidades mil. Sobre la Historia del Arte. Recomendamos a nuestros lectores amables la lectura del interesante trabajo de traducción por la señorita Delia M. Weber. A propósito de ello, dice la precitada señorita: “El autor que traduzco es de los mas exquisitos autores franceses de nuestra época. Es muy interesante que la sociedad intelectual dominica¬ na, conozca esta época de la Historia del mundo, cuando aún padecemos.sus consecuencias, de un modo relativo, pero directo”. Parque Salvador. Actualmente se procede al relleno de un aro de tierra que circunda la parte central del par¬ que Salvador. Esperamos que el jardinero destinado para el caso, sea una persona diestra en el arte de la floricultura, para que sea debidamente ornamen¬ tado este céntrico parque. Soluciones. Se recibieron de las siguientes damas: Enri¬ queta de Cruzado, Cándida Richiez y Alba, calle San José No. 1, de esta ciudad. Verificado el Sorteo salieron agraciadas, la primera de estas tres damas con el premio de Charada y con el del Logogrifo, la última, a quien suplicamos que al solicitar el premio, nos dé a conocer su nombre. A nuestros Anunciantes. Una grande y agradabilísima sorpresa esta¬ mos preparando para obsequiar a nuestros muy estimados anunciantes, de quienes estamos muy agradecidas por su actitud a favor de nuestra empresa. Prepárense, pues, anunciantes macorisanos y capitaleños. Astro que se apaga. A la edad de 75 años falleció el 2 de Agosto en Baleck, Nueva Escocia, Alejandro Graham Bell, célebre inventor del teléfono. Despedida. Se ausentó para la Capital nuestra apreciada amiga Toñita Ceara a quien deseamos gratas impresiones en su nueva residencia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:00:33</Created>
+    <LastChange>2026-12-23T21:00:33</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-15-Abr-1919_P09.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="992,424 1522,424 1522,491 992,491" />
+      <TextEquiv conf="0.9642">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2144,424 2194,424 2194,491 2144,491" />
+      <TextEquiv conf="0.9993">
+        <Unicode>7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="669,596 1983,596 1983,807 669,807" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Romancifo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="1339,807 1686,807 1686,895 1339,895" />
+      <TextEquiv conf="0.9513">
+        <Unicode>A MARINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="446,947 1116,947 1116,2806 446,2806" />
+      <TextEquiv conf="0.9956">
+        <Unicode>La princesita está triste, La princesita está pálida Y sus ojos tan hermosos Tienen febril la mirada, ¿Qué le pasa a la risuena Y linda, niña mimada? Tiene vasallos, riquezas, Su Castillo es la moruda Deliciosa que formaron Como corjuro de hadas; Tiene un tronp cuyo solio, Ostenta flecos de plata Y dorados artesones, Con fimbria azul doradas; ¿Qué le pasa a la princesa? ¿Qué revelan esas lágrimas? Que una tarde en el jardín En un escabel sentada, Vió arrullarse dos palomas, de plumas tornasoladas; Vió sus picos como unidos Por misteriosa llamada, Y vió como sus arrullos, Confundían, y se hablaban, Ese idioma misterioso, Que solo entienden las almas; ¿Qué le pasó a la princesa Que vive tan solitaria? ¿Ah, no sabéis? pues oidlo, Que a mí me lo contó un hada; Recordó en aquel momento, Que un joven cuya gallarda</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1339,930 2033,930 2033,2684 1339,2684" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Presencia, la conmovía Con pasión, su hermosa alma; Recordó que sus desdenes, Y su altanera mirada, Arrojaron del Castillo, Al doncel que tanto amaba, “Al de la blanca garzota”, Y la corva cimitarra: Ahora él en cruda guerra, Se fué a servir a su Patria, Y ella echó de su recuerdo, La tenaz triste punzada; Y vivía desde entonces, Triste llorosa enlutada...... ¿Qué le pasa a la princesa Que está alegre, alborozada Y sus negros ojos brillan Con la luz de su mirada.....? Suenan trompas, y timbales; Ya la guerra terminada, Vuelve el doncel a su aldea, Donde el Castillo descansa; Y ella, se une para siempre, Cariñosa, enamorada Con el apuesto doncel Que tanto, y tanto, la ama “El de la blanca garzota Y la corva cimitarra.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1339,2684 2033,2684 2033,2789 1339,2789" />
+      <TextEquiv conf="0.9410">
+        <Unicode>Fidela M. de Rodrí</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1016,3105 1463,3105 1463,3175 1016,3175" />
+    </ImageRegion>
+  </Page>
+</PcGts>

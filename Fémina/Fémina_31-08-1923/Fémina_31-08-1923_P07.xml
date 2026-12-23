@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:54:30</Created>
+    <LastChange>2026-12-23T20:54:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_31-08-1923_P07.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="129,147 826,147 826,239 129,239" />
+      <TextEquiv conf="0.9583">
+        <Unicode>Página7</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="826,147 2229,147 2229,239 826,239" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="129,239 2229,239 2229,438 129,438" />
+      <TextEquiv conf="0.9899">
+        <Unicode>LIGA INTERNACIONAL DE MUJERESIBERICAS E HISPANO-AMERICANAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="129,438 826,438 826,2192 129,2192" />
+      <TextEquiv conf="0.9950">
+        <Unicode>L A mui ilustrada señora, la escritora mejicana Elena Arizmendi de Duersch, residente en New York, E. U., ha fundado para bien y prestigio de su sexo, la benemérita institu¬ ción que lleva por nombre: Liga Internacional de Mu¬ jeres Ibéricas e Hispano¬ americanas. Esta inteligen¬ te señora es Directora de “Feminismo Internacional', ilustrada revista mensual, q. se edita en Nueva York que es órgano de dicha Li¬ ga, i que se publica para los fines de propaganda de la labor de la citada ins¬ titución. Como su nombre lo indi¬ ca, la labor de esta gran Liga es universal, i tiene como práctica primordial, llamar a las mujeres cultas de los diversos paises civilizados del globo, a la formación de Co¬ mités que son como asocia¬ ciones dependientes de esa gran Liga, i que con las</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="826,438 1510,438 1510,2192 826,2192" />
+      <TextEquiv conf="0.9953">
+        <Unicode>mismas tendencias e idén¬ ticas aspiraciones, se tra¬ baje porque los ideales de la mujer estén siempre es¬ trecha i universalmente re lacionados; que la labor de esas instituciones conver ja hacia un mismo punto, se eleve hasta la misma al¬ tura, i que las mujeres re¬ unidas en un solo haz, en¬ caminen esa labor a las mismas generosas i eleva¬ das finalidades. En el número 19 de unestra revista Fémina he¬ mos publicado la hermosa epístola que poseemos, sus¬ crita por Elena Arizmendi de Duersch, en la cuál nos comunica dicha Sra., que hemos sido designadas pa¬ ra fundar el Comité de Cooperación Internacional de la Liga, en la Repúbli¬ ca Dominicana, designa¬ ción que nos honra i que a¬ gradecemos vivamente. Al aceptar nosotras tan hermoso encargo, no vaci¬ lamos en hacer un llama¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1510,438 2229,438 2229,2192 1510,2192" />
+      <TextEquiv conf="0.9947">
+        <Unicode>miento a las cultas damas residentes en esta repúbli¬ ca, ya sean dominicanas o extrangeras, comenzando por las que eclaboran en nuestra revista, para que aporten con decidido em¬ peño su valioso contingen¬ te, a fin de fundar en esta república el Comité de Cooperación Internacional de la Liga de Mujeres Ibé¬ ricas e Hispano - america¬ nas, magna institución que labora i laborará por el progreso i enaltecimiento de la mujer universal. Con la instalación de es¬ te Comité, quedará crista¬ lizado el noble ideal que acarician nuestras inteli¬ gentes i virtuosas mujeres: Que el mundo conozca (re¬ pitiendo frases q. ya hemos dicho) cuáles son sus apti¬ tudes; hasta donde se ex¬ tiende su capacidad intelec tiva; i hasta donde se ele¬ van sus sentimientos por lo humano i por lo bello.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="129,2192 2229,2192 2229,2403 129,2403" />
+      <TextEquiv conf="0.9945">
+        <Unicode>IDEAS GENERALES ACERCA DE LOS FINES QUE INSPIRAN A ESTA LOABLE INSTITUCION:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="129,2403 826,2403 826,3178 129,3178" />
+      <TextEquiv conf="0.9970">
+        <Unicode>Esta magna obra es educa¬ tiva, defensiva y constructiva. Los fines principales que la inspiran son los siguientes: Mantener una constante co¬ municación entre las mujeres y los hombres cultos, altruís¬ tas y progresistas de la raza para cultivar y conservar la solidaridad, la cooperación y confraternidad como base de unión. Enaltecer a la mujer de habla española, con el buen ejemplo, la ayuda mutua, guarda y vi¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="826,2403 1510,2403 1510,3178 826,3178" />
+      <TextEquiv conf="0.9935">
+        <Unicode>gilancia. de una buena educa¬ cíon. Por el conducto de la revis¬ ta órgano de la Liga, dar a co¬ nocer todos aquellos datos que den realce a su prestigio; así como crear una corriente más fuerte de estimación y simpa¬ tía entre los individuos y los gobiernos de sus respectivas naciones. Hacer que las mujeres de la raza tengan una personalidad bien definida, sobre todo en el extranjero.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1510,2403 2229,2403 2229,3178 1510,3178" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Laborar porque se establez¬ ca una buena inteligencia en¬ tre las mujeres de la raza y las mujeres extranjeras, buscan¬ do como el lazo de unión más apropiado, el amor y el trabajo en favor de la Paz y la tranqui lidad no sólo del Continente Americano sino del Mundo entero; y sobre estos cimientos se entablará comunicación con todos los Centros Feministas Extranjeros. Ninguna persona podrá fun gir legalmente como represen¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

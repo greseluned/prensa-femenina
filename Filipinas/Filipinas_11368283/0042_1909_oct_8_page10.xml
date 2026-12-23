@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:19:24</Created>
+    <LastChange>2026-12-23T20:19:24</LastChange>
+  </Metadata>
+  <Page imageFilename="0042_1909_oct_8_page10.jpg" imageWidth="3794" imageHeight="6219">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="470,398 603,398 603,473 470,473" />
+      <TextEquiv conf="0.9858">
+        <Unicode>198</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1715,379 2227,379 2227,473 1715,473" />
+      <TextEquiv conf="0.9551">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="489,560 1741,560 1741,659 489,659" />
+      <TextEquiv conf="0.9868">
+        <Unicode>UNA CIUDAD DE SUENOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="451,715 1946,715 1946,815 451,815" />
+      <TextEquiv conf="0.9764">
+        <Unicode>Continuación de la página 198</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="319,821 1946,821 1946,3234 319,3234" />
+      <TextEquiv conf="0.9950">
+        <Unicode>ción en Guanajuato. Este sistema, aunque muy pintoresco, podría suprimírsele sin difi¬ cultad porque es demasiado costoso en vidas de hombres y de mulas Al fin por medio de un americano perseve¬ rante se implantó la fuerza motriz eléctrica en Guanajuato, trayéndola de cien millas de dis¬ tancia, y el mismo hombre, animado de fé eonstruyó una planta de cianuro y demostró su eficiencia; y todo lo hizo en tan corto tiempo que aquellos que dudaban y se bur¬ laban de él quedaron sorprendidos. Se abrió una nueva éra para este antiguo campo mi¬ nero. Estos nuevos métodos han aumentado, por su puesto, de un modo inmenso el pro¬ vecho que se saca á todas las gangas, y ahora se estima que la producción anual alcanza á algo más de catorce millones de dolares, con ganancias que pasan de cinco millones, á la vez que continuan aumentando sus pros¬ pectos y su capacidad, de modo que las po¬ sibilidades de este famoso territorio vuelven una vez más á sturdir y á hechizar. Natural¬ mente flota allí sobre el lugar una atmósfera de excitación subyugada, el halago de una es¬ peranza, y está allí siempre presente el encanto del elemento especulativo, que se hace peculi¬ armente fascinador á causa de los ricos descu¬ brimientos que se han hecho y los que proba¬ blemente se harán en el recinto de estas montañas cuajadas de metal aurífero. (Se concluirá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="1400,3147 1821,3147 1821,3228 1400,3228" />
+      <TextEquiv conf="0.9791">
+        <Unicode>(Se concluirá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="319,3321 1946,3321 1946,3638 319,3638" />
+      <TextEquiv conf="0.9941">
+        <Unicode>En todos los casos de envenenamien¬ to conviene que el paciente beba gran canti¬ dad de leche, huevos batidos y hasta harina y agua.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="319,3638 1946,3638 1946,4111 319,4111" />
+      <TextEquiv conf="0.9904">
+        <Unicode>Todo ello tiende á diluir el veneno y á fa¬ cilitar la acción del emético. En estos casos debe administrarse cuanto an¬ tes un vomitivo, á no ser que los labios se pon¬ gan como quemados, lo cual es signo de que el veneno es de naturaleza corrosiva.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="319,4148 1946,4148 1946,4279 319,4279" />
+      <TextEquiv conf="0.9632">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="319,4279 1946,4279 1946,4490 319,4490" />
+      <TextEquiv conf="0.9833">
+        <Unicode>robustos para que en el dia de manana seén dignos apoyos de la Pátria querida? Alimentadlos con los fabricados bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="2197,547 3392,547 3392,647 2197,647" />
+      <TextEquiv conf="0.9800">
+        <Unicode>EL ARTE DE AGRADAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="2197,684 3619,684 3619,802 2197,802" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Continuación de la página 197</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1988,802 3619,802 3619,3831 1988,3831" />
+      <TextEquiv conf="0.9966">
+        <Unicode>un deber; pero lo que es preciso sobre todo para agradar á ese dueño, aceptado libremente es el que no pueda hallar en ninguna parte como en su casa el reposo, la calma, la dulce y sincera alegría, que es el descanso de las preocupaciones y del trabajo; es el que esté seguro de hallar cerca de su mujer, algunas veces un buen consejo, y siempre los simpá¬ ticos consuelos de un corazón que no teme prodigarse para el que ama. La mujer debe recordar tambien que necesita agradar á sus hijos; debe apoderarse de su alma entera, y será más que un guía, su confidente y su compañera preferida; que no vean en el mundo nada tan bueno y tan amable como su madre; sed para ellos la expresión de la belleza y del bien, y os respondo de que vuestros hijos serán hombres de honor y de mérito, y vuestras hijas mujeres á la par virtuosas y encantadoras. No olvideis tampoco, mis queridas señoras, el agradar á vuestros amigos, y vuestra casa será el hogar elegido por los espíritus distinguidos y las almas elevadas, así como el centro de una intimidad preciosa, que sabrá compensaros de más de una decepción, tan abundantes y repe¬ tidas en la vida. En fin, es preciso que agradeis á todos; que agradeis á la sociedad en general, aunque no sea más que para poneros al abrigo de sus ba¬ jos celos, de sus venganzas y de sus mezqui¬ nos ataques; pensad en el bien que podeis al¬ canzar así. y cuan dulce es crearse simpatías bastante vivas para disponer del crédito de los unos y del poder de los otros, ya que no en provecho vuestro, en interes de los desgraciados. No sé, mis queridas lectoras, si os habré con¬ vencido de que es la gran fuerza de la mujer el saber agradar; pero creo que así, y lo deseo en el alma.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="credit" custom="readingOrder {index:13;} structure {type:credit;}">
+      <Coords points="1988,3831 3619,3831 3619,3899 1988,3899" />
+      <TextEquiv conf="0.9902">
+        <Unicode>MARIA DEL PILAR.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="heading" custom="readingOrder {index:14;} structure {type:heading;}">
+      <Coords points="1988,3899 3619,3899 3619,4049 1988,4049" />
+      <TextEquiv conf="0.9621">
+        <Unicode>Cemento para lacrar botellas.—Méz-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="1988,4049 3619,4049 3619,4490 1988,4490" />
+      <TextEquiv conf="0.9849">
+        <Unicode>clense tres partes de resina, tina de sosa cade¬ tica y cinco de agua con la mitad de su peso de¬ yeso calcinado, y hágase con todo ello una pasta. El verdin se quita del metal muy fácil¬ mente frotándolo con un trapo empapado en amoníaco.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="433,4552 3460,4552 3460,5398 433,5398" />
+      <TextEquiv conf="0.9834">
+        <Unicode>Por =P=6.00 Solamente por -P-6.00 Camas de muelle de verdadera tela metalica No cuesta mas que seis pesos ES DE NUEVA MARCA -P=6.00 SOLAMENTE ECHAGUE 54-62 E. Z. SLEEP. Fabricantes de las famosas camas de su nombre. NEVERAS Y MUEBLES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r17" custom="readingOrder {index:17;} structure {type:graphic;}">
+      <Coords points="349,4490 3612,4490 3612,5442 349,5442" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:13</Created>
+    <LastChange>2026-12-23T20:46:13</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P18.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="231,137 473,137 473,193 231,193" />
+      <TextEquiv conf="0.9954">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="516,319 2003,319 2003,600 516,600" />
+      <TextEquiv conf="0.9843">
+        <Unicode>Productos de LA TABACALERA:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="721,698 1765,698 1765,1638 721,1638" />
+      <TextEquiv conf="0.9836">
+        <Unicode>CIGARRILLOS LA FAMA CREMAS SPORT LA HABANERA EXCELSOS CIGARROS ESPECIALES PALMITAS DIPLOMÁTIOS ARISTOCRÁTICOS CREMAS y CIBAEÑAS BREVAS y CORONAS MOCHOS y PANETELAS CORRIENTES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="813,1936 1681,1936 1681,2192 813,2192" />
+      <TextEquiv conf="0.9818">
+        <Unicode>LEBRON &amp; CO. C. por A. Separación 24- 26 y 129. Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="288,2291 786,2291 786,3122 288,3122" />
+      <TextEquiv conf="0.9870">
+        <Unicode>FERRETERIA Quíncalla, Plomería, Material Eléctrico, Herramientas, Material de Construcción.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1790,2284 2142,2284 2142,3126 1790,3126" />
+      <TextEquiv conf="0.9722">
+        <Unicode>BOMBAS Motores Plantas Eléctricas. Cajas de Seguridad, ete.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="694,3171 1777,3171 1777,3234 694,3234" />
+      <TextEquiv conf="0.9880">
+        <Unicode>AGENTES DE LAS FAMOSAS MAQUINAS "REMINGTON".</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="858,2266 1641,2266 1641,3126 858,3126" />
+    </ImageRegion>
+  </Page>
+</PcGts>

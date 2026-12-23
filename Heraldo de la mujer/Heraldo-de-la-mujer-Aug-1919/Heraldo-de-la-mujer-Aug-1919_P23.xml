@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:50</Created>
+    <LastChange>2026-12-23T21:14:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P23.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="258,438 2038,438 2038,1824 258,1824" />
+      <TextEquiv conf="0.9941">
+        <Unicode>P. Schira &amp; Co. San Francisco esquina San Justo. Llegados ahora por este correo, esta casa tiene un espléndido surtido de Trajes Preciosos de Corte Moderno, Telas primorosas de Crepé de China, etamina Georgette, Punto, Taffeta, combinado todo con crespón aéreo. Vengan a esta casa las más bellas flores del pensil riqueño, y saldrán más bellas con tan rico atrezzo. San Juan. Puerto Rico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="258,1824 2038,1824 2038,2491 258,2491" />
+      <TextEquiv conf="0.9937">
+        <Unicode>CLASES DE ARITMETICA Y ALGEBRA PARA LOS ESTUDIANTES ESPAÑOL PARA LOS AMERICANOS, POR ANA ROQUE DE DUPREY RIO PIEDRAS, PUERTO RICO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="258,2491 2038,2491 2038,3017 258,3017" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Disponible</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1034,3119 1453,3119 1453,3168 1034,3168" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="293,600 672,600 672,1733 293,1733" />
+    </ImageRegion>
+  </Page>
+</PcGts>

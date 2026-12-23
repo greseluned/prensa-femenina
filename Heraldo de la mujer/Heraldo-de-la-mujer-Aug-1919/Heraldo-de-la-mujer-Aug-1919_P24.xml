@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:50</Created>
+    <LastChange>2026-12-23T21:14:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P24.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="630,1642 1884,1642 1884,1782 630,1782" />
+      <TextEquiv conf="0.9385">
+        <Unicode>Pianos "HOWARD"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="711,1824 1934,1824 1934,2757 711,2757" />
+      <TextEquiv conf="0.9939">
+        <Unicode>Conocidos en todas partes del mundo. Elogiados por los artistas más famosos. Fabricados especialmente para los países tropicales. El HOWARD es el piano elegido por la mayoría de lcs grandes Conservatorios de música. EN PUERTO RICO HAY MAS DE UN MILLAR EN USO. VISITENOS SANCHEZ MORALES &amp; Co. Inc. (LA CASA QUE VENDE LO MEJOR.)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="592,2824 1948,2824 1948,2929 592,2929" />
+      <TextEquiv conf="0.9018">
+        <Unicode>San Juan, ----- Ponce, ------ Mayaguez.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1041,3091 1445,3091 1445,3133 1041,3133" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="734,652 1849,652 1849,1635 734,1635" />
+    </ImageRegion>
+  </Page>
+</PcGts>

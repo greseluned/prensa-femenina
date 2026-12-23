@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:29:59</Created>
+    <LastChange>2026-12-23T21:29:59</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Sept-1919_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="402,509 518,509 518,565 402,565" />
+      <TextEquiv conf="0.9785">
+        <Unicode>14</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="518,509 2179,509 2179,565 518,565" />
+      <TextEquiv conf="0.9876">
+        <Unicode>HERALDO DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="402,579 2179,579 2179,737 402,737" />
+      <TextEquiv conf="0.9958">
+        <Unicode>SOCIAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="story" custom="readingOrder {index:3;} structure {type:story;}">
+      <Coords points="402,737 2179,737 2179,2947 402,2947" />
+      <TextEquiv conf="0.9954">
+        <Unicode>A—TENEO PUERTORRIQUEÑO: Cada día resultan más sugetivos los lunes del Ateneo. Fiestas de la inteligencia a las que todos de¬ ben de prestar su concurso; en especial las gentiles puertorriqueñas, ávidas hoy de progreso, y ansio¬ sas de goces del espíritu. Por ese acuden solíci¬ tas a deleitarse en un ambiente de arte y de poesía en las breves horas que se pasan en esas interesan¬ tes veladas. Ahora vemos en la prensa, la decisión de su ilustre directiva, que muy acertadamente va a pro¬ mover conferencias científicas también, qñe trans¬ formarán este centro, que enorgullece a Puerto Rico, en foco de luz y de saber que irradiará sus esplendores por todos los ámbitos de nuestra ama¬ da isla, y sobre todo por esta ciudad, encanto de todos los qne hemos nacido en esta bella esme¬ ralda del Atlántico. ¡AH!—NUESTRA UNIVERSIDAD! Centro de luz, centro de esperanzas.....! En ese recinto augusto se estí lapidando, con tesonera perseverancia, el futuro de Puerto Rico. iBendita seas, Universidad Puertorriqueña! iCómo se expande el alma al considerar el entusiasmo con que nuestra juventud, sobre todo la mujer, viene a llamar a las puertas de! templo de Minerva, en busca del pan de la inteligencia, que el evandoel espíritu, va esparciendo la semi¬ lla del saber por todos lados, y dejando regueros de luz vivísima que culminará en un poderoso avance del progreso en esta nuestra idolada tierra! “Educad a la mujer y ella civilizará a los pueblos!“ iBenditas normalistas y estudiantes todos! Vosotros trabajáis para engrandecer la patria.....! El alma de una compatriota entusiasta y pro¬ gresista, está y estará siempre con vosotros in¬ fundiéndoos los efluvios redentores del ansia de saber, y de alentar nobles ideales, por humanismo, por patriotismo, y para que podáis cumplir con eficiencia los altos deberes de la vida, y los que al nacer habéis contraído, con esta nuestra patria. iAdelante! que el mundo es de los que estu¬ dian, y de los que se esfuerzan por progresar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:Seal;}">
+      <Coords points="1021,3087 1448,3087 1448,3136 1021,3136" />
+    </ImageRegion>
+  </Page>
+</PcGts>

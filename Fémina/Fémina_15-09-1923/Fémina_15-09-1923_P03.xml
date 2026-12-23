@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:35:34</Created>
+    <LastChange>2026-12-23T20:35:34</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="161,0 2362,0 2362,182 161,182" />
+      <TextEquiv conf="0.9485">
+        <Unicode>Archivo General de la Nación HEMEROTECA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="211,182 2243,182 2243,438 211,438" />
+      <TextEquiv conf="0.9919">
+        <Unicode>FEMINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="211,438 2243,438 2243,1070 211,1070" />
+      <TextEquiv conf="0.9964">
+        <Unicode>REVISTA DE LITERATURA, CIENCIAS Y ARTES CONSAGRADA A LA MUJER. DIRECTORA-ADMINISTRADORA: PETRONILA ANGELICA GOMEZ Maestra Normal. REDACTORES: MARIA L. ANGELIS DE CANINO, PETRONILA A. GOMEZ, CONSUELO MONTALVO DE FRIAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="211,1070 2243,1070 2243,1175 211,1175" />
+      <TextEquiv conf="0.8819">
+        <Unicode>Elño 2 San Tedro de Macorís, Septiembre 15 de 1923 Areo, 27</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="211,1175 2243,1175 2243,1386 211,1386" />
+      <TextEquiv conf="0.9312">
+        <Unicode>ITENED FE!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="211,1386 1202,1386 1202,3175 211,3175" />
+      <TextEquiv conf="0.9962">
+        <Unicode>E L viejo árbol de añoso tronco guar¬ da en él benditas y sagradas tra¬ diciones. Los vientos invernales de mez¬ quinas y bastardas pasiones, de ruines y cobardes conquistas, lo han azotado brutalmente cortando sus hojas, sin que hayan podido arrancar de la tierra una sola de sus raíces. Y de las raíces es que sube la savia a dar vitalidad al ramaje, aroma a la flor y jugo al fruto. El árbol de añoso tronco revive en la memoria del patriota, revive en la memoria del creyente, la vieja historia de los heroes y de los mártires, que con su sangre y con el verbo sublime de la idea regaron el surco donde ha de germinar la redención de los que tienen sed y hambre de justicia. Mirad siempre con fe el viejo árbol, y cuidadle con perseverancia. Orad junto a él, que la oración pura llega hasta la divina voluntad del Creador que, a la par que crea, redime. Los pobres de espíritu, los siervos de todos los pueblos acuden anhelosos a des¬ cansar junto a la sombra del viejo árbol de santas tradiciones. Sus bastardos deseos, sus mezquinos apetitos jamás se encuentran satisfechos. Pobres hidrópicos de senti¬ mientos puros! ¡Tienen frío en el alma, no tienen fe!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1252,1421 2243,1421 2243,3175 1252,3175" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Acudid al viejo árbol, no importa que la maldad del hombre lo haya tronchado. Cuidad con esmero su carcomido tronco. Dios es bueno, justo y reparador de agravi¬ os. MARIA L. ANGELIS DE CANINO. —: ANHELOS:— Así quisiera de mi ensueño vago mirar la dulce realidad cumplida: una casita que la copie un lago, y en el lago una barca suspendida. Tener, para mi goce y mis encantos, entre macizos de gullardas flores aves de dulces, melodiosos cantos, con plumajes de múltiples colores. Para grato solaz, cube la orilla del lago, caprichosa levantara una glorieta rústica y sencilla y allí versos y prosas abrevara. Bajo su toldo de verdura agreste iqué bien en la mañana aspiraría con los efluvios de la flor silvestre los aires de la abrupta serranía! Y fueran ellos alimento sano, para el alma y el cuerpo, panacea que torna la salud—don soberano— y fecunda los senos de la Idea. Ah! yo amo tu quietud, soñado albergue; más eres, por mi mal, un imposible; eres la cima que ante mí se yergue, mi hermoso paraíso inaccesible! 1907 ISABEL A. DE PELLERANO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:graphic;}">
+      <Coords points="211,1386 409,1386 409,1701 211,1701" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:35:34</Created>
+    <LastChange>2026-12-23T20:35:34</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-09-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="228,151 473,151 473,239 228,239" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Página 5</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1963,151 2241,151 2241,239 1963,239" />
+      <TextEquiv conf="0.9913">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="729,239 1720,239 1720,414 729,414" />
+      <TextEquiv conf="0.9293">
+        <Unicode>Alna Historia de Amor. Para "Fémina"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="729,414 1720,414 1720,414 729,414" />
+      <TextEquiv conf="0.9028">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="729,414 1720,414 1720,3020 729,3020" />
+      <TextEquiv conf="0.9906">
+        <Unicode>..... Asíes la vida —dijo— y un suspiro triste y amargo de su ser brotó, ..... esa es la vida: acerba copa plena!..... iNunca he gustado de la dicha yo! Iba así divagando por la orilla de un caudaloso y arrogante río, iembriagadora estaba! una mantilla cubría una parte de su rostro umbrío..... “Ya no quiero, ni sueno de la vida las quimeras que un tiempo me forjé, mi ilusión y mi dicha presentida ya todo para siempre lo olvidé!..... ¿Para qué más vivir, si el hado impío se extrema en mi, con bárbara maldad? dijo, e iba a abalanzarse al rio..... pero: lo que está escrito, escrito está..... Un vértigo tirola de repente en las arenas donde la seguí, y en mis brazos volvió casi demente: dicha muy grande en sus ojasos vi!..... —Por qué no me dejaste tú morir cuando dichosa yo, podría ya ser..... —Porque eres niña, aliento en mi vivir, porque te ama mi alma, fiel mujer!..... —Por qué no me dijiste que me amabas? ¡No podias acaso presentir que eras tú, la ilusión que yo buscaba y por tu ingratitud iba a morir.....? —Una prueba buscaba de tu amor, pues una duda tuve yo de tí.....; miraba siempre tu tenaz dolor y jamás me pensé fuera por mí! Más hoy perdona todo mi extravio, perdona cuánto te martiricé, toma mi corazón, que ya no es mio, y se arrojó de hinojos a sus piés. —Levántate mi amor, tanto placer no esperaba sentirlo nunca, no! iOh! cómo dudar pude del poder grande y honroso de tu amor ioh Dios!..... Perdónanos a dos, juzga el dolor que acibaraba así mi corazón; y piensa que él tambien sufria de amor, y muerta tambien era su ilusión..... Entonces ambos para recibir el perdón y la gracia del Senor, de hinojos se besaron con amor...... i el Sol mas fuerte comenzó a lucir!..... Encuentras esta historia un algo extraña?..... No lo es tanto: misterio es la pasión! y en la vida de amor, cada mañana perderse puede más de un corazón!.....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="729,3020 1720,3020 1720,3126 729,3126" />
+      <TextEquiv conf="0.9952">
+        <Unicode>C. E. MAGGIOLO DE CRUZADO. (Violeta)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="729,3126 1720,3126 1720,3199 729,3199" />
+      <TextEquiv conf="0.9941">
+        <Unicode>San Cristóbal, Agosto 21 de 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:50</Created>
+    <LastChange>2026-12-23T20:36:50</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1923_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,151 620,151 620,232 255,232" />
+      <TextEquiv conf="0.9886">
+        <Unicode>Femina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1859,151 2256,151 2256,232 1859,232" />
+      <TextEquiv conf="0.9805">
+        <Unicode>Página 4</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="255,232 1240,232 1240,1659 255,1659" />
+      <TextEquiv conf="0.9975">
+        <Unicode>El creía que el mundo no era tan limitado y que debía encontrar otras tierras, porque te¬ nía la convicción del sabio, porque tenía fé en las ciencias, y así, poseído de convicciones y de fé, pronunció un hágase la luz y la luz apa¬ reció a su vista, producida por un inculto in¬ dio que no podía siquiera soflarse con la re¬ pentina aparición de hombres civilizados, de hombres que trajeron a la América la luz y por causas ajenísimas al querer de Colón tra¬ jeron también el exterminio. Respecto a la deificación de Colón grandes han sido las dificultades que se han presenta¬ do de parte del Vaticano y toda la santa sede, y sin embargo él ni mas ni menos ha hecho lo que dicen que hizo el Dios Místico de los faná¬ ticos, crear un mundo, porque creó el hemis¬ ferio Occidental, o mejor dicho completó la obra de Dios agregando la América a los anti¬ guos continentes. Pronunció el “flat lux” desde el Puerto de Palos y al cabo de dos me¬ ses y nueve días la luz americana brilló en el hachón de salvaje pescador para convertirse en la esplendorosa luz de toda una civilización invasora, de toda una civilización que traía consigo el atrevido nauta en pago de un por¬ tentoso descubrimiento, como lo fué el de es¬ ta parte del planeta, que hoy en conmemora¬ ción del cuarto centenario del día en que por primera vez plantas españolas hallaron sus territorios eleva sus preces por él, Dios de las</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1314,232 2305,232 2305,1572 1314,1572" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Américas, por él, que como Cristo pagó con el martirio los bienes hechos a la humanidad. Colón, el más atrevido navegante de su si¬ glo y los que le precedieron, vino a acentuar mas los principios científicos respecto a la forma del planeta; vino a justificar este verso de Gaglinffi: Unus erat mundus; duo sunt, ait iste: fuese, y vino también a iniciar la civiliza¬ ción en este hemisferio Occidental, al que no llegó ninguno de los hijos de Noé, pobladores según el libro de las santas escrituras de las tres partes del mundo: Enropa, Asia y Africa. Es así que si la América no tuvo un Sent, un Cant ni un Jafet para poblar su territorio, tuvo un grandioso Cristobal Colón que trajo la luz para esparcirla entre las tinieblas de bárbaras tribus de indíjenas. En nombre de Fernando e Isabel pronunció el “hágase la luz y la luz fué; y con el transcurso de los aflos esta América plagada de hombres salvajes se convirtió en continente de hombres civilizados. Por eso cuando el alma se dilata, como en esta noche de luces y de ambiente perfumado, en que celébrase el cuarto centenario de un descubrimiento portentoso, se nos escapan de los labios trémulos las palabras: iloor a Colón y su América, es decir al Dios y su creación, porque hace cuatro siglos dijo: “sea la luz y la luz fué para las tierras occidentales.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1314,1572 2305,1572 2305,1659 1314,1659" />
+      <TextEquiv conf="0.9919">
+        <Unicode>JOAQUIN MA. BOBEA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="875,3059 1676,3059 1676,3133 875,3133" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Paisaje en la Costa Sur de Santo Domingo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="228,1828 2325,1828 2325,3006 228,3006" />
+    </ImageRegion>
+  </Page>
+</PcGts>

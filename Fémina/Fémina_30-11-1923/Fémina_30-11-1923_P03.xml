@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:48:29</Created>
+    <LastChange>2026-12-23T20:48:29</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-11-1923_P03.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="255,168 620,168 620,263 255,263" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="620,168 2293,168 2293,263 620,263" />
+      <TextEquiv conf="0.9855">
+        <Unicode>Página 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="255,263 2293,263 2293,649 255,649" />
+      <TextEquiv conf="0.9884">
+        <Unicode>DESENGAÑO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="255,649 2293,649 2293,789 255,789" />
+      <TextEquiv conf="0.9935">
+        <Unicode>Para Enriqueta Maggiolo de Cruzado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="255,789 2293,789 2293,2894 255,2894" />
+      <TextEquiv conf="0.9985">
+        <Unicode>Es una tarde plácida y serena. El sol lanza sus vívidos destellos, y las nubes blanquísimas se esparecen bajo el azul del manto de los cielos. En la orilla del mar, sobre una roca, una niña de suave y alba frente, rubios cabellos y pequeña boca, allí reposa en apacible calma; santas virtudes viven en su alma y castos ideales en su mente. Todo sonrie mientras feliz la niña escucha de la selva los rumores y el canto del jilguero en la campiña; la brisa juguetona y placentera, acaricia la blonda cabellera de la niña de cándidas amores. I allí extasiada está, escuchando a solas el compás del murmullo de las olas; el céfiro le brinda enamorado grstos eflusivios de fragantes flores, y ante el recuerdo de su bienamado sigue feliz soñando sus amores. En tanto atisba el desengaño fiero para herir aquella alma venturosa que vislumbra a su amado que a otra hermosa, feliz ofrece el corazón entero. En barquilla que cruza, no muy lejos va la pareja de gentil figura, prometiéndose en místico embeleso unión eterna y celestial ventura, y del sol a los últimos reflejos sellan su juramento con un beso! Ya destrozado el corazón ferviente de la virgen de cándida sonrisa. mueren las ilusiones de su vida, huyen los gratos sueños de su mente. Ante el dolor de la esperanza ida el ruiseñor su triste canto entona internado del monte en la espesura. La brisa entusiasmada y juguetona no sopla suave ni al amor convida. iCuán cortas son las horas de ventura!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="255,2894 2293,2894 2293,2929 255,2929" />
+      <TextEquiv conf="0.6430">
+        <Unicode>N. 1 1922</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="date" custom="readingOrder {index:6;} structure {type:date;}">
+      <Coords points="255,2929 2293,2929 2293,2999 255,2999" />
+      <TextEquiv conf="0.9888">
+        <Unicode>Noviembre 1923.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:26:38</Created>
+    <LastChange>2026-12-23T21:26:38</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Oct-1919_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="359,544 434,544 434,614 359,614" />
+      <TextEquiv conf="0.9948">
+        <Unicode>6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="434,544 2120,544 2120,614 434,614" />
+      <TextEquiv conf="0.9882">
+        <Unicode>HERALDO DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="434,614 2120,614 2120,824 434,824" />
+      <TextEquiv conf="0.9975">
+        <Unicode>LA MUJER FRANCESA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="359,824 1240,824 1240,2929 359,2929" />
+      <TextEquiv conf="0.9977">
+        <Unicode>Tal vez no hay una entre todas las mujeres de Eu¬ ropa, si las consideramos desde el punto de vista gené¬ rico, que sea tan mujer como la francesa. Esta lo es principalmente, no por su belleza, que no supera a las de las otras penínsulas mediterráneas, a las rubias y de¬ licadas hijas de Albión o a las sugestivas polacas y bohe¬ mias, sino porque el encanto de gracia que tiene la mujer francesa es insuperable. Este encanto no depende sólo de su esbelta figura, ni del arte y elegancia con que se viste, ni de su lengua, tan flexible que se pliega como seda oriental a todas las formas de la conversación, no: el encanto principal de la francesa está en su alma, que es de por sí apasionada y tierna, y busca y necesita de la simpatía ajena como las flores de los rayos del sol. Esto es lo que caracteriza a la francesa: su aptitud excepcional para la vida de sociedad, su necesidad de amar y ser amada, su adaptación a todos los tipos de hombre, sobre los que superpone su espíritu femenino, con tanta gracia, tacto y discreción, que siempre parece dominada por el hombre, siendo ella quien lo domina y encadena con lazos de flores. En esta guerra horrible que ahora termina, el prin¬ cipal lugar de los combates fué Francia, y bien recientes están los acontecimientos para que tengamos necesidad de ponderar el heroísmo que esas frágiles figuritas, ador¬ manecido, como los israelitas en el cautiverio; como los polacos en la esclavitud; embebida en el ideal de reden¬ ción, y adorando de rodillas la estrella de su bandera infeliz, a la que ama con amor único e inmenso......y sin embargo, este Puerto Rico que parecía tan adelan¬ tado cívicamente, se muestra ahora un pueblo obscu¬ rantista y retrógrado que se resiste, a reconocer el dere¬ cho divino, concedido por Dios mismo al hacerlas hu¬ manas, de sus madres, de sus esposas de las hi¬ jas de su alma. Y no pára aquí su aberración. ¿Qué será de nuestra isla primorosa cuando el ful¬ gurar de todos los países que han obedecido al mandato de la Civilización lo deslumbre, y quede envuelto en su negrura, como el punto obscuro del atraso, haciendo pandant con Turquía y algunas otras tribus del Africa? ¿Qué se teme en nuestro país? Que las clases anal¬ fabetas tomen fuerza en nuestras actuaciones políticas? Eso es fácil de evitar yendo a las urnas TODAS las mujeres educadas, sin distinción de clases ni de par¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1264,824 2144,824 2144,2052 1264,2052" />
+      <TextEquiv conf="0.9982">
+        <Unicode>nadas como lindas muñecas, demostraron en la larga lu¬ cha. Para algunos, el aspecto peculiar de la mujer francesa desapareció y quedó majestuosa y bella como las mujeres de otras razas, envuelta en sus tocas de viuda o en su manto negro de desolada madre que dió a la patria todos sus hijos. La Cruz Roja francesa, si no sobrepujó, por que esto no era posible en lo humano, a la Cruz Roja americana o inglesa, llevó con ella tanto heroismo colectivo, tanto valor personal ante el sacrificio anónimo, que esa revela¬ ción del alma de la Francia ha sido la mayor sorpresa de la guerra. Pero bajo el uniforme de la enfermera y bajo el vestido de luto continuaba alentando el alma graciosamente seductora de la mujer francesa. No bastaba restañar heridas ni atender a los invá¬ lidos en los sanatorios: era necesario llevar a los campa¬ mentos, a las trincheras, toda el alma de aquellas muje¬ res enamoradas (no encuentro otra palabra), enamora¬ das, repito, en masa del ejército francés en masa. Así se constituyó lo que allí se llamó las Madrinas, y cada sol¬ dado tuvo una mujer que se ocupó de él aún sin cono¬ cerle, que le escribía cartas tiernas, q. le enviaba paque¬ tes conteniendo dulces y libros y que rezaba particular¬ mente para él. Si las circunstancias hacían posible una licencia, el soldado acudía a conocer a su ignorada bien¬ hechora o ibanse formando lazos de simpatía que más tidos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1264,2052 2144,2052 2144,2859 1264,2859" />
+      <TextEquiv conf="0.9965">
+        <Unicode>O restrínjase el voto como medida de estirpar el analfabetismo. Sé teme, dicen, a las mujeres católicas. ¿Qué tiene que ver hoy la religión con la política? ¿No son católicos también los hombres? Serán menos patriotas las portorriqueñas que las demás mujeres del mundo, cuando en la gran guerra fueron hasta las duquesas y princesas a arar la tierra, y a confundirse con los soldados, llevando a cabo los oficios más humildes y los más varoniles? No deplorarán algún día nuestros paisanos, el ha¬ ber tenido la desgracia de nacer en un país dormido para el progreso, y refractario a todo lo que es de justicia en ese sentido? ¡Qué solos se quedan los muertos! Así va a quedar Puerto Rico ante el concierto de los pueblos que mar¬ chan con su época! Y que insignificantes y ridículos resultan los pue¬ blos estacionados......!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="credit" custom="readingOrder {index:6;} structure {type:credit;}">
+      <Coords points="1264,2859 2144,2859 2144,2929 1264,2929" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Ana Roqué de Duprey.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r7" custom="readingOrder {index:7;} structure {type:Seal;}">
+      <Coords points="1016,3070 1487,3070 1487,3157 1016,3157" />
+    </ImageRegion>
+  </Page>
+</PcGts>

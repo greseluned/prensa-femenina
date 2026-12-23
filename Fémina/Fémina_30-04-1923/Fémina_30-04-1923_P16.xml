@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:46:12</Created>
+    <LastChange>2026-12-23T20:46:12</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_30-04-1923_P16.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="129,225 1195,225 1195,302 129,302" />
+      <TextEquiv conf="0.9741">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1195,225 2261,225 2261,302 1195,302" />
+      <TextEquiv conf="0.9959">
+        <Unicode>Página 16</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="129,302 1195,302 1195,3185 129,3185" />
+      <TextEquiv conf="0.9953">
+        <Unicode>nuestra redactora de Canino, sentimos que se o¬ mitiera significar, que dicho diálogo fué recitado y muy bien aplaudido, en la velada Pro -Machado celebrada recientemente por la escuela Indus¬ trial de Senoritas, en el Teatro Colón, de esta ciudad. Con gusto sacamos a luz este dato, en honor y prueba de afecto al distinguido poeta-patriota borincano. Lira del Silencio.—Está circulando el bello libro, mano jo de inspiraciones del malogrado poeta Federico R. Bermudez, intitulado Lira del Silencio. Al leer esas sujestivas páginas lamentamos una vez mas a ausencia eterna dela inspirada Lira que reposa con el bardo en el Silencio dela Tumba. Mejoria,—La senora Primitiva Z. de Paradas, dig¬ naesposa del Sr. Miguel Paradas, ha entrado ya en el periodo de mejoria, del serio quebranto que la retuvo en cama. Lo que celebramos viva¬ mente, deseándole un pronto y franco restable¬ cimiento. Atinado Nombramiento.—El Gobierno Provinctonal ha nombado Sindico Municipal de esta Comun al prestigioso caballero Ledo. Julio Coiscou, a quien por tal motiva le felicitamos. Nos regocijamos mucho de que ese nombramien¬ to haya recaido en un elemento de tan alto relie¬ ve moral como don Julio, pues sabemos que Su¬ actuación en el seno del Municipio será de pro¬ greso y bienestar para la Común. Sr. Jesus Ma. Lago.—En días pasados estuvo de paso en esta Ciudad, hospedado en el gran Hotel Uni¬ versal, el Sr. Jesus Ma. Lago laureado poeta Puertorriqueno, Representante de la Compania de Seguros “El Sol de Canada” Fué para noso¬ tros de grande honor la visita de tan alta perso¬ nalidad. Don M. Alfaro Reyes.—Acompanado de una hermosa producción de su pluma, tenemos el gusto de pu¬ blicar en esta edición el fotograbado del Sr. M. Alfaro Reyes, quien haciendo de vez en cuando un paréntesis a sus ocupaciones comerciales, se¬ complece en rendirle culto al dios Apolo. Para nosotros, un comerciante poeta tiene mérito y simpatia. Poeta Guerrero R.—Hemos tenido el placer de recibir la agradable visita de nuestro estimado amigo capitaleno el peeta Miguel A. Guerrero R., dis¬ tinguido colaborador de Fémina y quien se en¬ cuentra en esta Ciudad en viaje de negocios. Gra¬ ta permanencia en ésta le deseamos. Ensayos Literarios.—Acogemos con simpatia los que nos envien para su publicación la inteligente Sra. Haydé C. de Rivera, lo mismo que el envia¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1220,319 2281,319 2281,3178 1220,3178" />
+      <TextEquiv conf="0.9976">
+        <Unicode>do por la Sta. Pura Puello, y que agradecemos amablemente. Son trabajitos q. merecen ser alentados por cuan tos se interesen por la dignificación de la mujer dominicana, Fémina que tiene como norma de conducta acoger primero que nada las produccio¬ nes Femeninas, aunque sean humildes, puesto q. propende a estimular entre nosotras el cultivo de la inteligencia y del estudio, mira con amor el noble empeño de cuántas vienen a sus páginas a dar testimonio de su vocación a las letras. Doctora E. Rodriguez.— Desde París (Francia) en donde cursa especialidades en medicina, nuestra que¬ rida compatriota y amiga la Srta. Dra. Evangeli¬ na Rodriguez, apartando un momento la vista de sus libros, nos escribe y envía con atenta carta la sugestiva página que perfuma las de este nú¬ mero de Fémina. Gracias, recordada amiga, y que se repitan esas gratas impresiones. Esponsalicias.— Consignamos con regocijo la noticia de que la espiritual y simpática señorita Genive¬ ra Príncipe ha cedido su blanca mano al distin¬ guido caballero Arturo Alardo, de la Capital. Felicitamos a la simpática Geni, deseándole que muy pronto florezcan sobre su frente los soñados azahares. También han hecho mutua promesa de amor en esta ciudad, los estimados amigos Srta. An¬ gélica Richiez, culta y delicada, y el correcto jo¬ ven Frank Felix, teniente de la P. N. D., a quie¬ nes deseamos la pronta realización de sus ventu¬ rosos sueños. Alegrias del hogar.— La esposa del Sr. José Hernan¬ dez, activo empleado de la oficina de la Compañia de Mieles Dominicana, ha obsequiado a su espo¬ so con un hermoso baby, que llevará el mismo nombre del papá. Nuestra enhorabuena a los felices padres. Renuncia irrevocable.— El Sr. Don Eladio Sanchez ha presentado renuncia irrevocable del cargo de Secretario de Estado de Hacienda y Comercio, que desempeñaba. Lamentamos que ei Gobierno pierda la coope¬ ración del Sr. Sanchez, pues conocemos que él siempre ha sido elemento de incansable labor para el progreso y bienestar de la Patria. Triunfo de Cupido.— A impulso del más puro y acen¬ drado amor, unieron anoche sus destinos ante Dios y la Ley en esta ciudad, la gentil y bella Srta. Adela Bobea, hija mimada del Sr. Don Joa¬ quin M. Bobea, Redactor Corresponsal del Lis tín Diario, y el muy correcto caballero Prosco¬ pio Mendoza (Copito) genial artista del lapiz y persona que disfruta de general estimación. Dicha interminable deseamos a los nuevos desposados.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:14:23</Created>
+    <LastChange>2026-12-23T20:14:23</LastChange>
+  </Metadata>
+  <Page imageFilename="0003_1909_apr_2_page3.jpg" imageWidth="1781" imageHeight="2735">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="347,377 1309,377 1309,643 347,643" />
+      <TextEquiv conf="0.9919">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER NUESTRAS ILUSTRADAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="668,1482 987,1482 987,1521 668,1521" />
+      <TextEquiv conf="0.8607">
+        <Unicode>SENA. EL PIDIA YÍA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="135,1663 1532,1663 1532,2311 135,2311" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Esta jóven es una de las filipinas más encantadoras, inteligencia cla¬ rísima, corazón de angel, hermosa como hay pocas. Desde muy niña cursó la primera enseñanza en la escuela pública de su pueblo natal, Pagsanghan, Laguna, continuó después sus estudios en el Instituto de Mujeres de esta ciudad, donde obtuvo las más brillantes calificaciones. Terminada su educación en castellano, indujéronla sus nobles ambiciones al estudio del inglés y sucesivamente cursó y aprobó los estudios oficiales en las es¬ cuelas primaria, intermedia y superior de la Laguna, ingresando después en la superior de Manila, en la cual acaba de licenciarse. Hace cuatro años tomó parte en las oposiciones oficiales para cubrir las plazas de alumnos pensionados en los Estados Unidos, y con brillante promedio de 94(62 conquistó el cuarto puesto de la lista entre los 47 opositores que fueron aprobados. La Srta. Elpidia Yia es, pues, una perla de inmenso valor de este Extremo Oriente, Esta biografía, lo mismo que el cliché del retrato debemos á la ama¬ bilidad del Sr. Editor del "Philippines Free Press.”</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="597,788 1051,788 1051,1452 597,1452" />
+    </ImageRegion>
+  </Page>
+</PcGts>

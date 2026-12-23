@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:36:24</Created>
+    <LastChange>2026-12-23T20:36:24</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-10-1922_P06.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="129,74 471,74 471,172 129,172" />
+      <TextEquiv conf="0.9648">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1958,74 2256,74 2256,172 1958,172" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Página 6</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="724,309 1653,309 1653,438 724,438" />
+      <TextEquiv conf="0.8741">
+        <Unicode>Como Esas Aguas Mandas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="575,438 1735,438 1735,1316 575,1316" />
+      <TextEquiv conf="0.9962">
+        <Unicode>Como en los viejos días de mi romanticismo agudo, como cuando era buen colegial, el surtidor que llevo del alma en el abismo soltó en la noche toda su amargura y su sal. Sellaron esas lágrimas la eterna despedida de la esperanza loca al juvenil ardor, y su misericordia cayó sobre mi vida cual lluvia veraniega sobre un jardín en flor. ¿Era digna la amada de ese don de mi llanto? ¿Vertió su boca púdica el musical encanto de una definitiva palabra de pasar?.... Como esas aguas mansas que corren en la umbría de los bosques, la vena de mi lloro corría bajo la indiferencia del esplendor lunar! José de J. Núñez y Domínguez. Mexicano.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="caption" custom="readingOrder {index:4;} structure {type:caption;}">
+      <Coords points="749,2954 1653,2954 1653,3045 749,3045" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Paisaje de Haina. Santo Domingo, R. D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="258,1452 2137,1452 2137,2926 258,2926" />
+    </ImageRegion>
+  </Page>
+</PcGts>

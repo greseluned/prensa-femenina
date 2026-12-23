@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:19:58</Created>
+    <LastChange>2026-12-23T21:19:58</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Mar-1920_P20.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="521,1624 1790,1624 1790,2663 521,2663" />
+      <TextEquiv conf="0.9889">
+        <Unicode>Pianos HOWARD Conocidos en todas partes del mundo. Elogiados por los artistas más famosos. Tabricados especialmente para los paises tropicales. El “HOWARD" es el piano elegido oor la mayoría de los grandes Conservatorios de música. EN PUERTO RICO HAY MAS DE UN MILLAR EN USO. VISITENOS Sánchez Morales &amp; Co. Inc. (LA LASA QUE VENDE LO MEJOR) San Juan. Ponce. Mayaguez</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r1" custom="readingOrder {index:1;} structure {type:Seal;}">
+      <Coords points="1026,3129 1458,3129 1458,3185 1026,3185" />
+    </ImageRegion>
+  </Page>
+</PcGts>

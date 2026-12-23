@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T21:14:30</Created>
+    <LastChange>2026-12-23T21:14:30</LastChange>
+  </Metadata>
+  <Page imageFilename="Heraldo-de-la-mujer-Aug-1919_P05.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="198,474 2045,474 2045,859 198,859" />
+      <TextEquiv conf="0.9936">
+        <Unicode>HERALDO DE LA MUJER REVISTA MENSUAL, DEFENSORA DE LOS DERECHOS DE LA MUJER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="198,859 2045,859 2045,1070 198,1070" />
+      <TextEquiv conf="0.9830">
+        <Unicode>DIRECTORA ADMINISTRADORA: ANA ROQUÑ DE DUPREY.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="198,1070 2045,1070 2045,1245 198,1245" />
+      <TextEquiv conf="0.9921">
+        <Unicode>LEMA:—Las Autocracias y Democracias—a medias—están condenadas a desaparecer, barridas por el humano progreso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="table" custom="readingOrder {index:3;} structure {type:table;}">
+      <Coords points="198,1245 2045,1245 2045,1508 198,1508" />
+      <TextEquiv conf="0.9980">
+        <Unicode>SUBSCRIPCION Un trimestre (pago adelantado)......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="198,1508 2045,1508 2045,1614 198,1614" />
+      <TextEquiv conf="0.9902">
+        <Unicode>AÑO II. SAN JUAN. P. R., AGOSTO DE 1919. NUMERO 23</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="198,1614 2045,1614 2045,1701 198,1701" />
+      <TextEquiv conf="0.9956">
+        <Unicode>Entered as second class matter June 13. 1918, at the Post Office at San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="198,1701 2045,1701 2045,1807 198,1807" />
+      <TextEquiv conf="0.9589">
+        <Unicode>—SUMARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="198,1807 2045,1807 2045,2719 198,2719" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Dos Cumbres......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="198,2719 2045,2719 2045,2789 198,2789" />
+      <TextEquiv conf="0.9495">
+        <Unicode>Bibliogratia y Modas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="198,2789 2045,2789 2045,3034 198,3034" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Tip. "El Compás, Allen 18, San Juan, P. R.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="198,3034 2045,3034 2045,3210 198,3210" />
+      <TextEquiv conf="0.9940">
+        <Unicode>Ayuntamiento de Madrid</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

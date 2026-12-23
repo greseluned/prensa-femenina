@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:41:02</Created>
+    <LastChange>2026-12-23T20:41:02</LastChange>
+  </Metadata>
+  <Page imageFilename="Fémina_15-12-1923_P08.jpg" imageWidth="2479" imageHeight="3508">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="243,133 1289,133 1289,203 243,203" />
+      <TextEquiv conf="0.9876">
+        <Unicode>Fémina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="1289,133 2293,133 2293,203 1289,203" />
+      <TextEquiv conf="0.9910">
+        <Unicode>Página 8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1363,544 2169,544 2169,1421 1363,1421" />
+      <TextEquiv conf="0.9393">
+        <Unicode>Sr. Don Hipólito Billini, Bani, R.D.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:cartoon;}">
+      <Coords points="293,239 1301,239 1301,1712 293,1712" />
+    </ImageRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:cartoon;}">
+      <Coords points="2231,239 2293,239 2293,1712 2231,1712" />
+    </ImageRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="243,1747 1289,1747 1289,1894 243,1894" />
+      <TextEquiv conf="0.9414">
+        <Unicode>Clara Lluveres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1289,1747 2293,1747 2293,1894 1289,1894" />
+      <TextEquiv conf="0.9332">
+        <Unicode>Sofia Nalverde.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="243,1894 1289,1894 1289,2947 243,2947" />
+      <TextEquiv conf="0.9976">
+        <Unicode>Es una rubia encantadora, las hebras de su pelo son de oro, parecen a veces los mismos rayos del astro rey, a la hora meridiana, su boca es breve y fina, su garganta de escul¬ tura griega, y sus hombros columbinos al caer su escote, se muestran hermosos a las luces indiscretas. Es una princesita bella, encantadora, de modales finos, la risa, la alegría y la dicha eternamente le acompaña. Es mujer y rosa, blanca cual una garde¬ nia, y sus mejillas aterciopeladas tienen el incendio de las rosas. Triunfante sobre la vida, protegida por los ángeles, así Clarita llega siempe a la meta de sus aspiraciones, porque ella sabe vivir entre las rosas y la poesia, y tambien en la vida real toda efectiva.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1289,1894 2293,1894 2293,2947 1289,2947" />
+      <TextEquiv conf="0.9981">
+        <Unicode>Como brilla en el cielo azul de la mañana tras las sombras nocturnas la rosada Aurora, así la dulce imajen de Sofia Valverde, fulgu¬ ra en los plácidos ensueños. Es una Aurora rosada, en cuyas divinas pupilas prende su lumbre la ternura y el a¬ mor, en cuyas mejillas aterciopeladas hay un incendio de claveles rojos, en cuyas he¬ bras de pelo rubio flota el perfume embria¬ gador de los jardines recien abiertos. Es perla de música, gota de luz, panal de Ambrosia, estrella de oro, lira armoniosa de la vida... fugaz como una mariposa que con sus colores plateados brilla y encanta en la gloria de un día. MANUEL A. MENA hijo. Sto. Dgo. 1923</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="marginalia" custom="readingOrder {index:9;} structure {type:marginalia;}">
+      <Coords points="1289,2947 2293,2947 2293,3157 1289,3157" />
+      <TextEquiv conf="0.8931">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>
