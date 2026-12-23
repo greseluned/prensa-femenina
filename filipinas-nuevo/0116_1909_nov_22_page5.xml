@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0116_1909_nov_22_page5.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1231,565 2579,565 2579,822 1231,822" />
+      <TextEquiv conf="0.9861">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3362,485 3519,485 3519,589 3362,589" />
+      <TextEquiv conf="0.9992">
+        <Unicode>123</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:photograph;}">
+      <Coords points="755,1927 3092,1927 3092,3847 755,3847" />
+    </ImageRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1086,3902 2672,3902 2672,4013 1086,4013" />
+      <TextEquiv conf="0.9794">
+        <Unicode>CORTE DE MADERAS EN MINDORO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

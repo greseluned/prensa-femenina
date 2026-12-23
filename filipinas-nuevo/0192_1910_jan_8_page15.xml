@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0192_1910_jan_8_page15.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1429,264 1925,264 1925,356 1429,356" />
+      <TextEquiv conf="0.9263">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="436,540 2906,540 2906,1289 436,1289" />
+      <TextEquiv conf="0.9813">
+        <Unicode>AMBRINE NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DELLAGAS Y ÓLCERAS. PARA MAS DETALLES DIRIGIRSE A Escolta 9-11 LA ESMERALDA P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="202,1460 3148,1460 3148,2638 202,2638" />
+      <TextEquiv conf="0.9912">
+        <Unicode>GERMINAL COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO'T CIGARRILLO Marquez de Comillas 4 MANILA I. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamidades públicas.—NANGUNGUNA pagsaklolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalugod ng boog bayang Filipinas. Exijanse las marcas: Hingin ninyo ang mga may sagisag na: GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="194,2915 1594,2915 1594,3669 194,3669" />
+      <TextEquiv conf="0.9773">
+        <Unicode>Dr. Francisco Ponce DENTISTA HORAS DE LA OFICINA DE 7 A 12 Y DE 3 A 3 Roserio 123, Binondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1929,2915 3188,2915 3188,3669 1929,3669" />
+      <TextEquiv conf="0.9912">
+        <Unicode>Dr. M. A. Velarde DE LA UNIVERSIDAD DE PARÍS Salcedo n.o 44, Sta. Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="194,3835 1635,3835 1635,4528 194,4528" />
+      <TextEquiv conf="0.9881">
+        <Unicode>CATALINA AREVALO DENTISTA Dulumbayan, Número 88 Santa Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1957,3835 3310,3835 3310,4528 1957,4528" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Carmen Fariñas Dentista muy afamada ESCOLTA NÚMERO 75 (ALTOS)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="161,4725 3370,4725 3370,5553 161,5553" />
+      <TextEquiv conf="0.9844">
+        <Unicode>ATENCION de F. MISUT. Central: Villalobos n.o 8 Quiapo, Telefono 1411 SUCURSALES: Calle Real y Gallera número 124, Ermita y Villalobos 36, Quiapo. GARANTIA DE LOS ARTICULOS—RANCHOS PARA PROVINCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

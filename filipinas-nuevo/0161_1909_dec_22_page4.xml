@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:59:30</Created>
+    <LastChange>2026-12-23T19:59:30</LastChange>
+  </Metadata>
+  <Page imageFilename="0161_1909_dec_22_page4.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="444,325 622,325 622,430 444,430" />
+      <TextEquiv conf="0.9929">
+        <Unicode>138</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1413,411 2849,411 2849,663 1413,663" />
+      <TextEquiv conf="0.9832">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="912,3749 3318,3749 3318,3884 912,3884" />
+      <TextEquiv conf="0.9820">
+        <Unicode>ESCENAS DEL DRAMA TAGALO "TANIKALANG GUINTO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="799,1921 3447,1921 3447,3633 799,3633" />
+    </ImageRegion>
+  </Page>
+</PcGts>

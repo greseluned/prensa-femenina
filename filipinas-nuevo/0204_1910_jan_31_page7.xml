@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:59</Created>
+    <LastChange>2026-12-23T20:05:59</LastChange>
+  </Metadata>
+  <Page imageFilename="0204_1910_jan_31_page7.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1550,405 2054,405 2054,491 1550,491" />
+      <TextEquiv conf="0.9549">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3205,423 3338,423 3338,497 3205,497" />
+      <TextEquiv conf="0.9785">
+        <Unicode>323</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="222,644 993,644 993,1098 222,1098" />
+      <TextEquiv conf="0.9244">
+        <Unicode>ABANICOS Portabanicos Sombreros Costureros HilosyÁlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1267,650 2397,650 2397,1080 1267,1080" />
+      <TextEquiv conf="0.8739">
+        <Unicode>BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2688,657 3402,657 3402,1092 2688,1092" />
+      <TextEquiv conf="0.9421">
+        <Unicode>GRAN SURTIDO EN Pelactas con y sin pledras Crepes-Postilzos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="351,1332 1610,1332 1610,1454 351,1454" />
+      <TextEquiv conf="0.9256">
+        <Unicode>HERMOSURA é HIGIENE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2248,1350 3136,1350 3136,1448 2248,1448" />
+      <TextEquiv conf="0.9703">
+        <Unicode>NOTAS SUELTAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="387,1638 1590,1638 1590,1730 387,1730" />
+      <TextEquiv conf="0.9798">
+        <Unicode>LA BELLEZA DE LAS MANOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="170,1730 1905,1730 1905,5265 170,5265" />
+      <TextEquiv conf="0.9937">
+        <Unicode>[Continuación] No deja de hacer individuos, y lo que es más lamentable, señoras, que juzgan como su¬ perflua la atención prestada á las manos. Otras alegan la falta de tiempo. Tan equivocados están los primeros como éstas últimas. Nada que contribuya á nuestro perfeccionamiento debe considerarse nunca como superfluo. Por el con¬ trario, es un deber que tenemos con nosotros mismos y con el medio social en que vivimos. Y como deber se ha de respetar y cumplir. Por otra parte, qué distinta impresión pro¬ duce en el ánimo del observador una ama de casa (pongamos por ejemplo) con las manos cuidadas, á otra que las muestre faltas de la hi¬ giene necesaria. Es natural que también falte la confianza respecto á la pulcritud con que esta última desempeña sus funciones. Como puede pensarse, esto sería horrible para la se¬ ñora menos pretenciosa. En cuanto á la falta de tiempo tampoco es razon que puede admi¬ tirse. Mejor podría llamarse falta de cos¬ tumbre. "La costumbre es ley” dice un refrán. Un vez adquirido un hábito, se hace nece¬ sidad imperiosa, para la que siempre hallamos un momento de atención en medio de nuestras ocupaciones cotidianas. Actividad y reposo son puntos capitales para el cuidado de las manos. Es mucho más im¬ portante de lo que á primera vista parece, el conceder diario descanso á miembros tan aje¬ treados como son las manos. Principalmente en personas de temperamento nervioso, que siempre encuentran un motivo para tenerlas en constante movimiento Ya es p rte del cabello que se descompone, ya un juego inconsciente en la cartera, cadena ó cualquier otro objeto. H y personas para las cuales representaría un verladero sacrificio cesar por unos instantes el con¬ tinuo movimiento de sus ded es. Precisamente para estas personas es más necesario concederle aten¬ ción al reposo Esto no se consigue sino con el propósito delibe ado de llevarlo á efecto. Con la quietud descansan las múculos y los nervios Una mano que esté en constante actividad se</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1889,1632 3576,1632 3576,3639 1889,3639" />
+      <TextEquiv conf="0.9949">
+        <Unicode>Hemos recibido una carta invitación acom¬ pañada de un ejemplar del Proyecto de Esta¬ tutos de la Sociedad anónima que acaba de constituirse en Manila denominada “The Phi¬ lippinee Drug Store Company”. El objeto de esta sociedad será la importación, exportación, elaboración, compra y venta de drogas, pro¬ ductos químicos y farmaceúticos, perfumería, utensilios de laboratorio y otros objetos de con¬ sumo común en las Farmaceúticas y Droguerias. —Tambien hemos recibido un ejemplar el pri¬ mer número del Diario de Sesiones de la Asam¬ blea Filipina. —Están activándose los de la sociedad car¬ navalesca para que este año resulte con más esplendor la entrada de la apetecida cuanto reluciente dama D.a Conant en el sawali que estan reconstruyendo abora. —Rogamos á nuestras suscriptoras y anun¬ ciantes disimulen el retraso de los dos nume¬ ros de nuestra revista por motivos agenos á nues¬ tra voluntad. —Ha sido ab-uelto el lego James Murray acusado de violación de una niña de corta edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1982,3706 3552,3706 3552,4050 1982,4050" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Esta es una ocasión que deben aprovechar todas las madres de familia. Es una verda¬ dera ganga el JAMON PIÑA que vende Vi¬ cente E. Genato en su almacen,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2486,4050 3471,4050 3471,4148 2486,4148" />
+      <TextEquiv conf="0.9844">
+        <Unicode>Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1957,4222 3620,4222 3620,4755 1957,4755" />
+      <TextEquiv conf="0.9853">
+        <Unicode>Viejos, ya se ve, estáis débiles, porque el tiem¬ po os ha gastado; más no os desespereis. Los quími¬ cos acaban de descubrir un alimento el más nutri¬ tivo, conservativo y reconstituyente de cuantos se onocen hoy día. Son los célebres bizcochos de LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1966,4817 3624,4817 3624,5099 1966,5099" />
+      <TextEquiv conf="0.9857">
+        <Unicode>debilita y vulgariza. Se acentúan más las ve¬ nas y articulaciones, robando mucho á la mor¬ bidez y á la estética.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="3088,5074 3568,5074 3568,5154 3088,5154" />
+      <TextEquiv conf="0.9689">
+        <Unicode>(Se continuaré)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="670,5216 3237,5216 3237,5719 670,5719" />
+      <TextEquiv conf="0.9773">
+        <Unicode>IMPERIAL LIVERY STABLE MAKIKISIG AT MAHNAM NA MGA SASAKYAN Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

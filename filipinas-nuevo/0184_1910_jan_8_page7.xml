@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:25</Created>
+    <LastChange>2026-12-23T20:03:25</LastChange>
+  </Metadata>
+  <Page imageFilename="0184_1910_jan_8_page7.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="153,129 3620,129 3620,503 153,503" />
+      <TextEquiv conf="0.9928">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="153,503 3620,503 3620,1509 153,1509" />
+      <TextEquiv conf="0.9838">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer tabla edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 3603—Dirección Telegrafica: FILIPINAS,—Administradora, ROSARIO LAM Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Ex¬ terior P5.00 semestre. Pago adelantado. Números Sueltos 0 10 céntimos. Redaccion y Administracion, Escolta 75, Cuarto n.o 5 Todos los cheques y giros postales se extenderán á la orden de FILIPINAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="153,1509 3620,1509 3620,1718 153,1718" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Año I. Manila, I. F., Sábado, 8 de Enero de 1910. Núm. 37.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="153,1718 1844,1718 1844,2172 153,2172" />
+      <TextEquiv conf="0.9827">
+        <Unicode>LA EDUCACION DE LOS NIÑOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="153,2172 1844,2172 1844,4970 153,4970" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Es verdaderamente deplorable que, per ignorar le que es el sagrado é importante deber de educar á los hijos, tengamos después que sufrir una decepción y lamentar el resultado tan desas¬ troso que causa no tan solamente á la familia sino también á toda una raza. Vemos con frecuencia padres tan. sbando¬ nados que creen que con alimentar á sus hijos es tan solamente su misión; madres, que tienen la errónea convicción de que solamente se con¬ creta su deber en cuidarles. Y es así, porque hasta ahora, son aún muy pocos los que verdaderamente se esta missón tan necesaria en la vida, aunque preocupan de que es la educación, si bien es verdad que tenemos actualmente educadores que siempre están hablando de evolución, disposiciones natu¬ rales y tendencias individuales y en la práca¬ tica no aplican las leyes que proclaman. Edu¬ can como si aún creyesen en la perversidad innata del hombre que puede ser dominada pero no vencida; cuando el nuevo evangelio conforme en todo con la idea de Goethe, cree que los defectos son á menudo la dura cor¬ teza del germen de una virtud. Los hombres modernos practican en educación el antiguo precepto médico de curar el mal con el mal en vez de emplear el nuevo método que ha sustituido, con la higiene, gran minero de me dicibas. Buscar en cada defecto la virtud correspon diente significa tratar de vencer el mal con el bien. Todo lo demás es pretender sofoca ipútilmente las fuerzas naturales, y crear virtude</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="header" custom="readingOrder {index:5;} structure {type:header;}">
+      <Coords points="1844,1718 3620,1718 3620,2172 1844,2172" />
+      <TextEquiv conf="0.9964">
+        <Unicode>LA LEYENDA DE LA TALLA DEL DIAMANTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="1844,2172 3620,2172 3620,2295 1844,2295" />
+      <TextEquiv conf="0.9975">
+        <Unicode>LO QUE PUEDE EL AMOR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1844,2295 3620,2295 3620,4970 1844,4970" />
+      <TextEquiv conf="0.9967">
+        <Unicode>Hasta el siglo XIV no se apreciaba el dia¬ mante más que por su dureza, porque aún no se conocían más que sistemas imperfectos para trabajarlo y pulimentarlo. La invención de este se atribuye á un obrero flamenoo llamado Luis de Berquem, el cual llevó á cabo su des¬ cubrimiento impulsado por el amor. La le¬ yenda es interesante. Cuenta la tradición que el referido Luis de Berquem era un pobre oficial de joyería que se enamoró de la hija de un rico joyero, hombie avaro que no quería dar la mano de su hija más que á uno que tuviese mucho dinero. Como Luis no podía esperar berencias de parientes ni favores de nadie, buscó el medio de hacer fortuna. Muchas veces había oido decir al padre de la muchacha que conseguiría nadar en la opulencia el que pudiese tallar el diamante, porque entonces sólo se sabía lim¬ piarlo, dejándolo en su forma nativa. La lima, el fuego, la piedra del molino, nada doble¬ gaba su resistencia. A fuerza de buscar y meditar, pensó que si el hierro sólo podía ser atacado por el acero, que no es más que hierro purificado, tal vez el diamante cedería al diamante; hizo ensayos y obtuvo el éxito apetecido. A los pocos días se presentó al rico joyero con dos diamantes tallados en facetas; obtuvo el consentimiento para casarse con su adorada, y con su secreto, que no divulgó hasta des¬ pués de haberse enriquecido, hizo una gran fortuna. Continua en la pagina 293</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="153,4970 3620,4970 3620,5461 153,5461" />
+      <TextEquiv conf="0.9847">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

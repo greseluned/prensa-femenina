@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0186_1910_jan_8_page9.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1602,160 2107,160 2107,252 1602,252" />
+      <TextEquiv conf="0.9435">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3285,215 3423,215 3423,288 3285,288" />
+      <TextEquiv conf="0.9694">
+        <Unicode>293</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="472,466 1481,466 1481,571 472,571" />
+      <TextEquiv conf="0.9784">
+        <Unicode>CONOCIMIENTOS UTILES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="133,749 1828,749 1828,4903 133,4903" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Para quitar las manchas que deja la resina, la brea, la grasa de ruedas de carro y otras subs¬ tancias semejantes, hay que tener en cuenta con qué clase de tejido se va á operar. Si se trata de tela blanca se pone primero en re¬ mojo, se empap n bien las manchas con una esponja mojada en esencia de trementina, se cubren luego con un trozo de papel filtro y se pasa varias veces por encima una plancha caliente. Después se lava la tela en agua ca¬ liente con jabón. Para telas de colores, de algodón ó de lana, se ponen las prendas en remojo, se cubre la mancha con grasa, se la da luego una mano de jabón, que se deja reposar unos cuantos mi¬ nutos, y, por último, se lavan varias veces al¬ ternativamente en agua caliente y esencia de trementina. Si este procedimiento no diese re¬ sultado, cúbrase la mancha con yema de huevo mezclada con esencia de trementina y déjese secar esta mezcla, que luego se quitará raspán¬ dolo, lavando después la tela en agua caliente. Por último, vuélvanse á lavar las prendas en agua con un poquito de ácido clorhídrico y y enjuáguense con agua clara. Si se trata de seda, raso, etc., se humedecen las prendas y se moja la mancha con una es¬ ponja empapada en una mazcla de cloroformo y éter. Extiéndase por encima arcilla blanca, cúbrase con papel filtro y plánchese con una plancha caliente. Restauracion del aceite rancio.—Cuando se enran¬ cia el aceite, se le calienta á 3 o y se echa encima un volumen igual al suyo de alcohol de 90 grados. En el trascurso de doce horas, se sacude la mezcla fuertemente tres veces, y cada vez se verá formarse un líquido turbio y muy espeso. Al día siguiente esto líquido apa¬ recerá separada del aceite y prodrá sacarse de la botella por decantación. Entonces se añade al aceite la mitad de su volumen de alcohol, y se vuelve á sacudir la mezcla. Asi se repite el procedimiento tres ó cuatro veces, poniendo menos alcohol cada vez, hasta que el aceite aparece puro y sin olor á rancio. Si se quieren aprovechar para algo los ácidos grasientos que ha recogido el alcohol, no hay más que destilar éste. Este método puede emplearse con cualquier aceite, á excepción del aceite de recino, que se disuelve en el alcohol, el aceite de higado de bacalao, cuyas virtudes consisten precisamente en los ácidos grasientos, el aceite de laurel y el aceite de croton.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2127,374 3354,374 3354,485 2127,485" />
+      <TextEquiv conf="0.9886">
+        <Unicode>La Educacion de los ninos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1893,485 3592,485 3592,1982 1893,1982" />
+      <TextEquiv conf="0.9961">
+        <Unicode>Continuación de la página 291 artíficiales que no resistirán las pruebas á las que seguramente se verán expuestas. Debemos comprender que la victoria del bien sobre el mal es una simple necesidad solamente en apariencia, pero que en realidad no hay nada más lento ni más complicado. Es más fácil decir lo que no debe hacerse, que lo que se debe hacer para transformar por ejemplo, la obstinación en firmeza, la astucia en prudencia, la coquetería en amabilidad, el inquieto en emprendedor. Y solo llegaremos á conseguirlo admitiendo que el mal (cuando no es produ¬ cido por el atavismo ó una tendencia perversa) es tan natural é indispensable como el bien, y no se convierte en mal sino por el desarrollo desproporcionado de alguno de sus elementos. Continuaremos hablando de este mismo asunto en el próximo número.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2070,2166 3414,2166 3414,2264 2070,2264" />
+      <TextEquiv conf="0.9857">
+        <Unicode>La leyenda de la talla del diamante</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1893,2264 3592,2264 3592,3988 1893,3988" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Conclusión de la página 291 El principal cliente de Luis de Berquem fué Carlos el Temerario. El fastuoso enemigo de Luis XI poseía por entonces un grueso dia¬ mante, cuyo nombre se hizo célebre después, contándose entre las piedras más bellas que se conocen, pero carecía de forma y apenas lucían sus destellos. Luis de Berquem talló y puli¬ mentó aquella piedra, y la alegría del Teme¬ rario no tuvo límites cuando el joyero le en¬ tregó su grueso diamante con tal resplandor que de noche despedía destellos, tantos, que hubo de decir el principe de su piedra "que podía servirle de lamparilla.” Berquem recibió tres mil ducados en recom¬ pensa de su trabajo. Dicho diamante es el mismo que se encontró en Enero de 1477 sobre el cadáver de Carlos el Temerario después de la batalla de Nancy. Desde entonces se ha llamado Sancy el primer diamante tallado.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1893,4019 3592,4019 3592,4897 1893,4897" />
+      <TextEquiv conf="0.9853">
+        <Unicode>Para filtrar vino de una botella á ota, debe emplearse un sifón hecho con un tubo de cristal acodado que lleve en su rama más corta un ensanchamiento ovoideo que se llenara con al¬ godón en rama muy limpio. Segúa sea longi¬ tud de la rama más larga del tubo, la succión del aparato será más ó menos vigoros.; el algodón en rama retendrá las días y todas las paticulas que en turbien el vino. Cada vez que se va á usar de nuevo el mismo algedón, debe her¬ virse previamente en agua y dejerse secar bien.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="222,4952 3540,4952 3540,5173 222,5173" />
+      <TextEquiv conf="0.9272">
+        <Unicode>-IMPERIAL LIVERY STABLE-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="262,5173 3471,5173 3471,5283 262,5283" />
+      <TextEquiv conf="0.9894">
+        <Unicode>LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1138,5302 2599,5302 2599,5412 1138,5412" />
+      <TextEquiv conf="0.9809">
+        <Unicode>Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

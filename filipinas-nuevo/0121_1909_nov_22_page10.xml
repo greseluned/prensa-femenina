@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:09</Created>
+    <LastChange>2026-12-23T19:57:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0121_1909_nov_22_page10.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="375,411 541,411 541,515 375,515" />
+      <TextEquiv conf="0.9969">
+        <Unicode>128</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1340,540 2821,540 2821,792 1340,792" />
+      <TextEquiv conf="0.9770">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:photograph;}">
+      <Coords points="266,1927 3786,1927 3786,3995 266,3995" />
+    </ImageRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="944,3995 3059,3995 3059,4160 944,4160" />
+      <TextEquiv conf="0.9820">
+        <Unicode>VISTA DE LA PARTE NORTE DE LA LLANURA DE MONUÑGAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="133,5369 250,5369 250,5571 133,5571" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:59:30</Created>
+    <LastChange>2026-12-23T19:59:30</LastChange>
+  </Metadata>
+  <Page imageFilename="0151_1909_dec_15_page10.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="379,393 553,393 553,491 379,491" />
+      <TextEquiv conf="0.9997">
+        <Unicode>136</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1360,430 2785,430 2785,681 1360,681" />
+      <TextEquiv conf="0.9871">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="957,3602 3253,3602 3253,3755 957,3755" />
+      <TextEquiv conf="0.9399">
+        <Unicode>¬...at sandalñng inihalimuyak nñ banñjong tila siyking pinakatandá sa pagwa¬ wagi nñ makapangyarihang pag-ibig.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1070,3786 3132,3786 3132,3982 1070,3982" />
+      <TextEquiv conf="0.9787">
+        <Unicode>Isa sa mña larawan nñ nobelang “ANINO NG KAHAPON” ni G. Francisco Laksamana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="969,1964 3237,1964 3237,3633 969,3633" />
+    </ImageRegion>
+  </Page>
+</PcGts>

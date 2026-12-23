@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0185_1910_jan_8_page8.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="404,123 2179,123 2179,276 404,276" />
+      <TextEquiv conf="0.9765">
+        <Unicode>292 FILIP</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="404,276 2179,276 2179,736 404,736" />
+      <TextEquiv conf="0.9785">
+        <Unicode>EL AMOR PATRIO Y EL Dr. RIZAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="404,736 2179,736 2179,1074 404,1074" />
+      <TextEquiv conf="0.9665">
+        <Unicode>Discurso promunciado por nuestra distinguida corespon¬ sal en Cebú la Sra. Beníta A. de Hoda en la ve¬ lada que se celebró en dicho puebl el día 3, de Diciembre último.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="404,1074 2179,1074 2179,1197 404,1197" />
+      <TextEquiv conf="0.9293">
+        <Unicode>COMPATRIOTAS: Delegado al olvido en el rincon de mi pobre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="404,1197 2179,1197 2179,5001 404,5001" />
+      <TextEquiv conf="0.9882">
+        <Unicode>Relegada al dirido en el anolo de la propia pagina hogar, las circunstancias hanme obligado á di¬ rigiros hoy la palabra, no para que personal¬ mente me conozcis, sino unicamente para coad¬ yuvar á esta gran manifestición que viene celebrando el pueblo cebuano, para conmemorar el XIII aniversario del fusilamiento del héroe de la pátria Doctor José Rizal. No busqueís en má una gran oratoria; mi limitado y pobre pensamiento no puede igualar á esos grandes oradores que saben expresar con galanura los sentimientos que embargan sus corazones. Soy, como os dije ya en otra ocasión, la más humilde hija de Filipinas, y mi voz no tiene eco para haceros oir hoy las trietes notas que pugnan por salir de mi corazón, para demostraros las virtudes civicas de aquel mártir da. Filipinas. Así pues, perdonadme si encon¬ treis en mi corta peroración alguna deficiencia, solo trato de demostraros, que en este día, aún los más insignificantes séres de esta patria adorada rin¬ den tributo de duelo en memoria de aquel mártir. Rizal, desde su tempiana edad y en sus obras literarias, demostró que en su alma latía el amor pátrio, y que aquel adolescente llegaría á ser para sus hermanos el maestro que les en¬ señaría el derrotero por donde deberían pasar para llegar á la meta de las aspiraciones de todo pueblo oprimido. Sus obras y escritos, herencia preciada que nos legó; sus sabias doc¬ trinas, le profesan los verdaderos filipinos; sus apóstoles son éstos grandes hombres de hoy que honran á nuestra patría. Es Rizal, elalma del pueblo filipino, el patriota ejemplar que en aras de la madre pátria, inmoló su amor y su vida, demostrandonos con aquel ejemplo, que nada es preciado en este mundo, cuando se trata de salvar á la pátria. ¡Trece afios hacel ¡Quien lo diría! ¡Parece que fué ayer, cuando en el Campo de Bagumbayan en medio de un gentío nume¬ roso, silenciosos y trietes cual fantasmas que se mueven una descarga atronadora retumba en el espacio rompe aquel religioso silencio; los espíri¬ tus se acongojan; palpitan los corazones; la huma¬ reda se espuma....y cae bafiado en su propia sangre, el martir libertador de Filipinas. Redóblanse los tambores enemigos, y tocan su marcha triunfal, Continua en la página 294</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2179,276 3895,276 3895,736 2179,736" />
+      <TextEquiv conf="0.9936">
+        <Unicode>LA MUJER Y EL AMOR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2179,736 3895,736 3895,4019 2179,4019" />
+      <TextEquiv conf="0.9952">
+        <Unicode>A la juventud Jilomática de S. Nicolas La mujer es la alegría de la vida, la ilu¬ sion rosada de un alma enamorada, soñndora ....Sin la mujer, la sociedad no sería mas que un páramo; un jardin sin fragancia y sin per¬ fume,....y la vida, un continuo sufrir...... Mujer es sinónimo de amor; amor y mujer son dos palabras que representan la vida del hombre, y por tanto, de la humanidad, Sin amor y la mujer, no hay vida posible; vivir, pues, es amar. La mujer extrangera, ama con pasión, ardiente apasionada....Y la filipina?— La filipina es la personificacion de la ternura y del amor, de la pureza y del heroismo; la filipina con la terneza del alma oriental, ama con vehemencia; de co¬ razón sensible, ama como se ama la vida. ¿Que recibe un desengaño? Sufre, muere, pero muere con la abnegacian de una heroina..... Ahí teneis la fiel, dulce y tierna compañera del hombre. Asi es la mujer filipina; sufre, sufre, porque tiene un alma grande, un corazon de oro, un sentimiento abnegado....no espereis que diga lo que siente, lo que sufre; bastante tiene con la soledad, la triste soledad del hogar. En cambio, hay momentos en que sueña con ese sueño de oro; hay momentos en que se siente dichosa, como un alma feliz, apa¬ sionada, meciéndose sobre una hamaca de deshechas iluciones...... Muchas veces la vereis cantando dulcemente, bajo un cielo purísimo dulces recuerdos del pasado bajo un ramaje de ilusiones y espe¬ ranzas, que se pierden en la inmensidad del espacio...... Otras, en cambio, la vereis triste, muy triste, como la Dolorosa que deja tras si un rio de amarguras......</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="2179,4019 3895,4019 3895,4142 2179,4142" />
+      <TextEquiv conf="0.9780">
+        <Unicode>Caridad. Cavite. I. F. MILAGROS LEISAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2179,4142 3895,4142 3895,4326 2179,4326" />
+      <TextEquiv conf="0.9954">
+        <Unicode>5 de Enero de 1910.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2179,4326 3895,4326 3895,5001 2179,5001" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Diligentes damas, ¿quereis saber lo que hace falta en vuestra casa para que reine siempre la alegria? Com¬ prad un JAMON PIÑA de los que vende Vicente E. Genato, en su almacen de la Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="404,5001 3895,5001 3895,5308 404,5308" />
+      <TextEquiv conf="0.8172">
+        <Unicode>IMPERIAL LIVERY STABLE: LOS MEJORES VEHICULOS QUE HAN EN EL DISPOSICO DE PANTAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="404,5308 3895,5308 3895,5553 404,5553" />
+      <TextEquiv conf="0.9660">
+        <Unicode>Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

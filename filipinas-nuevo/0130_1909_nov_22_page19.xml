@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:10</Created>
+    <LastChange>2026-12-23T19:57:10</LastChange>
+  </Metadata>
+  <Page imageFilename="0130_1909_nov_22_page19.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="129,233 3439,233 3439,380 129,380" />
+      <TextEquiv conf="0.9665">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="129,380 3439,380 3439,724 129,724" />
+      <TextEquiv conf="0.9948">
+        <Unicode>FAVORECED LOS TRABAJOS DE LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="129,724 3439,724 3439,933 129,933" />
+      <TextEquiv conf="0.9714">
+        <Unicode>"Obras son amores y no buenas razones"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="129,933 3439,933 3439,2823 129,2823" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Deseando cooperar en todo lo posible al adelanto, bienestar y engrandecimiento de Filipinas, hemos establecido en Manila, Islas Filipinas, diferentes TALLERES DE TRABAJOS PROPIOS PARA LAS MUJERES para que ellas puedan ejercer en los mismos sus actividades. Taller de Pinturas. Ofrecemos al público hermosos CUADROS AL OLEO, de paisajes y otros asuntos que detallamos, con y sin marco, á precios económicos. Aceptamos encargos para pintar al óleo, á la acuarela, al carbón ó al crayon RE- TRATOS de todas clases, garantizando su perfecto parecido. Tambien aceptamos encargos para pintar al óleo, á la acuarela, al carbón ó al crayon toda clase de asuntos históricos, religiosos, profanos, etc., y copias de cuadros de pintores célebres. Ofrecemos igualmente al público CALENDARIOS AMERICANOS, en cartones resis- tentes, pi tados AL OLEO ó A LA ACUARELA, desde UN PESO A TRES PESOS.— Al por mayor hacemos desde P40.00 el ciento, en adelante. Taller de costura: Se reciben confecciones de ROPAS PARA DAMAS.—Camisas y pañuelos para filipinas. Batas y trajes para en- ropeas. Sayas, enaguas, tapis, cubrecorses, camisetas, etc. para filpinas, todo A LA ULTIMA MODA. ROPAS PARA CABALLEROS.—Camisas, camisas-chinas, calzoncillos, cuellos, puños y corbatis ROPAS PARA NIÑOS.—Trajes de diferentes clases para niños y niñas. ROPAS PARA LA CASA.—Manteles, servilletas, sábanas, fundas, mosquiteros y cortinas. Otros talleres. Dentro de poco estableceremos TALLER DE LAVADOS de ropas finas de piña, jusi y sinamay. Dirijanse: 123 Misericordia, Sta. Cruz. Manila, l. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="129,2823 3439,2823 3439,2872 129,2872" />
+      <TextEquiv conf="0.8715">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="129,2872 3439,2872 3439,3485 129,3485" />
+      <TextEquiv conf="0.9602">
+        <Unicode>ESCOLTA Nos. 132 Y 134 liadores y tarjetas postales y de felicitaciones.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="129,3485 3439,3485 3439,3590 129,3590" />
+      <TextEquiv conf="0.8877">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="129,3590 3439,3590 3439,4712 129,4712" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Taller de grabados TIMBRES EN SECO, DE BRONCE y TIMBRES DEGOMA, hechos con materiales superiores y con el MAYOR ESMERO, ARTE Y SOLIDEZ, á propósito para los Eres. Pre¬ sidentes Municipales, Jueces de l'az, Abogados, Médicos, Notarios, Farmacéuticos y personas particulares; para fábricas de tabacos, establecimientos comerciales, centros industriales, co¬ legios, etc. etc. Precios baratos. Taller de fotograbados. Se hacen buenos clichés de fotograbados á precios equitativos. Taller de galvanoplastia. Aceptamos encargos para el niquelado, pla¬ teado, cobreado, enlatonado, empavonado, bronceado, oxidación y galvanización. Calle Misericordia 113, Sta. Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="129,4712 1824,4712 1824,5013 129,5013" />
+      <TextEquiv conf="0.9860">
+        <Unicode>"CENTRO POSTAL FILATELICO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="129,5013 1824,5013 1824,5596 129,5596" />
+      <TextEquiv conf="0.9882">
+        <Unicode>DE PEDRO GIMENEZ-ZOBOLI Carriedo 107 y 109, Sta. Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1824,4712 3439,4712 3439,5596 1824,5596" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Completo surtido de Artículos de escri¬ torio, filatélicos, y de dibujo. Postales, Postales, Postales preciosas y variadas, propias para felicitacio¬ nes y pascuas, á precios sin competencia. Compra y venta de sellos, en especial los de Filipinas. Alhajas de plata y otros mil artí culos diffeiles de numerar.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

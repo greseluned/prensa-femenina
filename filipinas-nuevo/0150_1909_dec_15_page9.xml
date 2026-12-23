@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:18</Created>
+    <LastChange>2026-12-23T19:58:18</LastChange>
+  </Metadata>
+  <Page imageFilename="0150_1909_dec_15_page9.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="1142,417 2510,417 2510,749 1142,749" />
+      <TextEquiv conf="0.9883">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="2430,417 3507,417 3507,565 2430,565" />
+      <TextEquiv conf="0.9967">
+        <Unicode>135</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1142,1221 2510,1221 2510,1534 1142,1534" />
+      <TextEquiv conf="0.9811">
+        <Unicode>Nuestras Hermosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="940,3872 2797,3872 2797,3976 940,3976" />
+      <TextEquiv conf="0.9948">
+        <Unicode>SRTA. FELISA A. SANTOS, DE ARAYAT, PAMPANGA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="371,3995 3427,3995 3427,4498 371,4498" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Es una de las jóvenes que han sido premiadas en el Concurso de Belleza en la Pampanga, el retrato que contempla hoy nuestras lectoras: ha merecido el 5.0 premio. La Srta. Felisa A. Santos, además de estar dotada de la belleza corporal, pertenece á esa pléyade de animosas mujeres que, sin reparar en obstáculos y difi¬ cultades van en persecución del progreso de su sexo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="1162,2006 2551,2006 2551,3847 1162,3847" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0115_1909_nov_22_page4.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="476,417 638,417 638,509 476,509" />
+      <TextEquiv conf="0.9996">
+        <Unicode>122</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1437,546 2841,546 2841,755 1437,755" />
+      <TextEquiv conf="0.9821">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1045,3602 3225,3602 3225,3952 1045,3952" />
+      <TextEquiv conf="0.9519">
+        <Unicode>Modesto, náriritó ka?..... ediyata't ikaw'y náritó?..... Isa sa mña larawan nñ nobelañ Anino ng Kahapon ni G. Francisco Laksamana.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="1029,1914 3257,1914 3257,3645 1029,3645" />
+    </ImageRegion>
+  </Page>
+</PcGts>

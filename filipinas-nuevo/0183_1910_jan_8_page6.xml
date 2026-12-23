@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:53</Created>
+    <LastChange>2026-12-23T20:00:53</LastChange>
+  </Metadata>
+  <Page imageFilename="0183_1910_jan_8_page6.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="218,331 589,331 589,577 218,577" />
+      <TextEquiv conf="0.9675">
+        <Unicode>148</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1356,515 2793,515 2793,761 1356,761" />
+      <TextEquiv conf="0.9848">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:photograph;}">
+      <Coords points="1409,1896 2753,1896 2753,4031 1409,4031" />
+    </ImageRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="1792,4099 2405,4099 2405,4209 1792,4209" />
+      <TextEquiv conf="0.9722">
+        <Unicode>UNA VISTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

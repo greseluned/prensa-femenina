@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0102_1909_oct_15_page11.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1530,313 2062,313 2062,393 1530,393" />
+      <TextEquiv conf="0.9459">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3318,319 3455,319 3455,393 3318,393" />
+      <TextEquiv conf="0.9912">
+        <Unicode>205</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="210,565 977,565 977,1025 210,1025" />
+      <TextEquiv conf="0.9424">
+        <Unicode>ABANICOS Porta abanicos Sombreros Costureros HilosyAlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1263,558 2462,558 2462,994 1263,994" />
+      <TextEquiv conf="0.9632">
+        <Unicode>BAZAR LA PUERTA DEL SOL 49 Escolta 49</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2757,552 3519,552 3519,988 2757,988" />
+      <TextEquiv conf="0.8821">
+        <Unicode>GRAN SURTIDO EN Pelánetas com y sin pledras Crepes-Posílzos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="319,1129 1614,1129 1614,1246 319,1246" />
+      <TextEquiv conf="0.9904">
+        <Unicode>La redencion de nuestras obreras</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="513,1276 1425,1276 1425,1368 513,1368" />
+      <TextEquiv conf="0.9788">
+        <Unicode>Continuación de la página 203</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="117,1387 1933,1387 1933,5621 117,5621" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Una crueldad sin nombre es el abuso del capital oprimiendo al hombre, robando el pro¬ ducto integro de su trabajo, haciéndose so¬ portar el paso formi lable de su riqueza. Pero el hombre es siempre redimible por sí mismo, porque es fuerte. Un día estalla el tumulto, y el rostro ennegrecido por lus má¬ quinas, y la mano endurecida por la piedra, y el músculo templado por el hierro se levantan airados, luchan y vencen. Y vencen porque esos titanes, hoy ciegos, que á ciegan lanzan las montañas de su cólera y de su ódio contra todos, contra ellos mismos, verán ma¬ ñana, herirá sus ojos, turbios por ignorancias seculares la luz irreductible de su derecho, y entonces aplastarán sin esfuerzo apenas, á la menguada gusanera que los roe. Pero la mujer... la explotación de su trabajo es algo más que crueldad: les cobarde, es in¬ calificable! No puede salir de ella la protesta rugiente, la represalia vigorosa con que el ma¬ cho venga los latigazos que recibe. Es la pasividad, que se deja explotar y de¬ formar y envilecer, á gusto del fuerte que se la apropia; es la queja resignada, es la eterna Dolorosa ó la eterna Magdalena; de todas suertes nadie la ha perdonado nunca más que el Gran Maestro de Nazareth. Ahí estan esas pobres mujeres que se dedican al lavado de la ropa, ahí estan esas infelices que en condiciones inhumanas luchan por la existencia, pertenecen á la clase de explotados aunque sólo fuera por el hecho de trabajar. Pero lo son tambien por el enorme gasto de fuerza, de salud, de energía vital que hacen para subsistir. No parece necesario ponderar la rudeza de esta clase de trabajo, menos adecuado que mu¬ chos otros á la naturaleza de la mujer. La posición las deforma, la intemperie las curte y las arruga, la humedad perpétua las hace contraer calenturas y reumatismos que destruyen su salud. La lavandera se marchita pronto, abrasado por el sol ó por la lluvia, y al cabo de al¬ gunos años de oficio apenas es mujer, ni otra cosa que un fardo de carne enferma que se mira con dolor, con el dolor que se siente ante las desgrucias sociales que tienen remedio y no se las aplien por abandono y por incuría, porque la raza de los explotados sigue creyendo, como tiere mil siglos, que siempre habra po¬ bres y ricos, y repitiendo en todos los idio¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2317,1129 3197,1129 3197,1233 2317,1233" />
+      <TextEquiv conf="0.9750">
+        <Unicode>Mujeres virtuosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2317,1270 3217,1270 3217,1350 2317,1350" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Continuación de la página 204</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1913,1362 3762,1362 3762,5559 1913,5559" />
+      <TextEquiv conf="0.9906">
+        <Unicode>ticas caritativas, alterna la reina viuda de Ita¬ lia el cultivo del arte. Su conocimiento del francés, del alemán, del inglés y del latin, per¬ mitenla leer las obras maestras de estas cuatro literaturas en su lengua Deseosa de estar al corriente del movimiento intelectual de su tiempo, recibe un gran número de publica¬ ciones neriódicas, á cuyo examen consagra las horas de la manana. Su talento, la preci¬ sión y justicia de sus apreciaciones, son el asombro de los literatos, los artistas y los poetas, á quienes se apresura á recibir tan pronto como van á Roma. La reina Margarita, cuando sabe que algún artista ó escritor de mérito va á pasar una temporada en la ciudad de las siete colinas, procura que sus deseos de conocerle lleguen á los oídos del artista, con el fin de que éste solicite á una audiencia. En estás, se habla siempre de arte. La reina siente especial pre¬ dilección por Venecia, y confiesa que adora las producciones de Tinttoretto. Gústale también el teatro siendo Nevelli y la Dusse sus acto¬ res favoritos. La reina viuda de Italia, procura dejar á sus hijos en una independencia casi absoluta. Ni siquiera come con ellos, haciéndolo solamente en las comidas oficiales ó cuado se invita á algún otro miembra de una familia real, sea la italiana ó cualquiera extranjera. Su comedor particular es una habitación magnífica, que re¬ vela desde luego los gustos de la propietaria. Grandes lienzos con grupos de animales llenas las paredes bajo un ancho friso de estilo clá¬ sico El arte, las joyas, la alegría, rebosan en todo lo que rodea á la reina Margarita. Su afición á las perlas es bien conocida, y con frecuencia recibe sus visitas cubiertas de ellas y vestida con precioso traje blanco. En pú¬ blico, sin embargo, se presenta generalmente enlutada desde la muerte del rey Humberto. Las ultimas agitaciones en Rusia dieron mu¬ cho que hablar con respecto á una soberana viuda que ofrece marcado contraste con la reina Margarita Mientras ésta última ha huído siem¬ pre de la política, la emperatriz María de Rusia ha dejado sentir constantemente su influencia en el gobierno del país La conservación de la autócracta, el gobierno á la antiqua, parecen ser, el principal objeta de sus preocupaciones, y el Canar jamás asiste á un acto oficial, aún cuando éste son la aportara de una duma, sin llavar al lado á su madre</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2498,5473 3281,5473 3281,5571 2498,5571" />
+      <TextEquiv conf="0.9429">
+        <Unicode>Termina en la página 201</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

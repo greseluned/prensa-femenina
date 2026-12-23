@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0110_1909_oct_15_page19.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1493,393 1998,393 1998,485 1493,485" />
+      <TextEquiv conf="0.9520">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="186,687 3406,687 3406,920 186,920" />
+      <TextEquiv conf="0.9676">
+        <Unicode>EL NECTAR de los niños</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2179,1031 3447,1031 3447,2743 2179,2743" />
+      <TextEquiv conf="0.9903">
+        <Unicode>El amor maternal es el más gran¬ de y el más sublime de todos los amores. Todas las madres ansían ver á los frutos de su amor sanos, hermosos y robustos; pero no to¬ das saben come se consigue tan satisfactorio resultado. He aquí el medio más fácil, más seguro y más economico: MADRES AMOROSAS: haced que vuestros niños tomen la esquisita, pura y fresca Leche marca “OSO" y en poco tiempo los vereis HER¬ MOSOS Y REBOSANTES DIE SALUD. De venta en los buenos almacenes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="230,2939 1392,2939 1392,3080 230,3080" />
+      <TextEquiv conf="0.9698">
+        <Unicode>28 Calle David, Manila, I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2321,2816 3285,2816 3285,3056 2321,3056" />
+      <TextEquiv conf="0.9707">
+        <Unicode>Sprungli &amp; Co. Unicos inportadores</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="371,3264 1614,3264 1614,3792 371,3792" />
+      <TextEquiv conf="0.9858">
+        <Unicode>Francisco Espina. ABOGADO Notario publico Bufete: Arlegui 134 Quiapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1933,3240 3540,3240 3540,3786 1933,3786" />
+      <TextEquiv conf="0.9766">
+        <Unicode>Antonio F. Oliveros DENTISTA Se ha trasladado á la Escolta núm. 23 esquin. Nueva núm. 1 bajada del puente de España.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="299,3970 1384,3970 1384,4289 299,4289" />
+      <TextEquiv conf="0.9738">
+        <Unicode>EL RASTRO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1550,4044 2688,4044 2688,4166 1550,4166" />
+      <TextEquiv conf="0.9766">
+        <Unicode>103—SAN JACINTO—103</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1429,4541 3495,4541 3495,5068 1429,5068" />
+      <TextEquiv conf="0.9796">
+        <Unicode>Ako y may isang libong katreng bakal na pi¬ nintahang maigi at walang anomang sira, na ipi¬ nagbibili ko ng tig anim na piso ang isa. : : :</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1037,5430 3096,5430 3096,5688 1037,5688" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Huwag kayong mamamali: SAN JACINTO 126 at BEATERIO 134</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

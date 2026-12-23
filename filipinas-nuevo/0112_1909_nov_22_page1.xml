@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0112_1909_nov_22_page1.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="549,319 3059,319 3059,466 549,466" />
+      <TextEquiv conf="0.9895">
+        <Unicode>REGISTRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="226,479 513,479 513,583 226,583" />
+      <TextEquiv conf="0.8953">
+        <Unicode>Año I.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="807,472 2797,472 2797,626 807,626" />
+      <TextEquiv conf="0.9955">
+        <Unicode>Manila, I. F., Lunes 22 de Noviembre de 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="3096,534 3532,534 3532,638 3096,638" />
+      <TextEquiv conf="0.9636">
+        <Unicode>Núm. 31.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="404,859 3511,859 3511,1687 404,1687" />
+      <TextEquiv conf="0.9465">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1465,1902 3532,1902 3532,2301 1465,2301" />
+      <TextEquiv conf="0.9589">
+        <Unicode>REVISTA SEMANAL IUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1917,2571 3410,2571 3410,2688 1917,2688" />
+      <TextEquiv conf="0.9760">
+        <Unicode>POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2119,2896 3152,2896 3152,3019 2119,3019" />
+      <TextEquiv conf="0.9781">
+        <Unicode>Nuestras Hermosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2062,4946 3184,4946 3184,5025 2062,5025" />
+      <TextEquiv conf="0.9958">
+        <Unicode>SRTA. DOMINGA FRANCISCO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="85,700 3649,700 3649,5940 85,5940" />
+    </ImageRegion>
+  </Page>
+</PcGts>

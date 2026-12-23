@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:53</Created>
+    <LastChange>2026-12-23T20:00:53</LastChange>
+  </Metadata>
+  <Page imageFilename="0178_1910_jan_8_page1.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="521,325 2995,325 2995,466 521,466" />
+      <TextEquiv conf="0.9896">
+        <Unicode>REGISTRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="137,503 420,503 420,620 137,620" />
+      <TextEquiv conf="0.9374">
+        <Unicode>Año I.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="948,472 2676,472 2676,632 948,632" />
+      <TextEquiv conf="0.9934">
+        <Unicode>Manila, I. F., Sábado 8 de Enero de 1910</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="3075,528 3499,528 3499,632 3075,632" />
+      <TextEquiv conf="0.9861">
+        <Unicode>Núm. 37.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="404,828 3431,828 3431,1687 404,1687" />
+      <TextEquiv conf="0.9051">
+        <Unicode>TILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1445,1914 3471,1914 3471,2301 1445,2301" />
+      <TextEquiv conf="0.9683">
+        <Unicode>REVISTA SEMANAL IUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1897,2559 3354,2559 3354,2663 1897,2663" />
+      <TextEquiv conf="0.9749">
+        <Unicode>POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2143,2810 3031,2810 3031,2933 2143,2933" />
+      <TextEquiv conf="0.9360">
+        <Unicode>Mujeres herolnas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1961,5209 3233,5209 3233,5314 1961,5314" />
+      <TextEquiv conf="0.9816">
+        <Unicode>LA INMORTAL JUANA DE ARCO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r9" custom="readingOrder {index:9;} structure {type:graphic;}">
+      <Coords points="133,749 1667,749 1667,5940 133,5940" />
+    </ImageRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="1840,3031 3354,3031 3354,5173 1840,5173" />
+    </ImageRegion>
+  </Page>
+</PcGts>

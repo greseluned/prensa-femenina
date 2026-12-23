@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:28</Created>
+    <LastChange>2026-12-23T20:05:28</LastChange>
+  </Metadata>
+  <Page imageFilename="0199_1910_jan_31_page2.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="476,264 3657,264 3657,448 476,448" />
+      <TextEquiv conf="0.9802">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="476,448 3657,448 3657,798 476,798" />
+      <TextEquiv conf="0.9835">
+        <Unicode>MAIINAM NA PAPEL FANTASIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="799,798 3414,798 3414,1184 799,1184" />
+      <TextEquiv conf="0.9750">
+        <Unicode>Ang lalong magagaling na papel de curta [pang- liham na papel] sa kasilangana y ang sumusunod na pawang pinagbabaan ng halagá. Bawa t kaba.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="799,1184 3414,1184 3414,2669 799,2669" />
+      <TextEquiv conf="0.9694">
+        <Unicode>Correct Stationery ------� 1.50 Flemish Finish ------ � 1.25 Lily White ------ � 1.25 Colonial Lawn ------ � 1.25 Colonial Lawn ------ � 1.15 Imperial ------ � 0.70 Erench Fabric ------ � 0.65 Colonial Velluin ------ � 1.00 Chiffon de Leime - - — — - - - - � 0.80 Old Mill Bond ------ � 0.95 Old Mission Linen ------ � 0.55 Old London Plate ------ � 0.55 Dutch Kids ------ � 0.65 Ang mña papel na ito y siyang mña dapat gamitin sa pag liham nino man.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="638,2731 3657,2731 3657,3056 638,3056" />
+      <TextEquiv conf="0.9857">
+        <Unicode>Paroon kayo sa aklatan ni JOHN R. EDGAR &amp; Co. Escolta, blg. 143. Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="476,3056 3657,3056 3657,3620 476,3620" />
+      <TextEquiv conf="0.9426">
+        <Unicode>"TAGUMPAY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="476,3620 3657,3620 3657,4222 476,4222" />
+      <TextEquiv conf="0.9841">
+        <Unicode>Imprenta=Encuadernacion Se ha trasladado en la espaciosa casa que ocupaba antes el Restaurant Manila 97 Plaza Sta. Cruz, Tel. 310</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="476,4222 3657,4222 3657,4571 476,4571" />
+      <TextEquiv conf="0.9706">
+        <Unicode>Relojes americanas Waltham y Elgí</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="476,4571 3657,4571 3657,5265 476,5265" />
+      <TextEquiv conf="0.9964">
+        <Unicode>Relojes Suizos y Franceses de las mejores fabricaciones EL RELOJ ORION Brillantes y piedras preciosas, perlas, rubies y objetos de plata. Felix Ullmann JOYERIA Y RELOJERIA 71, Escolta, 75, Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="476,5265 3657,5265 3657,5584 476,5584" />
+      <TextEquiv conf="0.9865">
+        <Unicode>Fotografia de Joaquin Reyes La más excelente y la renombrada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="476,5584 3657,5584 3657,5706 476,5706" />
+      <TextEquiv conf="0.9840">
+        <Unicode>San Roque 42 Santa Cruz, Manila. Peinadora gratis todos los</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2696,5326 3834,5326 3834,5664 2696,5664" />
+      <TextEquiv conf="0.9899">
+        <Unicode>La más excelente y la más renombrada. Peinadora gratis todos los días.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r12" custom="readingOrder {index:12;} structure {type:image;}">
+      <Coords points="476,982 694,982 694,2553 476,2553" />
+    </ImageRegion>
+    <ImageRegion id="r13" custom="readingOrder {index:13;} structure {type:image;}">
+      <Coords points="3532,957 3705,957 3705,2491 3532,2491" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:09</Created>
+    <LastChange>2026-12-23T20:00:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0166_1909_dec_22_page9.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1582,160 2083,160 2083,245 1582,245" />
+      <TextEquiv conf="0.9381">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3273,172 3406,172 3406,245 3273,245" />
+      <TextEquiv conf="0.9481">
+        <Unicode>27</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="908,337 2736,337 2736,491 908,491" />
+      <TextEquiv conf="0.9738">
+        <Unicode>VAN ANIMANDOSE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="109,491 3588,491 3588,816 109,816" />
+      <TextEquiv conf="0.9869">
+        <Unicode>Son ya varias las compatriotas nuestras que, animadas por el deseo vehemente de poder ser útil de algun modo á la propaganda de esta humilde publicación, única dedicada á la mujer, nos han enviado las respectivas listas de las subscripciones recaudadas por ellas. He aqui los nombres de tan animosas compatriotas:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="table" custom="readingOrder {index:4;} structure {type:table;}">
+      <Coords points="278,816 3507,816 3507,1509 278,1509" />
+      <TextEquiv conf="0.9876">
+        <Unicode>Núm Subs. Puntos Total Maria A. Bilbao, Manila 53 10 64 Teodora Ramos, Zambales 28 6 34 Arsceli Ramirez, Bulakan 12 3 15 Gestrudis Reyes, Tayabas 15 3 18 Dominga Alfonso, Rizal 10 3 13 Catalina Velasbuez, Cavite 8 0 5 Regina Policarpo, Manila 5 0 5 Confiamos en que para el próximo número esta lista será más larga.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="145,1687 1836,1687 1836,1871 145,1871" />
+      <TextEquiv conf="0.9943">
+        <Unicode>CIENCIA CULINARIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="145,1871 1836,1871 1836,2197 145,2197" />
+      <TextEquiv conf="0.9897">
+        <Unicode>EL PAVO DE NAVIDAD Y ALGUNAS GOLOSINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="145,2197 1917,2197 1917,5430 145,5430" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Es una costumbre ya arraigada en nuestro pais el preparar una cena suculenta para la noche de Navidad, no faltando el imprescindi¬ ble pavo ó pollo rellenado, que se hace de la manera siguiente: Despues de haber rellenado el interior del sve con un picadillo ya preparado de antemano, (á continuación damos la receta del de casta¬ fias), se le coserá la piel, que inevitablemente se suele retirar al practicar la abertura para vaciarla, se empieza desde el pescuezo, que se atará rodoándolo con un cordelito. Se sujetarán las ancas y las alas acercándolas al cuerpo, con un cordel bien apretado: hecho esto se colocará el pavo en el asador, recubriéndolo con algunas rajas de tocino y se meerá en el horno regán¬ dolo con media taza, de agua hirviendo. Ex¬ póngase en la parte más caliente del horno en los primeros diez minutos y luego en la me¬ diana. Se calcula que cada libra de ave, re¬ quiere quince minutos para su cocción. Los menudillos pueden servir para salsa, unidos al jugo que vaya eliminando el asado. Se lava rán perfectamente, se coceran en agua, se seca¬ rán y se dorarán con fun pufiado de harina, sobre fuego moderado. Se humedecerá la mez¬ cla con un poco de agua fría y se dejará hervir unos minutos antes de sacarla en una salsera. Para extender la salsa se podcá utilizar el agua en que hayan cocido los menuillos, agregada en la sartén á un poco al grasa de tocino, en donde se haya dorado un pufiado de harina. Sazonese. RELLENO DE CASTÑAS.—Cuézace una canti¬ dad suficiente de castafias; mondense y má¬ jense en el mortero ó píquense muy menuda¬ mente, Manipulense con dos cucharadas grandes de manteca de vaca y una cucharada grande de sal y y sazonese con pimiento, tomillo, ca¬ nela (esto á gusto del consumidor) hasta que sepa agraddeblemente. CREMA VOLCADA DE ALMENDRAS.—Mónden</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1917,1565 3653,1565 3653,1749 1917,1749" />
+      <TextEquiv conf="0.9957">
+        <Unicode>PENSAMIENTOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1917,1749 3653,1749 3653,4970 1917,4970" />
+      <TextEquiv conf="0.9956">
+        <Unicode>La modestia es para el mérito lo que las som¬ bras á las figuras: le dá vigor ó relieve. El hambre mira á la puerta de la mujer laboriosa, pero no se atreve á entrar. El perfecto valor consiste en hacer sin tes¬ tigos lo que será capaz de hacer delante de todo el mundo. El mejor medio para agradecer un beneficio es no olvidarlo nunca. media libra de almendras dulces, quebrántese y mojen con un poco de nata de leche fría. Hágase hervir un litro de leche en el cu l se habrá hecho macerar de antemano un palo de vainilla cortado en trozos. Endúlcese y de¬ jese enfriar, ó mejor dicho, entibiar. B tanse en una taza unas diez yemas de huevo que se desleiran después poco á poco con la leche, y cuelese el todo por un tamiz colocado sobre la cazuela. Menéese mientras esté sobre el fuego, teniendo cuidado de que se espese sin cortarse, como para tudas las cremas. El fuego debe ser moderado. Retírese de éste cuando se haya obtenido la consistencia deseada y mézclese la crema á las almendras trituradas, maneando sin cesar hasta que se enfrie. Eatonces se pasa por un tamiz fino. Se disuelven 50 gramos de gelatina (cola de¬ pescado) se mezcla á la Crema y se coloca el recipiente sobre hielo ó en un punto fresco, teniendo la precaución de menear con la cu¬ chara para que adquiera alguna consistencia. Se vierte en un molde de dulce ú otro cualquier acanalado. Al cabo de ú de hora se habra endurecido. Para servir se bañará vivamente el molde en agua caliente, y se volcará la crema sobre un plato bien frio. Sirvase con una rueda de pas¬ tas finas, alrededor.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="2018,4970 3653,4970 3653,5430 2018,5430" />
+      <TextEquiv conf="0.9881">
+        <Unicode>¿Quereis adquirir una comida exquisita y barata? Id al almacen de Vicente E. Genato y pedid un JAMON PIÑA. Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

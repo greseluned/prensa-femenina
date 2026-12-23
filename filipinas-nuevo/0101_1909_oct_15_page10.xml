@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0101_1909_oct_15_page10.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="283,276 2058,276 2058,491 283,491" />
+      <TextEquiv conf="0.9881">
+        <Unicode>204 FILIPI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="283,491 2058,491 2058,951 283,951" />
+      <TextEquiv conf="0.9956">
+        <Unicode>MUJERES VIRTUOSAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="283,951 2058,951 2058,1135 283,1135" />
+      <TextEquiv conf="0.9883">
+        <Unicode>LAS REINAS VIUDAS COMO VIVEN Y A QUE SE DEDICAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="283,1135 2058,1135 2058,1197 283,1197" />
+      <TextEquiv conf="0.8181">
+        <Unicode>COMO VIVEN A QUE SA DEDICAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="283,1197 2058,1197 2058,5185 283,5185" />
+      <TextEquiv conf="0.9951">
+        <Unicode>El drama todavía reciente de Portugal ma dado lugar á que en la corte del vecino reino haya, al menos por ahora, dos rei as viudas. Algo se ha dicho de que la madre de D. Carlos, la reina María Pía, saldría pronto del país. Si es así, Portugal no olvidará que en tiem¬ pos más prósperos fué María Pía la mejor consejera del rey Carlos. El interés que de¬ muestra por todo género de obras filantrópi¬ cas, la convierte en el ádolo de las clases me¬ nesterosas de Portugal. Muchas veces, sin avi¬ sar, sin que nadie la espere, visita los barrios, más pobres, de Lisboa; con algún fin carita¬ tivo. Los mendigos de la capital adoran en ella. Por contraste singular. esta reina humani¬ taria y caritativa, maneja las armas con sin¬ gular destreza. Ha fi urado entre las mejores tiradoras del mundo, y de ella recibió las pri¬ meras lecciones Carlos I, con el que sólo el rey de España y algún otro soberano podían com¬ petir en el tiro al blanco. En lo que toca á obras de caridad, no es la madre de Carlos I, la única reina viula que por ello se ha hecho querer de su pue¬ blo. Exactamente lo mismo sucede con Emma, la viuda de Guillermo III de Holanda De esta soberana puede decirse que dedica su tiempo á la beneficencia un grau número de associaciones benéficas de Holanda han sido creadas por ella, y muchas la cuentan en el número de sus miembros. Recuérdese que para celebrar el advenimiento de su hija Guillermina al trono, la reina Emma cedió á su pueblo el magnífico casti¬ llo de Orange-Nassau, para transformarlo en sanatorio para tísicos. Correspondiendo á tan generoso ebsequio, en 1904, celebró el pueblo holandés el jubileo de la reina viuda con una suscripción magna para recoger fondos con des¬ tino á dicho sanatorio, á cuyo objeto se or¬ ganizaron en La Haya grandes fiestas de caridad. En Italia ocurre algo parecido. Recorriendo las calles de Roma, se oye alguna que otra vez á los transeuntes decirse unos á otros mien¬ tras se aglomeran en torno de un coche que avanza al trote largo: ¡La benedetta re¬ gina! ¡Il nostro poi! La que se acerca en el coche es la reina viuda, la reina Mar¬ garita. Su bondad para con el pueblo jamás podrá ser olvidada por éste; pero con las prác.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="283,5185 2058,5185 2058,5277 283,5277" />
+      <TextEquiv conf="0.9203">
+        <Unicode>Continua en la pagina 200</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="283,5277 2058,5277 2058,5645 283,5645" />
+      <TextEquiv conf="0.9173">
+        <Unicode>Joventes. Equién de vosotros no es capás de mayor sabilidí por conservar su juventuó y vigor Ninguno. Pues bien: sin ningún sabilidélo y sólo no mando bizcochos de LA FORTUNA podeía conservaros siempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="2058,491 3834,491 3834,951 2058,951" />
+      <TextEquiv conf="0.9920">
+        <Unicode>UNA CIUDAD DE SUEÑOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="2058,951 3834,951 3834,1197 2058,1197" />
+      <TextEquiv conf="0.9666">
+        <Unicode>LOS NUEVOS PROGRESOS DE GUANAJUA TO, UNO DE LOS DISTRITOS MINE¬ ROS MÓS RICOS DEL MUNDO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="2058,1197 3834,1197 3834,1381 2058,1381" />
+      <TextEquiv conf="0.9516">
+        <Unicode>POR LA SRA. PETER M. MYERS. (Conclusión)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="2058,1381 3834,1381 3834,4878 2058,4878" />
+      <TextEquiv conf="0.9933">
+        <Unicode>Y es así que debido tanto al descubrimiento de nuevas minas, como al de la introducción y hallazgo de nuevos métodos y al capital y á la maquiraria americanos aplicados hoy á las antiguas minas, que se creyeron agotadas, con la energía americana sosteniendo todo esto, es como Guanajuato está volviendo á su sueño de oro, ó quizás despertando como mi amigo americano lo dijo Pero afortunadamente no puede despertar de un todo— lo menos no todo el tiempo— y hay todavía y habrá siempre muchos lugares pintorescos durmiendo en la antigua ciudad, á donde el ocioso puede soñar casi en cualquier ensueño que desee Si es de oro, y lleva consigo una pieza y una varilla mágica y penetra al interior de las colinas, ese sueño puede realizarse pronto. Si su sueño se cifra en hallar la vieja porcelana, china, zerapes ó antiguedades raras y se echa á vagar por lugares originales y se entrega á la ocio¬ sidad por pocas horas con los nativos, puede encontrar tesoros exquisitos para hacerle pensar cuando despierte que su sueño á lo menos no parece que fuera una realidad. Sueñ, que días mejores esperan á estos tan despreciados peones? Los extranjeros que vienen á México les enseñarán medios mejores de vida, sin que sea necesario cambiarles su religión ó sus costumbres pintorescas. Que eventualmente aprendan á mantenerse aseados y á hacer que su tierra y que el esfuerzo de sus brazos con¬ tribuya á mejorar su condición material. Es en eso en lo que sueña? Se ha dicho que una civilización más alta está principiando á precipitarse sobre este apacible pueblo de ter morena; y este sueño tambien puede realizarse. Y si el ocioso levanta sus ojos hácia arriba por sobre las angostas callejuelas, por sobre las terrazas de los techos aplastados y por sobre los muros y arcos, arriba de las minas y de los campanarios de las iglesias, puede ver— soñar que ve—llegar al milenario cualquier día por entre las cumbres de esas colinas erizadas de cactus.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="2058,4878 3834,4878 3834,5185 2058,5185" />
+      <TextEquiv conf="0.9880">
+        <Unicode>CATALINA AREVALO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2058,5185 3834,5185 3834,5645 2058,5645" />
+      <TextEquiv conf="0.9676">
+        <Unicode>—(DENTISTA)— Dulumbayan, No. 88 Sta. Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

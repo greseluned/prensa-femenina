@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:53</Created>
+    <LastChange>2026-12-23T20:00:53</LastChange>
+  </Metadata>
+  <Page imageFilename="0181_1910_jan_8_page4.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="283,276 605,276 605,583 283,583" />
+      <TextEquiv conf="0.9855">
+        <Unicode>146</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1372,460 2866,460 2866,798 1372,798" />
+      <TextEquiv conf="0.9869">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1372,1043 2866,1043 2866,1289 1372,1289" />
+      <TextEquiv conf="0.6121">
+        <Unicode>Filipinas and Canada</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:photograph;}">
+      <Coords points="807,2148 3471,2148 3471,3866 807,3866" />
+    </ImageRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="848,3927 3471,3927 3471,4111 848,4111" />
+      <TextEquiv conf="0.9656">
+        <Unicode>ESCENA DEL DRAMA TAGALO "TANIKALANG GUINFO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="848,4111 3471,4111 3471,4357 848,4357" />
+      <TextEquiv conf="0.8519">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

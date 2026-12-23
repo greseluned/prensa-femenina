@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0131_1909_nov_22_page20.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="186,264 3834,264 3834,399 186,399" />
+      <TextEquiv conf="0.9629">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="783,571 3471,571 3471,1332 783,1332" />
+      <TextEquiv conf="0.9852">
+        <Unicode>AMBRINE NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DE LLAGAS Y ÓLCERAS. PARA MAS DETALLES DIRIGIRSE A Escolta 9-11 LA ESMERALDA P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="460,1608 569,1608 569,2792 460,2792" />
+      <TextEquiv conf="0.9033">
+        <Unicode>KATAGALUGAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="601,1509 3729,1509 3729,2835 601,2835" />
+      <TextEquiv conf="0.9891">
+        <Unicode>GERMINAL COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO'T CIGARRILLO Marquez de Comillas 4, MANIL L. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO sa maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamidades públicas.—NANGUNGUNA sa pagsaklolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalagod ng boog bayang Filipinas. Exijanse las marcas: Hingin ninyo ang mga may sagisag na: GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL. FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="375,3105 3871,3105 3871,3847 375,3847" />
+      <TextEquiv conf="0.9868">
+        <Unicode>Desea V. que su ropa de lana ó de soda esté limpia y bien planchada como si fuese nueva? Acudan á Luis D. Cruz experto en quitar toda clase de manchas y teñidor inimitable de ropas delicadas. Llamar al teléfono N.o 1305 y acudiremos á su domicilio. Crespo N.os 106-108—Sta. Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="549,4142 2825,4142 2825,5277 549,5277" />
+      <TextEquiv conf="0.9264">
+        <Unicode>OFFICE OF CONCA FABRICA DE BOTONES.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="561,5369 2793,5369 2793,5486 561,5486" />
+      <TextEquiv conf="0.9833">
+        <Unicode>lat kayó sa amin kung nagnanasa kayó ng tungkuling iyan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2874,4142 3806,4142 3806,5394 2874,5394" />
+      <TextEquiv conf="0.9743">
+        <Unicode>Kami y gumamit nñ anomang concha, na ang mña mabubuti y ma¬ babayaran namin nñ ma¬ taas na halagá. Paroon kayó sa LA CONCHA GAWAAN Nñ BUTONES P. O. Box 262 Maynila, S. P. Nanñanñailanñan ka¬ mi nñ mña katiwala sa mña lalawigan. Sumu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

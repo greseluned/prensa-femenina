@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:10</Created>
+    <LastChange>2026-12-23T20:00:10</LastChange>
+  </Metadata>
+  <Page imageFilename="0173_1909_dec_22_page16.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="416,153 2018,153 2018,295 416,295" />
+      <TextEquiv conf="0.9747">
+        <Unicode>282</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="2018,153 3834,153 3834,295 2018,295" />
+      <TextEquiv conf="0.9157">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="416,295 3834,295 3834,552 416,552" />
+      <TextEquiv conf="0.9843">
+        <Unicode>POR EL "RIZAL DAY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="416,552 3834,552 3834,798 416,798" />
+      <TextEquiv conf="0.9757">
+        <Unicode>COMITÓ DE ILUMINACION Y PIROTECNIA POR RIZAL DAY 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="416,798 3834,798 3834,2025 416,2025" />
+      <TextEquiv conf="0.9915">
+        <Unicode>ACTA N. 4. En los Salones de la Asamblea Filipina sita en la Calle Cabildo No. 148 hoy 23 Diciembre de 1909 se reunió los Miembros de dicho Comité bajo la Presidencia del Sr. Aurel Rusca. El Sr. Tomás Alfonso dió cuenta que se apersonó en la manana de ayer en su Ofici el Sr. Sanchez empleado del Manila Electric R. R. &amp; L Co. manifestando de orden del Direct de la misma, que como resultado de la comunicación que se dirijió el Secretario, solicitando iluminación de Calle Cervantes hasta el Hipódromo de San Lazaro en los días 29 y 30 a actual, que la Companía se ofrece no solamente colocar las 1500 luces que se comprometió ant sino además todas aquellas de lo que pueda disponer según sus recursos; siendo por cuenta la misma los gastos de instalación, gastos del fluido que se consume, en atención á que por parte desea contribuir á honrar la memoria del Gran patriota filipino Dr. José Rizal. A propuesta del Sr. Alfonso el Comité acordó que se exprese á la Companía su profun agradecimiento en nombre del pueblo filipino, dándole un millon de gracias, enviando una con de este acuerdo para su conocimiento y otra copia á los Periódicos de esta Capital para su publicació Y no teniendo más asuntos de que tratarse se levantó la Sesion de que yó el Secretar cortifico.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="credit" custom="readingOrder {index:5;} structure {type:credit;}">
+      <Coords points="416,2025 3834,2025 3834,2240 416,2240" />
+      <TextEquiv conf="0.9621">
+        <Unicode>Vño. Bno. AURELIO RUSCA LADISLAO JOSE Y SANTOS Secretario</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="416,2240 3834,2240 3834,2424 416,2424" />
+      <TextEquiv conf="0.9966">
+        <Unicode>AL PUEBLO FILIPINO Y VECINOS DE MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="416,2424 3834,2424 3834,2853 416,2853" />
+      <TextEquiv conf="0.9934">
+        <Unicode>El Comité de Iluminación y Pirotecnia del Rizal Day 1909 ruega encarecidamente vecíndario de Manila, para que en los días 29 y 30 del actual iluminen y adornen con e gaduras los balcones y fachadas de sus casas con el fin de dar mayor lucimiento á la Fie y de honrar de una manera digna la memoria del Gran Patriota Filipino Dr. José Rizal su XIII aniversario.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="416,2853 3834,2853 3834,3467 416,3467" />
+      <TextEquiv conf="0.9827">
+        <Unicode>Alang-alang sa Bagong-Taon</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="416,3467 3834,3467 3834,4326 416,4326" />
+      <TextEquiv conf="0.9829">
+        <Unicode>Upang kami y makaganti sa masikhay na pagkalinga dito sa aming pahayagan ng n lang mambabusa at lalong lalo na nga ng mga kababayang kabaro, ay miuarapat ng Pan siwaan nitong FILIPINAS ang magh ndog ng kahi t paano sa mga may magagandang kaloob iyan ng ilang mahahalagang bagay. Sa dahilan iyán, ang kahit sino na makapagbayad pauna ng balagang nauukol sa anim na buan, simulá sa araw na ito hanggang sa ika 31 ng buan Enerong hinaharap at makapagpadalá dito sa amin ng lalong maraming bilang ng mga suscritor bayad na pauna sa nauukol sa anim na buan, ay magtatamo ng mga sumusunod na hand Ipinagbibigay alam din namin na ang sino mang makapagbayad ng pauna sa nauukol sa anim buan ay paekakalooban namin ng isang mainam na “Calendar:ong” esfoliador”, nasadyag ipinaga upang maihandog sa mga vinigiliw naming mumbabasa.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="416,4326 3834,4326 3834,5369 416,5369" />
+      <TextEquiv conf="0.9676">
+        <Unicode>Nató ang máa handog namin sa Bagong-Taon: 1 handog Isang mákina sa pananshí ng bantong na pagawaang “Singer”, na may tatlong kahón, máa kasangkapang para sa kamay at mainam na takip 2 ” “ Isang paris na hikaw na gintó na may 4 na brillanie, ang halaga y 3 ” “ Isang estuche na may anim na cucharang pilak na maliliit, na ang halaga y 4 ” “ Isang panitik na nilak at sinapuan ng giutó, ang halaga y——— 5 ” “ Isang fonógrafo “Victor”, ang halaga y Ang máa handog na ika 6, 7, 8, 9 at 10 ny máa aklat 6 anomang kagamitan sa na maaaring piliin ng máa nagkamit sa kilalang Libreria ni V. Castillo, na di lalam sa halagang 5 piso ang bawat isá. Samantalahin ninyo máa minumutyang kababayan</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="416,5369 3834,5369 3834,5553 416,5553" />
+      <TextEquiv conf="0.9917">
+        <Unicode>Maynila, ika 14 ng Noviembre, 1909. ANG PANGASIWAAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

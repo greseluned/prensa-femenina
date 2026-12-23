@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:09</Created>
+    <LastChange>2026-12-23T20:00:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0163_1909_dec_22_page6.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="198,202 589,202 589,466 198,466" />
+      <TextEquiv conf="0.7434">
+        <Unicode>COSA 140</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1195,374 2753,374 2753,657 1195,657" />
+      <TextEquiv conf="0.9912">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="839,3755 3225,3755 3225,3884 839,3884" />
+      <TextEquiv conf="0.9848">
+        <Unicode>ESCENAS DEL DRAMA TAGALO "TANIKALANG GUINTO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="710,1951 3318,1951 3318,3657 710,3657" />
+    </ImageRegion>
+    <TextRegion id="r4" type="caption" custom="readingOrder {index:4;} structure {type:caption;}">
+      <Coords points="844,3761 3225,3761 3225,3884 844,3884" />
+      <TextEquiv conf="0.9834">
+        <Unicode>ESCENAS DEL DRAMA TAGALO "TANIKALANG GUINTO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="story" custom="readingOrder {index:5;} structure {type:story;}">
+      <Coords points="1413,4492 2418,4492 2418,5473 1413,5473" />
+      <TextEquiv conf="0.9309">
+        <Unicode>THE NATIONAL LIBRARY 4/30/94</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

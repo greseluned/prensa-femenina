@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:09</Created>
+    <LastChange>2026-12-23T20:00:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0167_1909_dec_22_page10.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="283,153 2058,153 2058,337 283,337" />
+      <TextEquiv conf="0.9114">
+        <Unicode>278 FILIF</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="283,337 2058,337 2058,890 283,890" />
+      <TextEquiv conf="0.9928">
+        <Unicode>OBSEQUIOS PARA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="283,890 2058,890 2058,2669 283,2669" />
+      <TextEquiv conf="0.9835">
+        <Unicode>Deseando corresponder de alguna manera nos demuestra el público que nos favorece y mujeres filipinas, la Empresa de esta humilda de valor que se darán á todas aquellas personas de 1910 puedan enviar á la Administración de gadas por adelantado correspondientes á seis n [que estén pagados por adelantado seis men consistirá en un precioso calendario esfoliador, He aquí dichos objetos: 1.er obsequio. Una máquina de coser de la acredi 2.o 3 gavetas, accesorio de mano y cubie 3er Un par de pendientes con 4 brill 4.o Un estuche con 6 cucharitas de plat 5.o Un fonógrafo "Victor", valor Los obsequios 6.o, 7.o, 8.o, 9.o y 10.o gerán los agraciados, de la acreditada librería del Para los demás por menores de estos ob revista Escolta 75, Departamento n.o 5, Manila. ¡Animarse, puesl Manila, 17 Nov., 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="283,2669 2058,2669 2058,3037 283,3037" />
+      <TextEquiv conf="0.9980">
+        <Unicode>La fuente de la inspiracion</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="283,3037 2058,3037 2058,5430 283,5430" />
+      <TextEquiv conf="0.9920">
+        <Unicode>"La inspiración es generalmente el resultado de un esfuerzo preliminar". Así lo dice un es¬ critor francés, discutiendo sobre unos pasajes au¬ tobiográficos notables de un artículo escrito por el eminente matemático francés Henri Poincaré. Casi todos habrán notado que después de largos é infructuosos esfuerzos mentales respecto de cualquier asunto, se nos ocurre la idea que bus¬ camos de i nproviso, y cuando estamos pensando en otra cosa distinta. Es que el trabajo men¬ tal preliminar dá su fruto subconscientemente Poincaré dice que muchos de sus descubrimien tas más obstrusos se le han ocurrido de dicha ma¬ nera. En una ocasión, después de trabajar con un problema durante dos semanas, se le ocu¬ rrió la solución expontáneamente por la noche cuando trataba de conciliar el sueño. Otra ve¬ encontró una solución que hubía buscado inútil mente, al tiempo de tomar el tranvía y cuando en apariencia menos se acordaba de las matemá</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2058,2669 3834,2669 3834,3037 2058,3037" />
+      <TextEquiv conf="0.9949">
+        <Unicode>A LAS VENCEDORAS Nuestra Competencia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2058,3037 3834,3037 3834,5430 2058,5430" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Cordialmente participamos á las ven¬ cedoras de nuestra Competencia que los premios con que han sido merecedoras pueden recoger en la Redacción de esta Revista, Escolta 75, Cuarto n.o 5, Te¬ léfono 3603. LA ADMINISTRACIÓN. Viejos, ya se ve, estáis débiles, porque el tiem¬ po os ha gastado; más no os desespereis. Los quími¬ cos acaban de descubrir un alimento el más nutri¬ tivo, conservativo y reconstituyente de cuantos as conocen hoy día. Son los célebres bizcochos de LA FORTUNA. ticas. Otra conclusión importante le vino á la mente "con brevedad, de improviso y con in¬ mediata certeza”, hallándose descansando á ori¬ llas del mar, después de un largo período de me¬ ditación aparente y fútil. Lo que más sorprende en todo esto, es la apa¬ rición de la iluminación espontánea, que pued¬ ser tomada como signo de una larga deliberación subconsciente. Casos como los citados son muy frecuente en los matemáticos y en todas aquellas persona cuyo trabajo requiere largos períodos de concen</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

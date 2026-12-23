@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:17</Created>
+    <LastChange>2026-12-23T19:58:17</LastChange>
+  </Metadata>
+  <Page imageFilename="0144_1909_dec_15_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1635,239 2139,239 2139,331 1635,331" />
+      <TextEquiv conf="0.9570">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3301,282 3439,282 3439,356 3301,356" />
+      <TextEquiv conf="0.8667">
+        <Unicode>269</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="210,442 1179,442 1179,982 210,982" />
+      <TextEquiv conf="0.9520">
+        <Unicode>ABANICOS Portanabanicos Sombreros Costureros HilosyAlgodones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1179,442 2793,442 2793,982 1179,982" />
+      <TextEquiv conf="0.9657">
+        <Unicode>BAZAR LA PUERTA DEL SOL 49 Escolta 49</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2793,442 3628,442 3628,982 2793,982" />
+      <TextEquiv conf="0.9397">
+        <Unicode>ORAN SURTEDO EN Pelaetas com y sin pledras Crepes-Posilios y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="210,982 1917,982 1917,5553 210,5553" />
+      <TextEquiv conf="0.9927">
+        <Unicode>Conclusión de la página 268 (lásicas y naturales, variados conocimientos que formen una pedacoña maternal. Nada más dificil que la misión de madrel Tan sagrado ministerio impone á la mujer mil deberes, dándole el honroso título de edu¬ cadora Para ser educadora ha de estar edu¬ cada é instruída. Los niños son curiosos; un niño hace mil preguntas y quiere que las sa¬ tisfaga su madre; si la mujer no tiene algunas nociones de las ciencias más comunes, llenará de errores el débil entendimiento del niño. De la manera más sencilla puede una instruir á su hijo, sin fatigar su razón naciente; si el niño mira con asombro un espejo, que en su ignorancia le parece una cosa fantasmagó¬ rica, la madre podrá decirle que es un cristal szogado, y le hablará de las propiedades del azogue; si el niño se acerca al espejo y lo empaña con el aliento, la madre podrá expli¬ carle que nuestros pulmones despiden gas, y le hablará del oxigeno é hidrógeno; al contem¬ plar asombrado una flor, la madre será el mejor botanista; y las explicaciones que encontraría áridas ó tal vez ininteligibles el pequeñuelo, la madre se las hará fáciles y amenas. La mujer conoce la vida psicológica de las flores. Hablar de astronomía al entendimiento de un niño es dificil, y sin embargo, una madre sabrá revela.le secretos del mundo sideral. No se crea que á la mujer la masculiniza el sacerdocio científico; las extravagancias de algunas pedantes han perjudicado á la mujer séria, modestia cultivadora de la ciencia. No son las cualidades adquiridas las que hacen antipática á una mujer; son las cualidades perdidas. Mientras la mujer estudiosa no despoja del encantador aroma femenino, es res¬ petada. Si la mujer bella es instruída, será dos veces bella; si la fea es culta, parecerá menos fea, mientras sepa conservar la femineidad. El concepto público de la mujer nueva no es el romano, que la prohibía hablar o hacer hablar de ella. La mujer, dotada como el hombre de vida cerebral, debe manifestarla. De las mujeres vulgares decía Safo: "No han cogido las rosas del Parnaso, no se las mencionará ni en vida ni en muerte”. Dante, el altísimo poeta in¬ mortal, coloca en el vestíbulo del infierno á los que no obtuvieron en el mundo elogio ni censura. No vale más la mujer que dá mayor nú¬ mero de los hijos á la Patria, como se creyó en la época napoleónica; hoy la mujer de mé¬ rito sobresaliente es la que puede sustituir á su marido, desempenando cargos que él desempe¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1917,1043 3628,1043 3628,5553 1917,5553" />
+      <TextEquiv conf="0.9921">
+        <Unicode>El Deber y el Amor (PAGINAS PARA UNA NOVELA) Para ti...... I El y ella se vieron y se amaron; se confun¬ dieron en un solo instante sus almas y latieron al unisono sus corazones. Unos cuantos días pasó sin que ninguno de los dos se atrevieran á formular una sola pa¬ labra de amor, y ambos sufrieron en silencio el fuego que les devoraba. No eran vírgenes sus corazones; pero sola¬ mente en aquella vez supieron lo que es que¬ rer. y comprendieron lo que es amar. Es tan insondable el Destino......! II El, no pudo sufrir por más tiempo; parecía que estallaba un volcán en su corazón, y de¬ claró lo que en su pecho sentía ignorando que ella también padecía igual ó más que él á causa de aquel mismo sentimiento. Ambos entablaban en sus corazones una lu¬ cha de gigantes. El deber y el amor les te¬ nían aprisionados. La eterna alternativa que muchas veces, causa el naufragio del hombre en la vida! El, en el momento que declaró, dijo: "Mi cuerpo, mi sér está encadenado; pero mi alma, mi corazón, la esencia de mi sér se halla libre, tuya es, ya que el Credor ha querido que se encuentren nuestras almas...." III Y parecían verdaderamente gemelas aquellas dos almas. Tenían idéntico sentir, un solo pensar é igual querer. Parecía que sus cora¬ zones han sido formados en una sola vez, en un solo instante. Tal es la afinidad que tie¬ nen en la manera de sentir, que parece des¬ truir la teoría, bien sentada por cierto, de que dos personas jamás podrán fundirse en un solo ser!...... IV Ella sostenía con valor la lucha que entabla¬ Termina en la página 270 ñara, como ha ocurrido con Mme Curie, que al morir el sabio científico ha podido reempla¬ zarle dignamente en la cátedra de Radiología en la Sorbona, por haber colaborado con él en trabajos científicos. Hermosa colaboración la intelectual! Al apro ximar los espíritus estrecha los corazones. CONCEPCIóN GIMENO DE FLAQUER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

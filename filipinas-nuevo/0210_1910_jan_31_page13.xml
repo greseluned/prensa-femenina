@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:59</Created>
+    <LastChange>2026-12-23T20:05:59</LastChange>
+  </Metadata>
+  <Page imageFilename="0210_1910_jan_31_page13.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1606,264 2111,264 2111,368 1606,368" />
+      <TextEquiv conf="0.9448">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="250,503 3532,503 3532,1871 250,1871" />
+      <TextEquiv conf="0.9850">
+        <Unicode>GERMINAL COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO'T CIGARRILLO LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamidades públicas.—NANGUNGUNA pagsaklolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalugod ng boog bayang Filipinas. Exíjanse las marcas: Hingin ninyo ang mga may saglang un GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL. FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="250,1871 3532,1871 3532,2270 250,2270" />
+      <TextEquiv conf="0.9547">
+        <Unicode>Damas elegantes Damas elegantes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="250,2270 3532,2270 3532,3221 250,3221" />
+      <TextEquiv conf="0.9847">
+        <Unicode>Quereis tener una falda bien cortada segun la ultima moda? Acudid al taller de Costuras</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="250,3221 3532,3221 3532,3528 250,3528" />
+      <TextEquiv conf="0.9295">
+        <Unicode>KATIYAGAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="250,3528 3532,3528 3532,3835 250,3835" />
+      <TextEquiv conf="0.9693">
+        <Unicode>Calle Real numero 187, Intramuros.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="250,3835 1917,3835 1917,4694 250,4694" />
+      <TextEquiv conf="0.9894">
+        <Unicode>CATALINA AREVALO DENTISTA Dulumbayan, Número 88 Santa Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1917,3835 3632,3835 3632,4694 1917,4694" />
+      <TextEquiv conf="0.9898">
+        <Unicode>Carmen Fariñas Dentista muy afamada ESCOLTA NÚMERO 75 (ALTOS)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="250,4694 3632,4694 3632,5614 250,5614" />
+      <TextEquiv conf="0.9882">
+        <Unicode>ATENCION Si quereis comer y beber barato y con economia, visitad los Almacenes de F. MISUT. Central: Villalobos n.o 8 Quiapo, Telefono 1411 SUCURSALES: Calle Real y Gallera número 124, Ermita y Villalobos 36, Quiapo. GARANTIA DE LOS ARTICULOS—RANCHOS PARA PROVINCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

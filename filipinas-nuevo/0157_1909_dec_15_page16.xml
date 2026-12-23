@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:59:30</Created>
+    <LastChange>2026-12-23T19:59:30</LastChange>
+  </Metadata>
+  <Page imageFilename="0157_1909_dec_15_page16.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="2079,160 2623,160 2623,252 2079,252" />
+      <TextEquiv conf="0.9507">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1679,454 2999,454 2999,601 1679,601" />
+      <TextEquiv conf="0.9735">
+        <Unicode>AMBRINE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1239,669 3471,669 3471,1049 1239,1049" />
+      <TextEquiv conf="0.9815">
+        <Unicode>NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DE LLAGAS Y ÓLCERAS. PARA MAS DETALLES DIRIGIRSE A</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1061,1080 3628,1080 3628,1197 1061,1197" />
+      <TextEquiv conf="0.9482">
+        <Unicode>Escolta 9-11- LA ESMERALDA P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1731,1381 2970,1381 2970,1522 1731,1522" />
+      <TextEquiv conf="0.9788">
+        <Unicode>GERMINAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1413,1552 3265,1552 3265,1694 1413,1694" />
+      <TextEquiv conf="0.9880">
+        <Unicode>COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="807,1743 3834,1743 3834,2559 807,2559" />
+      <TextEquiv conf="0.9881">
+        <Unicode>SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO'T CIGARRILLO Marques de Comillas 4, MANILA I. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO sa maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yuri. LA PRIMERA en acudir generosamente á todas las calamidades públicas.—NANGUNGUNA sa pagsaklolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalugod ng boog bayang Filipinas. Exijanse las marcas: Hingún ninyo ang mga may sagisag na: GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1869,2577 2740,2577 2740,2681 1869,2681" />
+      <TextEquiv conf="0.9649">
+        <Unicode>FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="702,2847 2196,2847 2196,3583 702,3583" />
+      <TextEquiv conf="0.9800">
+        <Unicode>Dr. Francisco Ponce DENTISTA HORAS DE LA OFICINA DE 7 A 12 Y DE 3 A 8 Rosario 123, Binondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2583,2853 3871,2853 3871,3620 2583,3620" />
+      <TextEquiv conf="0.9900">
+        <Unicode>Dr. M. A. Velarde DE LA UNIVERSIDAD DE PARÍS Salcedo n.o 44, Sta. Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="735,3798 2135,3798 2135,4430 735,4430" />
+      <TextEquiv conf="0.9785">
+        <Unicode>CATALINA AREVALO DENTISTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2599,3804 3939,3804 3939,4400 2599,4400" />
+      <TextEquiv conf="0.9914">
+        <Unicode>Carmen Fariñas Dentista muy afamada ESCOLTA NÚMERO 75 (ALTOS)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="630,4700 3963,4700 3963,5473 630,5473" />
+      <TextEquiv conf="0.9848">
+        <Unicode>ATENCION de MISUT. Central: Villalobos n.o 8 Quiapo, Telefono 1411 SUCURSALES: Calle Real y Gallera número 124, Ermita y Villalobos 36, Quiapo. GARANTIA DE LOS ARTICULOS—RANCHOS PARA PROVINCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

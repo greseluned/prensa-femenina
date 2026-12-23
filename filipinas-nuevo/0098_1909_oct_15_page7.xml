@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:55:22</Created>
+    <LastChange>2026-12-23T19:55:22</LastChange>
+  </Metadata>
+  <Page imageFilename="0098_1909_oct_15_page7.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="755,288 2910,288 2910,650 755,650" />
+      <TextEquiv conf="0.9638">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="109,669 3592,669 3592,1497 109,1497" />
+      <TextEquiv conf="0.9783">
+        <Unicode>ESMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sibla edifica de la mada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 934—DIRECCIÓN TELEGRÁFICA: FILIPINAS—Admra., FRANCISCA GESMUNDO Precios de subscripción: P0.30 al mes en Manila, y P1.20 trimestre en provincias. Extran¬ gero P5.00 semestre. Pago adelantado. Números Sueltos 0'20 céntimos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="246,1546 3552,1546 3552,1694 246,1694" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Año I. Manila, I. F., Viérnes, 15 de Octubre de 1909. Núm. 26.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="295,1914 1643,1914 1643,2043 295,2043" />
+      <TextEquiv conf="0.9893">
+        <Unicode>LA REDENCION DE NUESTRAS OBRERAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2026,1939 3447,1939 3447,2056 2026,2056" />
+      <TextEquiv conf="0.9892">
+        <Unicode>EL PERIODICO, AUXILIAR DEL FOTOGRAFO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="149,2221 1836,2221 1836,5602 149,5602" />
+      <TextEquiv conf="0.9973">
+        <Unicode>Esta peregrinación á través de las miserias sociales, á través de los dolores supremos, cuyo alivio se adivina todavía muy lejano, va col¬ mando nuestro corazon de una infinita piedad. Ponerse en contacto con los que sufren, oír sus quejas, alentar sus aspiraciones, es cumplir una misión á la que debieran consagrarse cuantos aman la humanidad, y el progreso, cuantos llevan en el cerebro y en el alma ideales de regeneración humana, de justicia social, de po¬ sible perfeccionamiento. Porque no en todas partes se encuentra dispierto el espíritu de pro¬ testa, y es preciso dispertarle; porque no todos los explotados y oprimidos se dan cuenta de su mísera zondición, y es preciso enseñarles; porque hay desventurados que se creen nacidos para ocupar en el mundo un lugar equivalente á la bestia, y es preciso forzar el muro de esa resignación espantosa, resignación cristiana que envilece y que apaga la luz de la inteligencia en séres que fueron creados por la Naturaleza para gozar de la vida. No es público el obrero, y mucho menos el obrero filipino. Más esclavo que ningún otro, más explotado, más impíamente oprimido por seculares opresiones, no puede tener tiempo, ni humor, ni dinero para leer nada, aún es¬ crito en su defensa. Más el dolor que nos inspiró siempre la tor¬ tura del hombre producida por el hombre, el cruel abuso de la fuerza, la riqueza cimentada en la angustia de millones de séres, todo ese poema de pasión en que la carne pobre se destroza y se enreda, como una fiera salvaje se enreda en los abrojos, perseguida por la crueldad de todos; eso, aumenta, se centuplica y se convierte en indignación y en cólera cuando el explotado es un sér débil: la mujer y el niño. Continua en la página 205 Una cucharita de Harina Lacteada Nestle incorporada á siete cucharitas de agua, es comida bastante para un niño de dos me¬ ses. Ya veis, su costo es insignificante.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1889,2221 3612,2221 3612,5602 1889,5602" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Ningún aficionado á la fotografía debe salir á trabajar sin llevar en el bolsillo un número de FILIPINAS. Son incalculables los servicios que un periódico puede presentar al fotografo. Si, por ejemplo, hay que hacer la fotografía al aire libre y con demasiado sol, de modo que el objetivo recibe un exceso de luz, basta sostener el periódico sobre el objetivo de modo que forme una pantalla en su parte superior. Si por un descuido se ha dejado en casa el paño negro que sirve para enfocar, el mismo periódico doblado y colocado sobre la máquina y la cabeza del fotografo á manera de túnel puede hacer el mismo servicio. Cuando se ha de hacer una fotografía en interior y se quiere afinar mucho el foco, no hay más que abrir el periódico por la página de anuncios y ponerlo sobre la persona ó cosa que vaya á fotografiarse. Enfocando bien las letras más grandes, es seguro que quedará bien enfocado el objeto. En una expedición fotográfica, cuando hace calor, el periódico hace muy buen servicio en el campo, porque desdoblándolo y sujetándolo con un par de alfileres al, ala del sombrero, sirve de cogotera para proteger la nuca del calor del sol. Algunas veces, cuando el tiempo es muy seco, se levanta mucho polvo al andar por el campo, y este polvo, introduciéndose en los chasis, estropea los clichés. Nada mejor para evitarlo que envolverlos en un periódico. Este último, en fin, ee un magnifico reflector cuando se trata de hacer en un interior la fo¬ tografía de cualquier objeto más iluminado por un lado que por otro ó por erriba más que por abajo. Una cucharada y media de Harina Lac¬ teada Nestle mezclada con catorce cucha¬ radas de agua hervida, es bastante para una comida de un niño de siete hasta doce meses.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

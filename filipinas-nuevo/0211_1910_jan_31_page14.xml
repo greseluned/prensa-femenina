@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:59</Created>
+    <LastChange>2026-12-23T20:05:59</LastChange>
+  </Metadata>
+  <Page imageFilename="0211_1910_jan_31_page14.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="274,479 3830,479 3830,1172 274,1172" />
+      <TextEquiv conf="0.9711">
+        <Unicode>"Las Islas Filipinas" DE Valle Evangelista &amp; Co. ALMACEN DE TEJIDOS Y NOVEDADES CON IMPORTACION DIRECTA Escolta n.o 101. Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="274,1172 3830,1172 3830,1914 274,1914" />
+      <TextEquiv conf="0.9724">
+        <Unicode>Sastreria "Katiyagaan" Prontitud y esmero en los trabajos Calle Real n.o 75, Ermita, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="274,1914 3830,1914 3830,2626 274,2626" />
+      <TextEquiv conf="0.9845">
+        <Unicode>Almanaques esfoliadores de la Revista FILIPINAS PARA EL AÑO 1910 Ofrecemos gratuitamente á los suscri¬ tores que nos paguen por anticipado la cantidad correspondiente á seis me¬ ses: en Manila -P.1.80; en Provincias -P.2.40.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="advertisement" custom="readingOrder {index:3;} structure {type:advertisement;}">
+      <Coords points="274,2626 3830,2626 3830,3356 274,3356" />
+      <TextEquiv conf="0.9721">
+        <Unicode>LIBRERIA DE V. CASTILLO ESCOLTA Nos. 132 Y 134 liadores y tarjetas postales y de felicitaciones.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="advertisement" custom="readingOrder {index:4;} structure {type:advertisement;}">
+      <Coords points="274,3356 3830,3356 3830,4344 274,4344" />
+      <TextEquiv conf="0.9901">
+        <Unicode>Restaurant Cosmopolita EN LOS ALTOS DE LA JOYERÍA FELIX ULLMANN, Escolta num. 75 Se ha abierto un restaurant donde se sirven comidas excelentes. PRECIOS MODICOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="advertisement" custom="readingOrder {index:5;} structure {type:advertisement;}">
+      <Coords points="274,4344 3830,4344 3830,5522 274,5522" />
+      <TextEquiv conf="0.9833">
+        <Unicode>AMBRINE NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DELLAGAS Y ÁLOERAS. PARA MAS DETALLES DIRIGIRSE A Escolta 9-11 LA ESMERALDA P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

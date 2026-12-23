@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:10</Created>
+    <LastChange>2026-12-23T20:00:10</LastChange>
+  </Metadata>
+  <Page imageFilename="0174_1909_dec_22_page17.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+        <RegionRefIndexed index="21" regionRef="r21" />
+        <RegionRefIndexed index="22" regionRef="r22" />
+        <RegionRefIndexed index="23" regionRef="r23" />
+        <RegionRefIndexed index="24" regionRef="r24" />
+        <RegionRefIndexed index="25" regionRef="r25" />
+        <RegionRefIndexed index="26" regionRef="r26" />
+        <RegionRefIndexed index="27" regionRef="r27" />
+        <RegionRefIndexed index="28" regionRef="r28" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1606,129 2127,129 2127,239 1606,239" />
+      <TextEquiv conf="0.9516">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="210,356 1865,356 1865,540 210,540" />
+      <TextEquiv conf="0.9697">
+        <Unicode>¡NOVEDAD ARTISTICA!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1945,405 3479,405 3479,650 1945,650" />
+      <TextEquiv conf="0.9934">
+        <Unicode>AMPLIACIONES Y REPRODUCCIONES DE TODA CLASE DE RETRATOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="597,601 3088,601 3088,767 597,767" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Recibimos encargos de esta capital y de provincias de</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="210,767 1150,767 1150,1534 210,1534" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Traiga V. su retrato y nosotros le explicaremos de¬ talladamente la clase de re¬ trato que V. desea tener. Es más preferible tener buenos retratos en nuestra casa que conservar objetos de lujo y de fantasía, porque los retratos además de ser</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1183,785 2522,785 2522,1559 1183,1559" />
+      <TextEquiv conf="0.9813">
+        <Unicode>Retratos al Crayón de Sepia á la Aguada y al Pastel al Oleo á la Albámina al Bromuro á la Aguada Francesa ó Pastelina á Oleatines ó Enameline de Perla de Esmeralda de Rubí</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2607,896 3471,896 3471,1571 2607,1571" />
+      <TextEquiv conf="0.9884">
+        <Unicode>un adorno imponente y aé¬ rio para nuestro salón ó nuestro gabinete constituye un buen recuerdo de fami¬ lia; tiene un valor inapre¬ ciable; es más valioso que las joyas mismas, porque los retratos materializan nues¬ tras legítimas y más caras afecciones.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="218,1608 3471,1608 3471,1755 218,1755" />
+      <TextEquiv conf="0.9810">
+        <Unicode>Nota:—Ofrecemos toda clase de garantias para el cumplimiento de los encargos que se nos hacen.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="218,1755 1727,1755 1727,1841 218,1841" />
+      <TextEquiv conf="0.9903">
+        <Unicode>DIRIJA V. A LA ADMINISTRACION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="613,1841 1308,1841 1308,1933 613,1933" />
+      <TextEquiv conf="0.9696">
+        <Unicode>DE LA REVISTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="844,1951 2619,1951 2619,2074 844,2074" />
+      <TextEquiv conf="0.9704">
+        <Unicode>ESCOLTA 75, CUARTO No. 5, MANILA.—TEL. 3803</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2147,1779 3471,1779 3471,1951 2147,1951" />
+      <TextEquiv conf="0.9804">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="170,2197 2083,2197 2083,2651 170,2651" />
+      <TextEquiv conf="0.9884">
+        <Unicode>Almanaques esfoliadores de la Revista FILIPINAS PARA EL AÑO 1910</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="2284,2221 3511,2221 3511,2694 2284,2694" />
+      <TextEquiv conf="0.9836">
+        <Unicode>Ofrecemos gratuitamente á los suscri¬ tores que nos paguen por anticipado la cantidad correspondiente á seis me¬ ses: en Manila -P.1.80; en Provincias -P.2.40.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="335,2872 2337,2872 2337,3031 335,3031" />
+      <TextEquiv conf="0.9611">
+        <Unicode>"LIBRERIA DE V. CASTILLO"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="2607,2853 3459,2853 3459,3135 2607,3135" />
+      <TextEquiv conf="0.9923">
+        <Unicode>Buen surtido en no¬ velas, efectos de escrito¬ rio, almanaques exfo¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="266,3191 1405,3191 1405,3289 266,3289" />
+      <TextEquiv conf="0.9902">
+        <Unicode>ESCOLTA Nos. 132 Y 134</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="1610,3191 3160,3191 3160,3289 1610,3289" />
+      <TextEquiv conf="0.9881">
+        <Unicode>liadores y tarjetas postales y de felicitaciones.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="424,3473 2454,3473 2454,3571 424,3571" />
+      <TextEquiv conf="0.9834">
+        <Unicode>TARJETAS PARA FELICITACIONES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="735,3608 3205,3608 3205,3718 735,3718" />
+      <TextEquiv conf="0.9835">
+        <Unicode>Tenemos de fantasía y ordinarias propias para las Pascuas y Año Nuevo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r20" type="paragraph" custom="readingOrder {index:20;} structure {type:paragraph;}">
+      <Coords points="601,3743 1582,3743 1582,3841 601,3841" />
+      <TextEquiv conf="0.9721">
+        <Unicode>Pase V. a la 2</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r21" type="paragraph" custom="readingOrder {index:21;} structure {type:paragraph;}">
+      <Coords points="198,3896 3277,3896 3277,4093 198,4093" />
+      <TextEquiv conf="0.9295">
+        <Unicode>Imprenta "Tagumpay"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r22" type="paragraph" custom="readingOrder {index:22;} structure {type:paragraph;}">
+      <Coords points="424,4148 3410,4148 3410,4314 424,4314" />
+      <TextEquiv conf="0.9828">
+        <Unicode>y vea el muestrario que le enseñaremos gustosísimos. Es cuestión de algunos minutos y lo tendrá V. impresas sus tarjetas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r23" type="paragraph" custom="readingOrder {index:23;} structure {type:paragraph;}">
+      <Coords points="831,4320 1384,4320 1384,4393 831,4393" />
+      <TextEquiv conf="0.9836">
+        <Unicode>No se equivoque:</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r24" type="paragraph" custom="readingOrder {index:24;} structure {type:paragraph;}">
+      <Coords points="1324,4400 3406,4400 3406,4485 1324,4485" />
+      <TextEquiv conf="0.9843">
+        <Unicode>15 PLAZA SANTA CRUZ. TELEFONO 1404.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r25" type="paragraph" custom="readingOrder {index:25;} structure {type:paragraph;}">
+      <Coords points="856,4657 2789,4657 2789,4798 856,4798" />
+      <TextEquiv conf="0.9741">
+        <Unicode>MGA SALAMIN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r26" type="paragraph" custom="readingOrder {index:26;} structure {type:paragraph;}">
+      <Coords points="186,4872 3507,4872 3507,5216 186,5216" />
+      <TextEquiv conf="0.9784">
+        <Unicode>Gumgawa ng mga salaming may azogue ó pinilakan ang likod na napapalaminan. Kahit anong laki at anomang hugis ang ibigin. Nagagawang bago ang mga lumang salamin. Magsadya kayó kina</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r27" type="paragraph" custom="readingOrder {index:27;} structure {type:paragraph;}">
+      <Coords points="1695,5185 3394,5185 3394,5289 1695,5289" />
+      <TextEquiv conf="0.9757">
+        <Unicode>SQUIRES, BINGHAM CO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r28" type="paragraph" custom="readingOrder {index:28;} structure {type:paragraph;}">
+      <Coords points="250,5295 2288,5295 2288,5406 250,5406" />
+      <TextEquiv conf="0.9825">
+        <Unicode>LIWASAN NI GOITI BLG. 4, STA. CRUZ, MAYNILA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

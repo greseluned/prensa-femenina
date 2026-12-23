@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0109_1909_oct_15_page18.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1877,153 2462,153 2462,276 1877,276" />
+      <TextEquiv conf="0.9440">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="848,430 3511,430 3511,1227 848,1227" />
+      <TextEquiv conf="0.9763">
+        <Unicode>AMBRINE NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DELLAGAS Y ÍLCERAS. PARA MAS DETALLES. DIRIGIRSE A Escolta 9-II LA ESMERALD P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="504,1442 3733,1442 3733,2731 504,2731" />
+      <TextEquiv conf="0.9874">
+        <Unicode>GERMINAL COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO'T CIGARRILLO Marquez de Comillas 4, MANILA I. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO maramig Taghalan, dahil sa walag casig inam at sarap ng kanyag mga yari. LA PRIMERA en acudir generosamente á todas las calamidades públicas.—NANGUNGUNA sa pagsaklolo sa mga sakuna ng bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mga karapatán sa pagtangi at pagkalugod ng boog bayang Filipinas. Exijanse las marcas: Hingin ninyo ang mga may sagisag nai GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL. FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="504,3007 3410,3007 3410,3712 504,3712" />
+      <TextEquiv conf="0.9846">
+        <Unicode>¿Desea V. que su ropa de lana é de seda esté limpia y bien plachada como si fuese nueva? Acudan á Luis D. Cruz experto en quitar toda clase de manchas y teñidor inimitable de ropas delicadas. Llamar al teléfono N.o 1305 y acudiremos á su domicilio. Crespo N.os 106-108—Sta. Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2886,4019 3814,4019 3814,5308 2886,5308" />
+      <TextEquiv conf="0.9777">
+        <Unicode>Kami y gumamit ng anomang concha, na ang mga mabubuti y ma¬ babayaran namin ng ma¬ taas na halagá. Paroon kayó sa LA CONCHA GAWAAN NG BUTONES P. O. Box 262 Maynila, S. P. Nangangailangan ka¬ mi ng mga katiwala sa mga lalawigan. Sumu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="605,5246 2805,5246 2805,5369 605,5369" />
+      <TextEquiv conf="0.9750">
+        <Unicode>lat kayó sa amin kung nagnanasa kayó ng tungkuling iyan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:graphic;}">
+      <Coords points="605,4050 2825,4050 2825,5185 605,5185" />
+    </ImageRegion>
+  </Page>
+</PcGts>

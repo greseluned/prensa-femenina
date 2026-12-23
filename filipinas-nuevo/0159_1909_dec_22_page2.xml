@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:59:30</Created>
+    <LastChange>2026-12-23T19:59:30</LastChange>
+  </Metadata>
+  <Page imageFilename="0159_1909_dec_22_page2.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="533,264 3729,264 3729,503 533,503" />
+      <TextEquiv conf="0.9770">
+        <Unicode>MAIINAM NA PAPEL FANTASIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="856,565 3431,565 3431,890 856,890" />
+      <TextEquiv conf="0.9843">
+        <Unicode>Ang lalong magagaling na papel de carta [pang¬ liham na papel] sa kasilangana y ang sumusunod na pawang pinagbabaan ng halagá.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="856,890 3431,890 3431,2393 856,2393" />
+      <TextEquiv conf="0.9813">
+        <Unicode>Bawat kaha. Correct Stationery Flemish Lily Colonial Lawn Colonial Lawn Imperial Erench Fabric Colonial Velluin Chiffon de Leime Old Mill Bond Old Mission Linen Old London Plate Dutch Kids Ang mña papel na ito y siyang mña dapat gamitin sa pag liham nino man.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="654,2485 2248,2485 2248,2577 654,2577" />
+      <TextEquiv conf="0.9338">
+        <Unicode>Paroon kayo sa aklatan ni A</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1134,2620 3144,2620 3144,2743 1134,2743" />
+      <TextEquiv conf="0.9743">
+        <Unicode>JOHN R. EDGAR &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2276,2804 3709,2804 3709,2902 2276,2902" />
+      <TextEquiv conf="0.9887">
+        <Unicode>Escolta, blg. 143. Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="480,3123 1413,3123 1413,3786 480,3786" />
+      <TextEquiv conf="0.9720">
+        <Unicode>CABALLEROS SEÑORAS NIÑOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1530,3068 3862,3068 3862,3835 1530,3835" />
+      <TextEquiv conf="0.9907">
+        <Unicode>CALZADOS AMERICANOS Zapatos de color avellana y negro de todas formas y estilos segun la ultima creación. Gran surtido de corbatas, camisas, camisetas, cuellos etc., todos de superior calidad. NUESTROS PRECIOS SON LOS MAS BARATOS. Durante este mes haremos 5 preciosos pre uios 30 Escolta THE SAN FRANCISCO 32 Escolta</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="549,3970 3822,3970 3822,4142 549,4142" />
+      <TextEquiv conf="0.9672">
+        <Unicode>Relojes americanas Waltham y Elgin</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="771,4197 3661,4197 3661,4854 771,4854" />
+      <TextEquiv conf="0.9972">
+        <Unicode>Relojes Suizos y Franceses de las mejores fabricaciones EL RELOJ ORION Brillantes y piedras preciosas, perlas, rubies y objetos de plata. Felix Ullmann JOYERIA Y RELOJERIA 71, Escolta, 75, Manil</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="500,5007 2571,5007 2571,5191 500,5191" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Fotografia de Joaquin Reyes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="718,5240 2422,5240 2422,5326 718,5326" />
+      <TextEquiv conf="0.9956">
+        <Unicode>San Roque 42 Santa Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2704,5001 3875,5001 3875,5326 2704,5326" />
+      <TextEquiv conf="0.9947">
+        <Unicode>La más excelente y la más renombrada. Peinadora gratis todos los días.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0195_1910_jan_8_page18.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="advertisement" custom="readingOrder {index:0;} structure {type:advertisement;}">
+      <Coords points="371,423 3903,423 3903,2737 371,2737" />
+      <TextEquiv conf="0.9890">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANALES DESCUENTO POR PAGO AL CONTADO 33 Escolta Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="advertisement" custom="readingOrder {index:1;} structure {type:advertisement;}">
+      <Coords points="371,2737 3903,2737 3903,3295 371,3295" />
+      <TextEquiv conf="0.9771">
+        <Unicode>DOCTOR MONTES EX. ALUMNO INTERNO DE LOS HOSPI. TALES DE MADRID. Estero Cegado, 8.—Esquina á Echague, Santa Cruz.—Teléfono 3597.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="advertisement" custom="readingOrder {index:2;} structure {type:advertisement;}">
+      <Coords points="371,3295 3903,3295 3903,4400 371,4400" />
+      <TextEquiv conf="0.9854">
+        <Unicode>CAMAS-CAMAS de Hierro y de metal Las camas modelo QUIROGA es la mejor garantia para el comprador No compre V. otra clase Vea primero a QUIROGA Fabrica y despacho: Cr. spo 22 al 30, P. O. Box 200 Quiapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="advertisement" custom="readingOrder {index:3;} structure {type:advertisement;}">
+      <Coords points="371,4400 3903,4400 3903,5596 371,5596" />
+      <TextEquiv conf="0.9825">
+        <Unicode>FOTOGRAFIA LA MAS ARTÓSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS Se hacen regalos a proposito INTERNATIONAL STUDIO 39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

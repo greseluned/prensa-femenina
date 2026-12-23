@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0118_1909_nov_22_page7.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1195,540 2559,540 2559,773 1195,773" />
+      <TextEquiv conf="0.9774">
+        <Unicode>SEMANAKIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3338,430 3495,430 3495,528 3338,528" />
+      <TextEquiv conf="0.9974">
+        <Unicode>125</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="654,3976 3285,3976 3285,4136 654,4136" />
+      <TextEquiv conf="0.9854">
+        <Unicode>Vista de un camino que va hácia la laguna de Lanaw, Iligan, Mindanaw.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="250,1939 3645,1939 3645,3976 250,3976" />
+    </ImageRegion>
+  </Page>
+</PcGts>

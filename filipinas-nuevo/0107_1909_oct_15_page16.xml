@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0107_1909_oct_15_page16.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="504,405 654,405 654,491 504,491" />
+      <TextEquiv conf="0.9952">
+        <Unicode>210</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1840,356 2385,356 2385,448 1840,448" />
+      <TextEquiv conf="0.9530">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="884,657 3382,657 3382,865 884,865" />
+      <TextEquiv conf="0.9770">
+        <Unicode>NUESTRA COMPETENCIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="1703,1012 2510,1012 2510,1123 1703,1123" />
+      <TextEquiv conf="0.9698">
+        <Unicode>UNA SORPRESA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="367,1123 3862,1123 3862,1982 367,1982" />
+      <TextEquiv conf="0.9906">
+        <Unicode>LA SRTA. MARTA REGUERA OCUPA HOY EL PUESTO DE HONOR—COMPETIDORAS EN OBSERVACION Esta semana, ha sido una semana de sorpresas para nosotras. Algunas de las com¬ petidoras que hasta la semana pasada no daban señales de movimiento en la lucha, nos han enviado de una sola vez listas largas de subscripciones que, nos han causado una verdadera sorpresa é infinita satisfacción. Las activas luchadoras Srtas, Francisco, Capistrano, Afionuevo y Camaclan parece que¬ están en observación. Nos quedan muy pocos días; DOS SEMANAS solamente. Animo pues, queridas compatriotas muestras. Subs Puntos Total</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="table" custom="readingOrder {index:5;} structure {type:table;}">
+      <Coords points="634,1914 3729,1914 3729,3995 634,3995" />
+      <TextEquiv conf="0.9846">
+        <Unicode>Animo pues, querioas comparadas intestas. Subs. Puntos Total Srta. Marta Reguera, Rizal ----- 110 0 110 Srta. Elena Makapugas, Laguna -- 100 6 106 Sr. Tomás Gonzalez, Nueva Ecija ----- 96 4 100 Srta. Rosalía Lim Bongko, Bulacan ----- 87 0 87 Srta. Amalia Francisco, Cavite ----- 80 10 90 Srta. Tecla Capistrano, Tayabas ----- 55 10 65 Srta. Remedios Añonuevo, Tayabas ----- 50 8 58 Srta. Genoveva Camaclan, Cavite ----- 29 6 35 Srta. Julieta Smith, Manila—----- 26 0 26 Srta. Maria Alvarez, Tayabas ----- 23 1 24 Srta. Isidora Relova, Rizal—----- 20 2 22 Sr. Domingo Reyes García, Manila ----- 20 0 20 Sr. Ignacio Velasco, Manila ----- 19 2 21 Srta. Emilia Villamena Tayabas ----- 16 2 18 Srta. Isabel Cortez, Zamboanga ----- 13 2 15 Sra. Beatriz L. de Borromeo, Manila—----- 11 2 13 Srta. Tranquilina Ortiz, Tayabas—----- 8 0 8 Sr. Andres Martinez López, Manila—----- 6 0 6 Srta. Consuelo Reynoso, Manila ----- 3 0 3 Sr. Irineo R. Reyes, Zambales ----- 2 0 2 Sr. Santiago Cuartero, Bataan ----- 0 0 0 Sr. Mariano de Jusus, Bulacan ----- 0 0 0 Sr. Policarpo M. Oconer, Manila ----- 0 0 0 Srta. Rosario Mariano, Bulacan ----- 0 0 0 Sra. Engracia de Owano—----- 0 0 0</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="416,4080 2139,4080 2139,4234 416,4234" />
+      <TextEquiv conf="0.9846">
+        <Unicode>Sa isang bilang na</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="416,4234 2139,4234 2139,4694 416,4694" />
+      <TextEquiv conf="0.9785">
+        <Unicode>Dahil sa kahabaan at karamihan nñ mña napalathala¡ nñayong napapalaman sa bilang na itó nñ aming pahayagan, ay hindí naaring lumabas ang mña tinan¬ gap naming mña sulat.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="416,4694 2139,4694 2139,4878 416,4878" />
+      <TextEquiv conf="0.9812">
+        <Unicode>SA MGA IBIG MAGSITANGAP</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="416,4878 2139,4878 2139,5277 416,5277" />
+      <TextEquiv conf="0.9788">
+        <Unicode>Ipinauunawa namin sa sino mang ibig tumangap nitong aming pahaya¬ gan ay magpadala lamang ngñ isang sulat sa Pangñasiwaan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="416,5277 2139,5277 2139,5645 416,5645" />
+      <TextEquiv conf="0.9907">
+        <Unicode>Muchas de las personas que veis hoy agiles y llenas de salud os dirán que deben su vida á la Harina Lacteada Nestle, conj la que fueron alimentados en su infancia.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="heading" custom="readingOrder {index:11;} structure {type:heading;}">
+      <Coords points="2220,4080 3875,4080 3875,4326 2220,4326" />
+      <TextEquiv conf="0.9880">
+        <Unicode>CARMEN FARIÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2220,4326 3875,4326 3875,4847 2220,4847" />
+      <TextEquiv conf="0.9890">
+        <Unicode>DENTISTA MUY AFAMADA Escolta N.o 75, (altos)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="2220,4847 3875,4847 3875,5645 2220,5645" />
+      <TextEquiv conf="0.9857">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos robustos para que en el día de mafiana sean digno spoyos de la Pátria querida? Alimentadlos con lo fabricados bizcochos de LA FORTUNA. Ang magbayad nñ páuna ukol isan taon na -P-4.80 ay may karapatang si isang handog na tatlong aklat na mahaha laga na wikang tagalog ó kastila. ANG PAÑGASIWAAN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

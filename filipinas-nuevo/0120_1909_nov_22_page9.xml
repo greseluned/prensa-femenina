@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:09</Created>
+    <LastChange>2026-12-23T19:57:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0120_1909_nov_22_page9.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1207,565 2579,565 2579,798 1207,798" />
+      <TextEquiv conf="0.7846">
+        <Unicode>SEMANARIO FEDERAS: POR HARA HAN MUESE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3362,442 3527,442 3527,552 3362,552" />
+      <TextEquiv conf="0.9518">
+        <Unicode>127</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="755,4080 3366,4080 3366,4271 755,4271" />
+      <TextEquiv conf="0.9948">
+        <Unicode>Tierra labrada con plantaciones de paláy en la provincia de la Union.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:graphic;}">
+      <Coords points="190,1853 3818,1853 3818,4105 190,4105" />
+    </ImageRegion>
+  </Page>
+</PcGts>

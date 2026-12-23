@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0135_1909_nov_30_page2.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="363,276 2018,276 2018,460 363,460" />
+      <TextEquiv conf="0.8669">
+        <Unicode>252 FII</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="2018,276 3834,276 3834,460 2018,460" />
+      <TextEquiv conf="0.9284">
+        <Unicode>LIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="header" custom="readingOrder {index:2;} structure {type:header;}">
+      <Coords points="363,460 3834,460 3834,1074 363,1074" />
+      <TextEquiv conf="0.9601">
+        <Unicode>ABANICOS Portabanicos Sombreros Costureros HilosyAlgodones BAZAR LA PUERTA DEL SOL 49 Escolta 49 GRAN SURTIDO EN Peinetas con y sin pledras Crepes-Postizos y Rizos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="363,1074 2018,1074 2018,1289 363,1289" />
+      <TextEquiv conf="0.9954">
+        <Unicode>La evolucion del feminismo en Pangasinan</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="363,1289 2139,1289 2139,5154 363,5154" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Conclusión de la página 261 putados que pertenecen al ticket Alvear, Se¬ ñores Joaquin Balmori, Jose Pecson y Mariano Padilla y en otra parte por el Abogado F. Magno, V. Tomelden, A. Erfe y otros no menos distinguidos. Como es natural, no faltó quien criticara al principio ese "movimiento feminista”, pero las críticas lanzadas por los del bando adversario no atenuaron en lo más mínimo el empuje de la evolución femenina. Antes de terminar este relato, nos permiti¬ remos citar algunas frases del Señor Alvear ver¬ tidas en uno de los meetings que celebró..... “Ahora voy á dedicar una atención especial á vosotras mis hermanas, dignísimas com¬ patriotas, predilectas hijas del Sol de Orien¬ te. (Aplausos). El modernismo ha alcan¬ zado á la mujer filipina sacándola del en¬ castillamiento á que la tradición secular la habia reducido; y la mujer concibió que su destino en la tierra no debe ser posterior al del hombre á excepción de ciertos puestos á que el hombre por su robusta constitución tiene exclusivo derecho, la mujer debe ser igual á él en la mayor parte de los casos integrar con el hombre las obras de la sociedad en sus diferentes fases. De ahí el empeño que tiene en abrirse paso en la política. El ejemplo de las americanas trajo la corriente del femenismo brindando oportunidades á la mujer filipina á que desarrolle su actividad sobre el porvenir de nuestro pueblo de que ella es parte inte¬ grante. Deben organizarse asociaciones ó ligas propagandistas del desarrollo femenil ventilán¬ dose en ellas los múltiples problemas que re¬ suelven el destino de la mujer. El cambio de las condiciones sociales y prácticas verifi¬ cadas en tan corto tiempo así lo exige.” "Que razón hay para relegar á la mujer á los quehaceres del hogar unicamente? Qué razón hay para que sirva solamente de con¬ suelo y de encanto para su marido ó para la sociedad? "Los tiempos han cambiado y las circunstan¬ cias sociales y las condiciones politicas piden más esfera de acción para la mujer, piden mayores servicios que ella los debe ejecutar. Pues en tratándose de la Patria en esta epoca de renucimiento toda ayuda es poca y la mu¬</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="363,5154 2139,5154 2139,5584 363,5584" />
+      <TextEquiv conf="0.9750">
+        <Unicode>Vicios, ya se ve, estás débiles, porque el tiem¬ po os ha gastado; más no os desespereis. Los quími¬ cos acahan de descubrir un alimento el más nutri¬ tivo, conservativo y reconsti¬nyente de cuantos se concen hoy día. Son los célebres bizcochos de Lá FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2139,1074 3834,1074 3834,1289 2139,1289" />
+      <TextEquiv conf="0.9950">
+        <Unicode>La mujer ante la actual situacion economica Conclusión de la página 251</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2139,1289 3834,1289 3834,3007 2139,3007" />
+      <TextEquiv conf="0.9941">
+        <Unicode>cer que nuestros compatriotas triunfen en esta crisis actual, es procurar por todos los medios favorecer los establicimientes ó tiendas genuina mente filipinos, y comprar aquellos producto que son netamente de nuestro suelo. Esta e la conducta que debemos seguir, si verdadera mente queremos demostrar que tambien senti mos las desgracias de nuestro pueblo. Hasta ahora, nos hemos acostumbrado á fa vorecer la tienda en los chinos ó de cualquie otro extrangero, en la creencia de que el arti culo que hemos comprado de ellas se ha ad quirido con un precio más bajo sin tener e cuenta que están explotando nuestra candide engañandonos miserablemente en la manera d vender los productos que exponen; más creem llegado el momento de sacudir ese yugo fata y avivar nuestro entusiasmo en proteger nue tros propios productos y favorecer las empresa grandes ó pequeñas, genui amente filipinas. Sursum corda, compatriotas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2139,3007 3834,3007 3834,4357 2139,4357" />
+      <TextEquiv conf="0.9855">
+        <Unicode>jer filipina debe desempeñar otra misión me alta. Dotada de razón y de inteligencia est destinada como el varon á elebocar consta temente por el progreso de su psis.” Son frases que fielmente reflejin el sent miento noble y patriótico y que son un argl mento muy contundente para los actual tiempos de libertad y de progreso La inmen mayoría de votos que ha obtenido para deser peñar el honroso cargo de Gobernador Provi cial de Pangasinan en las pasadas eleccion y el triunfo de los candidatos en su Ticko muy bien indican la popularidad que goza su provincia, el distinguido leader del fen nismo Hon. Sr. Juan Alvear. R. MERCADO ROSARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2139,4357 3834,4357 3834,5584 2139,5584" />
+      <TextEquiv conf="0.9521">
+        <Unicode>Noviembre 1ú, 1909. A LAS VENCEDORAS de Nuestra Competencia Cordialmente participamos á las ve¬ cedoras de nuestra Competencia que premios con que han sido merecedo pueden recoger en la Redacción de e Revista, Escolta 75, Cuarto n.o ú, léfono 3303. La ADMINISTRACIó</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="323,491 3834,491 3834,1104 323,1104" />
+    </ImageRegion>
+  </Page>
+</PcGts>

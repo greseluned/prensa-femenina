@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:28</Created>
+    <LastChange>2026-12-23T20:05:28</LastChange>
+  </Metadata>
+  <Page imageFilename="0200_1910_jan_31_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="775,233 2934,233 2934,589 775,589" />
+      <TextEquiv conf="0.9781">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="157,620 3608,620 3608,1614 157,1614" />
+      <TextEquiv conf="0.9873">
+        <Unicode>SEMANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabla edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Directora, CONSTANCIA POBLETE—Tel., 3603—DIRECCIÓN TELEGRÁFICA: FILIPINAS—Administradora, ROSARIO LAM Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Ex¬ terior P5.00 semestre. Pago adelantado. Números Sueltos 0 10 céntimos. Redaccion y Administracion, Escolta 75, Cuarto n.o 5 Todos los cheques y gíros postales se extenderán á la orden de FILIPINAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="311,1651 3588,1651 3588,1792 311,1792" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Año I. Manila, I. F., Lunes, 31 de Enero de 1910. Núm. 40.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="202,1871 1877,1871 1877,2240 202,2240" />
+      <TextEquiv conf="0.9964">
+        <Unicode>NUESTRAS OBRERAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="1957,1871 3653,1871 3653,2240 1957,2240" />
+      <TextEquiv conf="0.9921">
+        <Unicode>La cultura intelectual.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="202,2240 1998,2240 1998,5154 202,5154" />
+      <TextEquiv conf="0.9959">
+        <Unicode>SU EMIGRACIÓN A HAWAII En las presentes circunstancias, más que nunca tenemos el sagrado deber de velar por el bien de nuestras obreras. Hace meses los representantes de una pode¬ rosa asociación de azucareras de Hawaii viene reclutando obreros filipinos para trabajar en sus plantaciones, seduciéndoles con promesas halagadoras de venturoso porvenir, haciéndoles firmar en un contrato bastante atractivo para los pobres incantos pero que realmente es muy opresivo. Y entre esos obreros van tam¬ bién mujeres, hermanas nuestras, que, subyuga¬ das por las mismas halagueñas promesas, aban¬ donan el suelo que les vió nacer sin pensar en el triste porvenir que les espera allí donde todo ha de ser extraño para ellas. Nuestros colegas, casi diariamente están ha¬ ciendo los esfuerzos posibles para contrarrestar esa reclutacióa, pues no ignoran que la marcha de nuestros obreros á Hawaii significará la per¬ dida de nuestra más valiosa fuerza productora. Mas, si es lamentable la emigración de nues¬ obreros, lo es mucho más la de nuestras obre¬ ras, dignas de lástima, pues no dudamos que careceran de valor para afrontar los rudos golpes de un desengaño cuando se convenzan de la realidad de la suerte que les espera. No ignoramos que existe un Buró del Tra¬ bajo que tiene el ineludible deber de proteger á la clase obrera; sabemos tambiea que están al fuente de ese buró compatriotas nuestros de reconocido patriotismo, asi es que, si h sta ahora no han intervenido en la contratación, si es que hasta ahora no ha hecho nada para</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1998,2240 3733,2240 3733,5154 1998,5154" />
+      <TextEquiv conf="0.9951">
+        <Unicode>Cultivar el espiritu, quiere decir dedicar una parte del tiempo de nuestra vida á instruirse leyendo buenos libros, y periódicos, asistir á es¬ pectáculos decentes y trabajar corporalmente en alguna ocapación útil para cuidar de la salud del cuerpo. Porque la ociosidad no es solamente origen de los vicios, sino también de las enfermedades y causa de los histerismos y las neurosis que perturban el alma. El trabajo material debe alternar con el trabajo intelectual para que haya equilibrio de facultades. Las dolencias de las que no hacen nada, son generalmente, el fastidio, el aburrimiento y la neurastenia, todo lo cual se evita y se cura con los hábitos de trabajo en alguna tarea que ponga en ejercicio los múculos y el cerebro. En las horas de descanso dividase el tiempo entre la soledad y el trato con las gentes cultas é instruidas procurando que aquella sea la más aprovechada con amenas y útiles lecturas. Esta es la vida de las que cultivan su es¬ píritu, vida que puede hacer las ricas y las pobres, pues estas últimas tienen horas de des¬ canso en que instruirse con buenos libros ó periódicos que se consigue cada vez más ba¬ ratos. Con la mitad de lo que se gasta en diversiones que á nada útil conducen, puede una mujer instruirse perfectamente. contrarrestar la emigración de nuestros obreros, nosotras esperamos que ya no pasará más tiempo y el Buró del Trabajo dará los pasos nece¬ sarios para impedir que nuestros obreros, y mu¬ cho más nuestras obreras tengan que lamentar en suelo extraño las amarguras de un desengaño.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="291,5093 3733,5093 3733,5553 291,5553" />
+      <TextEquiv conf="0.9710">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENTE Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

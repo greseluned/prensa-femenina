@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:52</Created>
+    <LastChange>2026-12-23T20:00:52</LastChange>
+  </Metadata>
+  <Page imageFilename="0176_1909_dec_22_page19.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="153,295 3491,295 3491,589 153,589" />
+      <TextEquiv conf="0.9745">
+        <Unicode>EL NECTAR de los ninos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="170,2589 1360,2589 1360,2700 170,2700" />
+      <TextEquiv conf="0.9777">
+        <Unicode>28 Calle David, Manila, I. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2200,687 3471,687 3471,2436 2200,2436" />
+      <TextEquiv conf="0.9897">
+        <Unicode>El amor maternal es el más gran¬ de y el más sublime de todos los amores. Todas las madres ansian ver á los frutos de su amor asunos, hermosos y robustos; pero no to¬ das saben come se consigue tan satisfactorio resultado. He aquí el medio más fácil, más seguro y más economico: MADRES AMOROSAS: haced que vuestros nifios tomen la esquisita, pura y fresca Leche marca "OSO" y en poco tiempo los vereis HER¬ MOSOS Y REBOSANTES DE SALUD. De venta en los buenos almacenes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="2268,2497 3277,2497 3277,2724 2268,2724" />
+      <TextEquiv conf="0.9903">
+        <Unicode>Sprungli &amp; Co. Unicos importadores</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="331,2902 1695,2902 1695,3405 331,3405" />
+      <TextEquiv conf="0.9823">
+        <Unicode>JUAN VILLANUEVA DENTISTA Lemery No, 415, Tondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1885,2908 3511,2908 3511,3436 1885,3436" />
+      <TextEquiv conf="0.9610">
+        <Unicode>Antonio F. Oliveros ----- DENTISTA ----- Se ha trasladado á la Escolta cúm. 23 esquina Nueva múm. 1 hajada del puente de España.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="182,3590 1320,3590 1320,3896 182,3896" />
+      <TextEquiv conf="0.9623">
+        <Unicode>EL RASTRO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1522,3663 3314,3663 3314,3860 1522,3860" />
+      <TextEquiv conf="0.9844">
+        <Unicode>SAN JACINTO No. 103 y BEATERIO Nos. 126 al 134 Teléfono No 1476</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="735,4044 3459,4044 3459,5302 735,5302" />
+      <TextEquiv conf="0.9950">
+        <Unicode>Comodas alcanfor, Aparadores de Hongkong, de Europa y de narra, Camas de narra, de hierro y de Billar, Cajas de hierro, Una partida de trapales para carretones, Cajitas de papel para escribir á maquinilla, Libros para aprender la teneduría á P1.50, Fraguas de diferentes tamaños para herrero, Ventiladores eléctricos para techo y mesa, jaulas, magnificas neveras, labavos, Carruajitos para niños, Mesas de mármol, Guitarras, Cajitas talladas para alhajas, Espejos de Venecia, Pedestales de molave, Butacas de na¬ rra, Cuadros, Una máquina para deshacer algon y mil artículos más. ES LA CASA QUE REPRESENTA MAS PEQUEÑA EN LA CALLE SAN JACINTO Y LA QUE MáS EXISTENCIA TIENE DE EFECTOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

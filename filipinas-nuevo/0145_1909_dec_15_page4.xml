@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:18</Created>
+    <LastChange>2026-12-23T19:58:18</LastChange>
+  </Metadata>
+  <Page imageFilename="0145_1909_dec_15_page4.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="553,233 690,233 690,307 553,307" />
+      <TextEquiv conf="0.9986">
+        <Unicode>270</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1808,178 2353,178 2353,270 1808,270" />
+      <TextEquiv conf="0.9317">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="412,380 3822,380 3822,896 412,896" />
+      <TextEquiv conf="0.9953">
+        <Unicode>OBSEQUIOS PARA EL AÑO NUEVO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="412,896 3822,896 3822,2669 412,2669" />
+      <TextEquiv conf="0.9943">
+        <Unicode>Deseando corresponder de alguna manera á la decidida protección y eficaz apoyo que nos demuestra el público que nos favorece y en especial nuestras queridas compatriotas las mujeres filipinas, la Empresa de esta humilde publicación ha decidido hacer varios obsequios de valor que se darán á todas aquellas personas que desde esta fecha hasta el 31 de Enero de 1910 puedan enviar á la Administración de esta revista mayor número de subscripciones pa¬ gadas por adelantado correspondientes á seis meses, advirtiéndolas que todos los subscriptoras [que estén pagados por adelantado seis meses] tendrán derecho á un regalo tambien que consistirá en un precioso calendario esfoliador, como obsequio de la Empresa de esta revista: He aquí dichos objetos: 1.er obsequio. Una máquina de coser de la acreditada marca "Singer", de sobre mesa 3 gavetas, accesorio de mano y cubierta gótica, valor P 75.00 2.o " Un par de pendientes con 4 brillantes, valor 70.00 3.er " Un estuche con 6 cucharitas de plata macisa, valor 30.00 4.o " Una pluma de plata dorada, valor 20.00 5.o " Un fonógrafo "Victor", valor 35.00 Los obsequios 6.o, 7.o, 8.o, 9.o y 10.o consistirán en libros ú objetos de escritorio que esco¬ gerán los agraciados, de la acreditada librería del Sr. V. Castillo y que no excederán de P5.00. Para los demás por menores de estos obsequios pueden dirigir á la Administración de esta revista Escolta 75, Departamento n.o 5, Manila. ¡Animarse, pues! Manila, 17 Nov., 1909. LA ADMINISTRACION.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="412,2669 2208,2669 2208,3068 412,3068" />
+      <TextEquiv conf="0.9399">
+        <Unicode>NOTICIÁS SUELTAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="412,3068 2208,3068 2208,5547 412,5547" />
+      <TextEquiv conf="0.9926">
+        <Unicode>El millonario neoyorkino Mr. Rogors, es entre los grandes financieros el túnico que tiene una mujer por secretaria. Tan importante cargo lo desempeña Miss Harrison, y disfruta de vein¬ ticinco mil duros de sueldo anuales. En las ferias de Octubre de Munich, se ex¬ hibía un hombre que además de estar dotado de gran fuerza muscular, poseía la rara fa¬ cultad de hacer porapas de jabón con los ojos. Para ello cerraba un ojo y se untaba los pár pa los con agua jabonosa, y al abrirlos se for¬ maba inmediatamente una burbuja iridiscente que se desprendía y subía por el aire como si se hubiera producido con ayuda de una paja. Hemos recibido el número 1 de la nueva re¬ vista mensual bilingúe titulada "Malaya” ór¬ gano de la juventud de la provincia de Bulakan. Al saludo que hace á la prensa el nuevo co¬ lega le devolvemos la parte que nos toca, de¬ seándole larga y próspera vida. La acreditada joyería y relojería "Felix Ull¬ mann” nos ha enviado un hermoso Calendario de pared como regalo de Navidad. También la IMPRENTA "TAGUMPAY” de la Unión de Tipógrafos Filipinos, nos ha obse¬ quiado con un artístico almanaque. Gracias á todos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2208,2669 3822,2669 3822,2823 2208,2823" />
+      <TextEquiv conf="0.9879">
+        <Unicode>Conclusion de la página 269</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2208,2823 3822,2823 3822,5547 2208,5547" />
+      <TextEquiv conf="0.9816">
+        <Unicode>ba el Deber y el Amor. En sus noches de soledad, en sus noches crueles de insomnio sufría más, sufría lo indecible... Se cartearon. El, con su bien sentada y concienzuda lógica prognraba dar fin á la la cha que ella sostenía; vencer las dificultades que allanaban el camino de ambos; arrebatarla del paroxismo de la desesperación en que se encontraba; mientras ella, luchaba... luchaba hasta más no poder; sufría como una heroina ¡Y es que ella amaba como nunca habí amado en la vida! Por fin: el Amor, como siempre, triunfó... Se enluzaron sus almas y se unieron su corazones, jurándose ambos ro separar jamás. ¿Y dónde está ese sér que podrá registir fuerza arrolladora de ese sentimiento poderos llamado Amor?... ANCHAY. 15 Die, 1909. Esta es una ocasión que deben aprovechar todas las madres de familia. Es una verda dera ganga el JAMON PIÑA que vende Vi¬ cente E. Genato en su almacen. Escolta 154 y 160, Manila. Jovenes, ¡quién de vosotros no es capás mayor sacrificio por conservar su juventud y vigo Ninguno. Pues bien; sin ningún sacrificio y sólo mando bizcochos de LA FORTUNA podeis conservar siempre jóvenes, fuertes y alegres.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

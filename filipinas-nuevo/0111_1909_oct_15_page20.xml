@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:35</Created>
+    <LastChange>2026-12-23T19:56:35</LastChange>
+  </Metadata>
+  <Page imageFilename="0111_1909_oct_15_page20.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1929,301 2470,301 2470,393 1929,393" />
+      <TextEquiv conf="0.9559">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="682,742 3862,742 3862,2393 682,2393" />
+      <TextEquiv conf="0.9846">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANALES DESCUENTO POR PAGO AL CONTADO MAKINA SA PANANAHI MAKINA SA PAGBUBURDA LINGUHAN ANG BAYAD SA BIGLANG BAYARA'Y MAY BAWAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="702,2528 1727,2528 1727,2681 702,2681" />
+      <TextEquiv conf="0.9830">
+        <Unicode>33 Escolta</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="3197,2528 3875,2528 3875,2681 3197,2681" />
+      <TextEquiv conf="0.9797">
+        <Unicode>Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="658,2866 1937,2866 1937,3221 658,3221" />
+      <TextEquiv conf="0.9789">
+        <Unicode>Dr. Mariano A. Galian CONSULTAS De 7 á 9 a. m. De 3 á 4 p. m. Gunao 32, Kiapo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2345,2859 3891,2859 3891,3228 2345,3228" />
+      <TextEquiv conf="0.9767">
+        <Unicode>Maquinas de coser "WHITE" La más fuerte fácil para manejar que se ha usa¬ do afios y afios en las Islas Filipinas. Agente único. C. ALHAN. Escolta 100.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1772,3424 2672,3424 2672,3565 1772,3565" />
+      <TextEquiv conf="0.9651">
+        <Unicode>OCASION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1017,3712 3443,3712 3443,4215 1017,4215" />
+      <TextEquiv conf="0.9663">
+        <Unicode>Camas de hierro Modelo QUIROGA P-9 UNA Y P-12 UNA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2062,4258 3636,4258 3636,4375 2062,4375" />
+      <TextEquiv conf="0.9824">
+        <Unicode>Crespo 22 y 24 Quiapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="714,4602 3770,4602 3770,5044 714,5044" />
+      <TextEquiv conf="0.9819">
+        <Unicode>FOTOGRAFIA LA MAS ARTíSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS Se hacen regalos a proposito</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="928,5062 3552,5062 3552,5436 928,5436" />
+      <TextEquiv conf="0.9736">
+        <Unicode>INTERNATIONAL STUDIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="1477,5449 2970,5449 2970,5547 1477,5547" />
+      <TextEquiv conf="0.9707">
+        <Unicode>39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:17</Created>
+    <LastChange>2026-12-23T19:58:17</LastChange>
+  </Metadata>
+  <Page imageFilename="0143_1909_dec_15_page2.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="416,178 2099,178 2099,337 416,337" />
+      <TextEquiv conf="0.8849">
+        <Unicode>268 FIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="416,337 2099,337 2099,767 416,767" />
+      <TextEquiv conf="0.9919">
+        <Unicode>LA MUJER EN LA CIENCIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="416,767 2099,767 2099,1012 416,1012" />
+      <TextEquiv conf="0.9739">
+        <Unicode>POR LA INSIGNE ESCRITORA SRA. DA CON¬ CEPCIÓN GIMENO DE FLAQUER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="marginalia" custom="readingOrder {index:3;} structure {type:marginalia;}">
+      <Coords points="416,1012 2099,1012 2099,1258 416,1258" />
+      <TextEquiv conf="0.9677">
+        <Unicode>Para las ilustradas damas del Consejo Nacional de Mujeres de la Repíblica Argentina.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="marginalia" custom="readingOrder {index:4;} structure {type:marginalia;}">
+      <Coords points="416,1258 2099,1258 2099,1381 416,1381" />
+      <TextEquiv conf="0.9784">
+        <Unicode>(Conclusión)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="416,1381 2099,1381 2099,5492 416,5492" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Pienso con Anatolie France que la ciencia puede tener, como la religión, sus diaconisas Importantes servicios á la ciencia ha prestado la mujer: la Condesa de Chinchón, esposa de un Virrey del Perú introdujo en Europa la febrifuga quinins, enriqueciendo notablemente la terapética; llamóse el magnifico medica mento corteza de la Condesa, pero pronto la cambiaron el nombre por afán de suprimir e de su hábil proparadora. Tambien se debe el descubrimiento de la vacuna á una mujer, Lady Montagú, esposa de un Embajador inglé en Turquía Por indicación suya la Princesa de Gales hizo vacunar á sus hijos en 1722 y la vacunación adquirió crédito desde entonces Gran error es suponer que la ciencia atrofic el sentimiento en el corazón femenino. Yo cree que la cultura aviva, enardece, desenvuelve la facultades afectivas. La mujer culta tiene ex quisiteces, refinamientos sentimentales que no tiene la salvaje: ésta siente impetuosamente brutalmente, pero carece de matices pasiona les. Jorge Sand fué tan cerebral como afec úva; áogosa en sus amores, merece el perdó que obtuvo la erótica de Magdala por habe amado mucho. La atracción de los sexos e ley biológica, y la mujer intelectual no escap á esa ley. Gran coraza es la instrucción: por eso y en el siglo XVI, Luis Vives, pide para la muje ilustración sólida, y Erasmo proclama que l mejor manera de desalojar la vanidad de lo cerebros femeninos, es llenarlos de instrucció séria. La mujer nueva abrillanta su espíritu par hacerse amar del hombre docto, que no quie en la compañera de su vida penuria intelectua En la Medicina tiene señalado puesto mujer; su ojo clínico suele ser infalible pa la infancia, para las mujeres. Enlázase ta estrechamente en el ser femenino la vida fisi lógica á la psicológica, que nadie como mujer puede conocer la patología femenil, po que la mujer presenta á la doctora su espíri desnudo, lo que no le ocurre con el galen por ser su pudor de alma más delicado q el del cuerpo. No es posible aventajar á la doctora en conocimiento de la profilaxis de las enferm dades femeninas, en el conocimiento de los fa tores etiológicos que suelen tener por base a frimientos morales. Las enfermedades nervios para las cusles no hay en la farmacopea</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="2099,337 3875,337 3875,460 2099,460" />
+      <TextEquiv conf="0.9818">
+        <Unicode>Conclusión de la página 267</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2099,460 3875,460 3875,5492 2099,5492" />
+      <TextEquiv conf="0.9951">
+        <Unicode>el de patentizar su agradecimiento hácia Rizal glo¬ rificándole. La celebración, pues, de su aniversario significa no solamente la gratitud de un pueblo á su redentor sino también la exteriorización del legitimo sentimiento de indignación de ese mismo pueblo hácia los promovedores del fusilamiento de su Gran Hermano. Pueden los incautos y frailistas alegar ra¬ zones de más ó menos peso al admitir la in¬ tervención directa de los frailes en la celebra¬ ción del aniversario de Rizal; pueden ellos apoyar sobre los sentimientos de generosidad innatos en el pueblo filipino; pero nosotras creemos que esa intervención ó participación de los frailes y jesuitas en los festejos por Rizal son impertinentes para el caso y consti¬ tuye una manifiesta profanación á la memoria de nuestro Héroe, que serán responsables los compatriotas nuestros que han invitado ó han consentido para que esas personas que han sido los autores del fusilamiento de Rizal, formáran parte en los festejos que el Pueblo filipino tri¬ buta todos los años en memoria del Hijo Predilecto de nuestra Patria. En conclusión: la participación de los frailes y jesuitas en la celebración del aniversario de Rizal, además de ser una profanación para su memoria ha de tener funestas consecuencias para nuestro pueblo en lo futuro Con esa partipación, que suponemos se afianzaría de año en año, si los verdaderos patriotas y el pueblo no se opusieran, los frailes, ó por mejor dicho, los grandes enemi¬ gos del progreso y de la civilazación, han de ganar terreno aquí en Filipinas, y no es aven¬ turado suponer que día llegará en que ese ani¬ versario no tenga la verdadera significación que tiene hoy para nosotros los filipinos. Por esa razón, y por otras más que no nos es posible exponer hoy á la ligera, elevamos nues¬ tra humilde voz de protesta contra esa pro¬ fanación á la memoria de Rizal, encareciendo del Comité Central del Rizal Day para que desista de esa insensatez de estrechar la mano y hacer sentar en nuestras mesas á los autores, co-autores y cómplices del fusilamiento de Rizal. medio consignado, esas enfermedades que a presentarse en la mujer marean al mejor Hipó crates y son su descrédito, la mujer las co noce perfectamente. Sabe que se apoyan en lo vago, lo indeterminado, lo amorfo; que ra dican en la maginación; que son hijas de tedio, de los anhelos insaciables, de los ensuefio imposibles. Destinada la mujer por la Naturaleza á l maternidad, ha de poseer, alguna instrucción para merecer el glorioso nombre de madre, qu no se alcanza lanzando al mundo un bípedi inteligente, que se merece dándole vida mora Sólo el hombre vulgar afirma que á la muje casera no le hace falta cultura: la madre d familia debe tener siquiera atiebos de ciencia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

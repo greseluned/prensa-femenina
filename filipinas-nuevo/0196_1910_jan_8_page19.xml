@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:28</Created>
+    <LastChange>2026-12-23T20:05:28</LastChange>
+  </Metadata>
+  <Page imageFilename="0196_1910_jan_8_page19.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="121,184 3592,184 3592,583 121,583" />
+      <TextEquiv conf="0.9708">
+        <Unicode>REGI-TRADA COMO CORRESPONDENCIA DE SEGUNDA CLASE Año 1. Manila, I. F., Sábado 15 de Enero de 1910 Núm. 38.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1473,1810 3532,1810 3532,2209 1473,2209" />
+      <TextEquiv conf="0.9612">
+        <Unicode>REVISTA SEMANAL ILUSTRADA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1857,2454 3511,2454 3511,2915 1857,2915" />
+      <TextEquiv conf="0.9802">
+        <Unicode>POR Y FARA LA MUJER Mujeres amantes del progreso</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="2079,4755 3350,4755 3350,5032 2079,5032" />
+      <TextEquiv conf="0.9759">
+        <Unicode>SRTA. AMANDA J. MAGKAWAS de Singalong, Pako.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:image;}">
+      <Coords points="121,614 1735,614 1735,5829 121,5829" />
+    </ImageRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:image;}">
+      <Coords points="2200,3283 3209,3283 3209,4755 2200,4755" />
+    </ImageRegion>
+  </Page>
+</PcGts>

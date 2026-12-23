@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:09</Created>
+    <LastChange>2026-12-23T20:00:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0165_1909_dec_22_page8.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="363,153 2018,153 2018,337 363,337" />
+      <TextEquiv conf="0.9208">
+        <Unicode>276 FILIP</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="2018,153 3834,153 3834,337 2018,337" />
+      <TextEquiv conf="0.8943">
+        <Unicode>PINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="363,337 3834,337 3834,920 363,920" />
+      <TextEquiv conf="0.8933">
+        <Unicode>ABANICOS Porta abanicos Sombreros Costuareros Hilos yAlgodomes BAZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="363,920 2018,920 2018,1197 363,1197" />
+      <TextEquiv conf="0.9666">
+        <Unicode>El adelanto social de nuestro país Conclumión de la página 275</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="363,1197 2018,1197 2018,5492 363,5492" />
+      <TextEquiv conf="0.9912">
+        <Unicode>grabado á la Virgen bajo una cualquiera de sus diferentes denominaciones, ó alguno de los mis terios de la vida del Salvador. Cubren hoy esas mismas puredes, preciosos cromos, alegres vistas y variadas fotografías (no más caro todo esto que las estampas) que repre sentan infinita variedad de objetos, trazados en correcto dibujo y bien combinados colores, qu la mirada atraen primero y la curiosidad. Representan unas populosas ciudades, suntuoso edificios; muestran las otras magnificos paisajes que en testimonio de la omnipotencia de Dio nos presenta la naturaleza en las diferentes par tes del globo. Caudalosas ríos llevando la felici dad y la verdura á terrenos antes incultos grandes casas rodeadas de jardines y corpulento arboles, y economicas, limpias y aseadas cons trucciones, donde el jardin y el arbolado no so un lujo imposibles destinadas á dar confortabl albergue por módica mensualidad. Allí se ve á los niños aprender por sí propi que el mundo no acaba donde termina el ho rizonte de su pueblo. Su espíritu empequeñecido por la monotoni y estrechez de los panoramas á que están aco tumbrados, se ensancha y se dilata á la vist de otros mundos. Ahora bien, esta reseña tosca é imperíecta mente hecha ¿no nos presenta bien de relie el radical cambio operado en la manera de se de la generación presente? ¿No enseña y muest al más corto de vista y alcances el nuevo ruml que siguen nuestras costumbres y que los estr chos moldes que contenían las de nuestros abu los son impotentes y pequeñas para dar cavi á las nuestras? Hablando un escritor de renombre de la muj dice, que es el factor de las costumbres como hombre es el confeccionador de las leyes. ¿Q estraño se exija á la mujer de hoy lo que necesitaba la mujer de ayer? ¿Qué mujer filipina se creería apta á deser peñar esas dos misiones á que toda mujer es llamada, la de esposa y la de madre si en mec de esta sociedad que avanza sin límite en carrera, permaneciese carrada su inteligencia la cultura, y no sabiendo ni tratando de sal más, que la mujer de la generación que es tocando hoy á su ocaso? Que una señora ya entrada en años no se ni aún señalar en el mapa el pueblo donde nacido; que en sus aficiones literarias no p ni haya nunca pasado más allá de la insu y mñchas veces perjudicial novela; que no sepa de historia ni antigua ni media ni mod</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="2018,920 3834,920 3834,1197 2018,1197" />
+      <TextEquiv conf="0.9801">
+        <Unicode>Mujer y Pluma Conclusion de la página 275</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2018,1197 3834,1197 3834,2915 2018,2915" />
+      <TextEquiv conf="0.9823">
+        <Unicode>y así entregada a lareas ladontoras vaya denon¬ ciando en las páginas de la historia las ideas de la generación en que vino para servir de es¬ tudio á la humanidad. Confio en que vosotras no vacilareís en afirmar que el espiritu lemenino es capaz de mejorar y embellecer las costumbres, así como es capaz el sexo fuerte de formar las leyes. Cuando veaís desmayadas vuestras fuerzas ante las contrariedades del tiempo, cuando os veaís burladas por esos emotivos intelectos en vues¬ tros afanes de mejorar vuestra condición, reco¬ brad valor y decid con D.a Concepción Gimeno: —"Quiero vivír de tus luchas, que tus pesa¬ dumbres sean las mías, quiero participar con¬ tigo de la emoción estética que tanto estrecha los corazones; anhelo que existan entre los dos afinidades de espiritu, que nos una la civiliza¬ ción, que convivamos en la vida civil, para que no seamos antiteticos, antagonicos, antipodas". —¿Qué diría el intelecto burlón de semejante res¬ puesta? Eso falta saber. MATINAGISNUN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="credit" custom="readingOrder {index:7;} structure {type:credit;}">
+      <Coords points="2018,2915 3834,2915 3834,2976 2018,2976" />
+      <TextEquiv conf="0.7830">
+        <Unicode>Oct 1999</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2018,2976 3834,2976 3834,3590 2018,3590" />
+      <TextEquiv conf="0.9895">
+        <Unicode>Esta es una ocasión que deben aprovechar todas las madres de familia. Es una verda¬ dera ganga el JAMON PIÑA que vende Vi¬ cente E. Genato en su almacen, Escolta 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2018,3590 3834,3590 3834,5492 2018,5492" />
+      <TextEquiv conf="0.9884">
+        <Unicode>na; que de medicina no tenga ni aún esos ele¬ mentos conocimientos, indispensables en la ma¬ dre que tantas veces y tantas veces tiene que hacer con sus hijos oficio de médico; que de hi¬ gíene nada sepa, de esa nueva é importantísima ciencia que tan gran papel desempeña en el de¬ senvolvimiento de los nifios y en la conservación de la salud de todos, esto no tiene natural y lo gíca explicación y hasta llega á sentar mal e¬ la señora de su tiempo. Pero la joven, que ha venido á la luz en me¬ dio de esta sociedad que, aparte sus errores, no puede negársele el dictado de sociedad de ade¬ lantos, de luces y de progreso, no abarque má puntos, no sea más ilustrada, ni sepa más que la señora descrita, esto sería un delito imperdo nable, no tendría explicación posible. Sabed, amables lectoras, que el JAMON PIÑA que se vende en el almacen de Vicente E. Genato es el más burato de los de su clase por tener mayor peso.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

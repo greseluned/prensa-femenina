@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0193_1910_jan_8_page16.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1929,264 2502,264 2502,368 1929,368" />
+      <TextEquiv conf="0.9467">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="521,491 3875,491 3875,1086 521,1086" />
+      <TextEquiv conf="0.9727">
+        <Unicode>"Las Islas Filipinas" DE Valle Evangelista &amp; Co. ALMACEN DE TEJIDOS Y NOVEDADES CON IMPORTACIÓN DIRECTA Escolta n.o 101. Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="521,1209 3875,1209 3875,1822 521,1822" />
+      <TextEquiv conf="0.9761">
+        <Unicode>FILIPINOS DE CARA Y CORAZON: Vuestros anhelos quedarán satisfechos, vuestros ensueños realizados, y vuestras ambiciones cumplimen¬ tadas más allá de vuestras esperanzas, si utilizais alguno de los artículos nuevos del BAZARTAGAWA ----- Vende á precios muy reducidos Plaza P. Moraga N.o 26.28 Binondo, Manila L. F</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="521,1945 3875,1945 3875,2503 521,2503" />
+      <TextEquiv conf="0.9697">
+        <Unicode>Almanaques esfoliadores de la Revista FILIPINAS PARA EL AÑO 1910 Ofrecemos gratuitamente á los suscri-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="521,2626 3875,2626 3875,3221 521,3221" />
+      <TextEquiv conf="0.9667">
+        <Unicode>ESCOLTA Nos. 132 Y 134 liadores y tarjetas postales y de felicitaciones.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="521,3313 3875,3313 3875,4541 521,4541" />
+      <TextEquiv conf="0.9836">
+        <Unicode>TAGUMPAY Imprenta-Encuadernacion Se ha trasladado en la espaciosa casa que ocupaba antes el Restaurant Manila 97 Plaza Sta. Cruz, Tel. 1404.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="521,4663 3875,4663 3875,5522 521,5522" />
+      <TextEquiv conf="0.9879">
+        <Unicode>MGA SALAMIN Gumagawa ng mga salaming may azogue ó pinilakan ang likod na napapalaminan. Ka anong lakí at anomang hugis ang ibigin. Nagagawang bago ang mga lumang salamin. Magsadyá kayó kina SQUIRES, BINGHAM Co. LIWASAN NI GOITI BLG. 4, STA. CRUZ, MAYNILA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

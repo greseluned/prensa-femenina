@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:59</Created>
+    <LastChange>2026-12-23T20:05:59</LastChange>
+  </Metadata>
+  <Page imageFilename="0213_1910_jan_31_page16.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1768,264 2329,264 2329,362 1768,362" />
+      <TextEquiv conf="0.9546">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="601,700 3782,700 3782,2418 601,2418" />
+      <TextEquiv conf="0.9814">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANLES DESCUENTO POR PAGO AL CONTADO MAKINA SA PANANAHI MAKINA SA PAGBUBURDA LINGUHAN ANG BAYAD SA BIGLANG BAYARA'Y MAY BAWAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="634,2510 3753,2510 3753,2700 634,2700" />
+      <TextEquiv conf="0.9891">
+        <Unicode>33 Escolta Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="432,2878 3834,2878 3834,3344 432,3344" />
+      <TextEquiv conf="0.9702">
+        <Unicode>DOCTOR MONTES EX.“ALUMNO INTERNO DE LOS HOSPI¬ TALES DE MADRID. Estero Cegado, S.—Esquina á Echague, Santa Cruz.—Teléfono 3597.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="492,3467 3834,3467 3834,4436 492,4436" />
+      <TextEquiv conf="0.9842">
+        <Unicode>CAMAS-CAMAS de Hierro y de metál No compre V. otra clase Vea primero a QUIROGA Fabrica y despacho: Crespo 22 al 30, P. O. Box 200 Quiapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="654,4602 3713,4602 3713,5074 654,5074" />
+      <TextEquiv conf="0.9830">
+        <Unicode>FOTOGRAFIA LA MAS ARTíSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS Se hacen regalos a proposito</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="888,5074 3499,5074 3499,5443 888,5443" />
+      <TextEquiv conf="0.9735">
+        <Unicode>INTERNATIONAL STUDIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1429,5461 2926,5461 2926,5565 1429,5565" />
+      <TextEquiv conf="0.9857">
+        <Unicode>39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

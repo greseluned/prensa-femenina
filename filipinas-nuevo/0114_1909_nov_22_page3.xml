@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0114_1909_nov_22_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="3318,430 3471,430 3471,528 3318,528" />
+      <TextEquiv conf="0.9991">
+        <Unicode>121</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1130,540 2522,540 2522,767 1130,767" />
+      <TextEquiv conf="0.9867">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1170,1043 2502,1043 2502,1227 1170,1227" />
+      <TextEquiv conf="0.9871">
+        <Unicode>Nuestras Artistas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="1392,4320 2345,4320 2345,4418 1392,4418" />
+      <TextEquiv conf="0.9960">
+        <Unicode>SRTA. MARCELA LOPEZ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="331,4430 3447,4430 3447,5038 331,5038" />
+      <TextEquiv conf="0.9947">
+        <Unicode>Contemplad, queridas lectoras, el retrato que teneis á la vista. Es de la notable y cuanto hermosa niña Marcela Lopez, hija del malogrado Gobernador de Hoilo, Sr. Gil Lopez. Apesar de su corta edad, pues no cuenta más que nueve abriles, toca con ad¬ mirable mastría el piano, ejecutando dificiles piezas de concierto con una precisión y sentimiento admirables.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="1170,1620 2551,1620 2551,4222 1170,4222" />
+    </ImageRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:18</Created>
+    <LastChange>2026-12-23T19:58:18</LastChange>
+  </Metadata>
+  <Page imageFilename="0146_1909_dec_15_page5.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1211,430 2684,430 2684,736 1211,736" />
+      <TextEquiv conf="0.9903">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="3350,399 3612,399 3612,552 3350,552" />
+      <TextEquiv conf="0.9993">
+        <Unicode>133</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1211,1289 2684,1289 2684,1534 1211,1534" />
+      <TextEquiv conf="0.9902">
+        <Unicode>Nuestras Hermosas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1049,3896 2966,3896 2966,4050 1049,4050" />
+      <TextEquiv conf="0.9942">
+        <Unicode>SRTA. REMEDIOS ARROYO DE CANDABA, PAMPANGA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="444,4019 3592,4019 3592,4663 444,4663" />
+      <TextEquiv conf="0.9978">
+        <Unicode>La jóven cuyo retrato aparece en esta página, es la Srta. Remedios Arroyo, que ha obtenido el segundo premio en el Concurso de Belleza en la Pampanga. De un rostro angelical y corazón de oro, de finísimos modales y vasta ilustración. El pueblo de Pampanga al proclamarla como una de las mujeres más bellas de su region, se sentirá orgulloso de contar entre sus preciadas hijas á la Srta. Remedios Arroyo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="1191,1994 2805,1994 2805,3896 1191,3896" />
+    </ImageRegion>
+  </Page>
+</PcGts>

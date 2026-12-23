@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0136_1909_nov_30_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1635,313 2163,313 2163,393 1635,393" />
+      <TextEquiv conf="0.9545">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3402,344 3536,344 3536,411 3402,411" />
+      <TextEquiv conf="0.9878">
+        <Unicode>253</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="198,540 1917,540 1917,767 198,767" />
+      <TextEquiv conf="0.9941">
+        <Unicode>LA HEROINA DE ALQUEZAR</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="198,767 1917,767 1917,994 198,994" />
+      <TextEquiv conf="0.9816">
+        <Unicode>(LEYENDA ARAGONESA)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="198,994 1917,994 1917,1092 198,1092" />
+      <TextEquiv conf="0.9791">
+        <Unicode>[Continuación]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="198,1092 1917,1092 1917,4479 198,4479" />
+      <TextEquiv conf="0.9960">
+        <Unicode>Un día en que Alodia lloraba menos, tal vez porque sus ojos no eran bastante grandes, con serlo tanto, para dar salida á todas las lágri nas que pugnaban por salir juntas, el príncipe, arro¬ dillado á sus pies en adoratriz posición é im¬ plorante actitud, con amoroso semblante, tier¬ nísima voz y sentido acento, quiso tranquili¬ zarla, refiriendo todas las raras impresiones que habían alterado la tranquilidad de su espíritu desde la primera vez que la viera.... Y habló tan sereno, tan firme, tan persua¬ sivo, poniendo por testigos de su veracidad al grande Alá y á su único profeta, que la don¬ cella, al oirle, quedó convencida de que el her¬ moso príncipe merecía ser cristiano y querido por todos. El,—según sus palabras,—amaba aquella tie¬ rra, en donde había nacilo y cuya prosperi¬ dad deseaba, pero la rebeldía y el odio de los comarcanos, que habían jurado su muerte, le hacían ser sanguinario, vengativo y cruel, contra sus naturales sentimientos de paz y de amor... La misma orden que había dado de hacerse traer las doncellas más hermosas, tenía por ob¬ jeto elegir una que llenase por completo sus aspiraciones amorosas, haciéndola su mujer, para que fuese el lazo de unión, la mediadora entre él y sus enemigos.... Por eso cuando supo que su alcázar albergaba á la más pura y hermosa doncella del mundo, la hizo dueña de su alma y del castillo, y se propuso enamorarla con delicadezas de amante, en vez de rendirla con brutalidades de con¬ quistador... Alodia le escuchaba complacida, sintiendo debilitarse sus fuerzas, á punto de rendirse.. Cuando las sombras del anochecer empaparon los muros del alcázar, el príncipe. cortés y rendido, salió de la estancia de Alodia, después de decir, al mismo tiempo que le hacía una elegante y ceremoniosa zalema: —No, no temas, hermosa doncella, porque</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="198,4479 1917,4479 1917,5584 198,5584" />
+      <TextEquiv conf="0.9834">
+        <Unicode>TODO LO QUE QUERAIS Tenemos todos los objetos concernientes al ramo de drogas, perfumes, etc., etc., de primera calidad. Precios haratísimos. Especialidad en las prescripciones facultativas. Dirjanse á la BOTIGA DE LA UNION Callo Cervantes 689 - - Teléfono 1166 Está abierto de día y de noche.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1978,540 3713,540 3713,767 1978,767" />
+      <TextEquiv conf="0.9474">
+        <Unicode>¡SUEÑO TÚTRICO!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="1978,767 3713,767 3713,920 1978,920" />
+      <TextEquiv conf="0.6904">
+        <Unicode>For a more accessible and more accessible advertisement, call Continua at (4) 2 00-0000</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1978,920 3713,920 3713,1031 1978,1031" />
+      <TextEquiv conf="0.9732">
+        <Unicode>A ENTA DE JESUS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1978,1031 3713,1031 3713,4970 1978,4970" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Era u a noche en que la luna llena bri¬ llaba con toda la grandeza de su esplandor. Sus purísimos rayos de plata caían hasta de¬ bajo de los más frondosos árboles como para investigar el silencio que allí reinaba. Serían las once de la noche. Hallábame re¬ costada en una mecedora, abismada bajo la lectura de un interesante novela; cuando, de pronto sentí que mis ojos se pegaban hasta que por fin caíme rendida en un profundo sueño. * * * Pareciame que estaba en medio de un ameno y frondoso jardín, donde crecían plantas con sus bellos y fragantes flores de Filipinas: Ale¬ jandrías, Rosas Virgen, Azucenas, Ilang-ilang, etc Cerca de un damasco estaba sentada una jó¬ ven, hermosa como las ninfas del Pasig y que reconocí ser una amarza mía que lloraba sin con¬ suelo. Le preguné con dulzura el motivo de aquel llanto. Y ella me contestó con palabras entre cortadas:—¡Ay, querida Rosal....recuerdo en este momento la muerte de mi madre. Cuando sí esto, desconsolada me quedé y fuerzas me faltaron; ya no tuve valor para expresar palabras que la sirva de bálsamo en su pesar; mi corazón estaba triste y lleno de pesadumbre, porque, hablarme de una madre es renovar toda la tristeza y melancolía de mi alma. Pasé más de una hora sin soltar una pa¬ labra pero me esforcé en sonreir para consolarlas y le dije: Consuélate, querida mia, y no te dejes abatir de ese modo; Dios lo ha desigrado y deber nuestro es resignarnos á tan doloros¬ orfandad. Quise decir más, pero las palabras se aho¬ gaban á causa del profundo pesìr dolor que sentía. En tanto, mi amiga se calmó y pasamos juntas algunos momentos sin haber desplegado ni una sola palabra mientras nuestros labios murmuraban una oración por el eterno descanso de nuestra madre adorada. Al cabo de algún rato la invité á pasear bajo la claridad de la luna llena cuyos rayos luminosos reflejaban por encim. de nuestras cabezas. Me desperté agitada, buscando á mi amada amiga en el lugar en que me hallo y no ha biendo encontrado á nadie comprendí que todo ha sido un sueño títrico. POSAY</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="credit" custom="readingOrder {index:11;} structure {type:credit;}">
+      <Coords points="1978,4970 3713,4970 3713,5062 1978,5062" />
+      <TextEquiv conf="0.8944">
+        <Unicode>Nov 15 1909 ROSAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="heading" custom="readingOrder {index:12;} structure {type:heading;}">
+      <Coords points="1978,5062 3713,5062 3713,5154 1978,5154" />
+      <TextEquiv conf="0.8238">
+        <Unicode>NOV, 15 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="1978,5154 3713,5154 3713,5584 1978,5584" />
+      <TextEquiv conf="0.9781">
+        <Unicode>La Harina Lacteada Nestle se prepara poniendo un poco de agua mezclan¬ dola con la Harina hasta convertirla en papilla¡ se añude luego más agua, cantidad suficiente se la revuelva y se hierve unos cuantos minutos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:55:22</Created>
+    <LastChange>2026-12-23T19:55:22</LastChange>
+  </Metadata>
+  <Page imageFilename="0097_1909_oct_15_page6.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="355,485 561,485 561,620 355,620" />
+      <TextEquiv conf="0.9992">
+        <Unicode>104</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="1328,515 2753,515 2753,792 1328,792" />
+      <TextEquiv conf="0.9877">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="1469,1203 2652,1203 2652,1405 1469,1405" />
+      <TextEquiv conf="0.9817">
+        <Unicode>Mujeres Ilustradas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:photograph;}">
+      <Coords points="1522,1804 2631,1804 2631,3356 1522,3356" />
+    </ImageRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1106,3412 3063,3412 3063,3516 1106,3516" />
+      <TextEquiv conf="0.9919">
+        <Unicode>SRA. D.A ANGELES DE DE LOS REYES (ISABELO)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="484,3522 3721,3522 3721,5424 484,5424" />
+      <TextEquiv conf="0.9982">
+        <Unicode>Es de la señora esposa de nuestro compatriota Sr. Isabelo de los Reyes el retrato de la hermosa dama con que honramos la presente página de nuestro semanario. Ella ha visto la luz primera en la Coruña, capital de la provincia española de su nombre, con unos 35 mil habitantes, situado al N. O. de la Península Ibérica, en el vórtice del ángulo formado por la costa cantábrica y la occidental y á los 43 grados de latitud y 4 de longitud del meridiano de Madrid. Es Pátria de muchos hombres y mujeres ilustres en las ciencias, en las letras y las armas; entre ellos figuran el Mayor Fernandez de la Cámara y Pita, célebre por su heróico comportamiento en la lucha sostenida en 1569 contra los ingleses; los almirantes D. Juan Alvarez, D. Juan Po¬ sada Osorio y otros muchos de no menos renombre, algunos de ellos viven en la ac¬ tualidad, debiendo citarse entre los últimos la insigne escritora D.a EMILIA PARDO DE BAZAN. En el interior de la población merece especial mención el excelente pavimiento de sus calles, que son las mejores que se conocen en España; pues en toda su ex¬ tensión se encuentran cubiertas de grandes lozas de piedra. Existen en la Coruña her¬ mosos y notabilísimos edificios, entre ellos la antiquísima Torre de Hércules que, según opinión de los historiadores, data del tiempo de los fenicios. D.a Angeles es hija de padres honradísimos, virtuosos y justos. El autor de sus días fué jefe de la Marina. Ella justifica con creces su nombre: es verdadero ángel de amor, de bondad y de hermosura. Es esposa amantísima; como madre es tesoro de cariños infinitos, como mujer es ejemplar por su hermosura, por su educación esmerada, por su ilustración sólida. Es modesta, afable en el trato, posee de lleno la ciencia doméstica que la pone en práctica en su dichoso hogar. Nuestro apreciable compatriota Don Isabelo ha ha¬ llado en ella una riqueza inestimable: la felicidad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

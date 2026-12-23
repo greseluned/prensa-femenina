@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0137_1909_nov_30_page4.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="323,184 2058,184 2058,337 323,337" />
+      <TextEquiv conf="0.8566">
+        <Unicode>254 FILI</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="323,337 2058,337 2058,890 323,890" />
+      <TextEquiv conf="0.9937">
+        <Unicode>OBSEQUIOS PARA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="323,890 2058,890 2058,2669 323,2669" />
+      <TextEquiv conf="0.9872">
+        <Unicode>Deseando corresponder de alguna mener nos demuestra el público que nos favorece y mujeres filipinas, la Empresa de esta humild de valor que se darán á todas aquellas perso de 1910 puedan enviar á la Administración de gadus por adelantado correspondientes á seis me [que estén pagados por adelantado seis me consistirá en un precioso calendario esfoliador, He aquí dichos objetos: 1.er obsequio. Una máquina de coser de la acredi 3 gavetas, accesorio de mano y cubie 2.o " Un par de pendientes con 4 brill 3 er " Un estuche con 6 cucharitas de plata 4.o " Una pluma de plata dorada, valor 5.o " Un fonógrafo "Victor", valor Los obsequios 6.o, 7.o, 8.o, 9.o y 10.o con gerán los agraciados, de la acreditada librería del Para los demás prr menores de estos ob revista Escolta 75, Departamento n.o 5, Manila. ¡Animarse, pues! Manila, 17 Nov., 1909.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="2058,890 3834,890 3834,2669 2058,2669" />
+      <TextEquiv conf="0.9072">
+        <Unicode>La Administracion.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="323,2669 2058,2669 2058,2853 323,2853" />
+      <TextEquiv conf="0.9957">
+        <Unicode>La heroina de Alquezar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="323,2853 2058,2853 2058,4909 323,4909" />
+      <TextEquiv conf="0.9923">
+        <Unicode>Continuación de la página 253 estés sin más amparo que tu soledad.. El me¬ jor guardián de tu honor está en tu propia vírtud y en mi enamoramiento, que no diré que es más grande porque no creas que trato de ofenderte, afirmando que haya nada que la supere.. Alodia, ilusa, pensando en hacer posible la reconciliación entre los suyos y el aborre¬ cido príncipe, quiso aprovechar la influencia que ejercía sobre éste para convertirle á su re¬ ligión y hacerle simpático á todos y esposo suyo... Pero la fatalidad se opuso á sus deseos y deshizo sus ilusiones.. Una noche, los cristianos, inquietos y extra¬ ñados por el retraso del final de la aventura de la doncella de Buera, creyéndola víctima de la ferocidad del señor de alcázar, quiseron asaltarlo. Desbaratados sus planes, la morisma, con el principe al frente, hizo una horrible carnicería. Las puertas del alcázar ostentaron al siguiente día, como sangriento trofeo, muchísimas cabezas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2058,2669 3834,2669 3834,4510 2058,4510" />
+      <TextEquiv conf="0.9905">
+        <Unicode>La noticia de esta sangrienta jornada inundó de amargura, de remordimiento y de tribula¬ ción el alma de Alodia.. Aquella noche, como si el cielo quisiera con estentóreas voces mostrar la ira divina y re¬ procharla por su flaqueza de espíritu y su pe¬ caminoso amor, se desencadenó una horrísona tormenta, cuyos igneos resplandores y sus fra¬ gorosos y retumbantes estampidos empezaron por aterrarla y concluyeron por decídirla!.. La atribulada doncella no pudo dormir, pen¬ sando que su pátria y su fé la obligaban á ser su brazo vengador... contra el príncipe amado.. Cuando por la mafiana entró éste, hallóla muy pálida y trémula, pero atribuyéndo á la mala noche anterior, reanudó sus amorosas endechas, insistió en sus galantes ofrecimientos. Ella, con el alma transida de pena, estuvo á punto de advertirle el peligro, de confesarle sus intenciones. (Se Concluirá)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="323,4909 2058,4909 2058,5522 323,5522" />
+      <TextEquiv conf="0.9903">
+        <Unicode>JUAN VILLANUEVA DENTISTA Lemery No. 415, Tondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="2058,4510 3834,4510 3834,5522 2058,5522" />
+      <TextEquiv conf="0.9800">
+        <Unicode>"LA PERLA" FABRICA DE BIZCOCHOS Y DULCES Plaza de Santa Cruz, núms. 96 y 98 Gastronomos, quereís comer cosas riquís¬ mas? Probad los renombrados bizcochos de LA FOR¬ TUNA que expende LA ESPERANZA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

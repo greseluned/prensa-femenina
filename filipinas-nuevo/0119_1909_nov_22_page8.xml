@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:09</Created>
+    <LastChange>2026-12-23T19:57:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0119_1909_nov_22_page8.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="371,405 553,405 553,509 371,509" />
+      <TextEquiv conf="0.5710">
+        <Unicode>F</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1316,540 2793,540 2793,792 1316,792" />
+      <TextEquiv conf="0.9183">
+        <Unicode>SEMANARIO "FELIPENAS" POR Y PARA LA MUER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="420,3970 3616,3970 3616,4160 420,4160" />
+      <TextEquiv conf="0.9861">
+        <Unicode>Vista de la Colina de Pantar que se halla en el camino de la laguna de Lanaw, Iligan.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:image;}">
+      <Coords points="291,1933 3818,1933 3818,3995 291,3995" />
+    </ImageRegion>
+  </Page>
+</PcGts>

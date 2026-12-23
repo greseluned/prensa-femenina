@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:58:18</Created>
+    <LastChange>2026-12-23T19:58:18</LastChange>
+  </Metadata>
+  <Page imageFilename="0147_1909_dec_15_page6.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="387,423 557,423 557,522 387,522" />
+      <TextEquiv conf="0.9978">
+        <Unicode>134</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1360,472 2797,472 2797,712 1360,712" />
+      <TextEquiv conf="0.9856">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:photograph;}">
+      <Coords points="387,1927 3850,1927 3850,3939 387,3939" />
+    </ImageRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1332,4007 2882,4007 2882,4111 1332,4111" />
+      <TextEquiv conf="0.9891">
+        <Unicode>VISTA DE UN RIO DE ILIGAN, MINDANAO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

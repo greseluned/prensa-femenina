@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:09</Created>
+    <LastChange>2026-12-23T19:57:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0125_1909_nov_22_page14.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="593,393 767,393 767,485 593,485" />
+      <TextEquiv conf="0.9973">
+        <Unicode>246</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1966,387 2502,387 2502,472 1966,472" />
+      <TextEquiv conf="0.9539">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="456,632 3951,632 3951,1037 456,1037" />
+      <TextEquiv conf="0.9958">
+        <Unicode>OBSEQUIO PARA EL AÑO NUEVO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="480,1086 3951,1086 3951,2823 480,2823" />
+      <TextEquiv conf="0.9929">
+        <Unicode>Deseando corresponder de alguna manera á la decidida protección y eficaz apoyo que nos demuestra el público que nos favorece y en especial nuestras queridas compatriotas las mujeres filipinas, la Empresa de esta humilde publicación ha decidido hacer varios obsequios de valor que se darán á todas aquellas personas que desde esta fecha hasta el 31 de Enero de 1910 puedan enviar á la Administración de esta revista mayor número de subscripciones pa¬ gadas por adelantado correspondientes á seis meses, advirtiéndolas que todos los subscriptoras [que estén pagados por adelantado seis meses] tendrán derecho á un regalo tambien que consistirá en un precioso calendario esfoliador, como obsequio de la Empresa de esta revista: He aquí dichos objetos: 1.er obsequio. Una máquina de coser de la acreditada marca "Singer", de sobre mesa 3 gavetas, accesorio de mano y enbierta gótica. valor P 75 00 2.o " Un par de pendientes con 4 brillantes, valor 70.00 3er " Un estuche con 6 cucharitas de plata macisa, valor 30 00 4.o " Una pluma de plata dorada, valor 20.00 5.o " Un fonógrafo "Victor", valor 35.00 Los obsequios 6.o, 7.o, 8.o, 9.o y 10.o consistirán en libros ú objetos de escritorio que esco¬ gerán los agraciados, de la acreditada librería del Sr. V. Castillo y que no excederán de P5.00. Para los demás pr menores de estos obsequios pueden dirigir á la Administración de esta revista Escolta 75, Departamento n.o 5, Manila. ¡Animarse, pues! Manila. 17 Nov., 1909. LA ADMINISTRACION.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="480,2823 2216,2823 2216,3007 480,3007" />
+      <TextEquiv conf="0.9867">
+        <Unicode>Conclusión de la página 244</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="480,3007 2216,3007 2216,5277 480,5277" />
+      <TextEquiv conf="0.9934">
+        <Unicode>hembra; no hay más incapacidades que las del sexo, ni más clases que dos, la masculina —superior y revestida de autoridad—y la fe¬ menñna, inferior y sumisa ("esclava, dice el emi¬ nente autor de la "lógica inductiva.”") A los socialistas que se quejan de la sociedad puede objetárseles—y no sin fundamento—que si son obreros, ninguna fatalidad les impide ser pa¬ tronos; que si son proletarios, ninguna fata¬ lidad les impide ser burgueses; que si son po¬ bres, del trabajo, de la destreza y de la actividad nacieron mayores capitales y las grandes inte¬ ligencias que trasformaron el mundo venciendo ñ la ignorancia; que si llevan camisa, en cual¬ quier tienda encontrarán la levita; que, en suma, ante las leyes del Estado las costumbres de la sociedad, iguales son todos los ciudadanos [va¬ rones] y todos libres para mejorar de suerte y buscarse la vida. Por eso el socialismo no tiene carácter realmente político. En resolución, la majer no pierde nada con este estado pusajero de perturbación y angustia. Alcense las olas levantando montes de espuma, que al calmarse quedará el agua más trans¬ parente y más serena. No nos horrorice la tempestad; sólo en el agua estancada se desa¬ rrollan miasmas letales y gérmenes de peste. Vaya el bajel á donde la tormenta le empuje; el piloto es seguro é imposible el naufragio.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="480,5277 2216,5277 2216,5461 480,5461" />
+      <TextEquiv conf="0.9010">
+        <Unicode>Madres, quereis criar á vuestros hijos sanos y pobustos para one en el día de meses</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="480,5461 2216,5461 2216,5676 480,5676" />
+      <TextEquiv conf="0.9330">
+        <Unicode>ROMEROS PARA QUE EN EL DIA DE MANANA SEAN DIGNOS APOYOS DE LA PáTRIA QUERIDA? ALIMENTADLOS CON LOS FABRICADOS BIZCOCHOS DE LA FORTUNA.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="heading" custom="readingOrder {index:8;} structure {type:heading;}">
+      <Coords points="2216,2823 3951,2823 3951,3007 2216,3007" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Conclusión de la página 245</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2216,3007 3951,3007 3951,4357 2216,4357" />
+      <TextEquiv conf="0.9952">
+        <Unicode>mergida en el lago, había tragado volviéndola así á la vida. Las dos pequeñas salvadoras le llevaron después á su casa y sin que ningún otro les ayudase la colocaron en la cama cu¬ briéndola cuidadosamente con una manta bien caliente y administrándola luego una buena dósis de un medicamento fortificante. Al día siguiente la pequeña Dorothy estaba completamente restablecida del accidente y sin la menor señal de haber sufrido daño alguno por la inmersión en el lago. Las dos heroías que le salvaron la vida reciben continuamente felicitaciones y aplausos de sus parientes y ami¬ gos, y la acción es objeto de mayor asombro por cuanto que las protaganistas no son más que niñas de pocos años de edad.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="2216,4357 3951,4357 3951,4847 2216,4847" />
+      <TextEquiv conf="0.9924">
+        <Unicode>A LAS VENCEDORAS de Nuestra Competencia</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2216,4847 3951,4847 3951,5676 2216,5676" />
+      <TextEquiv conf="0.9919">
+        <Unicode>Cordialmente participamos á las ven¬ cedoras de nuestra Competencia que los premios con que han sido merecedoras pueden recoger en la Redacción de esta Revista, Escolta 75, Cuarto no. 5, Te¬ léfono 3603. La ADMINISTRACIÓN.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

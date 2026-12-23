@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:55:22</Created>
+    <LastChange>2026-12-23T19:55:22</LastChange>
+  </Metadata>
+  <Page imageFilename="0094_1909_oct_15_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="1179,540 2563,540 2563,779 1179,779" />
+      <TextEquiv conf="0.9881">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="3346,472 3532,472 3532,589 3346,589" />
+      <TextEquiv conf="0.9990">
+        <Unicode>101</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="952,1276 2821,1276 2821,1497 952,1497" />
+      <TextEquiv conf="0.9953">
+        <Unicode>Nuestras Corresponsales</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r3" custom="readingOrder {index:3;} structure {type:photograph;}">
+      <Coords points="1336,2111 2466,2111 2466,3761 1336,3761" />
+    </ImageRegion>
+    <TextRegion id="r4" type="credit" custom="readingOrder {index:4;} structure {type:credit;}">
+      <Coords points="1457,3810 2389,3810 2389,3915 1457,3915" />
+      <TextEquiv conf="0.9743">
+        <Unicode>SRTA. MARÍA ALVAREZ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="351,3915 3511,3915 3511,4338 351,4338" />
+      <TextEquiv conf="0.9979">
+        <Unicode>El retrato que hoy contempla nuestras lectoras es de una de las más cultas del pueblo de Sariaya, Tayabas. Modesta y fina en sus modales, de sentimientos nobles y de inteligencia nada comun. Es nuestra activa corresponsal en Sariaya, Tayabas.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:image;}">
+      <Coords points="161,307 3753,307 3753,5645 161,5645" />
+    </ImageRegion>
+  </Page>
+</PcGts>

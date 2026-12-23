@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0194_1910_jan_8_page17.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="230,503 3447,503 3447,779 230,779" />
+      <TextEquiv conf="0.9621">
+        <Unicode>EL NECTAR de los ninos</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="2216,890 3455,890 3455,2614 2216,2614" />
+      <TextEquiv conf="0.9930">
+        <Unicode>El amor maternal es el más gran¬ de y el más sublime de todos los amores. Todas las madres ansían ver á los frutos de su amor sanos. hermosos y robustos; pero no to¬ das saben come se consigue tan satisfactorio resultado. He aquí el medio más fácil, más seguro y más economico: MADRES AMOROSAS: haced que vuestros niños tomen la esquisita, pura y fresca Leche marca "OSO" y en poco tiempo los vereis HER¬ MOSOS Y REBOSANTES DE SALUD. De venta en los buenos almacanes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="2292,2681 3285,2681 3285,2908 2292,2908" />
+      <TextEquiv conf="0.9904">
+        <Unicode>Sprungli &amp; Co. Unicos importadores</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="278,2798 1400,2798 1400,2908 278,2908" />
+      <TextEquiv conf="0.9729">
+        <Unicode>28 Calle David, Manila, L. F.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="420,3111 1558,3111 1558,3491 420,3491" />
+      <TextEquiv conf="0.9824">
+        <Unicode>JUAN VILLANUEVA DENTISTA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="977,3516 1740,3516 1740,3596 977,3596" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Lemery No. 415, Tondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1937,3105 3519,3105 3519,3626 1937,3626" />
+      <TextEquiv conf="0.9747">
+        <Unicode>Antonio F. Oliveros ----- DENTISTA ----- Se ha trasladado á la Escolta núm. 23 esquina Nueva núm. 1 bajada del puente de España.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="291,3792 1380,3792 1380,4105 291,4105" />
+      <TextEquiv conf="0.9673">
+        <Unicode>EL RASTRO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1578,3860 3338,3860 3338,4050 1578,4050" />
+      <TextEquiv conf="0.9756">
+        <Unicode>SAN JACINTO No. 103 y REATERIO Nos. 126 al 134 Teléfono No. 1476</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="823,4222 3487,4222 3487,5510 823,5510" />
+      <TextEquiv conf="0.9932">
+        <Unicode>Comodas alcanfor, Aparadorés dé Hongkong, de Europa y de narra, Camas de narra, de hierro y de Billar, Cajas de hierro, Una partida de trapales para carretones, Cajitas de papel para escribir á maquinilla, Libros para aprender la teneduría á P1.50, Fraguas de diferentes tamaños para herrero, Ventiladores eléctricos para techo y mesa, Jaulas, magnifícas neveras, labavos, Carruajitos para niños, Mesas de mármol, Guitarras, Cajitas talladas para alhajas, Espejos de Venecia, Pedestales de molave, Butacas de na¬ rra, Cuadros, Una máquina para deshacer algon y mil artículos más. ES LA CASA QUE REPRESENTA MAS PEQUENA EN LA CALLE SAN JACINTO Y LA QUE MáS EXISTENCIA TIENE DE EFECTOS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r10" custom="readingOrder {index:10;} structure {type:graphic;}">
+      <Coords points="278,896 2204,896 2204,2651 278,2651" />
+    </ImageRegion>
+  </Page>
+</PcGts>

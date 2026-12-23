@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:28</Created>
+    <LastChange>2026-12-23T20:05:28</LastChange>
+  </Metadata>
+  <Page imageFilename="0197_1910_jan_8_page20.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+        <RegionRefIndexed index="15" regionRef="r15" />
+        <RegionRefIndexed index="16" regionRef="r16" />
+        <RegionRefIndexed index="17" regionRef="r17" />
+        <RegionRefIndexed index="18" regionRef="r18" />
+        <RegionRefIndexed index="19" regionRef="r19" />
+        <RegionRefIndexed index="20" regionRef="r20" />
+        <RegionRefIndexed index="21" regionRef="r21" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="416,466 3568,466 3568,700 416,700" />
+      <TextEquiv conf="0.9855">
+        <Unicode>MAIINAM NA PAPEL FANTASIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="735,767 3277,767 3277,1117 735,1117" />
+      <TextEquiv conf="0.9752">
+        <Unicode>Ang lalong magagaling na papel de carta [pang¬ liham na papel] sa kasilangana y ang sumusunod na pawang pinagbabaan ng halagá. Bawa t. kaha</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="924,1055 3297,1055 3297,2589 924,2589" />
+      <TextEquiv conf="0.9799">
+        <Unicode>Bawa t kaha. Correct Stationery - Flemish Finish - Lily White - Colonial Lawn - Colonial Lawn Imperial - Erench Fabric Colonial Velluin - Chiffon de Leime - Old Mill Bond - Old Mission Linen Old London Plate Dutch Kids - Ang mña papel na ito y siyang mña dapat gamitin sa liham nino man.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="533,2681 2111,2681 2111,2761 533,2761" />
+      <TextEquiv conf="0.9894">
+        <Unicode>Paroon kayo sa aklatan ni</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1009,2767 2991,2767 2991,2884 1009,2884" />
+      <TextEquiv conf="0.9770">
+        <Unicode>JOHN R. EDGAR &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2147,2884 3560,2884 3560,2976 2147,2976" />
+      <TextEquiv conf="0.9936">
+        <Unicode>Escolta, blg. 143. Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="662,3148 3414,3148 3414,3491 662,3491" />
+      <TextEquiv conf="0.9343">
+        <Unicode>"TAGUMPAY"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="775,3583 3318,3583 3318,3749 775,3749" />
+      <TextEquiv conf="0.9557">
+        <Unicode>Imprenta=Encuadernacion</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="420,3817 3257,3817 3257,3939 420,3939" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Se ha trasladado en la espaciosa casa que ocupaba antes el</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="1211,3964 3677,3964 3677,4099 1211,4099" />
+      <TextEquiv conf="0.9928">
+        <Unicode>Restaurant Manila 97 Plaza Sta. Cruz, Tel. 3104.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="440,4265 3677,4265 3677,4442 440,4442" />
+      <TextEquiv conf="0.9732">
+        <Unicode>Relojes americanas Waltham y Elgin</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="831,4504 3293,4504 3293,4614 831,4614" />
+      <TextEquiv conf="0.9889">
+        <Unicode>Relojes Suizos y Franceses de las mejores fabricaciones</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="1530,4633 2583,4633 2583,4731 1530,4731" />
+      <TextEquiv conf="0.9795">
+        <Unicode>EL RELOJ ORION</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="650,4762 3503,4762 3503,4890 650,4890" />
+      <TextEquiv conf="0.9906">
+        <Unicode>Brillantes y piedras preciosas, perlas, rabies y objetos de plata.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="1037,4903 3160,4903 3160,5025 1037,5025" />
+      <TextEquiv conf="0.9835">
+        <Unicode>Felix Ullmann JOYERIA Y RELOJERIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r15" type="paragraph" custom="readingOrder {index:15;} structure {type:paragraph;}">
+      <Coords points="2506,5044 3600,5044 3600,5154 2506,5154" />
+      <TextEquiv conf="0.9950">
+        <Unicode>71, Escolta, 75, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r16" type="paragraph" custom="readingOrder {index:16;} structure {type:paragraph;}">
+      <Coords points="387,5271 2446,5271 2446,5449 387,5449" />
+      <TextEquiv conf="0.9942">
+        <Unicode>Fotografia de Joaquin Reyes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r17" type="paragraph" custom="readingOrder {index:17;} structure {type:paragraph;}">
+      <Coords points="605,5504 2292,5504 2292,5584 605,5584" />
+      <TextEquiv conf="0.9963">
+        <Unicode>San Roque 42 Santa Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r18" type="paragraph" custom="readingOrder {index:18;} structure {type:paragraph;}">
+      <Coords points="2587,5259 3745,5259 3745,5467 2587,5467" />
+      <TextEquiv conf="0.9822">
+        <Unicode>La más excelente y la más renombrada.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r19" type="paragraph" custom="readingOrder {index:19;} structure {type:paragraph;}">
+      <Coords points="2587,5486 3681,5486 3681,5578 2587,5578" />
+      <TextEquiv conf="0.9894">
+        <Unicode>Peinadora gratis todos los días.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r20" custom="readingOrder {index:20;} structure {type:graphic;}">
+      <Coords points="404,920 589,920 589,2454 404,2454" />
+    </ImageRegion>
+    <ImageRegion id="r21" custom="readingOrder {index:21;} structure {type:graphic;}">
+      <Coords points="3447,896 3616,896 3616,2442 3447,2442" />
+    </ImageRegion>
+  </Page>
+</PcGts>

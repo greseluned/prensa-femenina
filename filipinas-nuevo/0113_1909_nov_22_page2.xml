@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:36</Created>
+    <LastChange>2026-12-23T19:56:36</LastChange>
+  </Metadata>
+  <Page imageFilename="0113_1909_nov_22_page2.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1869,393 2393,393 2393,479 1869,479" />
+      <TextEquiv conf="0.9523">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="heading" custom="readingOrder {index:1;} structure {type:heading;}">
+      <Coords points="638,601 3729,601 3729,841 638,841" />
+      <TextEquiv conf="0.9799">
+        <Unicode>MAIINAM NA PAPEL FANTASIA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="952,908 3447,908 3447,2706 952,2706" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Aug lalong magagaling na papel de carta [pang- liham na papel] sa kasilangana y ang sumusulod na pawang pinagbabaan ng halagá. Bawa t kaha. Correct Stationery ------P- 1.50 Flemish Finish ------ , 1.25 Lily White ------ , 1.25 Colonial Lawn ------ , 1.25 Colonial Lawn ------ , 1.15 Imperial ------ , 0.70 Erench Fabric ------ , 0.65 Colonial Velluin ------ , 1.00 Chiffon de Leime ------ , 0.80 Old Mill Bond ------ , 0.95 Old Mission Linen ------ , 0.55 Old London Plate ------ , 0.55 Dutch Kids ------ , 0.65 Ang mña papel na ito y siyang mña dapat gamitin sa pag liham nino man.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="735,2810 2276,2810 2276,2896 735,2896" />
+      <TextEquiv conf="0.9897">
+        <Unicode>Paroon kayo sa aklatan ni</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="1199,2945 3148,2945 3148,3068 1199,3068" />
+      <TextEquiv conf="0.9740">
+        <Unicode>JOHN R. EDGAR &amp; Co.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2305,3135 3689,3135 3689,3221 2305,3221" />
+      <TextEquiv conf="0.9870">
+        <Unicode>Escolta, blg. 143. Maynila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="597,3442 3770,3442 3770,3596 597,3596" />
+      <TextEquiv conf="0.9697">
+        <Unicode>IBIG BA NINYO NG MAGALING NA PALABAHAN?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="1820,3706 2603,3706 2603,3780 1820,3780" />
+      <TextEquiv conf="0.9910">
+        <Unicode>PUMAROON KAYO SA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1009,3915 3423,3915 3423,4087 1009,4087" />
+      <TextEquiv conf="0.9912">
+        <Unicode>THE SANITARY STEAM LAUNDRY CO.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="553,4246 3862,4246 3862,5117 553,5117" />
+      <TextEquiv conf="0.9799">
+        <Unicode>NA NA SA DAANG ARLEGUI BLG. 86, TANDUAY, KIAPO, MAKABABA NÉ TULAY. Makapaniniwala kayong ang sino makapagpalaba nñ minsan sa SANITARY STEAM LAUNDRY ay mawiwili, palibbasa'y maputi, malinis at magaling ang pagkalalaba nñ mña damit na ibinigay. Sakali't ibig naman nñ madalian ay naaari ring mayari sa loob nñ maghapon ang ano mung lalabhing ipadádala. Hindi namáa kayó mapapagod; tumawag lamang kayó sa teléfono big. 529 at kapagkaraku'y darating ang carrete.ang kukuha nñ inyong mña damit.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="549,5302 2571,5302 2571,5492 549,5492" />
+      <TextEquiv conf="0.9945">
+        <Unicode>Fotografia de Joaquin Reyes</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="759,5535 2430,5535 2430,5621 759,5621" />
+      <TextEquiv conf="0.9953">
+        <Unicode>San Roque 42 Santa Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2704,5314 3862,5314 3862,5639 2704,5639" />
+      <TextEquiv conf="0.9845">
+        <Unicode>La más excelente y la más renombrada. Peinadora gratis todos los días.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

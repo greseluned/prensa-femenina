@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:09</Created>
+    <LastChange>2026-12-23T19:57:09</LastChange>
+  </Metadata>
+  <Page imageFilename="0124_1909_nov_22_page13.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1514,374 2034,374 2034,454 1514,454" />
+      <TextEquiv conf="0.9397">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3277,387 3414,387 3414,454 3277,454" />
+      <TextEquiv conf="0.9734">
+        <Unicode>245</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="133,540 1816,540 1816,1037 133,1037" />
+      <TextEquiv conf="0.9906">
+        <Unicode>LA HEROINA DE ALQUEZAR (LEYENDA ARAGONESA)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="133,1037 1816,1037 1816,1147 133,1147" />
+      <TextEquiv conf="0.9782">
+        <Unicode>[Continuación]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="133,1147 1816,1147 1816,3835 133,3835" />
+      <TextEquiv conf="0.9937">
+        <Unicode>Durante tres días, aguardó inútilmente la visita del príncipe. Este, en lugar de entrar á verla, obsequiábala á todas horas con riquí¬ simas joyas, y amorosas embajadas, que sus siervas ponían á sus pies, encureciendo extraor¬ dinariamente el respeto, la idolatría y la ter¬ nura que había inspirado al fogoso príncipe, el cual, de señor del alcázar, se había convertido en siervo de ella, tan humilde que ni á arro¬ dillarse á sus pies se atrevía sin su prevío con¬ sentimiento.... Por fin, concedido éste por ella, que ya se consumía impaciente por llegar al términa, que veía aplazarse, de su admirable aventura, el prin¬ cipe se atrevió á aparecer ante Alodía, la cual le esperó emocionada, hermosísima, deslum¬ bradora.... La doncella y el príncipe palidecieron repen¬ tinamente, se miraron unos segundos... y los dos, con rara simultaneidad, bajaron la vista mien¬ tras la sangre coloreaba sus mejillas, cual sí los dos hubiesen recibido una misma impresión. Ella, que le creía antipático, de aspecto re¬ pulsivo, de ruos ademanes, mirada dura y so¬ berbía y lengua precaz é injuriosa, se encon¬ tró que era un hermoso tipo de varón, ele¬ gante, simpático, de mirada suave, de cortese¬ ademanes y habla melosa, dulce, humilde, qu¬ subyugaba y la hacía desfallecer.... El la encontró hermosísima, mucho más her mosa que la pintura hecha por sus emisarios mucho más hermosa que aquellas huríes de paraíso mahometano con cuya ultraterrena fe licidad le brindaba el Korán....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="heading" custom="readingOrder {index:5;} structure {type:heading;}">
+      <Coords points="133,3835 1816,3835 1816,3927 133,3927" />
+      <TextEquiv conf="0.8760">
+        <Unicode>Transmuríaron nuos días larenisimos v triste</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="133,3927 1816,3927 1816,5688 133,5688" />
+      <TextEquiv conf="0.9870">
+        <Unicode>para ambos... Alodía, hondamente enamorada del gallard príncipe, no hallaba momento de reposo ni la nitivo á su pena, ni salida á los suspiros, ¡ fin á su llanto, ni fuerza contra su pasión, ¡ remedio á su desgracia. En su mente batallaba sin tregua su pusion amorosa y su fervoroso pa triotismo, el recuerdo de la promesa hecha su pueblo y la felicidad que el enamorado pri¬ cipe la prometía, su amor y su fe; y est lucha, esta vacilación torturadora y desesperante destrozada su alma y marchitaba rápidumen su encantadora belleza. de la cual ya estaba p sarosa... El, sin adivinar el estado psicológico de triste doncella; extrañado, viendo que ni injuriabu airada y agresiva, como casi todas l que la precedieron, ni admitía sus solicitud amorosas, como hicieron algunas; fascinado p su belleza y conmovido por su silencioso y pl fidero pesar. se desvivía por consolarla y p distraerla, más que por cuamorarla, cantándo</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="1857,540 3612,540 3612,1037 1857,1037" />
+      <TextEquiv conf="0.9853">
+        <Unicode>EL HEROISMO DE DOS NIÑAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1857,1037 3612,1037 3612,4768 1857,4768" />
+      <TextEquiv conf="0.9918">
+        <Unicode>Estados Unidos, trae el emociona te relato de un acto de heroismo realizado por dos nifias de 10 y 9 años, respectivamente, en la ciudad de Nashville, Estado de Tennessee, salvando la vida de otra nifia de 4 años que estuvo á punto de perecer ahogada en el lago que existe en el norte del Parque Capitol. He aquí lo que dicho periódico dice acerca del hecho. “Si no fuera por el heroismo y la presencia de ánimo de la pequeña Allie Bennett, de 10 años de edad, y de Sarah Hitchcock, de 9, Dorothy, Bostick, nifia de 4 años, habiera perecida ahogada en el lago que hay al norte del Parque Capitol. Dorothy Bostick es hija de Mr y Mrs Al¬ bert Bostick, residentes en la Avenida Séptima No 315; Allie Bennett es hija del Teniente Edward Bennett, de Guias Filipinos, y de Mrs. Bennett, residentes ambos en el Campamento Wilhelm en Tayabas, Islas Filipinas, y vive con sus aboelos en esta ciudad, y Sarah Hit¬ chcock es hija de Mr. y Mrs. Hitchcock, re¬ eidentes todas en la misma vecindad. Las tres nifias se fueron á jugar al Parque Capitol y mientras se hallaban al borde de los muros de contención del lago la pequeña Dorothy Bos¬ tick perdió su equilibrio y cayó al agua. Allie Bennett, creyendo naturalmente que la responsabilidad por las otras recaía en ella, por ser la mayor entre las tres, no tuvo en cuenta el peligro que iba á correr su propia vida y se lanzó al agua en auxilio de la pequeña Do¬ rothy, y, al tiempo en que llegaba junto á ella, ésta iba á hundirse en el agua por ter¬ cera y, quizás, por última vez. Allie Bennett cogió á la nifia y consiguió arrastrárla á la orilla, en cuyo momento llegaba también Sarah Hitchcock, quien cogió á la pequeñuela y la extrajo del agua, salvándola así de una muert¬ segura. Después de esta hazafa fué cuando Alli Bennett y Sarah Hitchcock demostraron una gran serenidad de ánimo Una vez fuera de agua la pequeña Dorothy Bostick, sus dos sal¬ vadoras le tendieron sobre el musgo y le diero varias vueltas. consiguiendo así que expelier por la boca el agua que, mientras estuvo su</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="1857,4768 3612,4768 3612,4847 1857,4847" />
+      <TextEquiv conf="0.8890">
+        <Unicode>(Continua en la pagina 2)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="1857,4847 3612,4847 3612,5602 1857,5602" />
+      <TextEquiv conf="0.9622">
+        <Unicode>Viejos, ya se ve, estaís debiles, porque el ciente po os ha gastado; más no os desespereis. Los quími cos acaban de descubrir un alimento el más nutri tivo, conservativo y reconstituyente de cuantos e conocen hoy día. Son los célebres bizcochos de L FORTUNA. sentimental, ensulzando su hermosura en po ticos romances, que improvisaba enamorado que recitaba melodioso, arrallador, emocionad suplicante... (Se continuará)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="marginalia" custom="readingOrder {index:11;} structure {type:marginalia;}">
+      <Coords points="1857,5602 3612,5602 3612,5688 1857,5688" />
+      <TextEquiv conf="0.8160">
+        <Unicode>8</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

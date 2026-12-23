@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:03:26</Created>
+    <LastChange>2026-12-23T20:03:26</LastChange>
+  </Metadata>
+  <Page imageFilename="0187_1910_jan_8_page10.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="363,153 2018,153 2018,337 363,337" />
+      <TextEquiv conf="0.8239">
+        <Unicode>294 FIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="363,337 2018,337 2018,951 363,951" />
+      <TextEquiv conf="0.9530">
+        <Unicode>ABANICOS Portabanicos Sombreros Costureros HilosyAlgodones ---BA LA PUERT 49 Es</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="363,951 2018,951 2018,1442 363,1442" />
+      <TextEquiv conf="0.9932">
+        <Unicode>NOCHE DE SOLEDAD</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="363,1442 2018,1442 2018,5124 363,5124" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Era una noche del mes de Junio. La luz de la luna al filtrase por entre la espesa enramada sembraba de puntos plateados la verde alfombra del prado; una suave brisa que parecía temerosa de turbar el misterioso silencio de aquellas horas, mecía ligeramente la ramas de los árboles, las cuales al chocars producían un chasquido parecido al de un ve hemente beso. Toda la naturaleza parecía su mergida en letárgico sueño, y solo el isófon chillar de las ranas coreado por el chirrido d las criptas sonoras de las cigarras, turbab su mística quietud. Solo una mujer velaba: era Ichay. Estaba ella sentada delante de una mesa d pequeña dimension. En su semblante se re trataba la tristeza y sus ojos se hallaban inun dados de lágrimas, que, cual torrentes caían en el papel donde ella trazaba el fiel reflijo de su corazon angustiado. ¡Cuántas veces, en aquello momentos de soledad, evocó la imágen de u sér adorado que se encontraba lejos de ella Rendida y fatigada, reclinó sobre la mesa durmió! Entonces, su semblante cambió de expresión De vez en cuando se la veía sonreir, articulan do palabras cortas, incoherentes,.. Las lágrima que corrían por sus mejillas se pueden supon que eran de ternura... de cariño,.. de amor. Y es que ella soñaba que estaba en las r giones de lo ignoto, allá donden las amargur y los dolores que causan un desengaño cruel desconocen, y los sinsabores de la vida se ignora Las delicias y goces que experimentaba el en aquellos momentos jamás lo había sentido estas regiones de sufrimientos...de desdich crueles.. de tormentos sin fin. Cuando se disperté, ya la luna escondía discreta tras un encaje de nubes fosforece te las aves entonaban ya su cántico de alaban á la llegad, del nuevo día y la pradera to se cubría de mil diversas flores, las cua al abrir sus capullos, impreznaron el ambier de delicado aroma. ILANG ILANG</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2018,951 3794,951 3794,1135 2018,1135" />
+      <TextEquiv conf="0.9860">
+        <Unicode>EL AMOR PATRIO Y EL DR. RIZAL Continuación de la págida 292</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="2018,1135 3794,1135 3794,5124 2018,5124" />
+      <TextEquiv conf="0.9898">
+        <Unicode>presagiando con aquella marcha que jamas vol¬ verian á tocarla en esta tierra desventurada. Cayó Rizal arrastando tras sí una soberanía Todo pareció un sueñol La pátria sollo¬ zaba, la pátria gemía, la sangre qne del pecho brotó de aquel hijo llorado, sangre pedía y con sangre después fueron regados sus montes y valles, sus lagos y mares. De esta charca ha surgido nueva aurora para nosotros, y los ruyos del sol vivificó las simientes que esparció en la tierra el cráneo sagrado del gran mártir, al per¬ forrele la bala enemiga. Venid pues comigo, mis amados compatriotas, entonemos nuestro liturgico cantar al heróe le¬ gendario de nuestra querida Filipinas. Sigamos sus sapientísimas doctrinas, y arrojemos lejos de nosotros odios y rencores, para que en día no lejano veamos surgir de entre las plateadas y espu nosas olas el Genio protector llevando de la mano á esta Perla del Oriente, cantada por nuestros poetas y bañada con los dorados rayos del sol tropical, hácia el lugar deseado de todos para enarbolar allí el estandarte de nuestra enseña tricolor. Unámonos pues, que de la union está la fuerza y de la fuerza depende nuestra felici dad Afrontemos con entereza el turbión; pro curemos alejarnos de esos cuantos falsarios hijo espúreos de nuestra raza que cual Judas urd el complot. Esos no son los verdaderos hijo de Filipinas, que, lejos de seguir las sábia doctrinas del gran patriota, se han abdicado d sus intimas convicciones predicando falsos prir cipios, solo para saciar sus ambiciones person les. Quizas me objetarán que desean algo m sublime; gloria tal vez .. ¿más, permitidme q os conteste con Isagani:- Gloria? Jamas! No aspiren á la gloria los que son por su espíritu pigmeos, v forman abdicando de su historia, la turba de los nuevos fariseos. Esos que quieren del atroz flagelo, el golpe eterno v la perpetua rienda.. Ah! que no sueñen bajo un propio cielo abrir el arca azul de la leyenda.... La pátria, no la erigen los rufines, la pátria, no la engendran los villanos es labor esclusiva de titanes, de mártires, tal vez.... más no de enanos. Dic, 30, 1909. HE DIC</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r6" custom="readingOrder {index:6;} structure {type:Seal;}">
+      <Coords points="363,5124 3794,5124 3794,5553 363,5553" />
+    </ImageRegion>
+  </Page>
+</PcGts>

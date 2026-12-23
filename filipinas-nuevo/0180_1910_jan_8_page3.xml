@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:53</Created>
+    <LastChange>2026-12-23T20:00:53</LastChange>
+  </Metadata>
+  <Page imageFilename="0180_1910_jan_8_page3.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1179,522 2522,522 2522,804 1179,804" />
+      <TextEquiv conf="0.9848">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3301,491 3471,491 3471,614 3301,614" />
+      <TextEquiv conf="0.9972">
+        <Unicode>145</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1203,1068 2551,1068 2551,1264 1203,1264" />
+      <TextEquiv conf="0.9598">
+        <Unicode>Páginas del "Noli"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="864,4123 2942,4123 2942,4265 864,4265" />
+      <TextEquiv conf="0.9565">
+        <Unicode>EL DR. DE ESPADAÑA Y DoÑA VICTORINA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r4" custom="readingOrder {index:4;} structure {type:graphic;}">
+      <Coords points="250,1571 3519,1571 3519,4074 250,4074" />
+    </ImageRegion>
+  </Page>
+</PcGts>

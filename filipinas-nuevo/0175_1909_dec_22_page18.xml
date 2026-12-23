@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:10</Created>
+    <LastChange>2026-12-23T20:00:10</LastChange>
+  </Metadata>
+  <Page imageFilename="0175_1909_dec_22_page18.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1978,110 2539,110 2539,227 1978,227" />
+      <TextEquiv conf="0.9503">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="1574,423 2914,423 2914,589 1574,589" />
+      <TextEquiv conf="0.9602">
+        <Unicode>AMBRINE</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="1130,632 3390,632 3390,1049 1130,1049" />
+      <TextEquiv conf="0.9866">
+        <Unicode>NUEVO DESCUBRIMIENTO PARA LAS ENFERMEDADES DE LA PIEL INFALIBLE REMEDIO PARA TODA CLASE DELLAGAS Y ÓLCERAS. PARA MAS DETALLES DIRIGIRSE A</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="948,1055 3568,1055 3568,1203 948,1203" />
+      <TextEquiv conf="0.9605">
+        <Unicode>Escolta 9-11 LA ESMERALDA P. BLANC.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="565,1393 670,1393 670,2589 565,2589" />
+      <TextEquiv conf="0.9420">
+        <Unicode>KATAGALUGAN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="1179,1344 3277,1344 3277,1534 1179,1534" />
+      <TextEquiv conf="0.9884">
+        <Unicode>GERMINAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1300,1534 3184,1534 3184,1687 1300,1687" />
+      <TextEquiv conf="0.9868">
+        <Unicode>COMPANIA NACIONAL MANUFACTURERA DE TABACOS Y CIGARRILLOS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="698,1718 3782,1718 3782,2565 698,2565" />
+      <TextEquiv conf="0.9803">
+        <Unicode>SAMAHANG GANAP NA FILIPINO SA PAGGAWA NG TABACO T CIGARRILLO Marquez de Comillas 4, MANILA I. F. LA PRIMERA en varias Exposiciones por sus inmejorables productos.—ANG PANGULO sa maramiñ Tañhalan, dahil sa walañ casiñ inam at sarap nñ kahyañ mña yari. LA PRIMERA en acudir generosamente á todas las calamidades páblicas.—NANGUNGUNA sa pagsaklolo sa mña sakuns nñ bayan. LA PRIMERA que con más mérito cuenta con la general aceptación de todo el pueblo filipino.—PANGULO sa taglay na lalong mña karapatán sa pagtanñi at pagkalugod nñ booñ bayang Filipinas. Exijanse las marcas: Hingin ninyo ang mña mar uagisag na GERMINAL, KATAGALUGAN, KAPISANAN, FLOREAL.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="1259,2565 3197,2565 3197,2688 1259,2688" />
+      <TextEquiv conf="0.9600">
+        <Unicode>FLOREAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="561,2810 2107,2810 2107,3577 561,3577" />
+      <TextEquiv conf="0.9839">
+        <Unicode>Dr. Francisco Ponce DENTISTA HORAS DE LA ORCINA DE 7 A 12 Y DE 3 A 8 Rosario 123, Binondo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="paragraph" custom="readingOrder {index:10;} structure {type:paragraph;}">
+      <Coords points="2470,2847 3822,2847 3822,3645 2470,3645" />
+      <TextEquiv conf="0.9909">
+        <Unicode>Dr. M. A. Velarde DE LA UNIVERSIDAD DE PARÍS Salcedo n.o 44, Sta. Cruz, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="533,3761 2119,3761 2119,4430 533,4430" />
+      <TextEquiv conf="0.9947">
+        <Unicode>CATALINA AREVALO DENTISTA Dulumbayan, Número 88 Santa Cruz.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="paragraph" custom="readingOrder {index:12;} structure {type:paragraph;}">
+      <Coords points="2482,3804 3875,3804 3875,4430 2482,4430" />
+      <TextEquiv conf="0.9905">
+        <Unicode>Carmen Fariñas Dentista muy afamada ESCOLTA NÚMERO 75 (ALTOS)</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="paragraph" custom="readingOrder {index:13;} structure {type:paragraph;}">
+      <Coords points="500,4676 3907,4676 3907,5486 500,5486" />
+      <TextEquiv conf="0.9847">
+        <Unicode>ATENCION de H. MISUT. Central: Villalobos n.o 8 Quiapo, Telefono 1411 SUCURSALES: Calle Real y Gallera número 124, Ermita y Villalobos 36, Quiapo. GARANTIA DE LOS ARTICULOS—RANCHOS PARA PROVINCIAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

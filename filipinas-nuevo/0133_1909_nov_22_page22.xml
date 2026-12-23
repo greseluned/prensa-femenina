@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0133_1909_nov_22_page22.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="header" custom="readingOrder {index:0;} structure {type:header;}">
+      <Coords points="1929,331 2510,331 2510,442 1929,442" />
+      <TextEquiv conf="0.9559">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="601,773 3875,773 3875,2454 601,2454" />
+      <TextEquiv conf="0.9844">
+        <Unicode>MAQUINAS PARA COSER MAQUINAS PARA BORDAR PAGOS SEMANALES DESCUENTO POR PAGO AL CONTADO MAKINA SA PANANAHI MAKINA SA PAGBUBURDA LINGUHAN ANG BAYAD SA BIGLANG BAYARAY MAY BAWAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="601,2454 3875,2454 3875,2823 601,2823" />
+      <TextEquiv conf="0.9879">
+        <Unicode>33 Escolta Manila</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="601,2823 2139,2823 2139,3283 601,3283" />
+      <TextEquiv conf="0.9803">
+        <Unicode>Dr. Mariano A. Galian CONSULTAS De 7 á 9 a. m. De 3 á 4 p. m. Gunao 32, Kiapo.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="2139,2823 3935,2823 3935,3283 2139,3283" />
+      <TextEquiv conf="0.9826">
+        <Unicode>Maquinas de coser "WHITE" La más fuerte fácil para manejar que se ha usa. do afios y afios en las Islas Filipinas. Agente único. C. ALHAN. Escolta 100.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="601,3283 3935,3283 3935,4449 601,4449" />
+      <TextEquiv conf="0.9771">
+        <Unicode>OCASION Camas de hierro Modelo QUIROGA P-9 UNA Y P-12 UNA Crespo 22 y 24 Quiapo, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="601,4449 3935,4449 3935,5676 601,5676" />
+      <TextEquiv conf="0.9821">
+        <Unicode>FOTOGRAFIA LA MAS ARTÓSTICA EN EL ORIENTE, PEINADORA GRATIS TODOS LOS DIAS Se hacen regalos a proposito INTERNATIONAL STUDIO 39.—ESCOLTA, MANILA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:00:53</Created>
+    <LastChange>2026-12-23T20:00:53</LastChange>
+  </Metadata>
+  <Page imageFilename="0182_1910_jan_8_page5.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="1098,528 2462,528 2462,1080 1098,1080" />
+      <TextEquiv conf="0.8234">
+        <Unicode>SEMANARIO PILI TANAS POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="3197,485 3378,485 3378,632 3197,632" />
+      <TextEquiv conf="0.9936">
+        <Unicode>147</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r2" custom="readingOrder {index:2;} structure {type:photograph;}">
+      <Coords points="549,1221 3035,1221 3035,4565 549,4565" />
+    </ImageRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="1340,4614 2309,4614 2309,4762 1340,4762" />
+      <TextEquiv conf="0.9597">
+        <Unicode>BASILIO Y CRISPÍN</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

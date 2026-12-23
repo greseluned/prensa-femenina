@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:56:21</Created>
+    <LastChange>2026-12-23T19:56:21</LastChange>
+  </Metadata>
+  <Page imageFilename="0103_1909_oct_15_page12.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="page-number" custom="readingOrder {index:0;} structure {type:page-number;}">
+      <Coords points="492,288 654,288 654,380 492,380" />
+      <TextEquiv conf="0.9045">
+        <Unicode>206</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1840,264 2389,264 2389,362 1840,362" />
+      <TextEquiv conf="0.9070">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="331,540 2062,540 2062,767 331,767" />
+      <TextEquiv conf="0.9569">
+        <Unicode>CONOCIMIENTOS ÓTILES</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="paragraph" custom="readingOrder {index:3;} structure {type:paragraph;}">
+      <Coords points="331,767 2062,767 2062,5559 331,5559" />
+      <TextEquiv conf="0.9945">
+        <Unicode>PARA DAR MAYOR DURACIÓN A LAS CORREAS ES muy conveniente untarlas con sebo fundido á la temperatura de 40.o y previamente seco por una larga exposición al sol. Si las correas han de permanecer ó han de utilizarse en si¬ tios húmedos, es muy bueno afiadir al sebo un poco de resina. Cuando una correa se pone dura y quebradiza, conviene tratarla con aceite de pata de buey ó de higado de bacalao, afia¬ diendo un poco de resina, sunque no tanta que la correa se pegue. PINTURAS FOSFORESCENTES.—Hay un método muy curioso que permite preparar un polvo que sirve de primera materia á las pinturas luminosas. Se lavan uzas cusantas conchas de estras con agua de jabón, se enjuagan con agua clara y después se ponen á cocer en una hor¬ nilla abierta durante media hors. Cuando están frías, se las nuele en un mortero, ó á marti¬ llazos, separando todas las partes grises y no dejando, por consiguiente más que la parte blanca que da cada concha. Se dispone entonces este ingrediente en un crisol, en capas alter¬ nadas con otras de flor de azufre. Cuando el crisol está casi lleno, ciérrase herméticamente con una pasta hecha con arena y cerveza. Una vez seca esta pasta se pone el crisol al fuego, se le calienta durante una hora, dejándolo des¬ pués enfriar naturalmente, se encontrará una materia blanca en el fondo del crisol. Se pasa esta pasta por tamiz con una tela muselina, y puede aplicarse, afisdiendo agua de goma para hacer una especie de pintura espesa. PARA DISMINUIR EL CALOR EN LAS HABITACIONES expuestas al sol y que tienen muchas ventanas 6 monteras de cristales, lo mejor es dar á las vidrieras una mano del siguiente producto, co¬ nocido con el nombre de asol; Agua, 570 gramos; blanco de Meudon, 285 gramos; pintura azul en polvo, 60 gramos, y aceite de linaza, 85 gramos. Cuando vuelve el invierno, un simple lavado un poco enérgico, quita esta pintura y devuelve á los vidrios su primitiva transparencia. PARA LAVAR LA FRANELA CUANDO HA TOMADO EN COLOR AMARILLENTO, se bierven cuatro cucha¬ radas grandes de harina en cuatro litros de agua, revolviéndolo muy bien, y luego se vierte sobre la franela ura mitad del llquido hirviendo to¬ davía. Déjese así hasta que se enfríe el agua, y entonces restriéguese la tela, pero sin usar jabón. Se enjuaga después con varias aguas y á continuación se vuelve á hacer lo mismo con el resto de agua y harina hirviendo. Se enjuaga otra vez la tela y se cuelga á la som¬ bra para que se seque. Un envlotorio de la Harina Lacteada Nestle alimento para los niños, es parte de un bonito regalo que se os dará.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="2119,442 3854,442 3854,583 2119,583" />
+      <TextEquiv conf="0.9840">
+        <Unicode>LA REDENCION DE NUESTRAS OBRERAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="marginalia" custom="readingOrder {index:5;} structure {type:marginalia;}">
+      <Coords points="2119,583 3854,583 3854,663 2119,663" />
+      <TextEquiv conf="0.9832">
+        <Unicode>Continuación de la página 206</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="2119,663 3854,663 3854,2939 2119,2939" />
+      <TextEquiv conf="0.9920">
+        <Unicode>mas el estupido apotegma: el que nace po¬ bre pobre sera. Si habeis pasado alguna vez por los puentes que cruza el río Pasig, allá por San Felipe Nory, y os habeis parado á meditar sobre aquel rebani¬ astroso de mujeres que restregan la ropa con furia, dobladas como una Z sobre el delgado¬ cauce del río habreis sentido seguramente la¬ compasión que inspiran las miserias humanas. Y iqué triste la alegría bullidora de esos pobres seres anfibios! ¡Oh! es necesario pues que hagamos todo¬ lo que nosotras podamos para el mejoramien¬ tos de nuestra clase obrera. Ayudar en cons¬ tituir asociaciones ya que la asociación es la¬ base de la prosperidad de un pueblo. En la actualidad sabemos que hay un grupo¬ de entusiastas lavanderas que están dispuestas, aún á costa de muchos sacrificios, por parte de¬ ellas, á formar una asociación que tiene por objeto reunir fondos para luego establecer una lavandería mecánica á vapor. Pues bien; no¬ sotras que pertenecemos tambien á la clase de¬ las explotadas,porque explotadas somos todas las¬ que trabajamos, ayudémoslas, secundémoslas, para que dentro de breve tiempo sea un hecho esa asociación, base de la futura re¬ dención de las que gimen en la más ominosa de¬ las esclavitudes.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="heading" custom="readingOrder {index:7;} structure {type:heading;}">
+      <Coords points="2119,3001 3854,3001 3854,3160 2119,3160" />
+      <TextEquiv conf="0.9956">
+        <Unicode>MUJERES VIRTUOSAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="marginalia" custom="readingOrder {index:8;} structure {type:marginalia;}">
+      <Coords points="2119,3160 3854,3160 3854,3258 2119,3258" />
+      <TextEquiv conf="0.9883">
+        <Unicode>Continuación de la página 205</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="paragraph" custom="readingOrder {index:9;} structure {type:paragraph;}">
+      <Coords points="2119,3258 3854,3258 3854,5559 2119,5559" />
+      <TextEquiv conf="0.9944">
+        <Unicode>Hace apenas dos meses quedó viuda otra reina; Sofia de Suecía, maestra sin duda en bondad y sencillez, de su hijo, el actual rey. Aunque en vida de su esposo hizo mucho para ayudar á este en la dificil tarea de regir dos naciones con un solo cetro, sus deberes políticos no la impedían dedicarse á lo que parece ser ocupa¬ ción favorita de lás reinas modernas, la funda¬ ción de obras de caridad. Ahora, á ellas dedica la viuda todo su tiempo. La construcción de hospitales es su especialidad; Estokolmo se enorgullece de su Asilo de la reina Sofia, en cuya dirección toma ésta una parte muy activa. La reina Sofia demuestra su sencillez en una porción de detalles de su vida íntima, en la comida, por ejemplo. A las ocho de la manana toma café, á la una un sencillo almuerzo com¬ puesto de hords-d'oeuure á la rusa y tres platos, y á las seis de la tarde la comida, en la que figuran ordinariamente tres platos, y uno más los domingos. Es costumbre que adquirió la reina en vida de su marido, cuando lo deli¬ cado de su salud la obligaba á pasar largas temporadas en el campo. Los que conocen á esta mujer admirable por su llaneza, no extranan que su hijo haya em¬ pezado á reinar prohibiendo todo festejo costoso que pudiera haber motivado su coronación.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

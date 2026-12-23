@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:57:49</Created>
+    <LastChange>2026-12-23T19:57:49</LastChange>
+  </Metadata>
+  <Page imageFilename="0142_1909_dec_15_page1.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="Title-newspaper" custom="readingOrder {index:0;} structure {type:Title-newspaper;}">
+      <Coords points="61,92 3975,92 3975,583 61,583" />
+      <TextEquiv conf="0.9918">
+        <Unicode>FILIPINAS</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="paragraph" custom="readingOrder {index:1;} structure {type:paragraph;}">
+      <Coords points="61,583 3975,583 3975,1687 61,1687" />
+      <TextEquiv conf="0.9815">
+        <Unicode>SERANARIO ILUSTRADO DE CIENCIAS, LITERATURA, BELLAS ARTES, MEDICINAS CASERAS, HIGIENE Y CONOCIMIENTOS UTILES A LA VIDA PRACTICA. DEDICADO EXCLUSIVAMENTE A LA MUJER La mujer sabla edifica de la nada su casa; mas la mujer insensata lejos de edificar una casa que no existe, destruye con sus manos la que existe ya. Prov. XVIII. SALE Á LUZ LOS DÍAS 8, 15, 22 Y FIN DE CADA MES. Medicina, CONSTANCIA POBLETE—Tel., 3603—Dirección TELEGRÁFICA: FILIPINAS—Administradora, ROSARIO LAM Precios de subscripción: P0.30 al mes en Manila y P1.20 trimestre en provincias. Ex¬ terior P5.00 semestre. Pago adelantado. Números Sueltoe 0 10 céntimos. Redaccion y Administracion, Escolta 75, Cuarto n.o 5 Todos los cheques y giros postales se extenderán á la orden de FILIPINAS.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="paragraph" custom="readingOrder {index:2;} structure {type:paragraph;}">
+      <Coords points="61,1687 3975,1687 3975,1810 61,1810" />
+      <TextEquiv conf="0.8102">
+        <Unicode>Ano 2. Además, a. 2., Afercories, 15 de Diciembre de 1909. Núm. 34.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="61,1810 3975,1810 3975,2056 61,2056" />
+      <TextEquiv conf="0.9746">
+        <Unicode>IMPERTINENCIAS....</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="61,2056 3975,2056 3975,2362 61,2362" />
+      <TextEquiv conf="0.9937">
+        <Unicode>POR EL DIA DE RIZAL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="61,2362 1816,2362 1816,5522 61,5522" />
+      <TextEquiv conf="0.9954">
+        <Unicode>Alguien ha dicho, con motivo de la cele¬ bración del 2.o aniversario de Rizal, allá por el año 1898, que el culto á nuestro Héroe, ha de supeditarse en esplendor y en magnificencia en los años sucesivos. Esta aseveración, hecha en aquel tiempo tan memorable para la His¬ toria de nuestra Patria, siendo solamente una eimple lafirmación, se había elevado á la cate¬ goría de una profecía y se ha realizado de la manera más lisongera para todos. Los años transcurridos han demostrado á pro¬ pios y extraños, que el pueblo filipino es digno de sus aspiraciones, porque sabe honrar á sus héroes. En una palabra: la celebración del aniversario de nuestro Héroe ha resultado gran¬ dioso de año en año. ¿Y quá podemos esperar de la celebración del próximo aniversario de Rizal? A juzgar por las personas que componen el Comité Central del Rizal Day y de los miembros que com¬ ponen los respectivos Sub-Comités, anexos á aquél, debemos esperar, y como así lo esperan todos, que en este año ha de supeditar en gran¬ diosidad y magnificencia á los años transcu¬ rridos, la celebración de ese acontecimiento imperecedero y de gloriosas enseñanzas para el pueblo filipino. Esto,desde luego, no quiere decir que el es¬ plendor de la futura celebración del Rizal Day, ha de significar como un demérito para aquellas dignísimas personas, que en años anteriores, afron¬ taron el loable cometido de dirigir y llevar á cabo la celebración del fusilamiento del excelso autor del Noli me Tangere. El culto á los héroes, al igual que los pue¬ blos, evoluciona. Las tristes lecciones del pa¬ sado, las amarguras y las desdichas del presente, y, sobre todo, el porvenir incierto y nada li¬ sonjero del pueblo filipino, abre de par en par las puertas de su corazon para hacer reposar</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="paragraph" custom="readingOrder {index:6;} structure {type:paragraph;}">
+      <Coords points="1816,2362 3975,2362 3975,5522 1816,5522" />
+      <TextEquiv conf="0.9965">
+        <Unicode>en él con más holgura y en mayor cantidad que antes, la nítida esencia de su eterna gra¬ titud hácia sus hermanos Que supo sacrificar sus vidas en aras de su pueblo. Hemos dicho que la celebración del Rizal Day este año, ha de superar al de los años pasados. La asombrosa actividad que se está desplegando hoy por las personas encargadas de llevarlo á cabo, es una prueba suficiente para asegurar nuestra afirmación. Pero, dentro del modesto círculo en que se halla colocada esta nuestra modesta publicación, vamos á permitirnos hacer algunas observa¬ ciones referentes á la manera como se ha de llevar á cabo este año la glorificación del fu¬ silamiento (no muerte) de Rizal. Buena parte del programa de los festejos por Rizal ya ha publicado la prensa en estos ultimos días. Realmente, en ella se nota la gran actividad y el entusiasmo con que están lle¬ vando á cabo las personas designadas para tan simpática labor. Pero creemos que dichas personas han come¬ tido el imperdonable error de solicitar ó permitir que los frailes, indiscutibles autores del fusila¬ miento de Rizal, tomáran parte en las manifes¬ taciones del pueblo filipino con motivo de ese acontecimiento. ¿Qué significa para el pueblo filipino el Dia de Rizal? Nosotras creemos que el culto á los héroes como Rizal, debe significar dos cosas: el amor de un pueblo agradecido por sus actos, y la protesta cada vez más intensa de ese mísmo pueblo contra los desaciertos de un ré¬ gimen, la crueldad de los hombres ó la injus¬ ticia y el despotismo de los poderosos. Ahora bien; el Pueblo filipino, al postrarse reverentemente todos los años para rendir culto al Gran Martir, no ha hecho otra cosa sino Termina en la página 268</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="2321,5400 3128,5400 3128,5492 2321,5492" />
+      <TextEquiv conf="0.9930">
+        <Unicode>Termina en la página 268</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

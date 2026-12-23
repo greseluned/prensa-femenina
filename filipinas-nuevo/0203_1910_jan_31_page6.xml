@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T20:05:28</Created>
+    <LastChange>2026-12-23T20:05:28</LastChange>
+  </Metadata>
+  <Page imageFilename="0203_1910_jan_31_page6.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+        <RegionRefIndexed index="6" regionRef="r6" />
+        <RegionRefIndexed index="7" regionRef="r7" />
+        <RegionRefIndexed index="8" regionRef="r8" />
+        <RegionRefIndexed index="9" regionRef="r9" />
+        <RegionRefIndexed index="10" regionRef="r10" />
+        <RegionRefIndexed index="11" regionRef="r11" />
+        <RegionRefIndexed index="12" regionRef="r12" />
+        <RegionRefIndexed index="13" regionRef="r13" />
+        <RegionRefIndexed index="14" regionRef="r14" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="paragraph" custom="readingOrder {index:0;} structure {type:paragraph;}">
+      <Coords points="484,362 622,362 622,442 484,442" />
+      <TextEquiv conf="0.8757">
+        <Unicode>322</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="header" custom="readingOrder {index:1;} structure {type:header;}">
+      <Coords points="1808,301 2349,301 2349,393 1808,393" />
+      <TextEquiv conf="0.9624">
+        <Unicode>"FILIPINAS"</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="331,540 2018,540 2018,816 331,816" />
+      <TextEquiv conf="0.9938">
+        <Unicode>Cosas raras y nuevas</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="heading" custom="readingOrder {index:3;} structure {type:heading;}">
+      <Coords points="331,816 2018,816 2018,1055 331,1055" />
+      <TextEquiv conf="0.9610">
+        <Unicode>ANTE DE RESUCITAR MUER.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="heading" custom="readingOrder {index:4;} structure {type:heading;}">
+      <Coords points="331,1055 2018,1055 2018,1129 331,1129" />
+      <TextEquiv conf="0.9417">
+        <Unicode>TOS POR UNA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r5" type="paragraph" custom="readingOrder {index:5;} structure {type:paragraph;}">
+      <Coords points="331,1129 2018,1129 2018,3418 331,3418" />
+      <TextEquiv conf="0.9926">
+        <Unicode>Escriben de Nueva York á un periódico de Hamburgo que una joven doctora rusa, Lucia Robinovitch, está produciendo gran sensación en todos los centros científicos americanos con sus experimentos sobre la vuelta á la vida por medio de la electricidad, en casos de muerte violenta. Uno de sus más recientes experimentos lo ha realizado la señorita Rovinovitch, en el la¬ boratorio de Edison, en Nueva York. Un cone jo fué electrocutado y reconocido muerte por los médicos. La doctora se sirvió entonces de su aparato para producir, mediante la elec¬ tricidad, movimientos rítmicos, haciendo pasa¬ la corriente por el corazon y la médula es pinal á muy cortos intérvalos. Al cabo de tre¬ minutos el corazon del animal principó á latir y media hora después el conejo saltó de la mesa de operaciones, atravesó de un salto e laboratorio y fué á ocultarse en un rincon Lu operadora explicó entonces que la descarg eléctrica en la electrocución había producid sencillamente una anestesia general sin lesiona ningún ógano, y aseguró que el experiment podía repetirse con éxito en un sér humano. ¿Y qué dicen de esto los enemigos del pro greso intelectual de la mujer? ¿Negaran que e un bien para la humanidad lo descubierto po la doctora Robinovitch?</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r6" type="heading" custom="readingOrder {index:6;} structure {type:heading;}">
+      <Coords points="331,3418 2018,3418 2018,3571 331,3571" />
+      <TextEquiv conf="0.9958">
+        <Unicode>UN CAPRICHO LITERARIO</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r7" type="paragraph" custom="readingOrder {index:7;} structure {type:paragraph;}">
+      <Coords points="331,3571 2018,3571 2018,4762 331,4762" />
+      <TextEquiv conf="0.9893">
+        <Unicode>Se está acabando de imprimir en Berlín u libro destinado á un gran éxito, por lo men de curiosidad. Trátase de una novela, cao uno de los cuales ha sido compuesto por u escritor distinto. El prefacio es debido á pluma de Halieneron, el uotable autor de “N rraciones de la guerra.” Los más famos nombres de la literatura alemana contemp ránea, han colabor do en la caprichosa obr entre otros Hirschfeld, Hollandet, Wollzog y la señora Reuter. Cada uno de éstos esc birá un capitulo, pero sin firmarlo, y los ec tores del libro, sortearán un maguífico rega entre los lectores que descubran la paternid de dichos capitulos.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r8" type="paragraph" custom="readingOrder {index:8;} structure {type:paragraph;}">
+      <Coords points="452,4823 2062,4823 2062,5142 452,5142" />
+      <TextEquiv conf="0.9863">
+        <Unicode>Quereis adquirir una comida exquisita y barata? Id al almacen de Vicente E. Ge¬ nato y pedid un JAMON PIÑA Escolla 154 y 160, Manila.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r9" type="heading" custom="readingOrder {index:9;} structure {type:heading;}">
+      <Coords points="2099,472 3834,472 3834,607 2099,607" />
+      <TextEquiv conf="0.9916">
+        <Unicode>LA JAPONESA</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r10" type="heading" custom="readingOrder {index:10;} structure {type:heading;}">
+      <Coords points="2099,607 3834,607 3834,681 2099,681" />
+      <TextEquiv conf="0.9891">
+        <Unicode>Conclusión de la página 321</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r11" type="paragraph" custom="readingOrder {index:11;} structure {type:paragraph;}">
+      <Coords points="2099,681 3834,681 3834,5216 2099,5216" />
+      <TextEquiv conf="0.9897">
+        <Unicode>de mandar, es cumndo desempedia el pel de suegra: la suegra es todo poderosa con la nuera, y es humano suponer que shí encuentra su desquite. No tiene vida social ni sale apenas á la calle En la corte de Tokio se imitan las costum¬ bres y los trajes europeos: las damas de la aristocracia, siguiendo el ejemplo de la Empe¬ ratriz Haruko, usan vestidos de Paría, guantes de cabritilla, medias de seda y zaputos con tacón Luis XV: pero la gran mayoría de las japonesas, sun de las mejores familias, no sien¬ ten esa influencia, ni en su indumentaria, ni en su manera de ser, mientras que los hombres de cierta posición usan con frecuencia la ropa europea en la vida ordinaria y siempre en fun¬ ciones oficiales. Un buen número de jóvenes japonesas se han distinguido, en estos últimos años, en diversas instituciones de educacion en Frrancia, Ingla¬ terra y los Estados Unidos, pero la "emanci¬ pación” es un experimento peligroso en su tierra. Las que han absorbido ideas occidentales, se vén condenades, se regreso, á una especie de ostracismo. O no se casan, ó soportan con me¬ nos resignacion que sus hermanas su posición servil en el hogar y la tiranía de una suegra dura que las desprecia por su saber y las colma de injurias por sus conatos de reforma. El Japón está muy dispuesto á aceptar las ideas militares, los descubrimientos científicos y mecánicos extranjeros, pero rechaza todavía las costumbres sociales de nuestra civilización, sobre todo lo que tiende á dar mayor libertad y des¬ envolvimiento á la mujer. Ni siquiera el ejemplo de la Emperatriz ha dado gran resultado. La admiran, la aplauden, pero no se atreven todavía á imitarla. Sin embargo, la japonesa parece ser feliz. En cuentra su mayor dicha en la maternidad: sus hijos sati-facen sus emociones afectivas: su vida es sencilla y de pocas aspiraciones: la inquietud del modernismo no ha entrado en su plácidi espiritu. Pero es solo cuestión de tiempo La hora n ha sonado aún para ella, más el gérmen est sembrado y tarde ó temprano se verá el fruto El Japón está lanzado sobre la pista modera y va rompiendo poco á poco las cadenas d sus antiguas tradiciones. Las nuevas ideas n han penetrado todavía hasta el hogar, á dond han de llegar irremediablemente. La japonesa aún no se ha despertado, per tiene en ella el material necesario y dará de en cuanto pueda someterse á la influencia d nuestra educación y se haga cristiana. BLANCHE Z. DE BARALT.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r12" type="credit" custom="readingOrder {index:12;} structure {type:credit;}">
+      <Coords points="2099,5216 3834,5216 3834,5277 2099,5277" />
+      <TextEquiv conf="0.5820">
+        <Unicode>ALEBANOTADIL</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r13" type="heading" custom="readingOrder {index:13;} structure {type:heading;}">
+      <Coords points="331,5216 3834,5216 3834,5522 331,5522" />
+      <TextEquiv conf="0.9849">
+        <Unicode>IMPERIAL LIVERY STABLE LOS MEJORES VEHICULOS QUE HAY EN EL EXTREMO ORIENT</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r14" type="paragraph" custom="readingOrder {index:14;} structure {type:paragraph;}">
+      <Coords points="331,5522 3834,5522 3834,5645 331,5645" />
+      <TextEquiv conf="0.9817">
+        <Unicode>Cervantes n.o 380.—Teléfono 91.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

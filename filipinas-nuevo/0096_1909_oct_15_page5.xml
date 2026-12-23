@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+  <Metadata>
+    <Creator>surya-ocr 2 (layout + OCR por bloque)</Creator>
+    <Created>2026-12-23T19:55:22</Created>
+    <LastChange>2026-12-23T19:55:22</LastChange>
+  </Metadata>
+  <Page imageFilename="0096_1909_oct_15_page5.jpg" imageWidth="4036" imageHeight="6136">
+    <ReadingOrder>
+      <OrderedGroup id="ro1" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="r0" />
+        <RegionRefIndexed index="1" regionRef="r1" />
+        <RegionRefIndexed index="2" regionRef="r2" />
+        <RegionRefIndexed index="3" regionRef="r3" />
+        <RegionRefIndexed index="4" regionRef="r4" />
+        <RegionRefIndexed index="5" regionRef="r5" />
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r0" type="heading" custom="readingOrder {index:0;} structure {type:heading;}">
+      <Coords points="1179,540 2591,540 2591,853 1179,853" />
+      <TextEquiv conf="0.9878">
+        <Unicode>SEMANARIO "FILIPINAS" POR Y PARA LA MUJER</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r1" type="page-number" custom="readingOrder {index:1;} structure {type:page-number;}">
+      <Coords points="3197,472 3628,472 3628,675 3197,675" />
+      <TextEquiv conf="0.9905">
+        <Unicode>103</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r2" type="heading" custom="readingOrder {index:2;} structure {type:heading;}">
+      <Coords points="682,1424 3051,1424 3051,1651 682,1651" />
+      <TextEquiv conf="0.9915">
+        <Unicode>Filipinas amantes del Progreso</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r3" type="caption" custom="readingOrder {index:3;} structure {type:caption;}">
+      <Coords points="948,3774 2833,3774 2833,3982 948,3982" />
+      <TextEquiv conf="0.9963">
+        <Unicode>SRTA. AMANDA J. MAGKAWAS Tesorera de la Asociación SINAG-BAYAN de Singalong</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="r4" type="paragraph" custom="readingOrder {index:4;} structure {type:paragraph;}">
+      <Coords points="347,4001 3487,4001 3487,4584 347,4584" />
+      <TextEquiv conf="0.9961">
+        <Unicode>La Srta. Amanda J. Magkawas, es una de las flores más escogidas que encierra el jardin de Singalong, amante del progreso de su pais y especialmente de su sexo, consagra vodas sus actividades en guíar á la juventud hácia la senda de la civilización y cultura por medio de la instrucción. Es alumna de la Sección de Farmacia de la Normal School de Manila, ex-secretaria y actualmente es la digna Tesorera de la Asociación SINAG-BAYAN de Singalong, Pako.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <ImageRegion id="r5" custom="readingOrder {index:5;} structure {type:graphic;}">
+      <Coords points="1413,2252 2389,2252 2389,3731 1413,3731" />
+    </ImageRegion>
+  </Page>
+</PcGts>
